@@ -7,7 +7,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Microsoft.DocumentDB/fleets"
+    "value": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts"
   },
   {
     "$type": "StringType"
@@ -18,7 +18,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Microsoft.DocumentDB/fleets",
+    "name": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts",
     "properties": {
       "id": {
         "type": {
@@ -55,26 +55,12 @@
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
       },
-      "tags": {
+      "properties": {
         "type": {
           "$ref": "#/16"
         },
         "flags": 0,
-        "description": "Resource tags."
-      },
-      "location": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The geo-location where the resource lives"
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 0,
-        "description": "Properties to update Azure Cosmos DB fleet resource."
+        "description": "An Azure Cosmos DB Global Database Account which is part of a Fleetspace Account."
       }
     }
   },
@@ -200,22 +186,21 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/2"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "FleetResourceProperties",
+    "name": "FleetspaceAccountProperties",
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/28"
+          "$ref": "#/27"
         },
         "flags": 2,
-        "description": "A provisioning state of the Fleet."
+        "description": "A provisioning state of the Fleetspace Account."
+      },
+      "globalDatabaseAccountProperties": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "Configuration for fleetspace Account in the fleetspace."
       }
     }
   },
@@ -266,6 +251,9 @@
         "$ref": "#/2"
       },
       {
+        "$ref": "#/17"
+      },
+      {
         "$ref": "#/18"
       },
       {
@@ -291,15 +279,32 @@
       },
       {
         "$ref": "#/26"
-      },
-      {
-        "$ref": "#/27"
       }
     ]
   },
   {
+    "$type": "ObjectType",
+    "name": "FleetspaceAccountPropertiesGlobalDatabaseAccountProperties",
+    "properties": {
+      "resourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The resource identifier of global database account in the Fleetspace Account."
+      },
+      "armLocation": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The location of  global database account in the Fleetspace Account."
+      }
+    }
+  },
+  {
     "$type": "ResourceType",
-    "name": "Microsoft.DocumentDB/fleets@2026-04-01-preview",
+    "name": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-04-01-preview",
     "body": {
       "$ref": "#/4"
     },
@@ -573,7 +578,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts"
+    "value": "Microsoft.DocumentDB/fleets"
   },
   {
     "$type": "StringLiteralType",
@@ -581,7 +586,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts",
+    "name": "Microsoft.DocumentDB/fleets",
     "properties": {
       "id": {
         "type": {
@@ -618,32 +623,47 @@
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
       },
-      "properties": {
+      "tags": {
         "type": {
           "$ref": "#/57"
         },
         "flags": 0,
-        "description": "An Azure Cosmos DB Global Database Account which is part of a Fleetspace Account."
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Properties to update Azure Cosmos DB fleet resource."
       }
     }
   },
   {
     "$type": "ObjectType",
-    "name": "FleetspaceAccountProperties",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FleetResourceProperties",
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/68"
-        },
-        "flags": 2,
-        "description": "A provisioning state of the Fleetspace Account."
-      },
-      "globalDatabaseAccountProperties": {
-        "type": {
           "$ref": "#/69"
         },
-        "flags": 0,
-        "description": "Configuration for fleetspace Account in the fleetspace."
+        "flags": 2,
+        "description": "A provisioning state of the Fleet."
       }
     }
   },
@@ -694,9 +714,6 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/58"
-      },
-      {
         "$ref": "#/59"
       },
       {
@@ -722,32 +739,15 @@
       },
       {
         "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
       }
     ]
   },
   {
-    "$type": "ObjectType",
-    "name": "FleetspaceAccountPropertiesGlobalDatabaseAccountProperties",
-    "properties": {
-      "resourceId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The resource identifier of global database account in the Fleetspace Account."
-      },
-      "armLocation": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The location of  global database account in the Fleetspace Account."
-      }
-    }
-  },
-  {
     "$type": "ResourceType",
-    "name": "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-04-01-preview",
+    "name": "Microsoft.DocumentDB/fleets@2026-04-01-preview",
     "body": {
       "$ref": "#/56"
     },
@@ -756,7 +756,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections"
+    "value": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions"
   },
   {
     "$type": "StringLiteralType",
@@ -764,7 +764,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections",
+    "name": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions",
     "properties": {
       "id": {
         "type": {
@@ -806,6 +806,182 @@
           "$ref": "#/74"
         },
         "flags": 0,
+        "description": "Properties to create and update an Azure Cosmos DB MongoMI Role Definition."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MongoMIRoleDefinitionResourceProperties",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The path id for the Role Definition."
+      },
+      "roleName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A user-friendly name for the Role Definition. Must be unique for the database account."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Indicates whether the Role Definition was built-in or user created."
+      },
+      "assignableScopes": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "A set of fully qualified Scopes at or below which MongoMI Role Assignments may be created using this Role Definition. This will allow application of this Role Definition on the entire database account or any underlying Database / Collection. Must have at least one element. Scopes higher than Database account are not enforceable as assignable Scopes. Note that resources referenced in assignable Scopes need not exist."
+      },
+      "permissions": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "The set of operations allowed through this Role Definition."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BuiltInRole"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CustomRole"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Permission",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The id for the permission."
+      },
+      "dataActions": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "An array of data actions that are allowed."
+      },
+      "notDataActions": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "An array of data actions that are denied."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/79"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-04-01-preview",
+    "body": {
+      "$ref": "#/73"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-04-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
         "description": "Resource properties."
       }
     }
@@ -816,14 +992,14 @@
     "properties": {
       "privateEndpoint": {
         "type": {
-          "$ref": "#/75"
+          "$ref": "#/88"
         },
         "flags": 0,
         "description": "Private endpoint which the connection belongs to."
       },
       "privateLinkServiceConnectionState": {
         "type": {
-          "$ref": "#/76"
+          "$ref": "#/89"
         },
         "flags": 0,
         "description": "Connection State of the Private Endpoint Connection."
@@ -888,7 +1064,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections@2026-04-01-preview",
     "body": {
-      "$ref": "#/73"
+      "$ref": "#/86"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -921,14 +1097,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/78"
+          "$ref": "#/91"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/79"
+          "$ref": "#/92"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -942,27 +1118,27 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0
       },
       "kind": {
         "type": {
-          "$ref": "#/92"
+          "$ref": "#/105"
         },
         "flags": 0,
         "description": "Indicates the type of database account. This can only be set at database account creation."
       },
       "properties": {
         "type": {
-          "$ref": "#/93"
+          "$ref": "#/106"
         },
         "flags": 1,
         "description": "Properties to create and update Azure Cosmos DB database accounts."
@@ -996,14 +1172,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/86"
+          "$ref": "#/99"
         },
         "flags": 0,
         "description": "The type of identity used for the resource. The type 'SystemAssigned,UserAssigned' includes both an implicitly created identity and a set of user assigned identities. The type 'None' will remove any identities from the service."
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/88"
+          "$ref": "#/101"
         },
         "flags": 0,
         "description": "The list of user identities associated with resource. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}'."
@@ -1030,16 +1206,16 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/82"
+        "$ref": "#/95"
       },
       {
-        "$ref": "#/83"
+        "$ref": "#/96"
       },
       {
-        "$ref": "#/84"
+        "$ref": "#/97"
       },
       {
-        "$ref": "#/85"
+        "$ref": "#/98"
       }
     ]
   },
@@ -1068,7 +1244,7 @@
     "name": "TypeSpec.Record",
     "properties": {},
     "additionalProperties": {
-      "$ref": "#/87"
+      "$ref": "#/100"
     }
   },
   {
@@ -1090,13 +1266,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/89"
+        "$ref": "#/102"
       },
       {
-        "$ref": "#/90"
+        "$ref": "#/103"
       },
       {
-        "$ref": "#/91"
+        "$ref": "#/104"
       }
     ]
   },
@@ -1106,84 +1282,84 @@
     "properties": {
       "consistencyPolicy": {
         "type": {
-          "$ref": "#/94"
+          "$ref": "#/107"
         },
         "flags": 0,
         "description": "The consistency policy for the Cosmos DB account."
       },
       "locations": {
         "type": {
-          "$ref": "#/106"
+          "$ref": "#/119"
         },
         "flags": 1,
         "description": "An array that contains the georeplication locations enabled for the Cosmos DB account."
       },
       "databaseAccountOfferType": {
         "type": {
-          "$ref": "#/107"
+          "$ref": "#/120"
         },
         "flags": 1,
         "description": "The offer type for the Cosmos DB database account."
       },
       "ipRules": {
         "type": {
-          "$ref": "#/109"
+          "$ref": "#/122"
         },
         "flags": 0,
         "description": "List of IpRules."
       },
       "isVirtualNetworkFilterEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether to enable/disable Virtual Network ACL rules."
       },
       "enableAutomaticFailover": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Enables automatic failover of the write region in the rare event that the region is unavailable due to an outage. Automatic failover will result in a new write region for the account and is chosen based on the failover priorities configured for the account."
       },
       "capabilities": {
         "type": {
-          "$ref": "#/111"
+          "$ref": "#/124"
         },
         "flags": 0,
         "description": "List of Cosmos DB capabilities for the account"
       },
       "virtualNetworkRules": {
         "type": {
-          "$ref": "#/113"
+          "$ref": "#/126"
         },
         "flags": 0,
         "description": "List of Virtual Network ACL rules configured for the Cosmos DB account."
       },
       "enableMultipleWriteLocations": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Enables the account to write in multiple locations"
       },
       "enableCassandraConnector": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Enables the cassandra connector on the Cosmos DB C* account"
       },
       "connectorOffer": {
         "type": {
-          "$ref": "#/115"
+          "$ref": "#/128"
         },
         "flags": 0,
         "description": "The cassandra connector offer type for the Cosmos DB database C* account."
       },
       "disableKeyBasedMetadataWriteAccess": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Disable write operations on metadata resources (databases, containers, throughput) via account keys"
@@ -1204,140 +1380,140 @@
       },
       "publicNetworkAccess": {
         "type": {
-          "$ref": "#/119"
+          "$ref": "#/132"
         },
         "flags": 0,
         "description": "Whether requests from Public Network are allowed"
       },
       "enableFreeTier": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether Free Tier is enabled."
       },
       "apiProperties": {
         "type": {
-          "$ref": "#/120"
+          "$ref": "#/133"
         },
         "flags": 0,
         "description": "API specific properties. Currently, supported only for MongoDB API."
       },
       "enableAnalyticalStorage": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether to enable storage analytics."
       },
       "analyticalStorageConfiguration": {
         "type": {
-          "$ref": "#/129"
+          "$ref": "#/142"
         },
         "flags": 0,
         "description": "Analytical storage specific properties."
       },
       "createMode": {
         "type": {
-          "$ref": "#/135"
+          "$ref": "#/148"
         },
         "flags": 0,
         "description": "Enum to indicate the mode of account creation."
       },
       "backupPolicy": {
         "type": {
-          "$ref": "#/136"
+          "$ref": "#/149"
         },
         "flags": 0,
         "description": "The object representing the policy for taking backups on an account."
       },
       "cors": {
         "type": {
-          "$ref": "#/163"
+          "$ref": "#/176"
         },
         "flags": 0,
         "description": "The CORS policy for the Cosmos DB database account."
       },
       "networkAclBypass": {
         "type": {
-          "$ref": "#/166"
+          "$ref": "#/179"
         },
         "flags": 0,
         "description": "Indicates what services are allowed to bypass firewall checks."
       },
       "networkAclBypassResourceIds": {
         "type": {
-          "$ref": "#/167"
+          "$ref": "#/180"
         },
         "flags": 0,
         "description": "An array that contains the Resource Ids for Network Acl Bypass for the Cosmos DB account."
       },
       "diagnosticLogSettings": {
         "type": {
-          "$ref": "#/168"
+          "$ref": "#/181"
         },
         "flags": 0,
         "description": "The Object representing the different Diagnostic log settings for the Cosmos DB Account."
       },
       "disableLocalAuth": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Opt-out of local authentication and ensure only MSI and AAD can be used exclusively for authentication."
       },
       "restoreParameters": {
         "type": {
-          "$ref": "#/173"
+          "$ref": "#/186"
         },
         "flags": 0,
         "description": "Parameters to indicate the information about the restore."
       },
       "capacity": {
         "type": {
-          "$ref": "#/183"
+          "$ref": "#/196"
         },
         "flags": 0,
         "description": "The object that represents all properties related to capacity enforcement on an account."
       },
       "capacityMode": {
         "type": {
-          "$ref": "#/188"
+          "$ref": "#/201"
         },
         "flags": 0,
         "description": "Indicates the capacityMode of the Cosmos DB account."
       },
       "enableMaterializedViews": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether to enable MaterializedViews on the Cosmos DB account"
       },
       "keysMetadata": {
         "type": {
-          "$ref": "#/189"
+          "$ref": "#/202"
         },
         "flags": 2,
         "description": "This property is ignored during the update/create operation, as the metadata is read-only. The object represents the metadata for the Account Keys of the Cosmos DB account."
       },
       "enablePartitionMerge": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate enabling/disabling of Partition Merge feature on the account"
       },
       "enableBurstCapacity": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate enabling/disabling of Burst Capacity Preview feature on the account"
       },
       "minimalTlsVersion": {
         "type": {
-          "$ref": "#/194"
+          "$ref": "#/207"
         },
         "flags": 0,
         "description": "Indicates the minimum allowed Tls version. The default is Tls 1.0, except for Cassandra and Mongo API's, which only work with Tls 1.2."
@@ -1351,42 +1527,42 @@
       },
       "enablePriorityBasedExecution": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate enabling/disabling of Priority Based Execution Preview feature on the account"
       },
       "defaultPriorityLevel": {
         "type": {
-          "$ref": "#/197"
+          "$ref": "#/210"
         },
         "flags": 0,
         "description": "Enum to indicate default Priority Level of request for Priority Based Execution."
       },
       "enablePerRegionPerPartitionAutoscale": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate enabling/disabling of Per-Region Per-partition autoscale Preview feature on the account"
       },
       "enableAllVersionsAndDeletesChangeFeed": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate if All Versions and Deletes Change feed feature is enabled on the account"
       },
       "softDeleteConfiguration": {
         "type": {
-          "$ref": "#/198"
+          "$ref": "#/211"
         },
         "flags": 0,
         "description": "The configuration for soft delete on the Cosmos DB account."
       },
       "enforceHierarchicalPartitionKeyIdLastLevel": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate enabling/disabling of hierarchical partition key ID last level enforcement on the account."
@@ -1407,28 +1583,28 @@
       },
       "writeLocations": {
         "type": {
-          "$ref": "#/199"
+          "$ref": "#/212"
         },
         "flags": 2,
         "description": "An array that contains the write location for the Cosmos DB account."
       },
       "readLocations": {
         "type": {
-          "$ref": "#/200"
+          "$ref": "#/213"
         },
         "flags": 2,
         "description": "An array that contains of the read locations enabled for the Cosmos DB account."
       },
       "failoverPolicies": {
         "type": {
-          "$ref": "#/202"
+          "$ref": "#/215"
         },
         "flags": 2,
         "description": "An array that contains the regions ordered by their failover priorities."
       },
       "privateEndpointConnections": {
         "type": {
-          "$ref": "#/204"
+          "$ref": "#/217"
         },
         "flags": 2,
         "description": "List of Private Endpoint Connections configured for the Cosmos DB account."
@@ -1442,7 +1618,7 @@
       },
       "capacityModeChangeTransitionState": {
         "type": {
-          "$ref": "#/205"
+          "$ref": "#/218"
         },
         "flags": 2,
         "description": "The object that represents the migration state for the CapacityMode of the Cosmos DB account."
@@ -1476,21 +1652,21 @@
     "properties": {
       "defaultConsistencyLevel": {
         "type": {
-          "$ref": "#/100"
+          "$ref": "#/113"
         },
         "flags": 1,
         "description": "The default consistency level and configuration settings of the Cosmos DB account."
       },
       "maxStalenessPrefix": {
         "type": {
-          "$ref": "#/101"
+          "$ref": "#/114"
         },
         "flags": 0,
         "description": "When used with the Bounded Staleness consistency level, this value represents the number of stale requests tolerated. Accepted range for this value is 1 – 2,147,483,647. Required when defaultConsistencyPolicy is set to 'BoundedStaleness'."
       },
       "maxIntervalInSeconds": {
         "type": {
-          "$ref": "#/102"
+          "$ref": "#/115"
         },
         "flags": 0,
         "description": "When used with the Bounded Staleness consistency level, this value represents the time amount of staleness (in seconds) tolerated. Accepted range for this value is 5 - 86400. Required when defaultConsistencyPolicy is set to 'BoundedStaleness'."
@@ -1521,19 +1697,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/95"
+        "$ref": "#/108"
       },
       {
-        "$ref": "#/96"
+        "$ref": "#/109"
       },
       {
-        "$ref": "#/97"
+        "$ref": "#/110"
       },
       {
-        "$ref": "#/98"
+        "$ref": "#/111"
       },
       {
-        "$ref": "#/99"
+        "$ref": "#/112"
       }
     ]
   },
@@ -1581,14 +1757,14 @@
       },
       "failoverPriority": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "The failover priority of the region. A failover priority of 0 indicates a write region. The maximum value for a failover priority = (total number of regions - 1). Failover priority values must be unique for each of the regions in which the database account exists."
       },
       "isZoneRedundant": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether or not this region is an AvailabilityZone region"
@@ -1605,7 +1781,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
@@ -1628,7 +1804,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/108"
+      "$ref": "#/121"
     }
   },
   {
@@ -1647,7 +1823,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/110"
+      "$ref": "#/123"
     }
   },
   {
@@ -1663,7 +1839,7 @@
       },
       "ignoreMissingVNetServiceEndpoint": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Create firewall rule before the virtual network has vnet service endpoint enabled."
@@ -1673,7 +1849,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/112"
+      "$ref": "#/125"
     }
   },
   {
@@ -1687,7 +1863,7 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/114"
+        "$ref": "#/127"
       }
     ]
   },
@@ -1710,13 +1886,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/116"
+        "$ref": "#/129"
       },
       {
-        "$ref": "#/117"
+        "$ref": "#/130"
       },
       {
-        "$ref": "#/118"
+        "$ref": "#/131"
       }
     ]
   },
@@ -1726,7 +1902,7 @@
     "properties": {
       "serverVersion": {
         "type": {
-          "$ref": "#/128"
+          "$ref": "#/141"
         },
         "flags": 0,
         "description": "Describes the version of the MongoDB account."
@@ -1768,25 +1944,25 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/121"
+        "$ref": "#/134"
       },
       {
-        "$ref": "#/122"
+        "$ref": "#/135"
       },
       {
-        "$ref": "#/123"
+        "$ref": "#/136"
       },
       {
-        "$ref": "#/124"
+        "$ref": "#/137"
       },
       {
-        "$ref": "#/125"
+        "$ref": "#/138"
       },
       {
-        "$ref": "#/126"
+        "$ref": "#/139"
       },
       {
-        "$ref": "#/127"
+        "$ref": "#/140"
       }
     ]
   },
@@ -1796,7 +1972,7 @@
     "properties": {
       "schemaType": {
         "type": {
-          "$ref": "#/132"
+          "$ref": "#/145"
         },
         "flags": 0,
         "description": "Describes the types of schema for analytical storage."
@@ -1818,10 +1994,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/130"
+        "$ref": "#/143"
       },
       {
-        "$ref": "#/131"
+        "$ref": "#/144"
       }
     ]
   },
@@ -1840,10 +2016,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/133"
+        "$ref": "#/146"
       },
       {
-        "$ref": "#/134"
+        "$ref": "#/147"
       }
     ]
   },
@@ -1854,7 +2030,7 @@
     "baseProperties": {
       "migrationState": {
         "type": {
-          "$ref": "#/137"
+          "$ref": "#/150"
         },
         "flags": 0,
         "description": "The object representing the state of the migration between the backup policies."
@@ -1862,10 +2038,10 @@
     },
     "elements": {
       "Periodic": {
-        "$ref": "#/146"
+        "$ref": "#/159"
       },
       "Continuous": {
-        "$ref": "#/154"
+        "$ref": "#/167"
       }
     }
   },
@@ -1875,14 +2051,14 @@
     "properties": {
       "status": {
         "type": {
-          "$ref": "#/142"
+          "$ref": "#/155"
         },
         "flags": 0,
         "description": "Describes the status of migration between backup policy types."
       },
       "targetType": {
         "type": {
-          "$ref": "#/145"
+          "$ref": "#/158"
         },
         "flags": 0,
         "description": "Describes the target backup policy type of the backup policy migration."
@@ -1919,16 +2095,16 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/138"
+        "$ref": "#/151"
       },
       {
-        "$ref": "#/139"
+        "$ref": "#/152"
       },
       {
-        "$ref": "#/140"
+        "$ref": "#/153"
       },
       {
-        "$ref": "#/141"
+        "$ref": "#/154"
       }
     ]
   },
@@ -1947,10 +2123,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/143"
+        "$ref": "#/156"
       },
       {
-        "$ref": "#/144"
+        "$ref": "#/157"
       }
     ]
   },
@@ -1960,21 +2136,21 @@
     "properties": {
       "type": {
         "type": {
-          "$ref": "#/153"
+          "$ref": "#/166"
         },
         "flags": 1,
         "description": "Describes the mode of backups."
       },
       "migrationState": {
         "type": {
-          "$ref": "#/137"
+          "$ref": "#/150"
         },
         "flags": 0,
         "description": "The object representing the state of the migration between the backup policies."
       },
       "periodicModeProperties": {
         "type": {
-          "$ref": "#/148"
+          "$ref": "#/161"
         },
         "flags": 0,
         "description": "Configuration values for periodic mode backup"
@@ -1991,21 +2167,21 @@
     "properties": {
       "backupIntervalInMinutes": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "An integer representing the interval in minutes between two backups"
       },
       "backupRetentionIntervalInHours": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "An integer representing the time (in hours) that each backup is retained"
       },
       "backupStorageRedundancy": {
         "type": {
-          "$ref": "#/152"
+          "$ref": "#/165"
         },
         "flags": 0,
         "description": "Enum to indicate type of backup residency"
@@ -2031,13 +2207,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/149"
+        "$ref": "#/162"
       },
       {
-        "$ref": "#/150"
+        "$ref": "#/163"
       },
       {
-        "$ref": "#/151"
+        "$ref": "#/164"
       }
     ]
   },
@@ -2051,21 +2227,21 @@
     "properties": {
       "type": {
         "type": {
-          "$ref": "#/161"
+          "$ref": "#/174"
         },
         "flags": 1,
         "description": "Describes the mode of backups."
       },
       "migrationState": {
         "type": {
-          "$ref": "#/137"
+          "$ref": "#/150"
         },
         "flags": 0,
         "description": "The object representing the state of the migration between the backup policies."
       },
       "continuousModeProperties": {
         "type": {
-          "$ref": "#/156"
+          "$ref": "#/169"
         },
         "flags": 0,
         "description": "Configuration values for continuous mode backup"
@@ -2082,7 +2258,7 @@
     "properties": {
       "tier": {
         "type": {
-          "$ref": "#/160"
+          "$ref": "#/173"
         },
         "flags": 0,
         "description": "Enum to indicate type of Continuos backup mode"
@@ -2108,13 +2284,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/157"
+        "$ref": "#/170"
       },
       {
-        "$ref": "#/158"
+        "$ref": "#/171"
       },
       {
-        "$ref": "#/159"
+        "$ref": "#/172"
       }
     ]
   },
@@ -2156,7 +2332,7 @@
       },
       "maxAgeInSeconds": {
         "type": {
-          "$ref": "#/101"
+          "$ref": "#/114"
         },
         "flags": 0,
         "description": "The maximum amount time that a browser should cache the preflight OPTIONS request."
@@ -2166,7 +2342,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/162"
+      "$ref": "#/175"
     }
   },
   {
@@ -2181,10 +2357,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/164"
+        "$ref": "#/177"
       },
       {
-        "$ref": "#/165"
+        "$ref": "#/178"
       }
     ]
   },
@@ -2200,7 +2376,7 @@
     "properties": {
       "enableFullTextQuery": {
         "type": {
-          "$ref": "#/172"
+          "$ref": "#/185"
         },
         "flags": 0,
         "description": "Describe the level of detail with which queries are to be logged."
@@ -2223,13 +2399,13 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/169"
+        "$ref": "#/182"
       },
       {
-        "$ref": "#/170"
+        "$ref": "#/183"
       },
       {
-        "$ref": "#/171"
+        "$ref": "#/184"
       }
     ]
   },
@@ -2253,35 +2429,35 @@
       },
       "restoreWithTtlDisabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Specifies whether the restored account will have Time-To-Live disabled upon the successful restore."
       },
       "restoreMode": {
         "type": {
-          "$ref": "#/175"
+          "$ref": "#/188"
         },
         "flags": 0,
         "description": "Describes the mode of the restore."
       },
       "databasesToRestore": {
         "type": {
-          "$ref": "#/178"
+          "$ref": "#/191"
         },
         "flags": 0,
         "description": "List of specific databases available for restore."
       },
       "gremlinDatabasesToRestore": {
         "type": {
-          "$ref": "#/181"
+          "$ref": "#/194"
         },
         "flags": 0,
         "description": "List of specific gremlin databases available for restore."
       },
       "tablesToRestore": {
         "type": {
-          "$ref": "#/182"
+          "$ref": "#/195"
         },
         "flags": 0,
         "description": "List of specific tables available for restore."
@@ -2306,7 +2482,7 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/174"
+        "$ref": "#/187"
       }
     ]
   },
@@ -2323,7 +2499,7 @@
       },
       "collectionNames": {
         "type": {
-          "$ref": "#/177"
+          "$ref": "#/190"
         },
         "flags": 0,
         "description": "The names of the collections available for restore."
@@ -2339,7 +2515,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/176"
+      "$ref": "#/189"
     }
   },
   {
@@ -2355,7 +2531,7 @@
       },
       "graphNames": {
         "type": {
-          "$ref": "#/180"
+          "$ref": "#/193"
         },
         "flags": 0,
         "description": "The names of the graphs available for restore."
@@ -2371,7 +2547,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/179"
+      "$ref": "#/192"
     }
   },
   {
@@ -2386,7 +2562,7 @@
     "properties": {
       "totalThroughputLimit": {
         "type": {
-          "$ref": "#/184"
+          "$ref": "#/197"
         },
         "flags": 0,
         "description": "The total throughput limit imposed on the account. A totalThroughputLimit of 2000 imposes a strict limit of max throughput that can be provisioned on that account to be 2000. A totalThroughputLimit of -1 indicates no limits on provisioning of throughput."
@@ -2416,13 +2592,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/185"
+        "$ref": "#/198"
       },
       {
-        "$ref": "#/186"
+        "$ref": "#/199"
       },
       {
-        "$ref": "#/187"
+        "$ref": "#/200"
       }
     ]
   },
@@ -2432,28 +2608,28 @@
     "properties": {
       "primaryMasterKey": {
         "type": {
-          "$ref": "#/190"
+          "$ref": "#/203"
         },
         "flags": 2,
         "description": "The metadata related to the Primary Read-Write Key for the given Cosmos DB database account."
       },
       "secondaryMasterKey": {
         "type": {
-          "$ref": "#/190"
+          "$ref": "#/203"
         },
         "flags": 2,
         "description": "The metadata related to the Secondary Read-Write Key for the given Cosmos DB database account."
       },
       "primaryReadonlyMasterKey": {
         "type": {
-          "$ref": "#/190"
+          "$ref": "#/203"
         },
         "flags": 2,
         "description": "The metadata related to the Primary Read-Only Key for the given Cosmos DB database account."
       },
       "secondaryReadonlyMasterKey": {
         "type": {
-          "$ref": "#/190"
+          "$ref": "#/203"
         },
         "flags": 2,
         "description": "The metadata related to the Secondary Read-Only Key for the given Cosmos DB database account."
@@ -2499,13 +2675,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/191"
+        "$ref": "#/204"
       },
       {
-        "$ref": "#/192"
+        "$ref": "#/205"
       },
       {
-        "$ref": "#/193"
+        "$ref": "#/206"
       }
     ]
   },
@@ -2524,10 +2700,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/195"
+        "$ref": "#/208"
       },
       {
-        "$ref": "#/196"
+        "$ref": "#/209"
       }
     ]
   },
@@ -2537,7 +2713,7 @@
     "properties": {
       "softDeletionEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate whether soft delete is enabled on the account."
@@ -2561,13 +2737,13 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
@@ -2590,7 +2766,7 @@
       },
       "failoverPriority": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "The failover priority of the region. A failover priority of 0 indicates a write region. The maximum value for a failover priority = (total number of regions - 1). Failover priority values must be unique for each of the regions in which the database account exists."
@@ -2600,7 +2776,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/201"
+      "$ref": "#/214"
     }
   },
   {
@@ -2637,7 +2813,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/74"
+          "$ref": "#/87"
         },
         "flags": 0,
         "description": "Resource properties."
@@ -2647,7 +2823,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/203"
+      "$ref": "#/216"
     }
   },
   {
@@ -2656,21 +2832,21 @@
     "properties": {
       "capacityModeTransitionStatus": {
         "type": {
-          "$ref": "#/211"
+          "$ref": "#/224"
         },
         "flags": 0,
         "description": "The transition status of capacity mode."
       },
       "currentCapacityMode": {
         "type": {
-          "$ref": "#/215"
+          "$ref": "#/228"
         },
         "flags": 0,
         "description": "Indicates the current capacity mode of the account."
       },
       "previousCapacityMode": {
         "type": {
-          "$ref": "#/219"
+          "$ref": "#/232"
         },
         "flags": 0,
         "description": "Indicates the previous capacity mode of the account before successful transition."
@@ -2725,19 +2901,19 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/206"
+        "$ref": "#/219"
       },
       {
-        "$ref": "#/207"
+        "$ref": "#/220"
       },
       {
-        "$ref": "#/208"
+        "$ref": "#/221"
       },
       {
-        "$ref": "#/209"
+        "$ref": "#/222"
       },
       {
-        "$ref": "#/210"
+        "$ref": "#/223"
       }
     ]
   },
@@ -2760,13 +2936,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/212"
+        "$ref": "#/225"
       },
       {
-        "$ref": "#/213"
+        "$ref": "#/226"
       },
       {
-        "$ref": "#/214"
+        "$ref": "#/227"
       }
     ]
   },
@@ -2789,13 +2965,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/216"
+        "$ref": "#/229"
       },
       {
-        "$ref": "#/217"
+        "$ref": "#/230"
       },
       {
-        "$ref": "#/218"
+        "$ref": "#/231"
       }
     ]
   },
@@ -2803,183 +2979,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts@2026-04-01-preview",
     "body": {
-      "$ref": "#/80"
-    },
-    "readableScopes": 8,
-    "writableScopes": 8
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "2026-04-01-preview"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 10,
-        "description": "The resource id"
-      },
-      "name": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 9,
-        "description": "The resource name"
-      },
-      "type": {
-        "type": {
-          "$ref": "#/221"
-        },
-        "flags": 10,
-        "description": "The resource type"
-      },
-      "apiVersion": {
-        "type": {
-          "$ref": "#/222"
-        },
-        "flags": 10,
-        "description": "The resource api version"
-      },
-      "systemData": {
-        "type": {
-          "$ref": "#/5"
-        },
-        "flags": 2,
-        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/224"
-        },
-        "flags": 0,
-        "description": "Properties to create and update an Azure Cosmos DB MongoMI Role Definition."
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "MongoMIRoleDefinitionResourceProperties",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The path id for the Role Definition."
-      },
-      "roleName": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "A user-friendly name for the Role Definition. Must be unique for the database account."
-      },
-      "type": {
-        "type": {
-          "$ref": "#/227"
-        },
-        "flags": 0,
-        "description": "Indicates whether the Role Definition was built-in or user created."
-      },
-      "assignableScopes": {
-        "type": {
-          "$ref": "#/228"
-        },
-        "flags": 0,
-        "description": "A set of fully qualified Scopes at or below which MongoMI Role Assignments may be created using this Role Definition. This will allow application of this Role Definition on the entire database account or any underlying Database / Collection. Must have at least one element. Scopes higher than Database account are not enforceable as assignable Scopes. Note that resources referenced in assignable Scopes need not exist."
-      },
-      "permissions": {
-        "type": {
-          "$ref": "#/232"
-        },
-        "flags": 0,
-        "description": "The set of operations allowed through this Role Definition."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "BuiltInRole"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "CustomRole"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/225"
-      },
-      {
-        "$ref": "#/226"
-      }
-    ]
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/2"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Permission",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The id for the permission."
-      },
-      "dataActions": {
-        "type": {
-          "$ref": "#/230"
-        },
-        "flags": 0,
-        "description": "An array of data actions that are allowed."
-      },
-      "notDataActions": {
-        "type": {
-          "$ref": "#/231"
-        },
-        "flags": 0,
-        "description": "An array of data actions that are denied."
-      }
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/2"
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/2"
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/229"
-    }
-  },
-  {
-    "$type": "ResourceType",
-    "name": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-04-01-preview",
-    "body": {
-      "$ref": "#/223"
+      "$ref": "#/93"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -3208,7 +3208,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/229"
+      "$ref": "#/79"
     }
   },
   {
@@ -3444,7 +3444,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/229"
+      "$ref": "#/79"
     }
   },
   {
@@ -3604,7 +3604,7 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Resource tags."
@@ -3857,7 +3857,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/229"
+      "$ref": "#/79"
     }
   },
   {
@@ -4562,7 +4562,7 @@
       },
       "workerCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Worker count"
@@ -5476,14 +5476,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -5628,14 +5628,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -5758,7 +5758,7 @@
       },
       "restoreWithTtlDisabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Specifies whether the restored account will have Time-To-Live disabled upon the successful restore."
@@ -6032,14 +6032,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -6232,7 +6232,7 @@
     "properties": {
       "automatic": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Indicates if the indexing policy is automatic"
@@ -6733,7 +6733,7 @@
       },
       "systemKey": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 2,
         "description": "Indicates if the container is using a system generated partition key"
@@ -7232,7 +7232,7 @@
       },
       "isPolicyEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag indicating whether the data masking policy is enabled."
@@ -7376,14 +7376,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -7543,14 +7543,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -7690,14 +7690,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -7916,14 +7916,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -8112,14 +8112,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -8173,7 +8173,7 @@
       },
       "shardKey": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "A key-value pair of shard keys to be applied for the request."
@@ -8281,7 +8281,7 @@
       },
       "unique": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Is unique or not"
@@ -8394,14 +8394,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -8590,14 +8590,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -8750,14 +8750,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -9029,14 +9029,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -9225,14 +9225,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -9476,14 +9476,14 @@
     "properties": {
       "supportsAvailabilityZone": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 2,
         "description": "Flag indicating whether the location supports availability zones or not."
       },
       "isResidencyRestricted": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 2,
         "description": "Flag indicating whether the location is residency sensitive."
@@ -9497,14 +9497,14 @@
       },
       "isSubscriptionRegionAccessAllowedForRegular": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 2,
         "description": "Flag indicating whether the subscription have access in region for Non-Availability Zones."
       },
       "isSubscriptionRegionAccessAllowedForAz": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 2,
         "description": "Flag indicating whether the subscription have access in region for Availability Zones(Az)."
@@ -9689,14 +9689,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -9918,7 +9918,7 @@
       },
       "workerCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Worker count"
@@ -10284,7 +10284,7 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
@@ -10360,7 +10360,7 @@
       },
       "repairEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Should automatic repairs run on this cluster? If omitted, this is true, and should stay true unless you are running a hybrid cluster where you are already doing your own repairs."
@@ -10423,14 +10423,14 @@
       },
       "deallocated": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Whether the cluster and associated data centers has been deallocated."
       },
       "cassandraAuditLoggingEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Whether Cassandra audit logging is enabled"
@@ -10913,7 +10913,7 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Resource tags."
@@ -10973,13 +10973,6 @@
         "flags": 0,
         "description": "Number of copies of data maintained by the cluster."
       },
-      "nodeCount": {
-        "type": {
-          "$ref": "#/52"
-        },
-        "flags": 0,
-        "description": "Number of nodes."
-      },
       "shardCount": {
         "type": {
           "$ref": "#/52"
@@ -10996,7 +10989,7 @@
       },
       "availabilityZone": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If the data center has Availability Zone support, apply it to the Virtual Machine ScaleSet that host the garnet cluster virtual machines."
@@ -11010,7 +11003,7 @@
       },
       "persistence": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Flag to indicate if persistence is enabled for the Garnet cluster."
@@ -11334,7 +11327,7 @@
       },
       "availabilityZone": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If the data center has Availability Zone support, apply it to the Virtual Machine ScaleSet that host the cassandra data center virtual machines."
@@ -11348,7 +11341,7 @@
       },
       "deallocated": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Whether the data center has been deallocated."
@@ -12145,7 +12138,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/229"
+      "$ref": "#/79"
     }
   },
   {
@@ -12534,7 +12527,7 @@
       },
       "instanceCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Instance count for the service."
@@ -12661,7 +12654,7 @@
       },
       "instanceCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Instance count for the service."
@@ -12879,7 +12872,7 @@
       },
       "instanceCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Instance count for the service."
@@ -13140,7 +13133,7 @@
       },
       "instanceCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Instance count for the service."
@@ -13372,7 +13365,7 @@
       },
       "instanceCount": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/117"
         },
         "flags": 0,
         "description": "Instance count for the service."
@@ -13639,14 +13632,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -13802,7 +13795,7 @@
     "properties": {
       "isEnabled": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Determines whether the ThroughputPolicy is active or not"
@@ -13836,7 +13829,7 @@
       },
       "isDefaultBucket": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Indicates whether this is the default throughput bucket"
@@ -13911,14 +13904,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14001,14 +13994,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14091,14 +14084,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14181,14 +14174,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14271,14 +14264,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14361,14 +14354,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14451,14 +14444,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14541,14 +14534,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -14631,14 +14624,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -15333,7 +15326,7 @@
       },
       "softDeleteConfiguration": {
         "type": {
-          "$ref": "#/198"
+          "$ref": "#/211"
         },
         "flags": 0,
         "description": "The soft delete configuration for the database account."
@@ -15353,7 +15346,7 @@
     "properties": {
       "isSoftDeleted": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Indicates whether the resource is soft deleted."
@@ -15404,19 +15397,19 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/103"
+      "$ref": "#/116"
     }
   },
   {
@@ -15672,7 +15665,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/201"
+      "$ref": "#/214"
     }
   },
   {
@@ -15978,7 +15971,7 @@
       },
       "skipAccountKeysLastUsageCheck": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Optional flag indicating whether to skip account keys last usage check."
@@ -16116,7 +16109,7 @@
     "properties": {
       "isDryRun": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Specifies whether the operation is a real merge operation or a simulation."
@@ -16387,7 +16380,7 @@
       },
       "arguments": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "The arguments for the command to be run"
@@ -16401,14 +16394,14 @@
       },
       "cassandra-stop-start": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, stops cassandra before executing the command and then start it again"
       },
       "readwrite": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, allows the command to *write* to the cassandra directory, otherwise read-only."
@@ -16467,14 +16460,14 @@
       },
       "cassandra-stop-start": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, stops cassandra before executing the command and then start it again"
       },
       "readWrite": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, allows the command to *write* to the cassandra directory, otherwise read-only."
@@ -16515,21 +16508,21 @@
       },
       "isAdmin": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "Whether command has admin privileges"
       },
       "cassandraStopStart": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, stops cassandra before executing the command and then start it again"
       },
       "readWrite": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/118"
         },
         "flags": 0,
         "description": "If true, allows the command to *write* to the cassandra directory, otherwise read-only."
@@ -16731,14 +16724,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -16927,14 +16920,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -17027,14 +17020,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -17153,14 +17146,14 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/16"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with \"defaultExperience\": \"Cassandra\". Current \"defaultExperience\" values also include \"Table\", \"Graph\", \"DocumentDB\", and \"MongoDB\"."
       },
       "identity": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/94"
         },
         "flags": 0,
         "description": "Identity for the resource."

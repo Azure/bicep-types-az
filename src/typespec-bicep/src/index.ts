@@ -1,7 +1,9 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-import { emitFile, EmitContext } from "@typespec/compiler";
+import { compilerAssert, emitFile, EmitContext, listServices } from "@typespec/compiler";
+import { unsafe_mutateSubgraphWithNamespace } from "@typespec/compiler/experimental";
+import { getVersioningMutators } from "@typespec/versioning";
 import { writeTypesJson, writeMarkdown } from "@azure/bicep-types";
 import { BicepEmitterOptions, $lib } from "./lib.js";
 import { getProviderDefinitions } from "./resources.js";
@@ -29,7 +31,28 @@ export async function $onEmit(context: EmitContext<BicepEmitterOptions>): Promis
   const program = context.program;
   const outputDir = context.emitterOutputDir;
 
-  const providerDefinitions = getProviderDefinitions(context);
+  const providerDefinitions = [];
+  const services = listServices(program);
+  if (services.length === 0) {
+    services.push({ type: program.getGlobalNamespaceType() });
+  }
+
+  for (const service of services) {
+    const versions = getVersioningMutators(program, service.type);
+    if (!versions) {
+      providerDefinitions.push(...getProviderDefinitions(context, service.type));
+      continue;
+    }
+
+    const snapshots = versions.kind === "versioned"
+      ? versions.snapshots
+      : [{ mutator: versions.mutator, version: undefined }];
+    for (const snapshot of snapshots) {
+      const { type } = unsafe_mutateSubgraphWithNamespace(program, [snapshot.mutator], service.type);
+      compilerAssert(type.kind === "Namespace", "Versioned service must be a namespace");
+      providerDefinitions.push(...getProviderDefinitions(context, type, snapshot.version?.value));
+    }
+  }
 
   if (providerDefinitions.length === 0) {
     $lib.reportDiagnostic(program, {

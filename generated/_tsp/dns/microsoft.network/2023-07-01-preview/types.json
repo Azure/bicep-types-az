@@ -4,7 +4,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Microsoft.Network/dnsZones"
+    "value": "Microsoft.Network/dnsZones/A"
   },
   {
     "$type": "StringLiteralType",
@@ -12,7 +12,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Microsoft.Network/dnsZones",
+    "name": "Microsoft.Network/dnsZones/A",
     "properties": {
       "id": {
         "type": {
@@ -49,33 +49,19 @@
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
       },
-      "tags": {
+      "properties": {
         "type": {
           "$ref": "#/15"
         },
         "flags": 0,
-        "description": "Resource tags."
-      },
-      "location": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 1,
-        "description": "The geo-location where the resource lives"
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/16"
-        },
-        "flags": 0,
-        "description": "The properties of the zone."
+        "description": "The properties of the record set."
       },
       "etag": {
         "type": {
           "$ref": "#/0"
         },
         "flags": 0,
-        "description": "The etag of the zone."
+        "description": "The etag of the record set."
       }
     }
   },
@@ -201,293 +187,11 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/0"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "ZoneProperties",
-    "properties": {
-      "maxNumberOfRecordSets": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The maximum number of record sets that can be created in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
-      },
-      "maxNumberOfRecordsPerRecordSet": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The maximum number of records per record set that can be created in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
-      },
-      "numberOfRecordSets": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The current number of record sets in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
-      },
-      "nameServers": {
-        "type": {
-          "$ref": "#/18"
-        },
-        "flags": 2,
-        "description": "The name servers for this DNS zone. This is a read-only property and any attempt to set this value will be ignored."
-      },
-      "zoneType": {
-        "type": {
-          "$ref": "#/21"
-        },
-        "flags": 0,
-        "description": "The type of this DNS zone (Public or Private)."
-      },
-      "registrationVirtualNetworks": {
-        "type": {
-          "$ref": "#/23"
-        },
-        "flags": 0,
-        "description": "A list of references to virtual networks that register hostnames in this DNS zone. This is a only when ZoneType is Private."
-      },
-      "resolutionVirtualNetworks": {
-        "type": {
-          "$ref": "#/24"
-        },
-        "flags": 0,
-        "description": "A list of references to virtual networks that resolve records in this DNS zone. This is a only when ZoneType is Private."
-      },
-      "signingKeys": {
-        "type": {
-          "$ref": "#/28"
-        },
-        "flags": 2,
-        "description": "The list of signing keys."
-      }
-    }
-  },
-  {
-    "$type": "IntegerType"
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/0"
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Public"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Private"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/19"
-      },
-      {
-        "$ref": "#/20"
-      }
-    ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "SubResource",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Resource Id."
-      }
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/22"
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/22"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "SigningKey",
-    "properties": {
-      "delegationSignerInfo": {
-        "type": {
-          "$ref": "#/27"
-        },
-        "flags": 2,
-        "description": "The delegation signer information."
-      },
-      "flags": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The flags specifies how the key is used."
-      },
-      "keyTag": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The key tag value of the DNSKEY Resource Record."
-      },
-      "protocol": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The protocol value. The value is always 3."
-      },
-      "publicKey": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "The public key, represented as a Base64 encoding."
-      },
-      "securityAlgorithmType": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The security algorithm type represents the standard security algorithm number of the DNSKEY Resource Record. See: https://www.iana.org/assignments/dns-sec-alg-numbers/dns-sec-alg-numbers.xhtml"
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "DelegationSignerInfo",
-    "properties": {
-      "digestAlgorithmType": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 2,
-        "description": "The digest algorithm type represents the standard digest algorithm number used to construct the digest. See: https://www.iana.org/assignments/ds-rr-types/ds-rr-types.xhtml"
-      },
-      "digestValue": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "The digest value is a cryptographic hash value of the referenced DNSKEY Resource Record."
-      },
-      "record": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "The record represents a delegation signer (DS) record."
-      }
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/26"
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/25"
-    }
-  },
-  {
-    "$type": "ResourceType",
-    "name": "Microsoft.Network/dnsZones@2023-07-01-preview",
-    "body": {
-      "$ref": "#/3"
-    },
-    "readableScopes": 8,
-    "writableScopes": 8
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Microsoft.Network/dnsZones/A"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "2023-07-01-preview"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Microsoft.Network/dnsZones/A",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 10,
-        "description": "The resource id"
-      },
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 9,
-        "description": "The resource name"
-      },
-      "type": {
-        "type": {
-          "$ref": "#/30"
-        },
-        "flags": 10,
-        "description": "The resource type"
-      },
-      "apiVersion": {
-        "type": {
-          "$ref": "#/31"
-        },
-        "flags": 10,
-        "description": "The resource api version"
-      },
-      "systemData": {
-        "type": {
-          "$ref": "#/4"
-        },
-        "flags": 2,
-        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/33"
-        },
-        "flags": 0,
-        "description": "The properties of the record set."
-      },
-      "etag": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "The etag of the record set."
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
     "name": "RecordSetProperties",
     "properties": {
       "metadata": {
         "type": {
-          "$ref": "#/15"
+          "$ref": "#/16"
         },
         "flags": 0,
         "description": "The metadata attached to the record set."
@@ -515,108 +219,132 @@
       },
       "targetResource": {
         "type": {
-          "$ref": "#/22"
+          "$ref": "#/18"
         },
         "flags": 0,
         "description": "A reference to an azure resource from where the dns resource value is taken."
       },
       "trafficManagementProfile": {
         "type": {
-          "$ref": "#/22"
+          "$ref": "#/18"
         },
         "flags": 0,
         "description": "A reference to an azure traffic manager profile resource from where the dns resource value is taken."
       },
       "ARecords": {
         "type": {
-          "$ref": "#/35"
+          "$ref": "#/20"
         },
         "flags": 0,
         "description": "The list of A records in the record set."
       },
       "AAAARecords": {
         "type": {
-          "$ref": "#/37"
+          "$ref": "#/22"
         },
         "flags": 0,
         "description": "The list of AAAA records in the record set."
       },
       "MXRecords": {
         "type": {
-          "$ref": "#/39"
+          "$ref": "#/24"
         },
         "flags": 0,
         "description": "The list of MX records in the record set."
       },
       "NSRecords": {
         "type": {
-          "$ref": "#/41"
+          "$ref": "#/26"
         },
         "flags": 0,
         "description": "The list of NS records in the record set."
       },
       "PTRRecords": {
         "type": {
-          "$ref": "#/43"
+          "$ref": "#/28"
         },
         "flags": 0,
         "description": "The list of PTR records in the record set."
       },
       "SRVRecords": {
         "type": {
-          "$ref": "#/45"
+          "$ref": "#/30"
         },
         "flags": 0,
         "description": "The list of SRV records in the record set."
       },
       "TXTRecords": {
         "type": {
-          "$ref": "#/48"
+          "$ref": "#/33"
         },
         "flags": 0,
         "description": "The list of TXT records in the record set."
       },
       "CNAMERecord": {
         "type": {
-          "$ref": "#/49"
+          "$ref": "#/34"
         },
         "flags": 0,
         "description": "The CNAME record in the  record set."
       },
       "SOARecord": {
         "type": {
-          "$ref": "#/50"
+          "$ref": "#/35"
         },
         "flags": 0,
         "description": "The SOA record in the record set."
       },
       "caaRecords": {
         "type": {
-          "$ref": "#/52"
+          "$ref": "#/37"
         },
         "flags": 0,
         "description": "The list of CAA records in the record set."
       },
       "DSRecords": {
         "type": {
-          "$ref": "#/55"
+          "$ref": "#/40"
         },
         "flags": 0,
         "description": "The list of DS records in the record set."
       },
       "TLSARecords": {
         "type": {
-          "$ref": "#/57"
+          "$ref": "#/42"
         },
         "flags": 0,
         "description": "The list of TLSA records in the record set."
       },
       "NAPTRRecords": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/44"
         },
         "flags": 0,
         "description": "The list of NAPTR records in the record set."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource Id."
       }
     }
   },
@@ -636,7 +364,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/34"
+      "$ref": "#/19"
     }
   },
   {
@@ -655,7 +383,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/36"
+      "$ref": "#/21"
     }
   },
   {
@@ -681,7 +409,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/38"
+      "$ref": "#/23"
     }
   },
   {
@@ -700,7 +428,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/40"
+      "$ref": "#/25"
     }
   },
   {
@@ -719,7 +447,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/42"
+      "$ref": "#/27"
     }
   },
   {
@@ -759,7 +487,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/44"
+      "$ref": "#/29"
     }
   },
   {
@@ -768,7 +496,7 @@
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/47"
+          "$ref": "#/32"
         },
         "flags": 0,
         "description": "The text value of this TXT record."
@@ -784,7 +512,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/46"
+      "$ref": "#/31"
     }
   },
   {
@@ -885,7 +613,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/51"
+      "$ref": "#/36"
     }
   },
   {
@@ -908,7 +636,7 @@
       },
       "digest": {
         "type": {
-          "$ref": "#/54"
+          "$ref": "#/39"
         },
         "flags": 0,
         "description": "The digest entity."
@@ -938,7 +666,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/53"
+      "$ref": "#/38"
     }
   },
   {
@@ -978,7 +706,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/56"
+      "$ref": "#/41"
     }
   },
   {
@@ -1032,14 +760,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/58"
+      "$ref": "#/43"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/A@2023-07-01-preview",
     "body": {
-      "$ref": "#/32"
+      "$ref": "#/3"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1072,14 +800,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/61"
+          "$ref": "#/46"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/62"
+          "$ref": "#/47"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1093,7 +821,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1111,7 +839,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/AAAA@2023-07-01-preview",
     "body": {
-      "$ref": "#/63"
+      "$ref": "#/48"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1144,14 +872,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/65"
+          "$ref": "#/50"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/66"
+          "$ref": "#/51"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1165,7 +893,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1183,7 +911,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/CAA@2023-07-01-preview",
     "body": {
-      "$ref": "#/67"
+      "$ref": "#/52"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1216,14 +944,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/69"
+          "$ref": "#/54"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/70"
+          "$ref": "#/55"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1237,7 +965,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1255,7 +983,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/CNAME@2023-07-01-preview",
     "body": {
-      "$ref": "#/71"
+      "$ref": "#/56"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1288,14 +1016,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/73"
+          "$ref": "#/58"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/74"
+          "$ref": "#/59"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1309,7 +1037,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1327,7 +1055,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/MX@2023-07-01-preview",
     "body": {
-      "$ref": "#/75"
+      "$ref": "#/60"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1360,14 +1088,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/77"
+          "$ref": "#/62"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/78"
+          "$ref": "#/63"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1381,7 +1109,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1399,7 +1127,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/NS@2023-07-01-preview",
     "body": {
-      "$ref": "#/79"
+      "$ref": "#/64"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1432,14 +1160,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/66"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/82"
+          "$ref": "#/67"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1453,7 +1181,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1471,7 +1199,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/PTR@2023-07-01-preview",
     "body": {
-      "$ref": "#/83"
+      "$ref": "#/68"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1504,14 +1232,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/85"
+          "$ref": "#/70"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/86"
+          "$ref": "#/71"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1525,7 +1253,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1543,7 +1271,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/SOA@2023-07-01-preview",
     "body": {
-      "$ref": "#/87"
+      "$ref": "#/72"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1576,14 +1304,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/89"
+          "$ref": "#/74"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/90"
+          "$ref": "#/75"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1597,7 +1325,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1615,7 +1343,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/SRV@2023-07-01-preview",
     "body": {
-      "$ref": "#/91"
+      "$ref": "#/76"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1648,14 +1376,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/93"
+          "$ref": "#/78"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/94"
+          "$ref": "#/79"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1669,7 +1397,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1687,7 +1415,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/TXT@2023-07-01-preview",
     "body": {
-      "$ref": "#/95"
+      "$ref": "#/80"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1720,14 +1448,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/97"
+          "$ref": "#/82"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/98"
+          "$ref": "#/83"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1741,7 +1469,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1759,7 +1487,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/TLSA@2023-07-01-preview",
     "body": {
-      "$ref": "#/99"
+      "$ref": "#/84"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1792,14 +1520,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/101"
+          "$ref": "#/86"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/102"
+          "$ref": "#/87"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1813,7 +1541,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1831,7 +1559,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/DS@2023-07-01-preview",
     "body": {
-      "$ref": "#/103"
+      "$ref": "#/88"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1864,14 +1592,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/105"
+          "$ref": "#/90"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/106"
+          "$ref": "#/91"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1885,7 +1613,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/15"
         },
         "flags": 0,
         "description": "The properties of the record set."
@@ -1903,7 +1631,279 @@
     "$type": "ResourceType",
     "name": "Microsoft.Network/dnsZones/NAPTR@2023-07-01-preview",
     "body": {
-      "$ref": "#/107"
+      "$ref": "#/92"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/dnsZones"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-07-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/dnsZones",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 0,
+        "description": "The properties of the zone."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The etag of the zone."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ZoneProperties",
+    "properties": {
+      "maxNumberOfRecordSets": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The maximum number of record sets that can be created in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
+      },
+      "maxNumberOfRecordsPerRecordSet": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The maximum number of records per record set that can be created in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
+      },
+      "numberOfRecordSets": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The current number of record sets in this DNS zone.  This is a read-only property and any attempt to set this value will be ignored."
+      },
+      "nameServers": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 2,
+        "description": "The name servers for this DNS zone. This is a read-only property and any attempt to set this value will be ignored."
+      },
+      "zoneType": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "The type of this DNS zone (Public or Private)."
+      },
+      "registrationVirtualNetworks": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "A list of references to virtual networks that register hostnames in this DNS zone. This is a only when ZoneType is Private."
+      },
+      "resolutionVirtualNetworks": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 0,
+        "description": "A list of references to virtual networks that resolve records in this DNS zone. This is a only when ZoneType is Private."
+      },
+      "signingKeys": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 2,
+        "description": "The list of signing keys."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Public"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Private"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/18"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/18"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SigningKey",
+    "properties": {
+      "delegationSignerInfo": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 2,
+        "description": "The delegation signer information."
+      },
+      "flags": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The flags specifies how the key is used."
+      },
+      "keyTag": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The key tag value of the DNSKEY Resource Record."
+      },
+      "protocol": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The protocol value. The value is always 3."
+      },
+      "publicKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The public key, represented as a Base64 encoding."
+      },
+      "securityAlgorithmType": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The security algorithm type represents the standard security algorithm number of the DNSKEY Resource Record. See: https://www.iana.org/assignments/dns-sec-alg-numbers/dns-sec-alg-numbers.xhtml"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DelegationSignerInfo",
+    "properties": {
+      "digestAlgorithmType": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "The digest algorithm type represents the standard digest algorithm number used to construct the digest. See: https://www.iana.org/assignments/ds-rr-types/ds-rr-types.xhtml"
+      },
+      "digestValue": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The digest value is a cryptographic hash value of the referenced DNSKEY Resource Record."
+      },
+      "record": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The record represents a delegation signer (DS) record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/105"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/104"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/dnsZones@2023-07-01-preview",
+    "body": {
+      "$ref": "#/96"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1998,7 +1998,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/25"
+      "$ref": "#/104"
     }
   },
   {
@@ -2039,7 +2039,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/22"
+      "$ref": "#/18"
     }
   },
   {
@@ -2081,7 +2081,7 @@
       },
       "targetResource": {
         "type": {
-          "$ref": "#/22"
+          "$ref": "#/18"
         },
         "flags": 0,
         "description": "A reference to an azure resource from where the dns resource value is taken."
@@ -2091,7 +2091,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/22"
+      "$ref": "#/18"
     }
   },
   {

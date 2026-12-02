@@ -4686,144 +4686,6 @@
     "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2025-11-01-preview": {
       "$ref": "_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.json#/1020"
     },
-    "Microsoft.DocumentDB/databaseAccounts@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/131"
-    },
-    "Microsoft.DocumentDB/cassandraClusters@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/178"
-    },
-    "Microsoft.DocumentDB/fleets@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/195"
-    },
-    "Microsoft.DocumentDB/cassandraClusters/dataCenters@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/210"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/219"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/234"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/245"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/251"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraRoleAssignments@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/256"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/cassandraRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/269"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/281"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/354"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/360"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/366"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinRoleAssignments@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/371"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/gremlinRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/381"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleAssignments@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/386"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/396"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/407"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/424"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/430"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/436"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/450"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/456"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/463"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/467"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/services@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/532"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/543"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/clientEncryptionKeys@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/550"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/581"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/589"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/595"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/triggers@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/611"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/userDefinedFunctions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/618"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/624"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/629"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/sqlRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/639"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/tableRoleAssignments@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/644"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/tableRoleDefinitions@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/654"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/tables@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/665"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/671"
-    },
-    "Microsoft.DocumentDB/fleets/fleetspaces@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/694"
-    },
-    "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/711"
-    },
-    "Microsoft.DocumentDB/locations@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/732"
-    },
-    "Microsoft.DocumentDB/locations/restorableDatabaseAccounts@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/746"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2026-03-15": {
-      "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/753"
-    },
     "Microsoft.Network/dnszones/A@2015-05-04-preview": {
       "$ref": "_legacy/dns/microsoft.network/2015-05-04-preview/types.json#/23"
     },
@@ -5016,22 +4878,160 @@
     "Microsoft.Network/dnsZones@2018-05-01": {
       "$ref": "_legacy/dns/microsoft.network/2018-05-01/types.json#/75"
     },
-    "Microsoft.DocumentDB/fleets@2026-04-01-preview": {
+    "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/29"
+    },
+    "Microsoft.DocumentDB/fleets/fleetspaces@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/53"
+    },
+    "Microsoft.DocumentDB/fleets@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/70"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/83"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/90"
+    },
+    "Microsoft.DocumentDB/databaseAccounts@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/207"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleAssignments@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/212"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/222"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinRoleAssignments@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/227"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/237"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraRoleAssignments@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/242"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/tableRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/252"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/tableRoleAssignments@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/257"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/269"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/clientEncryptionKeys@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/276"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/368"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/375"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/userDefinedFunctions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/381"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/triggers@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/396"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/406"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/421"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/tables@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/431"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/438"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/452"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/462"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/472"
+    },
+    "Microsoft.DocumentDB/locations@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/493"
+    },
+    "Microsoft.DocumentDB/cassandraClusters@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/538"
+    },
+    "Microsoft.DocumentDB/cassandraClusters/dataCenters@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/553"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/567"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/573"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/580"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/587"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlRoleDefinitions@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/597"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/602"
+    },
+    "Microsoft.DocumentDB/locations/restorableDatabaseAccounts@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/616"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/services@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/728"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/738"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/743"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/748"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/753"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/758"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/763"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/768"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/773"
+    },
+    "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-03-15": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/778"
+    },
+    "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/29"
     },
     "Microsoft.DocumentDB/fleets/fleetspaces@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/53"
     },
-    "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-04-01-preview": {
+    "Microsoft.DocumentDB/fleets@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/70"
     },
+    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-04-01-preview": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/83"
+    },
     "Microsoft.DocumentDB/databaseAccounts/privateEndpointConnections@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/77"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/90"
     },
     "Microsoft.DocumentDB/databaseAccounts@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/220"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleDefinitions@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/233"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleAssignments@2026-04-01-preview": {
@@ -5196,46 +5196,46 @@
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases/softDeletedSqlContainers@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1077"
     },
-    "Microsoft.Network/dnsZones@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/29"
-    },
     "Microsoft.Network/dnsZones/A@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/60"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/45"
     },
     "Microsoft.Network/dnsZones/AAAA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/64"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/49"
     },
     "Microsoft.Network/dnsZones/CAA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/68"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/53"
     },
     "Microsoft.Network/dnsZones/CNAME@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/72"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/57"
     },
     "Microsoft.Network/dnsZones/MX@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/76"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/61"
     },
     "Microsoft.Network/dnsZones/NS@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/80"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/65"
     },
     "Microsoft.Network/dnsZones/PTR@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/84"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/69"
     },
     "Microsoft.Network/dnsZones/SOA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/88"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/73"
     },
     "Microsoft.Network/dnsZones/SRV@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/92"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/77"
     },
     "Microsoft.Network/dnsZones/TXT@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/96"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/81"
     },
     "Microsoft.Network/dnsZones/TLSA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/100"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/85"
     },
     "Microsoft.Network/dnsZones/DS@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/104"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/89"
     },
     "Microsoft.Network/dnsZones/NAPTR@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/93"
+    },
+    "Microsoft.Network/dnsZones@2023-07-01-preview": {
       "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/108"
     },
     "Microsoft.Network/dnsZones/dnssecConfigs@2023-07-01-preview": {
@@ -111614,25 +111614,25 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/756"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/782"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/775"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/784"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/777"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/803"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/779"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/805"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/780"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/806"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/782"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/808"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/789"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/815"
         }
       ],
       "2026-04-01-preview": [
@@ -112135,13 +112135,13 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/818"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/829"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/819"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/830"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/820"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/831"
         }
       ],
       "2026-04-01-preview": [
@@ -112551,10 +112551,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/824"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/841"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/825"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/842"
         }
       ],
       "2026-04-01-preview": [
@@ -112979,10 +112979,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/822"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/851"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/823"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/852"
         }
       ],
       "2026-04-01-preview": [
@@ -113395,10 +113395,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/815"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/839"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/816"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/840"
         }
       ],
       "2026-04-01-preview": [
@@ -113823,10 +113823,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/813"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/849"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/814"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/850"
         }
       ],
       "2026-04-01-preview": [
@@ -114167,10 +114167,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/827"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/843"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/828"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/844"
         }
       ],
       "2026-04-01-preview": [
@@ -114505,10 +114505,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/802"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/835"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/803"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/836"
         }
       ],
       "2026-04-01-preview": [
@@ -114843,10 +114843,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/800"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/845"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/801"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/846"
         }
       ],
       "2026-04-01-preview": [
@@ -115181,10 +115181,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/810"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/837"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/811"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/838"
         }
       ],
       "2026-04-01-preview": [
@@ -115519,10 +115519,10 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/808"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/847"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/809"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/848"
         }
       ],
       "2026-04-01-preview": [
@@ -115901,13 +115901,13 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/790"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/825"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/794"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/826"
         },
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/795"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/827"
         }
       ],
       "2026-04-01-preview": [
@@ -116130,7 +116130,7 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/821"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/819"
         }
       ],
       "2026-04-01-preview": [
@@ -116478,7 +116478,7 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/812"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/820"
         }
       ],
       "2026-04-01-preview": [
@@ -116618,7 +116618,7 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/826"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/821"
         }
       ],
       "2026-04-01-preview": [
@@ -116755,7 +116755,7 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/807"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/822"
         }
       ],
       "2026-04-01-preview": [

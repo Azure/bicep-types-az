@@ -1,11 +1,12 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-import { EmitContext, getNamespaceFullName, Model, ModelProperty, Namespace, Operation, Program, Type } from "@typespec/compiler";
+import { EmitContext, getNamespaceFullName, Model, ModelProperty, Namespace, navigateTypesInNamespace, Operation, Program, Type } from "@typespec/compiler";
 import { ScopeType } from "@azure/bicep-types";
-import { getArmResources, resolveArmResources, resolveResourceOperations, ArmResourceDetails, ResolvedResource,
-  isSingletonResource, getSingletonResourceKey } from "@azure-tools/typespec-azure-resource-manager";
-import { getAllHttpServices, getHttpOperation, HttpOperation } from "@typespec/http";
+import { getArmResource, getPublicResourceKind, getResourceOperation, resolveArmResourceOperations,
+  resolveResourceOperations, ArmResourceDetails, ResolvedResource,
+  isSingletonResource, getSingletonResourceKey, getArmResourceOperationData } from "@azure-tools/typespec-azure-resource-manager";
+import { getHttpService, getHttpOperation, HttpOperation } from "@typespec/http";
 import { BicepEmitterOptions, $lib } from "./lib.js";
 import { expandParameterizedSegments, getDefaultScopeFromKind, getFullyQualifiedType, getResolvedTypeSegments,
   getScopeFromPath, getTypeSegmentsFromPath, isResourceInstancePath } from "./resource-helpers.js";
@@ -84,19 +85,41 @@ function getOrCreateProvider(providers: Map<string, ProviderDefinition>, namespa
  * Extract all ARM provider definitions from a TypeSpec program.
  *
  * Uses the official @azure-tools/typespec-azure-resource-manager APIs
- * (getArmResources, resolveArmResources) to discover ARM resources,
+ * to discover ARM resources in a service snapshot,
  * their operations, and determine scopes from actual REST paths.
  */
-export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>): ProviderDefinition[] {
+export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>, serviceNamespace: Namespace, version?: string): ProviderDefinition[] {
   const program = context.program;
   const providers = new Map<string, ProviderDefinition>();
 
-  // Use the ARM library's official resource discovery API
-  const armResources = getArmResources(program);
-  const resolvedProvider = resolveArmResources(program);
-  const resolvedResources = resolvedProvider.resources ?? [];
-  const providerOperations = resolvedProvider.providerOperations ?? [];
-  const { customResourceRoutes, httpResourceScopes, httpResourcePutModels } = getHttpResourceMetadata(program);
+  // Global ARM discovery caches contain the original, unversioned models.
+  // Discover resources and operations from this service snapshot instead.
+  const armResources: ArmResourceDetails[] = [];
+  navigateTypesInNamespace(serviceNamespace, {
+    model(model) {
+      const resource = getArmResource(program, model);
+      if (resource) {
+        armResources.push({ ...resource, operations: resolveResourceOperations(program, model) });
+      }
+    },
+  });
+  const resolvedResources: ResolvedResource[] = armResources.flatMap((resource) =>
+    resolveArmResourceOperations(program, resource.typespecType).map((resolved) => ({
+      ...resolved,
+      type: resource.typespecType,
+      kind: getPublicResourceKind(resource.typespecType) ?? "Other",
+      providerNamespace: resource.armProviderNamespace,
+    })),
+  );
+  const [httpService, diagnostics] = getHttpService(program, serviceNamespace);
+  program.reportDiagnostics(diagnostics);
+  const providerOperations = httpService.operations
+    .filter((operation) => !getArmResourceOperationData(program, operation.operation))
+    .flatMap((operation) => {
+      const resourceOperation = getResourceOperation(program, operation.operation);
+      return resourceOperation ? [resourceOperation] : [];
+    });
+  const { customResourceRoutes, httpResourceScopes, httpResourcePutModels } = getHttpResourceMetadata(httpService.operations);
 
   /** Discover a single ARM resource's type(s) and record them on its provider. */
   function processArmResource(armResource: (typeof armResources)[number]): void {
@@ -112,7 +135,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
 
     const model = armResource.typespecType;
     const lifecycle = resolveResourceOperations(program, model).lifecycle;
-    const apiVersion = getApiVersion(model.namespace);
+    const apiVersion = version ?? getApiVersion(model.namespace);
     if (!apiVersion) {
       $lib.reportDiagnostic(program, {
         code: "missing-api-version",
@@ -215,7 +238,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
     }
     const operationNamespace = getNamespaceFullName(operationNs);
 
-    const apiVersion = getApiVersion(operationNs);
+    const apiVersion = version ?? getApiVersion(operationNs);
     if (!apiVersion) {
       return;
     }
@@ -318,7 +341,7 @@ function buildResourcePaths(
  * Finds resource instance GET routes that are intentionally implemented as
  * custom HTTP operations instead of @armResourceOperations interfaces.
  */
-function getHttpResourceMetadata(program: Program): {
+function getHttpResourceMetadata(operations: HttpOperation[]): {
   customResourceRoutes: Map<Model, ResourceRoute[]>;
   httpResourceScopes: Map<string, ResourceScopes>;
   httpResourcePutModels: Map<string, Model>;
@@ -326,50 +349,45 @@ function getHttpResourceMetadata(program: Program): {
   const customResourceRoutes = new Map<Model, ResourceRoute[]>();
   const httpResourceScopes = new Map<string, ResourceScopes>();
   const httpResourcePutModels = new Map<string, Model>();
-  const [services, diagnostics] = getAllHttpServices(program);
-  program.reportDiagnostics(diagnostics);
-
-  for (const service of services) {
-    for (const operation of service.operations) {
-      if (!isResourceInstancePath(operation.path)) {
-        continue;
-      }
-
-      const typeSegments = getTypeSegmentsFromPath(operation.path);
-      if (!typeSegments) continue;
-
-      const key = typeSegments.join("/").toLowerCase();
-      const scopes = httpResourceScopes.get(key) ?? {
-        readableScopes: ScopeType.None,
-        writableScopes: ScopeType.None,
-      };
-      const scope = getScopeFromPath(operation.path);
-
-      if (operation.verb === "get") {
-        scopes.readableScopes |= scope;
-
-        for (const responseModel of getResponseBodyModels(operation)) {
-          const existing = customResourceRoutes.get(responseModel) ?? [];
-          if (!existing.some((route) => route.typeSegments.join("/").toLowerCase() === key)) {
-            existing.push({
-              typeSegments,
-              readableScopes: scope,
-              writableScopes: ScopeType.None,
-            });
-            customResourceRoutes.set(responseModel, existing);
-          }
-        }
-      } else if (operation.verb === "put" || operation.verb === "patch") {
-        scopes.writableScopes |= scope;
-        if (operation.verb === "put") {
-          const requestModel = getOperationRequestModel({ httpOperation: operation });
-          if (requestModel) {
-            httpResourcePutModels.set(key, requestModel);
-          }
-        }
-      }
-      httpResourceScopes.set(key, scopes);
+  for (const operation of operations) {
+    if (!isResourceInstancePath(operation.path)) {
+      continue;
     }
+
+    const typeSegments = getTypeSegmentsFromPath(operation.path);
+    if (!typeSegments) continue;
+
+    const key = typeSegments.join("/").toLowerCase();
+    const scopes = httpResourceScopes.get(key) ?? {
+      readableScopes: ScopeType.None,
+      writableScopes: ScopeType.None,
+    };
+    const scope = getScopeFromPath(operation.path);
+
+    if (operation.verb === "get") {
+      scopes.readableScopes |= scope;
+
+      for (const responseModel of getResponseBodyModels(operation)) {
+        const existing = customResourceRoutes.get(responseModel) ?? [];
+        if (!existing.some((route) => route.typeSegments.join("/").toLowerCase() === key)) {
+          existing.push({
+            typeSegments,
+            readableScopes: scope,
+            writableScopes: ScopeType.None,
+          });
+          customResourceRoutes.set(responseModel, existing);
+        }
+      }
+    } else if (operation.verb === "put" || operation.verb === "patch") {
+      scopes.writableScopes |= scope;
+      if (operation.verb === "put") {
+        const requestModel = getOperationRequestModel({ httpOperation: operation });
+        if (requestModel) {
+          httpResourcePutModels.set(key, requestModel);
+        }
+      }
+    }
+    httpResourceScopes.set(key, scopes);
   }
 
   return { customResourceRoutes, httpResourceScopes, httpResourcePutModels };

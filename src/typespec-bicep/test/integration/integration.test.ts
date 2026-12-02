@@ -3,7 +3,7 @@
 
 import path from "path";
 import { tmpdir } from "os";
-import { mkdtemp, readFile, rm } from "fs/promises";
+import { mkdtemp, readFile, readdir, rm } from "fs/promises";
 import { describe, it, expect } from "vitest";
 import { ObjectTypePropertyFlags, readTypesJson, TypeBaseKind, TypeReference } from "@azure/bicep-types";
 import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDirectories } from "./utils";
@@ -12,6 +12,45 @@ const outputBaseDir = path.resolve(`${__dirname}/generated`);
 
 // Add any new spec paths under ./specs to this list
 const specs = ["basic", "firewalls", "edge-cases", "separate-bodies"];
+
+describe("API versioning", () => {
+  it("emits separate schemas for every version, applying versioned models and operations", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-versioning-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/versioning/main.tsp"), outputDir);
+      const providerDir = path.join(outputDir, "test.versioning");
+      expect((await readdir(providerDir)).sort()).toEqual(["2026-04-01-preview", "2026-09-01-preview"]);
+
+      for (const [version, isCurrent] of [["2026-04-01-preview", false], ["2026-09-01-preview", true]] as const) {
+        const types = readTypesJson(await readFile(path.join(providerDir, version, "types.json"), "utf8"));
+        const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === `Test.Versioning/accounts@${version}`);
+        if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+          throw new Error(`Missing account resource for ${version}`);
+        }
+        expect(resource.readableScopes).toBe(8);
+        expect(resource.writableScopes).toBe(isCurrent ? 8 : 0);
+
+        const markdown = await readFile(path.join(providerDir, version, "types.md"), "utf8");
+        expect(markdown).toContain(`Test.Versioning/accounts@${version}`);
+        expect(markdown).toContain(`Test.Versioning/${isCurrent ? "newAccounts" : "oldAccounts"}@${version}`);
+        expect(markdown).not.toContain(`Test.Versioning/${isCurrent ? "oldAccounts" : "newAccounts"}@${version}`);
+        expect(markdown).toContain(`**${isCurrent ? "newProperty" : "oldProperty"}**: string`);
+        expect(markdown).not.toContain(`**${isCurrent ? "oldProperty" : "newProperty"}**`);
+        expect(markdown).toContain(`**${isCurrent ? "newName" : "oldName"}**: string`);
+        expect(markdown).not.toContain(`**${isCurrent ? "oldName" : "newName"}**`);
+        expect(markdown).toContain(`**changedType**: ${isCurrent ? "int" : "string"}`);
+        expect(markdown).toContain(`**optionalNow**: string${isCurrent ? "\n" : " (Required)"}`);
+        expect(markdown).toContain(isCurrent ? "listKeys" : "listOldKeys");
+        expect(markdown).not.toContain(isCurrent ? "listOldKeys" : "listKeys");
+        expect(markdown).toContain(`**${isCurrent ? "newKey" : "oldKey"}**: string`);
+        expect(markdown).not.toContain(`**${isCurrent ? "oldKey" : "newKey"}**`);
+        expect(markdown.includes("checkNameAvailability")).toBe(isCurrent);
+      }
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
 
 describe("integration tests (bicep types)", () => {
   for (const spec of specs) {

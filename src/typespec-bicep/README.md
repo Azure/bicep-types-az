@@ -37,10 +37,14 @@ For each ARM resource provider and API version found in the TypeSpec program, th
 
 The emitter:
 
-1. **Walks the TypeSpec program** to discover ARM resource models (types that extend `TrackedResource`, `ProxyResource`, or `ExtensionResource` from `@azure-tools/typespec-azure-resource-manager`)
-2. **Extracts resource metadata** — provider namespace, type segments, API version, and scope
-3. **Converts TypeSpec types to Bicep types** using the `TypeFactory` from the `bicep-types` library
-4. **Generates output files** in the same format as `@autorest/bicep`
+1. **Creates a snapshot for each declared service version** using `@typespec/versioning`, applying version-specific additions, removals, renames, and type changes
+2. **Walks each service snapshot** to discover ARM resource models (types that extend `TrackedResource`, `ProxyResource`, or `ExtensionResource` from `@azure-tools/typespec-azure-resource-manager`)
+3. **Extracts resource metadata** — provider namespace, type segments, API version, and scope
+4. **Converts TypeSpec types to Bicep types** using the `TypeFactory` from the `bicep-types` library
+5. **Generates output files** in the same format as `@autorest/bicep`, preserving all declared API versions side by side
+
+For services without `@versioned`, the emitter retains the convention of using the
+last member of a `Versions` enum as the API version.
 
 When a resource uses separate PUT request and response models, the emitter combines
 their properties recursively. Input types, constraints, and requiredness come from
@@ -76,4 +80,5 @@ This package mirrors the architecture of `@autorest/bicep` (the AutoRest plugin 
 - **[bicep-types](https://github.com/Azure/bicep-types)** — Core type system used by Bicep to understand resource types
 - **[@typespec/compiler](https://typespec.io/)** — TypeSpec compiler (peer dependency)
 - **[@typespec/http](https://typespec.io/)** — HTTP protocol bindings (peer dependency)
+- **[@typespec/versioning](https://typespec.io/)** — Version-specific service snapshots (peer dependency)
 - **[@azure-tools/typespec-azure-resource-manager](https://github.com/Azure/typespec-azure)** — ARM resource model library (peer dependency)

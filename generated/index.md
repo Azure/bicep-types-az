@@ -15061,7 +15061,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbcassandraclusters2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbcassandraclusters2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbcassandraclusters2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbcassandraclusters2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbcassandraclusters2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbcassandraclusters2026-04-01-preview)
 
 ### microsoft.documentdb/cassandraclusters/backups
@@ -15110,7 +15110,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbcassandraclustersdatacenters2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts
@@ -15162,7 +15162,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccounts2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccounts2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccounts2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccounts2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccounts2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccounts2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/apis/databases
@@ -15307,7 +15307,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspaces2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/cassandrakeyspaces/tables
@@ -15354,7 +15354,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestables2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/cassandrakeyspaces/tables/throughputsettings
@@ -15401,7 +15401,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacestablesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/cassandrakeyspaces/throughputsettings
@@ -15448,7 +15448,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandrakeyspacesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/cassandrakeyspaces/views
@@ -15494,13 +15494,13 @@
 ### microsoft.documentdb/databaseaccounts/cassandraroleassignments
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroleassignments2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroleassignments2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroleassignments2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroleassignments2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroleassignments2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/cassandraroledefinitions
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroledefinitions2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountscassandraroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/chaosfaults
@@ -15598,7 +15598,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabases2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/gremlindatabases/graphs
@@ -15645,7 +15645,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphs2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/gremlindatabases/graphs/throughputsettings
@@ -15692,7 +15692,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesgraphsthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/gremlindatabases/throughputsettings
@@ -15739,19 +15739,19 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlindatabasesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/gremlinroleassignments
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroleassignments2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroleassignments2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroleassignments2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroleassignments2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroleassignments2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/gremlinroledefinitions
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroledefinitions2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsgremlinroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbdatabases
@@ -15798,7 +15798,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabases2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbdatabases/collections
@@ -15845,7 +15845,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollections2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbdatabases/collections/throughputsettings
@@ -15892,7 +15892,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasescollectionsthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbdatabases/throughputsettings
@@ -15939,7 +15939,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbdatabasesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbroledefinitions
@@ -15970,7 +15970,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongodbuserdefinitions
@@ -16001,19 +16001,19 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongodbuserdefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongomiroleassignments
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroleassignments2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroleassignments2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroleassignments2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroleassignments2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroleassignments2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/mongomiroledefinitions
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroledefinitions2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsmongomiroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/networksecurityperimeterconfigurations
@@ -16068,7 +16068,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsnotebookworkspaces2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/privateendpointconnections
@@ -16110,7 +16110,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivateendpointconnections2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/privatelinkresources
@@ -16152,7 +16152,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsprivatelinkresources2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/services
@@ -16186,7 +16186,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountsservices2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases
@@ -16233,7 +16233,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabases2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/clientencryptionkeys
@@ -16263,7 +16263,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesclientencryptionkeys2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/containers
@@ -16310,7 +16310,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainers2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/containers/storedprocedures
@@ -16357,7 +16357,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersstoredprocedures2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/containers/throughputsettings
@@ -16404,7 +16404,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/containers/triggers
@@ -16451,7 +16451,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainerstriggers2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/containers/userdefinedfunctions
@@ -16498,7 +16498,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasescontainersuserdefinedfunctions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqldatabases/throughputsettings
@@ -16545,7 +16545,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqldatabasesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqlroleassignments
@@ -16585,7 +16585,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroleassignments2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/sqlroledefinitions
@@ -16625,21 +16625,21 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountssqlroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/tableroleassignments
 * **Link**: [2024-12-01-preview](_legacy/cosmos-db/microsoft.documentdb/2024-12-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2024-12-01-preview)
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroleassignments2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/tableroledefinitions
 * **Link**: [2024-12-01-preview](_legacy/cosmos-db/microsoft.documentdb/2024-12-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2024-12-01-preview)
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2025-05-01-preview)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstableroledefinitions2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/tables
@@ -16686,7 +16686,7 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstables2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountstables2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstables2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstables2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstables2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstables2026-04-01-preview)
 
 ### microsoft.documentdb/databaseaccounts/tables/throughputsettings
@@ -16733,14 +16733,14 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbdatabaseaccountstablesthroughputsettings2026-04-01-preview)
 
 ### microsoft.documentdb/fleets
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbfleets2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbfleets2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbfleets2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleets2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleets2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbfleets2026-04-01-preview)
 
 ### microsoft.documentdb/fleets/fleetanalytics
@@ -16752,14 +16752,14 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspaces2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbfleetsfleetspaces2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspaces2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleetsfleetspaces2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleetsfleetspaces2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspaces2026-04-01-preview)
 
 ### microsoft.documentdb/fleets/fleetspaces/fleetspaceaccounts
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdbfleetsfleetspacesfleetspaceaccounts2026-04-01-preview)
 
 ### microsoft.documentdb/garnetclusters
@@ -16799,12 +16799,12 @@
 * **Link**: [2025-05-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-05-01-preview/types.md#resource-microsoftdocumentdblocations2025-05-01-preview)
 * **Link**: [2025-10-15](_legacy/cosmos-db/microsoft.documentdb/2025-10-15/types.md#resource-microsoftdocumentdblocations2025-10-15)
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdblocations2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdblocations2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdblocations2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdblocations2026-04-01-preview)
 
 ### microsoft.documentdb/locations/restorabledatabaseaccounts
 * **Link**: [2025-11-01-preview](_legacy/cosmos-db/microsoft.documentdb/2025-11-01-preview/types.md#resource-microsoftdocumentdblocationsrestorabledatabaseaccounts2025-11-01-preview)
-* **Link**: [2026-03-15](_legacy/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdblocationsrestorabledatabaseaccounts2026-03-15)
+* **Link**: [2026-03-15](_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.md#resource-microsoftdocumentdblocationsrestorabledatabaseaccounts2026-03-15)
 * **Link**: [2026-04-01-preview](_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.md#resource-microsoftdocumentdblocationsrestorabledatabaseaccounts2026-04-01-preview)
 
 ### microsoft.documentdb/locations/softdeleteddatabaseaccounts
