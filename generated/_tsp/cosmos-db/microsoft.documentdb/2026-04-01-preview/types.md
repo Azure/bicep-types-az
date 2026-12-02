@@ -1884,7 +1884,6 @@ usage for this key.
 * **clusterType**: 'NonProduction' | 'Production' | string: Type of the cluster. If set to Production, some operations might not be permitted on cluster.
 * **endPoints**: [GarnetClusterResourcePropertiesEndPointsItem](#garnetclusterresourcepropertiesendpointsitem)[] (ReadOnly): Endpoints for clients to connect to the cluster.
 * **extensions**: string[]: Extensions to be added or updated on cluster.
-* **nodeCount**: int: Number of nodes.
 * **nodeSku**: string: Virtual Machine SKU used for clusters. Default value is Standard_DS14_v2.
 * **persistence**: bool: Flag to indicate if persistence is enabled for the Garnet cluster.
 * **provisionError**: [ErrorDetail](#errordetail): Error related to resource provisioning.
