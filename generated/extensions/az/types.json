@@ -433,6 +433,10 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Microsoft.DigitalAssets"
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "Microsoft.DigitalTwins"
   },
   {
@@ -773,6 +777,10 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Microsoft.NetworkSecurity"
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "Microsoft.NotificationHubs"
   },
   {
@@ -898,6 +906,10 @@
   {
     "$type": "StringLiteralType",
     "value": "Microsoft.Resources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SaaS"
   },
   {
     "$type": "StringLiteralType",
@@ -2003,13 +2015,22 @@
       },
       {
         "$ref": "#/285"
+      },
+      {
+        "$ref": "#/286"
+      },
+      {
+        "$ref": "#/287"
+      },
+      {
+        "$ref": "#/288"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/286"
+      "$ref": "#/289"
     }
   },
   {
@@ -2018,7 +2039,7 @@
     "properties": {
       "providers": {
         "type": {
-          "$ref": "#/287"
+          "$ref": "#/290"
         },
         "flags": 0,
         "description": "The Azure provider namespaces to register for the az extension."

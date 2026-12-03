@@ -340,7 +340,7 @@ If only Exclude action is specified, the rules will apply to the list of all ava
 ## VMExtensionPayload
 ### Properties
 * **environmentId**: string: Id of the environment created
-* **ingestionKey**: string: Ingestion key of the environment
+* **ingestionKey**: string {sensitive} (ReadOnly): Ingestion key of the environment
 
 ## VMHostsListResponse
 ### Properties
