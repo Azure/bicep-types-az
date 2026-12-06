@@ -57,7 +57,7 @@
     "@typespec/rest": ">=0.85.0",
     "@typespec/versioning": ">=0.85.0",
     "cross-env": "^10.1.0",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-plugin-header": "^3.1.1",
     "typescript": "~6.0.3",
     "vitest": "^4.1.12"
