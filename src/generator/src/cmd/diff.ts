@@ -6,10 +6,13 @@ import path from 'path';
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers';
 import { BicepType, CrossFileTypeReference, readIndexJson, readTypesJson, TypeBaseKind } from '@azure/bicep-types';
-import { Change, compareTypes } from '../typeDiff';
+import { Change, compareTypes, formatComment } from '../typeDiff';
 
 const args = yargs(hideBin(process.argv)).strict()
   .option('base', { type: 'string', default: 'origin/main', desc: 'Git revision to compare with the working tree' })
+  .option('head', { type: 'string', desc: 'Compare a Git revision instead of the working tree' })
+  .option('markdown', { type: 'boolean', desc: 'Print a PR comment only when differences exist' })
+  .conflicts('markdown', 'json')
   .option('json', { type: 'boolean', desc: 'Print machine-readable results' })
   .parseSync();
 
@@ -18,7 +21,8 @@ function git(...parameters: string[]) {
   return execFileSync('git', ['--no-pager', ...parameters], { cwd, encoding: 'utf8', maxBuffer: 128 * 1024 * 1024 });
 }
 const base = git('rev-parse', '--verify', '--end-of-options', `${args.base}^{commit}`).trim();
-const changed = new Set(git('diff', '--no-renames', '--name-only', '-z', base, '--', 'generated').split('\0'));
+const head = args.head ? git('rev-parse', '--verify', '--end-of-options', `${args.head}^{commit}`).trim() : undefined;
+const changed = new Set(git('diff', '--no-renames', '--name-only', '-z', base, ...head ? [head] : [], '--', 'generated').split('\0'));
 
 function snapshot(read: (file: string) => string) {
   const index = readIndexJson(read('index.json'));
@@ -65,7 +69,7 @@ function snapshot(read: (file: string) => string) {
 }
 
 const before = snapshot(file => git('show', `${base}:generated/${file}`));
-const after = snapshot(file => readFileSync(path.join(cwd, 'generated', file), 'utf8'));
+const after = snapshot(file => head ? git('show', `${head}:generated/${file}`) : readFileSync(path.join(cwd, 'generated', file), 'utf8'));
 const changes: Change[] = [];
 let compared = 0;
 let skipped = 0;
@@ -90,7 +94,9 @@ for (const group of [...new Set([...before.groups.keys(), ...after.groups.keys()
     }
   }
 }
-if (args.json) {
+if (args.markdown) {
+  process.stdout.write(formatComment(compared, changes));
+} else if (args.json) {
   console.log(JSON.stringify({ base, compared, skipped, changes }, null, 2));
 } else {
   console.log(`Compared ${compared} entries against ${base}; skipped ${skipped} unchanged entries.`);

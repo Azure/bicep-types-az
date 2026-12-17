@@ -66,6 +66,12 @@ null in an input is additive, but returning null may affect existing callers.
 This is a structural check, not a Bicep compilation test. It does not compare
 Markdown, extension configuration, or namespace functions.
 
+On PRs targeting `main`, GitHub Actions compares the PR head with its merge base
+using the base branch's comparer. It updates one non-blocking comment when
+differences exist and removes it when they disappear. To reproduce locally,
+use `npm run diff -- --base <merge-base-sha> --head <pr-head-sha>` with both
+commits fetched. Add `--markdown` to preview the comment.
+
 ### Debugging in VSCode
 1. Ensure you have cloned the [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs) repo into the same directory that you have cloned this repo - e.g. so you have the following folder structure:
     ```

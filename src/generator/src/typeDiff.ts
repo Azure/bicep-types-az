@@ -13,6 +13,42 @@ export interface Change {
   message: string;
 }
 
+export function formatComment(compared: number, changes: Change[]): string {
+  if (!changes.length) {
+    return '';
+  }
+  const rows = [];
+  let details = '';
+  for (const severity of ['breaking', 'review', 'additive']) {
+    const items = changes.filter(change => change.severity === severity);
+    rows.push(`| ${severity} | ${items.length} |`);
+    if (items.length) {
+      details += `${severity.toUpperCase()}\n`;
+      for (const { path, message } of items) {
+        details += `${path}: ${message}\n`;
+      }
+      details += '\n';
+    }
+  }
+  // Keep generated names and literal values inside a code block.
+  const escaped = details.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const output = escaped.length > 60000 ? `${escaped.slice(0, 60000)}\n... truncated; run npm run diff locally for the full report.` : escaped;
+  return `<!-- bicep-semantic-diff -->
+### Semantic type diff
+
+Compared ${compared} existing entries.
+
+| Classification | Changes |
+| --- | ---: |
+${rows.join('\n')}
+
+<details><summary>View detailed changes</summary>
+
+<pre><code>${output}</code></pre>
+</details>
+`;
+}
+
 function resolve(types: BicepType[], ref: TypeReference) {
   const type = types[ref.index];
   if (!type) {

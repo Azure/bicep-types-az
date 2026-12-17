@@ -1,7 +1,25 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 import { ObjectTypePropertyFlags as Flags, ScopeType, TypeFactory, TypeReference } from '@azure/bicep-types';
-import { compareTypes } from '../src/typeDiff';
+import { compareTypes, formatComment } from '../src/typeDiff';
+
+it('leaves no comment for equivalent contracts and escapes generated content', () => {
+  expect(formatComment(1, [])).toBe('');
+  const body = formatComment(1, [
+    { severity: 'review', path: 'x', message: '</code></pre>' },
+    { severity: 'breaking', path: 'y', message: 'removed' },
+  ]);
+  expect(body).toContain('| breaking | 1 |');
+  expect(body).toContain('x: &lt;/code&gt;&lt;/pre&gt;');
+  expect(body.indexOf('y: removed')).toBeLessThan(body.indexOf('x:'));
+});
+
+it('bounds large PR comments without losing the counts', () => {
+  const body = formatComment(1, [{ severity: 'breaking', path: 'x', message: 'a'.repeat(70000) }]);
+  expect(body.length).toBeLessThan(65536);
+  expect(body).toContain('| breaking | 1 |');
+  expect(body).toContain('truncated');
+});
 
 function property(type: TypeReference, flags = Flags.None) {
   return { type, flags };
