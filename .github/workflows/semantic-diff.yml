@@ -1,0 +1,81 @@
+name: Semantic type diff
+
+on:
+  # Run even when a push removes the last generated change, to clear stale comments.
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: semantic-diff-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      # Only run the base branch workflow, dependencies and comparer. Never check out PR code.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          sparse-checkout: src/generator
+
+      - name: Find changed generated files
+        id: revisions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BASE_SHA...$HEAD_SHA" --jq .merge_base_commit.sha)
+          git fetch --no-tags --depth=1 origin "$base" "$HEAD_SHA"
+          if ! git diff --quiet "$base" "$HEAD_SHA" -- 'generated/*.json'; then
+            echo "base=$base" >> "$GITHUB_OUTPUT"
+          fi
+          : > "$RUNNER_TEMP/comment.md"
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.revisions.outputs.base
+        with:
+          node-version: 24.x
+          package-manager-cache: false
+
+      - name: Compare generated contracts
+        if: steps.revisions.outputs.base
+        working-directory: src/generator
+        env:
+          MERGE_BASE: ${{ steps.revisions.outputs.base }}
+        run: |
+          npm ci --ignore-scripts
+          npm run --silent diff -- --base "$MERGE_BASE" --head "$HEAD_SHA" --markdown > "$RUNNER_TEMP/comment.md" || {
+            status=$?
+            if [[ $status != 2 || ! -s "$RUNNER_TEMP/comment.md" ]]; then exit "$status"; fi
+          }
+
+      - name: Reconcile the bot comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          current=$(gh api "$repo/pulls/$PR" --jq .head.sha)
+          if [[ "$current" != "$HEAD_SHA" ]]; then exit 0; fi
+          id=$(gh api --paginate "$repo/issues/$PR/comments?per_page=100" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- bicep-semantic-diff -->"))) | .id')
+          file="$RUNNER_TEMP/comment.md"
+          if [[ -s "$file" ]]; then
+            if [[ -n "$id" ]]; then
+              gh api --silent -X PATCH "$repo/issues/comments/$id" -F "body=@$file"
+            else
+              gh api --silent -X POST "$repo/issues/$PR/comments" -F "body=@$file"
+            fi
+          elif [[ -n "$id" ]]; then
+            gh api --silent -X DELETE "$repo/issues/comments/$id"
+          fi

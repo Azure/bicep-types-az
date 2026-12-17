@@ -44,6 +44,43 @@ When the selected specs include TypeSpec projects, the generator runs `pnpm inst
     npm run generate -- --help
     ```
 
+### Comparing generated resource contracts
+
+After regenerating the indexes, run from `src/generator`:
+
+```sh
+npm run diff -- --base origin/main
+npm run --silent diff -- --base HEAD --json
+```
+
+The command compares indexed resources and resource functions in the working tree
+against a local Git revision (default: `origin/main`). Use `HEAD` for uncommitted
+generation changes. It skips unchanged references to unchanged files, follows
+recursive references, and ignores internal model names, descriptions, sharing,
+property order, and union nesting and order. Paths use `[]` for array items and
+`[*]` for dictionary values.
+
+Resource type names and function targets match case-insensitively. Removing
+string literals from an extensible enum is a review item when unrestricted
+`string` still accepts those values: editor suggestions may change.
+
+With `--json`, each change includes `path`, `severity`, `kind`, and a readable
+`message`. Filter on `kind` rather than parsing the message. For example,
+`unionMemberAdded` includes `value`, while `fieldChanged` includes the field
+and its `before` and `after` values (omitted when unset).
+
+Exit code `2` indicates breaking changes, `1` a command error, and `0` no detected
+breaking changes. Inspect **review** items even on success: for example, accepting
+null in an input is additive, but returning null may affect existing callers.
+This is a structural check, not a Bicep compilation test. It does not compare
+Markdown, extension configuration, or namespace functions.
+
+On PRs targeting `main`, GitHub Actions compares the PR head with its merge base
+using the base branch's comparer. It updates one non-blocking comment when
+differences exist and removes it when they disappear. To reproduce locally,
+use `npm run diff -- --base <merge-base-sha> --head <pr-head-sha>` with both
+commits fetched. Add `--markdown` to preview the comment.
+
 ### Debugging in VSCode
 1. Ensure you have cloned the [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs) repo into the same directory that you have cloned this repo - e.g. so you have the following folder structure:
     ```
