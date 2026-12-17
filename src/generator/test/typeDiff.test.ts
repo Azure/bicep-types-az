@@ -1,21 +1,22 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 import { ObjectTypePropertyFlags as Flags, ScopeType, TypeFactory, TypeReference } from '@azure/bicep-types';
-import { compareTypes, formatComment } from '../src/typeDiff';
+import { compareTypes } from '../src/diff/compare';
+import { formatComment, formatJson } from '../src/diff/format';
 
 it('leaves no comment for equivalent contracts and escapes generated content', () => {
   expect(formatComment(1, [])).toBe('');
   const body = formatComment(1, [
-    { severity: 'review', path: 'x', message: '</code></pre>' },
-    { severity: 'breaking', path: 'y', message: 'removed' },
+    { severity: 'review', path: 'x', kind: 'unionMemberAdded', value: '</code></pre>' },
+    { severity: 'breaking', path: 'y', kind: 'removed' },
   ]);
   expect(body).toContain('| breaking | 1 |');
-  expect(body).toContain('x: &lt;/code&gt;&lt;/pre&gt;');
+  expect(body).toContain('x: union member added: &lt;/code&gt;&lt;/pre&gt;');
   expect(body.indexOf('y: removed')).toBeLessThan(body.indexOf('x:'));
 });
 
 it('bounds large PR comments without losing the counts', () => {
-  const body = formatComment(1, [{ severity: 'breaking', path: 'x', message: 'a'.repeat(70000) }]);
+  const body = formatComment(1, [{ severity: 'breaking', path: 'a'.repeat(70000), kind: 'removed' }]);
   expect(body.length).toBeLessThan(65536);
   expect(body).toContain('| breaking | 1 |');
   expect(body).toContain('truncated');
@@ -53,7 +54,7 @@ describe('semantic type diff', () => {
     a.addStringType();
     const newRoot = b.addObjectType('Tree', { next: property(new TypeReference(0)) });
     expect(compareTypes(a.types, oldRoot, b.types, newRoot, 'root')).toEqual([
-      { path: 'root.value', severity: 'breaking', message: 'property removed' },
+      { path: 'root.value', severity: 'breaking', kind: 'propertyRemoved' },
     ]);
   });
 
@@ -66,7 +67,7 @@ describe('semantic type diff', () => {
     const a = new TypeFactory();
     const b = new TypeFactory();
     expect(compareTypes(a.types, model(a, false), b.types, model(b, true), 'items')).toEqual([
-      expect.objectContaining({ path: 'items[].key', severity: 'breaking' }),
+      expect.objectContaining({ path: 'items[].key', severity: 'breaking', kind: 'flagsChanged', before: Flags.None, after: Flags.Required }),
     ]);
   });
 
@@ -76,9 +77,11 @@ describe('semantic type diff', () => {
     const oldMap = f.addObjectType('Map', {}, id);
     const newMap = f.addObjectType('Map', {}, f.addUnionType([id, f.addNullType()]));
     const action = (map: TypeReference) => f.addResourceFunctionType('list', 'Test/items', 'v1', map, map);
-    expect(compareTypes(f.types, action(oldMap), f.types, action(newMap), 'list')).toEqual([
-      { path: 'list.input[*]', severity: 'additive', message: 'union member added: null' },
-      { path: 'list.output[*]', severity: 'review', message: 'union member added: null' },
+    const changes = compareTypes(f.types, action(oldMap), f.types, action(newMap), 'list');
+    const report = JSON.parse(formatJson({ base: 'test', compared: 1, skipped: 0, changes }));
+    expect(report.changes).toEqual([
+      { path: 'list.input[*]', severity: 'additive', kind: 'unionMemberAdded', value: 'null', message: 'union member added: null' },
+      { path: 'list.output[*]', severity: 'review', kind: 'unionMemberAdded', value: 'null', message: 'union member added: null' },
     ]);
   });
 
@@ -93,9 +96,9 @@ describe('semantic type diff', () => {
     const oldRoot = f.addResourceType('Test/items@v1', oldBody, ScopeType.Subscription, ScopeType.Subscription);
     const newRoot = f.addResourceType('Test/items@v1', newBody, ScopeType.Subscription, ScopeType.None);
     expect(compareTypes(f.types, oldRoot, f.types, newRoot, 'root')).toEqual([
-      expect.objectContaining({ severity: 'breaking', message: expect.stringContaining('writableScopes') }),
-      { path: 'root.mode', severity: 'breaking', message: 'union member removed: "b"' },
-      { path: 'root.size', severity: 'review', message: 'minValue: 1 -> 2' },
+      expect.objectContaining({ severity: 'breaking', kind: 'scopesChanged', field: 'writableScopes' }),
+      { path: 'root.mode', severity: 'breaking', kind: 'unionMemberRemoved', value: '"b"' },
+      { path: 'root.size', severity: 'review', kind: 'fieldChanged', field: 'minValue', before: 1, after: 2 },
     ]);
   });
 });

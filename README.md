@@ -60,6 +60,11 @@ recursive references, and ignores internal model names, descriptions, sharing,
 property order, and union nesting and order. Paths use `[]` for array items and
 `[*]` for dictionary values.
 
+With `--json`, each change includes `path`, `severity`, `kind`, and a readable
+`message`. Filter on `kind` rather than parsing the message. For example,
+`unionMemberAdded` includes `value`, while `fieldChanged` includes the field
+and its `before` and `after` values (omitted when unset).
+
 Exit code `2` indicates breaking changes, `1` a command error, and `0` no detected
 breaking changes. Inspect **review** items even on success: for example, accepting
 null in an input is additive, but returning null may affect existing callers.
