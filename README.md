@@ -60,6 +60,10 @@ recursive references, and ignores internal model names, descriptions, sharing,
 property order, and union nesting and order. Paths use `[]` for array items and
 `[*]` for dictionary values.
 
+Resource type names and function targets match case-insensitively. Removing
+string literals from an extensible enum is a review item when unrestricted
+`string` still accepts those values: editor suggestions may change.
+
 With `--json`, each change includes `path`, `severity`, `kind`, and a readable
 `message`. Filter on `kind` rather than parsing the message. For example,
 `unionMemberAdded` includes `value`, while `fieldChanged` includes the field

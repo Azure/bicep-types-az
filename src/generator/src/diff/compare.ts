@@ -140,9 +140,15 @@ class TypeComparer {
       this.visit(removed[0], added[0], path, usage);
       return;
     }
+    const acceptsAnyString = right.some(ref => {
+      const type = resolve(this.after, ref);
+      return type.type === Kind.StringType && !type.minLength && type.maxLength === undefined && !type.pattern;
+    });
     for (const ref of removed) {
       const kind = 'unionMemberRemoved';
-      this.changes.push({ path, kind, value: label(resolve(this.before, ref)), severity: classifyUnionMemberChange(kind, usage) });
+      const member = resolve(this.before, ref);
+      const stillAccepted = member.type === Kind.StringLiteralType && acceptsAnyString;
+      this.changes.push({ path, kind, value: label(member), severity: classifyUnionMemberChange(kind, usage, stillAccepted) });
     }
     for (const ref of added) {
       const kind = 'unionMemberAdded';

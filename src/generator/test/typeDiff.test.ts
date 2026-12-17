@@ -1,6 +1,7 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
-import { ObjectTypePropertyFlags as Flags, ScopeType, TypeFactory, TypeReference } from '@azure/bicep-types';
+import { CrossFileTypeReference, ObjectTypePropertyFlags as Flags, ScopeType, TypeFactory, TypeReference, writeIndexJson, writeTypesJson } from '@azure/bicep-types';
+import { compareGenerated } from '../src/diff/snapshot';
 import { compareTypes } from '../src/diff/compare';
 import { formatComment, formatJson } from '../src/diff/format';
 
@@ -27,6 +28,26 @@ function property(type: TypeReference, flags = Flags.None) {
 }
 
 describe('semantic type diff', () => {
+  it('matches resource and function targets across casing changes without hiding property changes', () => {
+    function reader(target: string, flags: Flags) {
+      const f = new TypeFactory();
+      const name = `${target}@v1`;
+      const body = f.addObjectType('Body', { size: property(f.addIntegerType(), flags) });
+      const resource = f.addResourceType(name, body, ScopeType.Subscription, ScopeType.Subscription);
+      const action = f.addResourceFunctionType('list', target, 'v1', f.addStringType());
+      const ref = (type: TypeReference) => new CrossFileTypeReference('types.json', type.index);
+      const index = writeIndexJson({
+        resources: { [name]: ref(resource) },
+        resourceFunctions: { [target]: { v1: [ref(action)] } },
+        namespaceFunctions: [],
+      });
+      return (file: string) => file === 'index.json' ? index : writeTypesJson(f.types);
+    }
+    const result = compareGenerated(reader('TEST/items', Flags.None), reader('Test/Items', Flags.Required), new Set(['generated/types.json']));
+    expect(result.compared).toBe(2);
+    expect(result.changes).toEqual([expect.objectContaining({ path: 'Test/Items@v1.size', kind: 'flagsChanged' })]);
+  });
+
   it('ignores sharing, model names, declaration order and nested union order', () => {
     const a = new TypeFactory();
     const b = new TypeFactory();
@@ -82,6 +103,27 @@ describe('semantic type diff', () => {
     expect(report.changes).toEqual([
       { path: 'list.input[*]', severity: 'additive', kind: 'unionMemberAdded', value: 'null', message: 'union member added: null' },
       { path: 'list.output[*]', severity: 'review', kind: 'unionMemberAdded', value: 'null', message: 'union member added: null' },
+    ]);
+  });
+
+  it('reviews lost enum suggestions but still flags lost non-string members', () => {
+    const f = new TypeFactory();
+    const text = f.addStringType();
+    const tiers = f.addUnionType([f.addStringLiteralType('Basic'), f.addStringLiteralType('Standard'), text, f.addNullType()]);
+    const changes = compareTypes(f.types, tiers, f.types, text, 'tier');
+    expect(changes).toEqual([
+      expect.objectContaining({ value: '"Basic"', severity: 'review' }),
+      expect.objectContaining({ value: '"Standard"', severity: 'review' }),
+      expect.objectContaining({ value: 'null', severity: 'breaking' }),
+    ]);
+  });
+
+  it('does not assume a constrained string accepts removed literals', () => {
+    const f = new TypeFactory();
+    const short = f.addStringType(undefined, undefined, 3);
+    const tiers = f.addUnionType([short, f.addStringLiteralType('Basic')]);
+    expect(compareTypes(f.types, tiers, f.types, short, 'tier')).toEqual([
+      expect.objectContaining({ value: '"Basic"', severity: 'breaking' }),
     ]);
   });
 

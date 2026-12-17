@@ -27,9 +27,9 @@ export function classifyTypeChange(before: Kind, after: Kind): Severity {
   return ambiguous.includes(before) || ambiguous.includes(after) ? 'review' : 'breaking';
 }
 
-export function classifyUnionMemberChange(kind: 'unionMemberAdded' | 'unionMemberRemoved', usage: Usage): Severity {
+export function classifyUnionMemberChange(kind: 'unionMemberAdded' | 'unionMemberRemoved', usage: Usage, stillAccepted = false): Severity {
   if (kind === 'unionMemberAdded') {
     return usage === 'input' ? 'additive' : 'review';
   }
-  return usage === 'output' ? 'review' : 'breaking';
+  return usage === 'output' || stillAccepted ? 'review' : 'breaking';
 }
