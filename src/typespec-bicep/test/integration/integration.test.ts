@@ -95,6 +95,20 @@ describe("encoded scalars", () => {
   });
 });
 
+describe("tenant singleton resources", () => {
+  it("uses the tenant scope from operations that override their base parameters", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-tenant-singleton-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/tenant-singleton/main.tsp"), outputDir);
+      const types = readTypesJson(await readFile(path.join(outputDir, "test.tenantsingleton/2024-01-01/types.json"), "utf8"));
+      const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.TenantSingleton/settings@2024-01-01");
+      expect(resource).toMatchObject({ readableScopes: ScopeType.Tenant, writableScopes: ScopeType.Tenant });
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
 describe("regression fixes", () => {
   let outputDir: string;
   let types: BicepType[];
