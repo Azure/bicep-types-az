@@ -1,0 +1,11 @@
+Generating types for 'specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/powerplatform/resource-manager/Microsoft.PowerPlatform/PowerPlatform'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 399ms <output>/
+
+Compilation completed successfully.
+

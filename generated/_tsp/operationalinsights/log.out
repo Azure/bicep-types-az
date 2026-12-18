@@ -1,0 +1,11 @@
+Generating types for 'specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 1844ms <output>/
+
+Compilation completed successfully.
+

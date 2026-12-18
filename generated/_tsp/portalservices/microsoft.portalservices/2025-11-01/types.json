@@ -1,0 +1,60 @@
+[
+  {
+    "$type": "ObjectType",
+    "name": "PortalTenantCompileFileProperties",
+    "properties": {
+      "contents": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 1,
+        "description": "The contents of the file."
+      },
+      "stringSource": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 0,
+        "description": "The contents of the string source."
+      },
+      "files": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 0,
+        "description": "The contents of referenced files. The property name is the relative file path and the value is its contents."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PortalTenantCompileFileResult",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "compilefile",
+    "resourceType": "Microsoft.PortalServices",
+    "apiVersion": "2025-11-01",
+    "output": {
+      "$ref": "#/3"
+    },
+    "input": {
+      "$ref": "#/0"
+    }
+  }
+]
