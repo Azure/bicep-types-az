@@ -1,0 +1,1142 @@
+[
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Education/grants"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Education/grants",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 2,
+        "description": "Grant detail properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GrantDetailProperties",
+    "properties": {
+      "offerCap": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "Offer Cap"
+      },
+      "effectiveDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Grant Effective Date"
+      },
+      "offerType": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 2,
+        "description": "Grant Offer Type"
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Expiration Date"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 2,
+        "description": "Grant status"
+      },
+      "allocatedBudget": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "allocated budget"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Amount",
+    "properties": {
+      "currency": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The type of currency being used for the value."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "Amount value."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Student"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Academic"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inactive"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Education/grants@2021-12-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 16,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Education/labs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Education/labs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "Get lab response properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Lab Display Name"
+      },
+      "budgetPerStudent": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Default monetary cap for each student in this lab"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Detail description of this lab"
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Default expiration date for each student in this lab"
+      },
+      "effectiveDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Lab creation date"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 2,
+        "description": "The status of this lab"
+      },
+      "maxStudentCount": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 2,
+        "description": "the total number of students that can be accepted to the lab."
+      },
+      "invitationCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "invitation code for redeemable lab"
+      },
+      "totalBudget": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "Total budget"
+      },
+      "totalAllocatedBudget": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "Total allocated budget"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Education/labs@2021-12-01-preview",
+    "body": {
+      "$ref": "#/29"
+    },
+    "readableScopes": 16,
+    "writableScopes": 16
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Education/labs/students"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Education/labs/students",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Get student response properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StudentProperties",
+    "properties": {
+      "firstName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "First Name"
+      },
+      "lastName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Last Name"
+      },
+      "email": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Student Email"
+      },
+      "role": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "Student Role"
+      },
+      "budget": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Student Budget"
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Subscription Id"
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Date this student is set to expire from the lab."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 2,
+        "description": "Student Lab Status"
+      },
+      "effectiveDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Date student was added to the lab"
+      },
+      "subscriptionAlias": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Subscription alias"
+      },
+      "subscriptionInviteLastSentDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "subscription invite last sent date"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Student"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Admin"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Education/labs/students@2021-12-01-preview",
+    "body": {
+      "$ref": "#/38"
+    },
+    "readableScopes": 16,
+    "writableScopes": 16
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Education/studentLabs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Education/studentLabs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 2,
+        "description": "Student lab properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StudentLabProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Student lab Display Name"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Detail description of this lab"
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Date the lab will expire and by default will be the expiration date for each student in this lab"
+      },
+      "role": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 2,
+        "description": "Student Role"
+      },
+      "budget": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "Student Budget"
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Subscription Id"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 2,
+        "description": "Student Lab Status"
+      },
+      "effectiveDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "User Added Date"
+      },
+      "labScope": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Lab Scope. /providers/Microsoft.Billing/billingAccounts/{billingAccountName}/billingProfiles/{billingProfileName}/invoiceSections/{invoiceSectionName}/providers/Microsoft.Education/labs/default"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Student"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Admin"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Education/studentLabs@2021-12-01-preview",
+    "body": {
+      "$ref": "#/52"
+    },
+    "readableScopes": 1,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Education/labs/joinRequests"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Education/labs/joinRequests",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "join request properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "JoinRequestProperties",
+    "properties": {
+      "firstName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "First Name"
+      },
+      "lastName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Last Name"
+      },
+      "email": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "join request email"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "Join request status"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Education/labs/joinRequests@2021-12-01-preview",
+    "body": {
+      "$ref": "#/66"
+    },
+    "readableScopes": 16,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "InviteCodeGenerateRequest",
+    "properties": {
+      "maxStudentCount": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "the total number of students that can be accepted to the lab."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabDetails",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "Get lab response properties."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateInviteCode",
+    "resourceType": "Microsoft.Education/labs",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/73"
+    },
+    "input": {
+      "$ref": "#/72"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "approve",
+    "resourceType": "Microsoft.Education/labs/joinRequests",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/75"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "deny",
+    "resourceType": "Microsoft.Education/labs/joinRequests",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/75"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RedeemRequest",
+    "properties": {
+      "redeemCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "redeem code"
+      },
+      "firstName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "first name of requester"
+      },
+      "lastName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "last name of requester"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "redeemInvitationCode",
+    "resourceType": "Microsoft.Education",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/75"
+    },
+    "input": {
+      "$ref": "#/78"
+    }
+  }
+]

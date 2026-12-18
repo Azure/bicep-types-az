@@ -1,0 +1,4438 @@
+[
+  {
+    "$type": "StringType",
+    "minLength": 3,
+    "maxLength": 24,
+    "pattern": "^[-\\w\\.]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOrder/addresses"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-02-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOrder/addresses",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Properties of an address."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AddressProperties",
+    "properties": {
+      "addressClassification": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "Type of address based on its usage context."
+      },
+      "shippingAddress": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 0,
+        "description": "Shipping details for the address."
+      },
+      "contactDetails": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "Contact details for the address."
+      },
+      "addressValidationStatus": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 2,
+        "description": "Status of address validation."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Provisioning state"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shipping"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Site"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ShippingAddress",
+    "properties": {
+      "streetAddress1": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Street Address line 1."
+      },
+      "streetAddress2": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Street Address line 2."
+      },
+      "streetAddress3": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Street Address line 3."
+      },
+      "city": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Name of the City."
+      },
+      "stateOrProvince": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Name of the State or Province."
+      },
+      "country": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Name of the Country."
+      },
+      "postalCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Postal code."
+      },
+      "zipExtendedCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Extended Zip Code."
+      },
+      "companyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Name of the company."
+      },
+      "addressType": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "Type of address."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Residential"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commercial"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ContactDetails",
+    "properties": {
+      "contactName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Contact name of the person."
+      },
+      "phone": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Phone number of the contact person."
+      },
+      "phoneExtension": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Phone extension number of the contact person."
+      },
+      "mobile": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Mobile number of the contact person."
+      },
+      "emailList": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "List of Email-ids to be notified about job progress."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Valid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Ambiguous"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOrder/addresses@2024-02-01",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 3,
+    "maxLength": 63,
+    "pattern": "^[A-Za-z0-9][-A-Za-z0-9]*[A-Za-z0-9]$|^[A-Za-z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOrder/orderItems"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-02-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOrder/orderItems",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "Order item properties."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "Msi identity of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OrderItemProperties",
+    "properties": {
+      "orderItemDetails": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 1,
+        "description": "Represents order item details."
+      },
+      "addressDetails": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "Represents shipping and return address for order item."
+      },
+      "startTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Start time of order item."
+      },
+      "orderId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Id of the order to which order item belongs to."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 2,
+        "description": "Provisioning state"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OrderItemDetails",
+    "properties": {
+      "productDetails": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Represents product details."
+      },
+      "orderItemType": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 1,
+        "description": "Order item type."
+      },
+      "orderItemMode": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Defines the mode of the Order item."
+      },
+      "siteDetails": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Site Related Details."
+      },
+      "currentStage": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 2,
+        "description": "Current Order item Status."
+      },
+      "orderItemStageHistory": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 2,
+        "description": "Order item status history."
+      },
+      "preferences": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 0,
+        "description": "Customer notification Preferences."
+      },
+      "forwardShippingDetails": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 2,
+        "description": "Forward Package Shipping details."
+      },
+      "reverseShippingDetails": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 2,
+        "description": "Reverse Package Shipping details."
+      },
+      "notificationEmailList": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 0,
+        "description": "Additional notification email list."
+      },
+      "cancellationReason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Cancellation reason."
+      },
+      "cancellationStatus": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 2,
+        "description": "Describes whether the order item is cancellable or not."
+      },
+      "deletionStatus": {
+        "type": {
+          "$ref": "#/142"
+        },
+        "flags": 2,
+        "description": "Describes whether the order item is deletable or not."
+      },
+      "returnReason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Return reason."
+      },
+      "returnStatus": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 2,
+        "description": "Describes whether the order item is returnable or not."
+      },
+      "managementRpDetailsList": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 2,
+        "description": "List of parent RP details supported for configuration."
+      },
+      "error": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 2,
+        "description": "Top level error for the job."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductDetails",
+    "properties": {
+      "displayInfo": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "Display details of the product."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 1,
+        "description": "Hierarchy of the product which uniquely identifies the product."
+      },
+      "productDoubleEncryptionStatus": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 2,
+        "description": "Double encryption status of the configuration. Read-only field."
+      },
+      "identificationType": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "Identification type of the configuration."
+      },
+      "parentDeviceDetails": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 2,
+        "description": "Device details of the parent configuration."
+      },
+      "parentProvisioningDetails": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "Device Provisioning Details for Parent."
+      },
+      "optInAdditionalConfigurations": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 0,
+        "description": "List of additional configurations customer wants in the order item apart from the ones included in the base configuration."
+      },
+      "childConfigurationDeviceDetails": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "Details of all child configurations that are part of the order item."
+      },
+      "termCommitmentInformation": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 2,
+        "description": "Term Commitment Information of the Device."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DisplayInfo",
+    "properties": {
+      "productFamilyDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Product family display name."
+      },
+      "configurationDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Configuration display name."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HierarchyInformation",
+    "properties": {
+      "productFamilyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Represents product family name that uniquely identifies product family."
+      },
+      "productLineName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Represents product line name that uniquely identifies product line."
+      },
+      "productName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Represents product name that uniquely identifies product."
+      },
+      "configurationName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Represents configuration name that uniquely identifies configuration."
+      },
+      "configurationIdDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Represents Model Display Name."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSupported"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SerialNumber"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DeviceDetails",
+    "properties": {
+      "serialNumber": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Device serial number."
+      },
+      "displaySerialNumber": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Device serial number to be displayed."
+      },
+      "managementResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Management Resource Id."
+      },
+      "managementResourceTenantId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Management Resource Tenant ID."
+      },
+      "provisioningSupport": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 2,
+        "description": "Determining nature of provisioning that the configuration supports."
+      },
+      "provisioningDetails": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 2,
+        "description": "Provisioning Details for the device."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CloudBased"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProvisioningDetails",
+    "properties": {
+      "quantity": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Quantity of the devices."
+      },
+      "provisioningArmId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Provisioning Resource Arm ID."
+      },
+      "provisioningEndPoint": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Provisioning End Point."
+      },
+      "serialNumber": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Serial Number for the Device."
+      },
+      "vendorName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Vendor Name for the Device , (for 1P devices - Microsoft)."
+      },
+      "readyToConnectArmId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Arc Enabled Resource Arm id."
+      },
+      "managementResourceArmId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Management Resource ArmId."
+      },
+      "uniqueDeviceIdentifier": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Unique Identity for a Device."
+      },
+      "autoProvisioningStatus": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Auto Provisioning Details."
+      },
+      "devicePresenceVerification": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "Proof of possession details."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DevicePresenceVerificationDetails",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 2,
+        "description": "Proof of possession status."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Insights on current status."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotInitiated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AdditionalConfiguration",
+    "properties": {
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 1,
+        "description": "Hierarchy of the product which uniquely identifies the configuration."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "Quantity of the product."
+      },
+      "provisioningDetails": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 0,
+        "description": "List Provisioning Details for Devices in Additional Config."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/57"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationDeviceDetails",
+    "properties": {
+      "displayInfo": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "Display details of the product."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy of the product which uniquely identifies the configuration."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Quantity of the product."
+      },
+      "identificationType": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 2,
+        "description": "Identification type of the configuration."
+      },
+      "deviceDetails": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 2,
+        "description": "List of device details."
+      },
+      "termCommitmentInformation": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 2,
+        "description": "Term Commitment Information of the Device."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSupported"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SerialNumber"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/53"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TermCommitmentInformation",
+    "properties": {
+      "termCommitmentType": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 1,
+        "description": "Term Commitment Type"
+      },
+      "termCommitmentTypeDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Term Commitment Duration. Currently Supporting P365D, P1095D"
+      },
+      "pendingDaysForTerm": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 2,
+        "description": "Number of Days Pending for Term Commitment"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trial"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Timed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      },
+      {
+        "$ref": "#/78"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/70"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Purchase"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rental"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      },
+      {
+        "$ref": "#/83"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DoNotFulfill"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SiteDetails",
+    "properties": {
+      "siteId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Unique Id, Identifying A Site."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StageDetails",
+    "properties": {
+      "stageStatus": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 2,
+        "description": "Stage status."
+      },
+      "stageName": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 2,
+        "description": "Stage name."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display name of the resource stage."
+      },
+      "startTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Stage start time."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelling"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      },
+      {
+        "$ref": "#/92"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Placed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InReview"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Confirmed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReadyToShip"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shipped"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Delivered"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReadyToSetup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InUse"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReturnInitiated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReturnPickedUp"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReturnedToMicrosoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReturnCompleted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/97"
+      },
+      {
+        "$ref": "#/98"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/89"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Preferences",
+    "properties": {
+      "notificationPreferences": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 0,
+        "description": "Notification preferences."
+      },
+      "transportPreferences": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "Preferences related to the shipment logistics of the order."
+      },
+      "encryptionPreferences": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Preferences related to the Encryption."
+      },
+      "managementResourcePreferences": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 0,
+        "description": "Preferences related to the Management resource."
+      },
+      "termCommitmentPreferences": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 0,
+        "description": "Preferences related to the Term commitment."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NotificationPreference",
+    "properties": {
+      "stageName": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 1,
+        "description": "Name of the stage."
+      },
+      "sendNotification": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 1,
+        "description": "Notification is required or not."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shipped"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Delivered"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/114"
+      },
+      {
+        "$ref": "#/115"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/113"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TransportPreferences",
+    "properties": {
+      "preferredShipmentType": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 1,
+        "description": "Indicates Shipment Logistics type that the customer preferred."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CustomerManaged"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MicrosoftManaged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EncryptionPreferences",
+    "properties": {
+      "doubleEncryptionStatus": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 0,
+        "description": "Double encryption status as entered by the customer. It is compulsory to give this parameter if the 'Deny' or 'Disabled' policy is configured."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagementResourcePreferences",
+    "properties": {
+      "preferredManagementResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Customer preferred Management resource ARM ID."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TermCommitmentPreferences",
+    "properties": {
+      "preferredTermCommitmentType": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 1,
+        "description": "Term Commitment Type"
+      },
+      "preferredTermCommitmentDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Customer preferred Term Duration."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trial"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Timed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ForwardShippingDetails",
+    "properties": {
+      "carrierName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Name of the carrier."
+      },
+      "carrierDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Carrier Name for display purpose. Not to be used for any processing."
+      },
+      "trackingId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "TrackingId of the package."
+      },
+      "trackingUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "TrackingUrl of the package."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReverseShippingDetails",
+    "properties": {
+      "sasKeyForLabel": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "SAS key to download the reverse shipment label of the package."
+      },
+      "carrierName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Name of the carrier."
+      },
+      "carrierDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Carrier Name for display purpose. Not to be used for any processing."
+      },
+      "trackingId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "TrackingId of the package."
+      },
+      "trackingUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "TrackingUrl of the package."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancellable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CancellableWithFee"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotCancellable"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/138"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allowed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotAllowed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/140"
+      },
+      {
+        "$ref": "#/141"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Returnable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReturnableWithFee"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotReturnable"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      },
+      {
+        "$ref": "#/145"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceProviderDetails",
+    "properties": {
+      "resourceProviderNamespace": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Resource provider namespace."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/147"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ErrorDetail",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error code."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error message."
+      },
+      "target": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error target."
+      },
+      "details": {
+        "type": {
+          "$ref": "#/150"
+        },
+        "flags": 2,
+        "description": "The error details."
+      },
+      "additionalInfo": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 2,
+        "description": "The error additional info."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/149"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ErrorAdditionalInfo",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The additional info type."
+      },
+      "info": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 2,
+        "description": "The additional info."
+      }
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/151"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AddressDetails",
+    "properties": {
+      "forwardAddress": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Customer address and contact details."
+      },
+      "returnAddress": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "Return shipping address."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/157"
+      },
+      {
+        "$ref": "#/158"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceIdentity",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Identity type"
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Service Principal Id backing the Msi"
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Home Tenant Id"
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "User Assigned Identities"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/165"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/162"
+      },
+      {
+        "$ref": "#/164"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOrder/orderItems@2024-02-01",
+    "body": {
+      "$ref": "#/41"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOrder/locations/orders"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-02-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOrder/locations/orders",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 2,
+        "description": "Order properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OrderProperties",
+    "properties": {
+      "orderItemIds": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 2,
+        "description": "List of order item ARM Ids which are part of an order."
+      },
+      "currentStage": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 2,
+        "description": "Order current status."
+      },
+      "orderStageHistory": {
+        "type": {
+          "$ref": "#/172"
+        },
+        "flags": 2,
+        "description": "Order status history."
+      },
+      "orderMode": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 2,
+        "description": "Order mode."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/89"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DoNotFulfill"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOrder/locations/orders@2024-02-01",
+    "body": {
+      "$ref": "#/169"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CancellationReason",
+    "properties": {
+      "reason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Reason for cancellation."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "cancel",
+    "resourceType": "Microsoft.EdgeOrder/orderItems",
+    "apiVersion": "2024-02-01",
+    "output": {
+      "$ref": "#/152"
+    },
+    "input": {
+      "$ref": "#/177"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReturnOrderItemDetails",
+    "properties": {
+      "returnAddress": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Customer return address."
+      },
+      "returnReason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Return Reason."
+      },
+      "serviceTag": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Service tag (located on the bottom-right corner of the device)."
+      },
+      "shippingBoxRequired": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 0,
+        "description": "Shipping Box required."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "return",
+    "resourceType": "Microsoft.EdgeOrder/orderItems",
+    "apiVersion": "2024-02-01",
+    "output": {
+      "$ref": "#/152"
+    },
+    "input": {
+      "$ref": "#/179"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationsRequest",
+    "properties": {
+      "configurationFilter": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 0,
+        "description": "Holds details about product hierarchy information and filterable property."
+      },
+      "customerSubscriptionDetails": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "Customer subscription properties. Clients can display available products to unregistered customers by explicitly passing subscription details."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationFilter",
+    "properties": {
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 1,
+        "description": "Product hierarchy information."
+      },
+      "filterableProperty": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 0,
+        "description": "Filters specific to product."
+      },
+      "childConfigurationFilter": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 0,
+        "description": "Filter to fetch specific child configurations that exist in the configuration. This must be passed to either fetch a list of specific child configurations, or all child configurations of specific types of child configurations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FilterableProperty",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/186"
+        },
+        "flags": 1,
+        "description": "Type of product filter."
+      },
+      "supportedValues": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 1,
+        "description": "Values to be filtered."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ShipToCountries"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DoubleEncryptionStatus"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChildConfigurationFilter",
+    "properties": {
+      "hierarchyInformations": {
+        "type": {
+          "$ref": "#/190"
+        },
+        "flags": 0,
+        "description": "The list of child configuration hierarchy customer wants to filter for the given configuration."
+      },
+      "childConfigurationTypes": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 0,
+        "description": "Filter to fetch all child configurations belonging to the given list of configuration types."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/46"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeviceConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdditionalConfiguration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/193"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomerSubscriptionDetails",
+    "properties": {
+      "registeredFeatures": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 0,
+        "description": "List of registered feature flags for subscription."
+      },
+      "locationPlacementId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Location placement Id of a subscription."
+      },
+      "quotaId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Quota ID of a subscription."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomerSubscriptionRegisteredFeatures",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Name of subscription registered feature."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "State of subscription registered feature."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/196"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Configurations",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 3,
+        "description": "The Configuration items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Configuration",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/200"
+        },
+        "flags": 2,
+        "description": "Properties of configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display Name for the product system."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 2,
+        "description": "Description related to the product system."
+      },
+      "imageInformation": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 2,
+        "description": "Image information for the product system."
+      },
+      "costInformation": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 2,
+        "description": "Cost information for the product system."
+      },
+      "availabilityInformation": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 2,
+        "description": "Availability information of the product system."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy information of a product."
+      },
+      "fulfilledBy": {
+        "type": {
+          "$ref": "#/264"
+        },
+        "flags": 2,
+        "description": "The entity responsible for fulfillment of the item at the given hierarchy level."
+      },
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/265"
+        },
+        "flags": 2,
+        "description": "List of filters supported for a product."
+      },
+      "specifications": {
+        "type": {
+          "$ref": "#/267"
+        },
+        "flags": 2,
+        "description": "Specifications of the configuration."
+      },
+      "dimensions": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 2,
+        "description": "Dimensions of the configuration."
+      },
+      "provisioningSupport": {
+        "type": {
+          "$ref": "#/277"
+        },
+        "flags": 2,
+        "description": "Determining nature of provisioning that the configuration supports."
+      },
+      "childConfigurationTypes": {
+        "type": {
+          "$ref": "#/281"
+        },
+        "flags": 2,
+        "description": "Different types of child configurations which exist for this configuration, these can be used to populate the child configuration filter."
+      },
+      "groupedChildConfigurations": {
+        "type": {
+          "$ref": "#/306"
+        },
+        "flags": 2,
+        "description": "Child configurations present for the configuration after applying child configuration filter, grouped by the category name of the child configuration."
+      },
+      "supportedTermCommitmentDurations": {
+        "type": {
+          "$ref": "#/307"
+        },
+        "flags": 2,
+        "description": "The Term Commitment Durations that are supported for a configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Description",
+    "properties": {
+      "descriptionType": {
+        "type": {
+          "$ref": "#/203"
+        },
+        "flags": 2,
+        "description": "Type of description."
+      },
+      "shortDescription": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Short description of the product system."
+      },
+      "longDescription": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Long description of the product system."
+      },
+      "keywords": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 2,
+        "description": "Keywords for the product system."
+      },
+      "attributes": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 2,
+        "description": "Attributes for the product system."
+      },
+      "links": {
+        "type": {
+          "$ref": "#/215"
+        },
+        "flags": 2,
+        "description": "Links for the product system."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Base"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/202"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Link",
+    "properties": {
+      "linkType": {
+        "type": {
+          "$ref": "#/214"
+        },
+        "flags": 2,
+        "description": "Type of link."
+      },
+      "linkUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Url of the link."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Generic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TermsAndConditions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Specification"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Documentation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KnowMore"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SignUp"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Discoverable"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      },
+      {
+        "$ref": "#/210"
+      },
+      {
+        "$ref": "#/211"
+      },
+      {
+        "$ref": "#/212"
+      },
+      {
+        "$ref": "#/213"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/206"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ImageInformation",
+    "properties": {
+      "imageType": {
+        "type": {
+          "$ref": "#/220"
+        },
+        "flags": 2,
+        "description": "Type of the image."
+      },
+      "imageUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Url of the image."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MainImage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BulletImage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GenericImage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/217"
+      },
+      {
+        "$ref": "#/218"
+      },
+      {
+        "$ref": "#/219"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CostInformation",
+    "properties": {
+      "billingMeterDetails": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 2,
+        "description": "Details on the various billing aspects for the product system."
+      },
+      "billingInfoUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Default url to display billing information."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BillingMeterDetails",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Represents Billing type name."
+      },
+      "meterDetails": {
+        "type": {
+          "$ref": "#/224"
+        },
+        "flags": 2,
+        "description": "Represents MeterDetails."
+      },
+      "meteringType": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 2,
+        "description": "Represents Metering type (eg one-time or recurrent)."
+      },
+      "frequency": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Frequency of recurrence."
+      },
+      "termTypeDetails": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 2,
+        "description": "Represent Term Type details."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "MeterDetails",
+    "discriminator": "billingType",
+    "baseProperties": {
+      "multiplier": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Billing unit applicable for Pav2 billing."
+      },
+      "chargingType": {
+        "type": {
+          "$ref": "#/227"
+        },
+        "flags": 2,
+        "description": "Charging type."
+      }
+    },
+    "elements": {
+      "Pav2": {
+        "$ref": "#/228"
+      },
+      "Purchase": {
+        "$ref": "#/231"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PerOrder"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PerDevice"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/226"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Pav2MeterDetails",
+    "properties": {
+      "meterGuid": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Validation status of requested data center and transport."
+      },
+      "billingType": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 1,
+        "description": "Represents billing type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pav2"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pav2"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseMeterDetails",
+    "properties": {
+      "productId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Product Id."
+      },
+      "skuId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Sku Id."
+      },
+      "termId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Term Id."
+      },
+      "billingType": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 1,
+        "description": "Represents billing type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Purchase"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Purchase"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OneTime"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Recurring"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Adhoc"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/234"
+      },
+      {
+        "$ref": "#/235"
+      },
+      {
+        "$ref": "#/236"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TermTypeDetails",
+    "properties": {
+      "termType": {
+        "type": {
+          "$ref": "#/242"
+        },
+        "flags": 1,
+        "description": "Term Commitment Type"
+      },
+      "termTypeDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Duration for the term type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trial"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Timed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/239"
+      },
+      {
+        "$ref": "#/240"
+      },
+      {
+        "$ref": "#/241"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/223"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AvailabilityInformation",
+    "properties": {
+      "availabilityStage": {
+        "type": {
+          "$ref": "#/252"
+        },
+        "flags": 2,
+        "description": "Current availability stage of the product."
+      },
+      "disabledReason": {
+        "type": {
+          "$ref": "#/261"
+        },
+        "flags": 2,
+        "description": "Reason why the product is disabled."
+      },
+      "disabledReasonMessage": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Message for why the product is disabled."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Available"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Preview"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Signup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Discoverable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ComingSoon"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unavailable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deprecated"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/245"
+      },
+      {
+        "$ref": "#/246"
+      },
+      {
+        "$ref": "#/247"
+      },
+      {
+        "$ref": "#/248"
+      },
+      {
+        "$ref": "#/249"
+      },
+      {
+        "$ref": "#/250"
+      },
+      {
+        "$ref": "#/251"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Country"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Region"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Feature"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OfferType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoSubscriptionInfo"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotAvailable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OutOfStock"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/253"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      },
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/263"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Specification",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Name of the specification."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Value of the specification."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/266"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Dimensions",
+    "properties": {
+      "length": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Length of the device."
+      },
+      "height": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Height of the device."
+      },
+      "width": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Width of the device."
+      },
+      "lengthHeightUnit": {
+        "type": {
+          "$ref": "#/271"
+        },
+        "flags": 2,
+        "description": "Unit for the dimensions of length, height and width."
+      },
+      "weight": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Weight of the device."
+      },
+      "depth": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Depth of the device."
+      },
+      "weightUnit": {
+        "type": {
+          "$ref": "#/274"
+        },
+        "flags": 2,
+        "description": "Unit for the dimensions of weight."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "IN"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CM"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/269"
+      },
+      {
+        "$ref": "#/270"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LBS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KGS"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/272"
+      },
+      {
+        "$ref": "#/273"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CloudBased"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/275"
+      },
+      {
+        "$ref": "#/276"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeviceConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdditionalConfiguration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/278"
+      },
+      {
+        "$ref": "#/279"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/280"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GroupedChildConfigurations",
+    "properties": {
+      "categoryInformation": {
+        "type": {
+          "$ref": "#/283"
+        },
+        "flags": 2,
+        "description": "Category information."
+      },
+      "childConfigurations": {
+        "type": {
+          "$ref": "#/305"
+        },
+        "flags": 2,
+        "description": "List of child configurations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CategoryInformation",
+    "properties": {
+      "categoryName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Category name of the child configuration."
+      },
+      "categoryDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Category display name of the child configuration."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Description text for the category."
+      },
+      "links": {
+        "type": {
+          "$ref": "#/284"
+        },
+        "flags": 0,
+        "description": "Links for the category."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/206"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChildConfiguration",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/286"
+        },
+        "flags": 2,
+        "description": "Properties of child configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChildConfigurationProperties",
+    "properties": {
+      "childConfigurationType": {
+        "type": {
+          "$ref": "#/289"
+        },
+        "flags": 2,
+        "description": "Child configuration type."
+      },
+      "isPartOfBaseConfiguration": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 2,
+        "description": "Flag to indicate if the child configuration is part of the base configuration, which means the customer need not pass this configuration in OptInAdditionalConfigurations while placing an order, it will be shipped by default."
+      },
+      "minimumQuantity": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Minimum quantity a customer can order while choosing this configuration."
+      },
+      "maximumQuantity": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "Maximum quantity a customer can order while choosing this configuration."
+      },
+      "specifications": {
+        "type": {
+          "$ref": "#/290"
+        },
+        "flags": 2,
+        "description": "Specifications of the configuration."
+      },
+      "dimensions": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 2,
+        "description": "Dimensions of the configuration."
+      },
+      "provisioningSupport": {
+        "type": {
+          "$ref": "#/293"
+        },
+        "flags": 2,
+        "description": "Determining nature of provisioning that the configuration supports."
+      },
+      "childConfigurationTypes": {
+        "type": {
+          "$ref": "#/297"
+        },
+        "flags": 2,
+        "description": "Different types of child configurations which exist for this configuration, these can be used to populate the child configuration filter."
+      },
+      "groupedChildConfigurations": {
+        "type": {
+          "$ref": "#/298"
+        },
+        "flags": 2,
+        "description": "Child configurations present for the configuration after applying child configuration filter, grouped by the category name of the child configuration."
+      },
+      "supportedTermCommitmentDurations": {
+        "type": {
+          "$ref": "#/299"
+        },
+        "flags": 2,
+        "description": "The Term Commitment Durations that are supported for a configuration."
+      },
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/300"
+        },
+        "flags": 2,
+        "description": "List of filters supported for a product."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display Name for the product system."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 2,
+        "description": "Description related to the product system."
+      },
+      "imageInformation": {
+        "type": {
+          "$ref": "#/301"
+        },
+        "flags": 2,
+        "description": "Image information for the product system."
+      },
+      "costInformation": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 2,
+        "description": "Cost information for the product system."
+      },
+      "availabilityInformation": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 2,
+        "description": "Availability information of the product system."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy information of a product."
+      },
+      "fulfilledBy": {
+        "type": {
+          "$ref": "#/304"
+        },
+        "flags": 2,
+        "description": "The entity responsible for fulfillment of the item at the given hierarchy level."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeviceConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdditionalConfiguration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/287"
+      },
+      {
+        "$ref": "#/288"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/266"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CloudBased"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/291"
+      },
+      {
+        "$ref": "#/292"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeviceConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdditionalConfiguration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/294"
+      },
+      {
+        "$ref": "#/295"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/296"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/282"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/302"
+      },
+      {
+        "$ref": "#/303"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/285"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/282"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/199"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listConfigurations",
+    "resourceType": "Microsoft.EdgeOrder",
+    "apiVersion": "2024-02-01",
+    "output": {
+      "$ref": "#/198"
+    },
+    "input": {
+      "$ref": "#/181"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamiliesRequest",
+    "properties": {
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/311"
+        },
+        "flags": 1,
+        "description": "Dictionary of filterable properties on product family."
+      },
+      "customerSubscriptionDetails": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "Customer subscription properties. Clients can display available products to unregistered customers by explicitly passing subscription details."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/312"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamilies",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/339"
+        },
+        "flags": 3,
+        "description": "The ProductFamily items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamily",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/315"
+        },
+        "flags": 2,
+        "description": "Properties of product family."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamilyProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display Name for the product system."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 2,
+        "description": "Description related to the product system."
+      },
+      "imageInformation": {
+        "type": {
+          "$ref": "#/316"
+        },
+        "flags": 2,
+        "description": "Image information for the product system."
+      },
+      "costInformation": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 2,
+        "description": "Cost information for the product system."
+      },
+      "availabilityInformation": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 2,
+        "description": "Availability information of the product system."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy information of a product."
+      },
+      "fulfilledBy": {
+        "type": {
+          "$ref": "#/319"
+        },
+        "flags": 2,
+        "description": "The entity responsible for fulfillment of the item at the given hierarchy level."
+      },
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/320"
+        },
+        "flags": 2,
+        "description": "List of filters supported for a product."
+      },
+      "productLines": {
+        "type": {
+          "$ref": "#/337"
+        },
+        "flags": 2,
+        "description": "List of product lines supported in the product family."
+      },
+      "resourceProviderDetails": {
+        "type": {
+          "$ref": "#/338"
+        },
+        "flags": 0,
+        "description": "Contains details related to resource provider."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/317"
+      },
+      {
+        "$ref": "#/318"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductLine",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/322"
+        },
+        "flags": 2,
+        "description": "Properties of product line."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductLineProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display Name for the product system."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 2,
+        "description": "Description related to the product system."
+      },
+      "imageInformation": {
+        "type": {
+          "$ref": "#/323"
+        },
+        "flags": 2,
+        "description": "Image information for the product system."
+      },
+      "costInformation": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 2,
+        "description": "Cost information for the product system."
+      },
+      "availabilityInformation": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 2,
+        "description": "Availability information of the product system."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy information of a product."
+      },
+      "fulfilledBy": {
+        "type": {
+          "$ref": "#/326"
+        },
+        "flags": 2,
+        "description": "The entity responsible for fulfillment of the item at the given hierarchy level."
+      },
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/327"
+        },
+        "flags": 2,
+        "description": "List of filters supported for a product."
+      },
+      "products": {
+        "type": {
+          "$ref": "#/336"
+        },
+        "flags": 2,
+        "description": "List of products in the product line."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/324"
+      },
+      {
+        "$ref": "#/325"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Product",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/329"
+        },
+        "flags": 2,
+        "description": "Properties of product."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Display Name for the product system."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 2,
+        "description": "Description related to the product system."
+      },
+      "imageInformation": {
+        "type": {
+          "$ref": "#/330"
+        },
+        "flags": 2,
+        "description": "Image information for the product system."
+      },
+      "costInformation": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 2,
+        "description": "Cost information for the product system."
+      },
+      "availabilityInformation": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 2,
+        "description": "Availability information of the product system."
+      },
+      "hierarchyInformation": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "Hierarchy information of a product."
+      },
+      "fulfilledBy": {
+        "type": {
+          "$ref": "#/333"
+        },
+        "flags": 2,
+        "description": "The entity responsible for fulfillment of the item at the given hierarchy level."
+      },
+      "filterableProperties": {
+        "type": {
+          "$ref": "#/334"
+        },
+        "flags": 2,
+        "description": "List of filters supported for a product."
+      },
+      "configurations": {
+        "type": {
+          "$ref": "#/335"
+        },
+        "flags": 2,
+        "description": "List of configurations for the product."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/331"
+      },
+      {
+        "$ref": "#/332"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/183"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/199"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/328"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/321"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/147"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/314"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listProductFamilies",
+    "resourceType": "Microsoft.EdgeOrder",
+    "apiVersion": "2024-02-01",
+    "output": {
+      "$ref": "#/313"
+    },
+    "input": {
+      "$ref": "#/310"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamiliesMetadata",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/343"
+        },
+        "flags": 3,
+        "description": "The ProductFamiliesMetadataDetails items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFamiliesMetadataDetails",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/315"
+        },
+        "flags": 2,
+        "description": "Product family properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/342"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "productFamiliesMetadata",
+    "resourceType": "Microsoft.EdgeOrder",
+    "apiVersion": "2024-02-01",
+    "output": {
+      "$ref": "#/341"
+    }
+  }
+]

@@ -13,6 +13,26 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    edgeorder: true,
+    edgezones: true,
+    education: true,
+    elastic: true,
+    elasticsan: true,
+    eventgrid: true,
+    eventhub: true,
+    ews: true,
+    extendedlocation: true,
+    fist: true,
+    'github-network': true,
+    hanaonazure: true,
+    hardwaresecuritymodules: true,
+    hdinsight: true,
+    healthbot: true,
+    healthcareapis: true,
+    healthdataaiservices: true,
+    gcpconnector: true,
+    guestconfiguration: true,
+    frontdoor: true,
   }
 }
 
