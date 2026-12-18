@@ -1,0 +1,1456 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.IoTFirmwareDefense/workspaces/firmwares"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/firmwares",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FirmwareProperties",
+    "properties": {
+      "fileName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "File name for a firmware that user uploaded."
+      },
+      "vendor": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Firmware vendor."
+      },
+      "model": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Firmware model."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Firmware version."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "User-specified description of the firmware."
+      },
+      "fileSize": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "File size of the uploaded firmware image."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "The status of firmware scan."
+      },
+      "statusMessages": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "A list of errors or other messages generated during firmware analysis"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Extracting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Analyzing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Ready"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Error"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StatusMessage",
+    "properties": {
+      "errorCode": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The error code"
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The error or status message"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/24"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Extracting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Analyzing"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/firmwares@2025-12-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.IoTFirmwareDefense/workspaces"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The SKU (Stock Keeping Unit) assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkspaceProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Extracting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Analyzing"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Sku",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the SKU. Ex - P3. It is typically a letter+number code"
+      },
+      "tier": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "This field is required to be implemented by the Resource Provider if the service has more than one tier, but is not required on a PUT."
+      },
+      "size": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The SKU size. When the name field is the combination of tier and some other value, this would be the standalone code."
+      },
+      "family": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "If the service has different generations of hardware, for the same SKU, then that can be captured here."
+      },
+      "capacity": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "If the SKU supports scale out/in then the capacity integer should be included. If scale out/in is not possible for the resource this may be omitted."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Free"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Basic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces@2025-12-01-preview",
+    "body": {
+      "$ref": "#/36"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Firmware"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CommonVulnerabilitiesAndExposures"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BinaryHardening"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoCertificate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoKey"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CVE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SBOM"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PasswordHash"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.IoTFirmwareDefense/workspaces/firmwares/summaries"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/firmwares/summaries",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "SummaryResourceProperties",
+    "discriminator": "summaryType",
+    "baseProperties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      }
+    },
+    "elements": {
+      "Firmware": {
+        "$ref": "#/73"
+      },
+      "CommonVulnerabilitiesAndExposures": {
+        "$ref": "#/76"
+      },
+      "BinaryHardening": {
+        "$ref": "#/79"
+      },
+      "CryptoCertificate": {
+        "$ref": "#/82"
+      },
+      "CryptoKey": {
+        "$ref": "#/85"
+      },
+      "CVE": {
+        "$ref": "#/88"
+      },
+      "SBOM": {
+        "$ref": "#/91"
+      },
+      "PasswordHash": {
+        "$ref": "#/94"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Extracting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Analyzing"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FirmwareSummary",
+    "properties": {
+      "extractedSize": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total extracted size of the firmware in bytes."
+      },
+      "fileSize": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Firmware file size in bytes."
+      },
+      "extractedFileCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Extracted file count."
+      },
+      "componentCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Components count."
+      },
+      "binaryCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Binary count"
+      },
+      "analysisTimeSeconds": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Time used for analysis"
+      },
+      "rootFileSystems": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The number of root file systems found."
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Firmware"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Firmware"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CveSummary",
+    "properties": {
+      "criticalCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of critical severity CVEs detected"
+      },
+      "highCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of high severity CVEs detected"
+      },
+      "mediumCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of medium severity CVEs detected"
+      },
+      "lowCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of low severity CVEs detected"
+      },
+      "unknownCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of unknown severity CVEs detected"
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary object."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CommonVulnerabilitiesAndExposures"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CommonVulnerabilitiesAndExposures"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BinaryHardeningSummaryResource",
+    "properties": {
+      "totalFiles": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of binaries that were analyzed"
+      },
+      "notExecutableStackCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of analyzed files that were found to have a nonexecutable stack"
+      },
+      "positionIndependentExecutableCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of analyzed files that were compiled to be a position independent executable"
+      },
+      "relocationReadOnlyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of analyzed files that have enabled relocation read-only protections"
+      },
+      "stackCanaryCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of analyzed files that have stack canaries enabled"
+      },
+      "strippedBinaryCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of analyzed files that have debug symbols stripped"
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary object."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BinaryHardening"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BinaryHardening"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CryptoCertificateSummaryResource",
+    "properties": {
+      "totalCertificateCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of certificates found."
+      },
+      "pairedKeyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of paired private keys found for the certificates."
+      },
+      "expiredCertificateCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of expired certificates found."
+      },
+      "expiringSoonCertificateCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of nearly expired certificates found."
+      },
+      "weakSignatureCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of certificates found using a weak signature algorithm."
+      },
+      "selfSignedCertificateCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of certificates found that are self-signed."
+      },
+      "shortKeySizeCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of certificates found that have an insecure key size for the key algorithm."
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoCertificate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoCertificate"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CryptoKeySummaryResource",
+    "properties": {
+      "totalKeyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of cryptographic keys found."
+      },
+      "publicKeyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of (non-certificate) public keys found."
+      },
+      "privateKeyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of private keys found."
+      },
+      "pairedKeyCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of keys found that have a matching paired key or certificate."
+      },
+      "shortKeySizeCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of keys found that have an insecure key size for the algorithm."
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoKey"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CryptoKey"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CveSummaryResource",
+    "properties": {
+      "totalCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of CVEs found."
+      },
+      "criticalCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of critical severity CVEs detected"
+      },
+      "highCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of high severity CVEs detected"
+      },
+      "mediumCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of medium severity CVEs detected"
+      },
+      "lowCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of low severity CVEs detected"
+      },
+      "unknownCveCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The total number of unknown severity CVEs detected"
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary object."
+      },
+      "schemaVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Schema version of the CVE data for this firmware."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CVE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CVE"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SbomSummaryResource",
+    "properties": {
+      "totalComponentCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of SBOM components found."
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary object."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SBOM"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SBOM"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PasswordHashSummaryResource",
+    "properties": {
+      "totalPasswordHashCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of password hashes found."
+      },
+      "summaryType": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 1,
+        "description": "Describes the type of summary object."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PasswordHash"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PasswordHash"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/firmwares/summaries@2025-12-01-preview",
+    "body": {
+      "$ref": "#/64"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.IoTFirmwareDefense/workspaces/usageMetrics"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/usageMetrics",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UsageMetricProperties",
+    "properties": {
+      "monthlyFirmwareUploadCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 3,
+        "description": "The number of firmware analysis jobs that have been submitted in the current month."
+      },
+      "totalFirmwareCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 3,
+        "description": "The total number of firmwares that are in the workspace."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Extracting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Analyzing"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.IoTFirmwareDefense/workspaces/usageMetrics@2025-12-01-preview",
+    "body": {
+      "$ref": "#/100"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GenerateUploadUrlRequest",
+    "properties": {
+      "firmwareId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A unique ID for the firmware to be uploaded."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlToken",
+    "properties": {
+      "url": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "SAS URL for creating or accessing a blob file."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateUploadUrl",
+    "resourceType": "Microsoft.IoTFirmwareDefense/workspaces",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/111"
+    },
+    "input": {
+      "$ref": "#/110"
+    }
+  }
+]
