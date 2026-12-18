@@ -169,7 +169,7 @@
 ### Properties
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **location**: string (Required): The geo-location where the resource lives
-* **name**: string {pattern: "^[a-zA-Z0-9-]{3,24}$"} (Required, ReadOnly): The name of the Hub
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [HubProperties](#hubproperties): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **tags**: [Record](#record): Resource tags.

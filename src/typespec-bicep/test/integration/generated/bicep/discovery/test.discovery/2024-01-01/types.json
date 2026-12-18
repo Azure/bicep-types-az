@@ -902,10 +902,10 @@
       },
       "name": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/2"
         },
-        "flags": 3,
-        "description": "The name of the Transfer"
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {
