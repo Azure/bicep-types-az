@@ -89,6 +89,9 @@ describe("encoded scalars", () => {
     expect(markdown).toContain("**stringEncodedId**: string\n");
     expect(markdown).toContain("**stringEncodedFlag**: string\n");
     expect(markdown).toContain("**scalarEncodedInt**: string\n");
+    expect(markdown).toContain("**boundedScalarEncodedInt**: string\n");
+    expect(markdown).toContain("**secretPropScalarEncodedInt**: string {sensitive}\n");
+    expect(markdown).toContain("**secretScalarEncodedInt**: string {sensitive}\n");
   });
 });
 

@@ -24,6 +24,10 @@ model Job is ProxyResource<JobProperties> {
 @encode(string)
 scalar StringEncodedInt extends int64;
 
+@secret
+@encode(string)
+scalar SecretStringEncodedInt extends int64;
+
 model JobProperties {
   @encode("seconds", int32)
   timeoutSeconds?: duration;
@@ -40,6 +44,14 @@ model JobProperties {
   stringEncodedFlag?: boolean;
 
   scalarEncodedInt?: StringEncodedInt;
+
+  @minValue(1)
+  boundedScalarEncodedInt?: StringEncodedInt;
+
+  @secret
+  secretPropScalarEncodedInt?: StringEncodedInt;
+
+  secretScalarEncodedInt?: SecretStringEncodedInt;
 }
 
 interface Operations extends Azure.ResourceManager.Operations {}

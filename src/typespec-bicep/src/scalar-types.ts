@@ -98,6 +98,17 @@ export function addNumericType(factory: TypeFactory, minValue?: number, maxValue
   );
 }
 
+/** Walk a scalar's base-scalar chain and return the first `@encode(...)` wire type, if any. */
+export function getScalarEncodedWireType(program: Program, scalar: Scalar): Scalar | undefined {
+  let current: Scalar | undefined = scalar;
+  while (current) {
+    const wireType = getEncode(program, current)?.type;
+    if (wireType) return wireType;
+    current = current.baseScalar;
+  }
+  return undefined;
+}
+
 /**
  * Return the wire type for `@encode(...)` when it changes the Bicep representation
  * (e.g. `@encode("unixTimestamp", int32) utcDateTime` -> int, or `@encode(string) int64` -> string).
@@ -127,7 +138,7 @@ export function parseScalarType(
   scalar: Scalar,
   logWarning: (message: string) => void,
 ): TypeReference {
-  const encodedWireType = getEncode(program, scalar)?.type;
+  const encodedWireType = getScalarEncodedWireType(program, scalar);
   if (encodedWireType) {
     if (getScalarBaseKind(encodedWireType) === "string" && getScalarBaseKind(scalar) !== "string") {
       const scalarConstraints = resolveScalarConstraints(program, scalar);

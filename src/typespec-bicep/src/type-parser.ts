@@ -6,7 +6,10 @@ import { Enum, getDiscriminatedUnionFromInheritance, getDiscriminator, getDoc, g
 import { DiscriminatedObjectType, ObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
 import { createObjectTypeProperty, getDiscriminatorProperty, getInheritedIndexer, getModelAncestry, getObjectProperties, isArrayModel, isRecordModel } from "./model-helpers.js";
 import { ModelRegistry } from "./model-registry.js";
-import { addNumericType, getScalarBaseKind, parseEncodedWireType, parseScalarType, resolvePropertyNumericConstraints, resolvePropertyStringConstraints } from "./scalar-types.js";
+import {
+  addNumericType, getScalarBaseKind, getScalarEncodedWireType, parseEncodedWireType, parseScalarType,
+  resolvePropertyNumericConstraints, resolvePropertyStringConstraints, resolveScalarConstraints,
+} from "./scalar-types.js";
 
 /**
  * Converts TypeSpec types, properties, models, and discriminated hierarchies into Bicep TypeFactory entries.
@@ -122,12 +125,19 @@ export class TypeParser {
       return this.parseArray(baseType, getModel, prop);
     }
 
-    const encodedWireType = getEncode(this.program, prop)?.type;
+    const encodedWireType = getEncode(this.program, prop)?.type
+      ?? (baseType.kind === "Scalar" ? getScalarEncodedWireType(this.program, baseType) : undefined);
     if (encodedWireType) {
       const sourceIsString = baseType.kind === "Scalar" && getScalarBaseKind(baseType) === "string";
       if (!sourceIsString && getScalarBaseKind(encodedWireType) === "string") {
-        const { sensitive, minLen, maxLen, pattern } = resolvePropertyStringConstraints(this.program, prop, encodedWireType);
-        return this.factory.addStringType(sensitive, minLen, maxLen, pattern);
+        const propConstraints = resolvePropertyStringConstraints(this.program, prop, baseType);
+        const wireConstraints = resolveScalarConstraints(this.program, encodedWireType);
+        return this.factory.addStringType(
+          propConstraints.sensitive ?? wireConstraints.sensitive,
+          propConstraints.minLen ?? wireConstraints.minLen,
+          propConstraints.maxLen ?? wireConstraints.maxLen,
+          propConstraints.pattern ?? wireConstraints.pattern,
+        );
       }
       const encodedType = parseEncodedWireType(this.program, this.factory, baseType, encodedWireType, this.logWarning);
       if (encodedType) {
