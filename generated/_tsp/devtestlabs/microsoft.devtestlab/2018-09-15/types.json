@@ -1,0 +1,6755 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabProperties",
+    "properties": {
+      "defaultStorageAccount": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The lab's default storage account."
+      },
+      "defaultPremiumStorageAccount": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The lab's default premium storage account."
+      },
+      "artifactsStorageAccount": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The lab's artifact storage account."
+      },
+      "premiumDataDiskStorageAccount": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The lab's premium data disk storage account."
+      },
+      "vaultName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The lab's Key vault."
+      },
+      "labStorageType": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 0,
+        "description": "Type of storage used by the lab. It can be either Premium or Standard. Default is Premium."
+      },
+      "mandatoryArtifactsResourceIdsLinux": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The ordered list of artifact resource IDs that should be applied on all Linux VM creations by default, prior to the artifacts specified by the user."
+      },
+      "mandatoryArtifactsResourceIdsWindows": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 0,
+        "description": "The ordered list of artifact resource IDs that should be applied on all Windows VM creations by default, prior to the artifacts specified by the user."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the lab."
+      },
+      "premiumDataDisks": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "The setting to enable usage of premium data disks.\nWhen its value is 'Enabled', creation of standard or premium data disks is allowed.\nWhen its value is 'Disabled', only creation of standard data disks is allowed."
+      },
+      "environmentPermission": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "The access rights to be granted to the user when provisioning an environment"
+      },
+      "announcement": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "The properties of any lab announcement associated with this lab"
+      },
+      "support": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "The properties of any lab support message associated with this lab"
+      },
+      "vmCreationResourceGroup": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource group in which all new lab virtual machines will be created. To let DevTest Labs manage resource group creation, set this value to null."
+      },
+      "publicIpId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The public IP address for the lab's load balancer."
+      },
+      "loadBalancerId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The load balancer used to for lab VMs that use shared IP address."
+      },
+      "networkSecurityGroupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The Network Security Group attached to the lab VMs Network interfaces to restrict open ports."
+      },
+      "extendedProperties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Extended properties of the lab used for experimental features"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "StandardSSD"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/16"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Reader"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Contributor"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/25"
+      },
+      {
+        "$ref": "#/26"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabAnnouncementProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The plain text title for the lab announcement"
+      },
+      "markdown": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The markdown text (if any) that this lab displays in the UI. If left empty/null, nothing will be shown."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Is the lab announcement active/enabled at this time?"
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time at which the announcement expires (null for never)"
+      },
+      "expired": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Has this announcement expired?"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabSupportProperties",
+    "properties": {
+      "enabled": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Is the lab support banner active/enabled at this time?"
+      },
+      "markdown": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The markdown text (if any) that this lab displays in the UI. If left empty/null, nothing will be shown."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs@2018-09-15",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/schedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/schedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ScheduleProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The status of the schedule (i.e. Enabled, Disabled)"
+      },
+      "taskType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The task type of the schedule (e.g. LabVmsShutdownTask, LabVmAutoStart)."
+      },
+      "weeklyRecurrence": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur only some days of the week, specify the weekly recurrence."
+      },
+      "dailyRecurrence": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur once each day of the week, specify the daily recurrence."
+      },
+      "hourlyRecurrence": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur multiple times a day, specify the hourly recurrence."
+      },
+      "timeZoneId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time zone ID (e.g. China Standard Time, Greenland Standard Time, Pacific Standard time, etc.). The possible values for this property can be found in `IReadOnlyCollection<string> TimeZoneConverter.TZConvert.KnownWindowsTimeZoneIds` (https://github.com/mattjohnsonpint/TimeZoneConverter/blob/main/README.md)"
+      },
+      "notificationSettings": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Notification settings."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the schedule."
+      },
+      "targetResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID to which the schedule belongs"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WeekDetails",
+    "properties": {
+      "weekdays": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 0,
+        "description": "The days of the week for which the schedule is set (e.g. Sunday, Monday, Tuesday, etc.)."
+      },
+      "time": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time of the day the schedule will occur."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DayDetails",
+    "properties": {
+      "time": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time of day the schedule will occur."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HourDetails",
+    "properties": {
+      "minute": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Minutes of the hour the schedule will run."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NotificationSettings",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "If notifications are enabled for this schedule (i.e. Enabled, Disabled)."
+      },
+      "timeInMinutes": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Time in minutes before event at which notification will be sent."
+      },
+      "webhookUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The webhook URL to which the notification will be sent."
+      },
+      "emailRecipient": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The email recipient to send notifications to (can be a list of semi-colon separated email addresses)."
+      },
+      "notificationLocale": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The locale to use when sending a notification (fallback for unsupported languages is EN)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/schedules@2018-09-15",
+    "body": {
+      "$ref": "#/41"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/schedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/schedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/schedules@2018-09-15",
+    "body": {
+      "$ref": "#/58"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/virtualmachines/schedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/virtualmachines/schedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/virtualmachines/schedules@2018-09-15",
+    "body": {
+      "$ref": "#/62"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users/servicefabrics/schedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users/servicefabrics/schedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users/servicefabrics/schedules@2018-09-15",
+    "body": {
+      "$ref": "#/66"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/artifactsources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArtifactSourceProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The artifact source's display name."
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The artifact source's URI."
+      },
+      "sourceType": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "The artifact source's type."
+      },
+      "folderPath": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The folder containing artifacts."
+      },
+      "armTemplateFolderPath": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The folder containing Azure Resource Manager templates."
+      },
+      "branchRef": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The artifact source's branch reference."
+      },
+      "securityToken": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The security token to authenticate to the artifact source."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Indicates if the artifact source is enabled (values: Enabled, Disabled)."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact source's creation date."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VsoGit"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GitHub"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "StorageAccount"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources@2018-09-15",
+    "body": {
+      "$ref": "#/70"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/artifactsources/armtemplates"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources/armtemplates",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 2,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 2,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArmTemplateProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The display name of the ARM template."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The description of the ARM template."
+      },
+      "publisher": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The publisher of the ARM template."
+      },
+      "icon": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The URI to the icon of the ARM template."
+      },
+      "contents": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 2,
+        "description": "The contents of the ARM template."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the armTemplate."
+      },
+      "parametersValueFilesInfo": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 2,
+        "description": "File name and parameter values information from all azuredeploy.*.parameters.json for the ARM template."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 2,
+        "description": "Whether or not ARM template is enabled for use by lab user."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ParametersValueFileInfo",
+    "properties": {
+      "fileName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "File name."
+      },
+      "parametersValueInfo": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Contents of the file."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/86"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources/armtemplates@2018-09-15",
+    "body": {
+      "$ref": "#/82"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/artifactsources/artifacts"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources/artifacts",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 2,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 2,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArtifactProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact's title."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact's description."
+      },
+      "publisher": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact's publisher."
+      },
+      "filePath": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The file path to the artifact."
+      },
+      "icon": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The URI to the artifact icon."
+      },
+      "targetOsType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact's target OS."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 2,
+        "description": "The artifact's parameters."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The artifact's creation date."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/artifactsources/artifacts@2018-09-15",
+    "body": {
+      "$ref": "#/91"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/customimages"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/customimages",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomImageProperties",
+    "properties": {
+      "vm": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "The virtual machine from which the image is to be created."
+      },
+      "vhd": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 0,
+        "description": "The VHD from which the image is to be created."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the custom image."
+      },
+      "author": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The author of the custom image."
+      },
+      "creationDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the custom image."
+      },
+      "managedImageId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Managed Image Id backing the custom image."
+      },
+      "managedSnapshotId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Managed Snapshot Id backing the custom image."
+      },
+      "dataDiskStorageInfo": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "Storage information about the data disks present in the custom image"
+      },
+      "customImagePlan": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Storage information about the plan related to this custom image"
+      },
+      "isPlanAuthorized": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Whether or not the custom images underlying offer/plan has been enabled for programmatic deployment"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomImagePropertiesFromVm",
+    "properties": {
+      "sourceVmId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The source vm identifier."
+      },
+      "windowsOsInfo": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "The Windows OS information of the VM."
+      },
+      "linuxOsInfo": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "The Linux OS information of the VM."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WindowsOsInfo",
+    "properties": {
+      "windowsOsState": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 0,
+        "description": "The state of the Windows OS (i.e. NonSysprepped, SysprepRequested, SysprepApplied)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NonSysprepped"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SysprepRequested"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SysprepApplied"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LinuxOsInfo",
+    "properties": {
+      "linuxOsState": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "The state of the Linux OS (i.e. NonDeprovisioned, DeprovisionRequested, DeprovisionApplied)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NonDeprovisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeprovisionRequested"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeprovisionApplied"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomImagePropertiesCustom",
+    "properties": {
+      "imageName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The image name."
+      },
+      "sysPrep": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether sysprep has been run on the VHD."
+      },
+      "osType": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 1,
+        "description": "The OS type of the custom image (i.e. Windows, Linux)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Windows"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Linux"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DataDiskStorageTypeInfo",
+    "properties": {
+      "lun": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Disk Lun"
+      },
+      "storageType": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 0,
+        "description": "Disk Storage Type"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "StandardSSD"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/114"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomImagePropertiesFromPlan",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the plan, equivalent to name of the plan"
+      },
+      "publisher": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The publisher for the plan from the marketplace image the custom image is derived from"
+      },
+      "offer": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The offer for the plan from the marketplace image the custom image is derived from"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/customimages@2018-09-15",
+    "body": {
+      "$ref": "#/96"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/formulas"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/formulas",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 1,
+        "description": "The properties of the formula."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FormulaProperties",
+    "properties": {
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the formula."
+      },
+      "author": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The author of the formula."
+      },
+      "osType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The OS type of the formula."
+      },
+      "creationDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the formula."
+      },
+      "formulaContent": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 0,
+        "description": "The content of the formula."
+      },
+      "credentialState": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 2,
+        "description": "The configured credential state of the formula. This property does not expose the credential value or storage mechanism."
+      },
+      "vm": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "Information about a VM from which a formula is to be created."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabVirtualMachineCreationParameter",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 0,
+        "description": "The properties of the resource."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the virtual machine or environment"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location of the new virtual machine or environment"
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The tags of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabVirtualMachineCreationParameterProperties",
+    "properties": {
+      "bulkCreationParameters": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 0,
+        "description": "The number of virtual machine instances to create."
+      },
+      "notes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The notes of the virtual machine."
+      },
+      "ownerObjectId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The object identifier of the owner of the virtual machine."
+      },
+      "ownerUserPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The user principal name of the virtual machine owner."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The creation date of the virtual machine."
+      },
+      "customImageId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The custom image identifier of the virtual machine."
+      },
+      "size": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The size of the virtual machine."
+      },
+      "userName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The user name of the virtual machine."
+      },
+      "password": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 4,
+        "description": "The password of the virtual machine administrator."
+      },
+      "sshKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The SSH key of the virtual machine administrator."
+      },
+      "isAuthenticationWithSshKey": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether this virtual machine uses an SSH key for authentication."
+      },
+      "labSubnetName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The lab subnet name of the virtual machine."
+      },
+      "labVirtualNetworkId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The lab virtual network identifier of the virtual machine."
+      },
+      "disallowPublicIpAddress": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether the virtual machine is to be created without a public IP address."
+      },
+      "artifacts": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "The artifacts to be installed on the virtual machine."
+      },
+      "galleryImageReference": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 0,
+        "description": "The Microsoft Azure Marketplace image reference of the virtual machine."
+      },
+      "planId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the plan associated with the virtual machine image"
+      },
+      "networkInterface": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 0,
+        "description": "The network interface properties."
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The expiration date for VM."
+      },
+      "allowClaim": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether another user can take ownership of the virtual machine"
+      },
+      "storageType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Storage type to use for virtual machine (i.e. Standard, Premium)."
+      },
+      "environmentId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the environment that contains this virtual machine, if any."
+      },
+      "dataDiskParameters": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 0,
+        "description": "New or existing data disks to attach to the virtual machine after creation"
+      },
+      "scheduleParameters": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 0,
+        "description": "Virtual Machine schedules to be created"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BulkCreationParameters",
+    "properties": {
+      "instanceCount": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The number of virtual machine instances to create."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArtifactInstallProperties",
+    "properties": {
+      "artifactId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The artifact's identifier."
+      },
+      "artifactTitle": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The artifact's title."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 0,
+        "description": "The parameters of the artifact."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The status of the artifact."
+      },
+      "deploymentStatusMessage": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The status message from the deployment."
+      },
+      "vmExtensionStatusMessage": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The status message from the virtual machine extension."
+      },
+      "installTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time that the artifact starts to install on the virtual machine."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArtifactParameterProperties",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the artifact parameter."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The value of the artifact parameter."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/131"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/130"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GalleryImageReference",
+    "properties": {
+      "offer": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The offer of the gallery image."
+      },
+      "publisher": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The publisher of the gallery image."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The SKU of the gallery image."
+      },
+      "osType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The OS type of the gallery image."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The version of the gallery image."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkInterfaceProperties",
+    "properties": {
+      "virtualNetworkId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the virtual network."
+      },
+      "subnetId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the sub net."
+      },
+      "publicIpAddressId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the public IP address."
+      },
+      "publicIpAddress": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The public IP address."
+      },
+      "privateIpAddress": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The private IP address."
+      },
+      "dnsName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The DNS name."
+      },
+      "rdpAuthority": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The RdpAuthority property is a server DNS host name or IP address followed by the service port number for RDP (Remote Desktop Protocol)."
+      },
+      "sshAuthority": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The SshAuthority property is a server DNS host name or IP address followed by the service port number for SSH."
+      },
+      "sharedPublicIpAddressConfiguration": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "The configuration for sharing a public IP address across multiple virtual machines."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SharedPublicIpAddressConfiguration",
+    "properties": {
+      "inboundNatRules": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "The incoming NAT rules"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "InboundNatRule",
+    "properties": {
+      "transportProtocol": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "The transport protocol for the endpoint."
+      },
+      "frontendPort": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The external endpoint port of the inbound connection. Possible values range between 1 and 65535, inclusive. If unspecified, a value will be allocated automatically."
+      },
+      "backendPort": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The port to which the external traffic will be redirected."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Tcp"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Udp"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/137"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DataDiskProperties",
+    "properties": {
+      "attachNewDataDiskOptions": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 0,
+        "description": "Specifies options to attach a new disk to the virtual machine."
+      },
+      "existingLabDiskId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the existing lab disk id to attach to virtual machine."
+      },
+      "hostCaching": {
+        "type": {
+          "$ref": "#/151"
+        },
+        "flags": 0,
+        "description": "Caching option for a data disk (i.e. None, ReadOnly, ReadWrite)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AttachNewDataDiskOptions",
+    "properties": {
+      "diskSizeGiB": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Size of the disk to be attached in Gibibytes."
+      },
+      "diskName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the disk to be attached."
+      },
+      "diskType": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "The storage type for the disk (i.e. Standard, Premium)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "StandardSSD"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/144"
+      },
+      {
+        "$ref": "#/145"
+      },
+      {
+        "$ref": "#/146"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReadOnly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReadWrite"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/148"
+      },
+      {
+        "$ref": "#/149"
+      },
+      {
+        "$ref": "#/150"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/142"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ScheduleCreationParameter",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "The properties of the schedule."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the virtual machine or environment"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The location of the new virtual machine or environment"
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The tags of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ScheduleCreationParameterProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "The status of the schedule (i.e. Enabled, Disabled)"
+      },
+      "taskType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The task type of the schedule (e.g. LabVmsShutdownTask, LabVmAutoStart)."
+      },
+      "weeklyRecurrence": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur only some days of the week, specify the weekly recurrence."
+      },
+      "dailyRecurrence": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur once each day of the week, specify the daily recurrence."
+      },
+      "hourlyRecurrence": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "If the schedule will occur multiple times a day, specify the hourly recurrence."
+      },
+      "timeZoneId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The time zone ID (e.g. China Standard Time, Greenland Standard Time, Pacific Standard time, etc.). The possible values for this property can be found in `IReadOnlyCollection<string> TimeZoneConverter.TZConvert.KnownWindowsTimeZoneIds` (https://github.com/mattjohnsonpint/TimeZoneConverter/blob/main/README.md)"
+      },
+      "notificationSettings": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Notification settings."
+      },
+      "targetResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID to which the schedule belongs"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/153"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotConfigured"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PasswordConfigured"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SshKeyConfigured"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/159"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FormulaPropertiesFromVm",
+    "properties": {
+      "labVmId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identifier of the VM from which a formula is to be created."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/formulas@2018-09-15",
+    "body": {
+      "$ref": "#/124"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/notificationchannels"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/notificationchannels",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NotificationChannelProperties",
+    "properties": {
+      "webHookUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The webhook URL to send notifications to."
+      },
+      "emailRecipient": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The email recipient to send notifications to (can be a list of semi-colon separated email addresses)."
+      },
+      "notificationLocale": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The locale to use when sending a notification (fallback for unsupported languages is EN)."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Description of notification."
+      },
+      "events": {
+        "type": {
+          "$ref": "#/173"
+        },
+        "flags": 0,
+        "description": "The list of event for which this notification is enabled."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the notification channel."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Event",
+    "properties": {
+      "eventName": {
+        "type": {
+          "$ref": "#/172"
+        },
+        "flags": 0,
+        "description": "The event type for which this notification is enabled (i.e. AutoShutdown, Cost)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoShutdown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cost"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/170"
+      },
+      {
+        "$ref": "#/171"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/169"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/notificationchannels@2018-09-15",
+    "body": {
+      "$ref": "#/167"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/policysets/policies"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/policysets/policies",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/176"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/178"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The tags of the resource."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyProperties",
+    "properties": {
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the policy."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/181"
+        },
+        "flags": 0,
+        "description": "The status of the policy."
+      },
+      "factName": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 0,
+        "description": "The fact name of the policy (e.g. LabVmCount, LabVmSize, MaxVmsAllowedPerLab, etc."
+      },
+      "factData": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The fact data of the policy."
+      },
+      "threshold": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The threshold of the policy (i.e. a number for MaxValuePolicy, and a JSON array of values for AllowedValuesPolicy)."
+      },
+      "evaluatorType": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "The evaluator type of the policy (i.e. AllowedValuesPolicy, MaxValuePolicy)."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the policy."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/179"
+      },
+      {
+        "$ref": "#/180"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserOwnedLabVmCount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserOwnedLabPremiumVmCount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LabVmCount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LabPremiumVmCount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LabVmSize"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GalleryImage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserOwnedLabVmCountInSubnet"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LabTargetCost"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnvironmentTemplate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleEditPermission"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/182"
+      },
+      {
+        "$ref": "#/183"
+      },
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/186"
+      },
+      {
+        "$ref": "#/187"
+      },
+      {
+        "$ref": "#/188"
+      },
+      {
+        "$ref": "#/189"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AllowedValuesPolicy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MaxValuePolicy"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/193"
+      },
+      {
+        "$ref": "#/194"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/policysets/policies@2018-09-15",
+    "body": {
+      "$ref": "#/177"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/198"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/200"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserProperties",
+    "properties": {
+      "identity": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 0,
+        "description": "The identity of the user."
+      },
+      "secretStore": {
+        "type": {
+          "$ref": "#/202"
+        },
+        "flags": 0,
+        "description": "The secret store of the user."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the user profile."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserIdentity",
+    "properties": {
+      "principalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to the principal name / UPN of the client JWT making the request."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to the principal Id of the client JWT making the request. Service principal will not have the principal Id."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to the tenant ID of the client JWT making the request."
+      },
+      "objectId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to the object Id of the client JWT making the request. Not all users have object Id. For CSP (reseller) scenarios for example, object Id is not available."
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to the app Id of the client JWT making the request."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserSecretStore",
+    "properties": {
+      "keyVaultUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The URI of the user's Key vault."
+      },
+      "keyVaultId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ID of the user's Key vault."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users@2018-09-15",
+    "body": {
+      "$ref": "#/199"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users/disks"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users/disks",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/207"
+        },
+        "flags": 1,
+        "description": "The properties of the disk."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiskProperties",
+    "properties": {
+      "diskType": {
+        "type": {
+          "$ref": "#/211"
+        },
+        "flags": 0,
+        "description": "The storage type for the disk (i.e. Standard, Premium)."
+      },
+      "diskSizeGiB": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The size of the disk in Gibibytes."
+      },
+      "leasedByLabVmId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the VM to which this disk is leased."
+      },
+      "diskBlobName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by a blob, the name of the VHD blob without extension."
+      },
+      "diskUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by a blob, the URI of underlying blob."
+      },
+      "storageAccountId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by a blob, the storage account where the blob is."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the disk."
+      },
+      "hostCaching": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The host caching policy of the disk (i.e. None, ReadOnly, ReadWrite)."
+      },
+      "managedDiskId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by managed disk, this is the ID of the compute disk resource."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "StandardSSD"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      },
+      {
+        "$ref": "#/210"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users/disks@2018-09-15",
+    "body": {
+      "$ref": "#/206"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users/environments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users/environments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/214"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/216"
+        },
+        "flags": 1,
+        "description": "The properties of the environment."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnvironmentProperties",
+    "properties": {
+      "deploymentProperties": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 0,
+        "description": "The deployment properties of the environment."
+      },
+      "armTemplateDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The display name of the Azure Resource Manager template that produced the environment."
+      },
+      "resourceGroupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The identifier of the resource group containing the environment's resources."
+      },
+      "createdByUser": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creator of the environment."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnvironmentDeploymentProperties",
+    "properties": {
+      "armTemplateId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Azure Resource Manager template's identifier."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 0,
+        "description": "The parameters of the Azure Resource Manager template."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArmTemplateParameterProperties",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the template parameter."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The value of the template parameter."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/218"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users/environments@2018-09-15",
+    "body": {
+      "$ref": "#/215"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users/secrets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users/secrets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/224"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SecretProperties",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The value of the secret for secret creation."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users/secrets@2018-09-15",
+    "body": {
+      "$ref": "#/223"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/users/servicefabrics"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/users/servicefabrics",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/227"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/229"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceFabricProperties",
+    "properties": {
+      "externalServiceFabricId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The backing service fabric resource's id"
+      },
+      "environmentId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource id of the environment under which the service fabric resource is present"
+      },
+      "applicableSchedule": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 2,
+        "description": "The applicable schedule for the virtual machine."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicableSchedule",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The tags of the resource."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/231"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicableScheduleProperties",
+    "properties": {
+      "labVmsShutdown": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 0,
+        "description": "The auto-shutdown schedule, if one has been set at the lab or lab resource level."
+      },
+      "labVmsStartup": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 0,
+        "description": "The auto-startup schedule, if one has been set at the lab or lab resource level."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Schedule",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 3,
+        "description": "The name of the schedule."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/users/servicefabrics@2018-09-15",
+    "body": {
+      "$ref": "#/228"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/virtualmachines"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/virtualmachines",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/235"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabVirtualMachineProperties",
+    "properties": {
+      "notes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The notes of the virtual machine."
+      },
+      "ownerObjectId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The object identifier of the owner of the virtual machine."
+      },
+      "ownerUserPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The user principal name of the virtual machine owner."
+      },
+      "createdByUserId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The object identifier of the creator of the virtual machine."
+      },
+      "createdByUser": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The email address of creator of the virtual machine."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The creation date of the virtual machine."
+      },
+      "computeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource identifier (Microsoft.Compute) of the virtual machine."
+      },
+      "customImageId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The custom image identifier of the virtual machine."
+      },
+      "osType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The OS type of the virtual machine."
+      },
+      "size": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The size of the virtual machine."
+      },
+      "userName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The user name of the virtual machine."
+      },
+      "password": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The password of the virtual machine administrator."
+      },
+      "sshKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The SSH key of the virtual machine administrator."
+      },
+      "isAuthenticationWithSshKey": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether this virtual machine uses an SSH key for authentication."
+      },
+      "fqdn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The fully-qualified domain name of the virtual machine."
+      },
+      "labSubnetName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The lab subnet name of the virtual machine."
+      },
+      "labVirtualNetworkId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The lab virtual network identifier of the virtual machine."
+      },
+      "disallowPublicIpAddress": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether the virtual machine is to be created without a public IP address."
+      },
+      "artifacts": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 0,
+        "description": "The artifacts to be installed on the virtual machine."
+      },
+      "artifactDeploymentStatus": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 2,
+        "description": "The artifact deployment status for the virtual machine."
+      },
+      "galleryImageReference": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 0,
+        "description": "The Microsoft Azure Marketplace image reference of the virtual machine."
+      },
+      "planId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the plan associated with the virtual machine image"
+      },
+      "computeVm": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 2,
+        "description": "The compute virtual machine properties."
+      },
+      "networkInterface": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 0,
+        "description": "The network interface properties."
+      },
+      "applicableSchedule": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 2,
+        "description": "The applicable schedule for the virtual machine."
+      },
+      "expirationDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The expiration date for VM."
+      },
+      "allowClaim": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Indicates whether another user can take ownership of the virtual machine"
+      },
+      "storageType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Storage type to use for virtual machine (i.e. Standard, Premium)."
+      },
+      "virtualMachineCreationSource": {
+        "type": {
+          "$ref": "#/249"
+        },
+        "flags": 2,
+        "description": "Tells source of creation of lab virtual machine. Output property only."
+      },
+      "environmentId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the environment that contains this virtual machine, if any."
+      },
+      "dataDiskParameters": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 0,
+        "description": "New or existing data disks to attach to the virtual machine after creation"
+      },
+      "scheduleParameters": {
+        "type": {
+          "$ref": "#/251"
+        },
+        "flags": 0,
+        "description": "Virtual Machine schedules to be created"
+      },
+      "lastKnownPowerState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Last known compute power state captured in DTL"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/130"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArtifactDeploymentStatusProperties",
+    "properties": {
+      "deploymentStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The deployment status of the artifact."
+      },
+      "artifactsApplied": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The total count of the artifacts that were successfully applied."
+      },
+      "totalArtifacts": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The total count of the artifacts that were tentatively applied."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ComputeVmProperties",
+    "properties": {
+      "statuses": {
+        "type": {
+          "$ref": "#/242"
+        },
+        "flags": 0,
+        "description": "Gets the statuses of the virtual machine."
+      },
+      "osType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the OS type of the virtual machine."
+      },
+      "vmSize": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the size of the virtual machine."
+      },
+      "networkInterfaceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the network interface ID of the virtual machine."
+      },
+      "osDiskId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets OS disk blob uri for the virtual machine."
+      },
+      "dataDiskIds": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 0,
+        "description": "Gets data disks blob uri for the virtual machine."
+      },
+      "dataDisks": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 0,
+        "description": "Gets all data disks attached to the virtual machine."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ComputeVmInstanceViewStatus",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the status Code."
+      },
+      "displayStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the short localizable label for the status."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets the message associated with the status."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/241"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ComputeDataDisk",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets data disk name."
+      },
+      "diskUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by a blob, the URI of underlying blob."
+      },
+      "managedDiskId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "When backed by managed disk, this is the ID of the compute disk resource."
+      },
+      "diskSizeGiB": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Gets data disk size in GiB."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/244"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FromCustomImage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FromGalleryImage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FromSharedGalleryImage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/246"
+      },
+      {
+        "$ref": "#/247"
+      },
+      {
+        "$ref": "#/248"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/142"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/153"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/virtualmachines@2018-09-15",
+    "body": {
+      "$ref": "#/236"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/virtualnetworks"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/virtualnetworks",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/253"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/254"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/256"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VirtualNetworkProperties",
+    "properties": {
+      "allowedSubnets": {
+        "type": {
+          "$ref": "#/262"
+        },
+        "flags": 0,
+        "description": "The allowed subnets of the virtual network."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the virtual network."
+      },
+      "externalProviderResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Microsoft.Network resource identifier of the virtual network."
+      },
+      "externalSubnets": {
+        "type": {
+          "$ref": "#/264"
+        },
+        "flags": 2,
+        "description": "The external subnet properties."
+      },
+      "subnetOverrides": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The subnet overrides of the virtual network."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The creation date of the virtual network."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Subnet",
+    "properties": {
+      "resourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the subnet."
+      },
+      "labSubnetName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the subnet as seen in the lab."
+      },
+      "allowPublicIp": {
+        "type": {
+          "$ref": "#/261"
+        },
+        "flags": 0,
+        "description": "The permission policy of the subnet for allowing public IP addresses (i.e. Allow, Deny))."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/258"
+      },
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/257"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalSubnet",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the identifier."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the name."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/263"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubnetOverride",
+    "properties": {
+      "resourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the subnet."
+      },
+      "labSubnetName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name given to the subnet within the lab."
+      },
+      "useInVmCreationPermission": {
+        "type": {
+          "$ref": "#/269"
+        },
+        "flags": 0,
+        "description": "Indicates whether this subnet can be used during virtual machine creation (i.e. Allow, Deny)."
+      },
+      "usePublicIpAddressPermission": {
+        "type": {
+          "$ref": "#/273"
+        },
+        "flags": 0,
+        "description": "Indicates whether public IP addresses can be assigned to virtual machines on this subnet (i.e. Allow, Deny)."
+      },
+      "sharedPublicIpAddressConfiguration": {
+        "type": {
+          "$ref": "#/274"
+        },
+        "flags": 0,
+        "description": "Properties that virtual machines on this subnet will share."
+      },
+      "virtualNetworkPoolName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The virtual network pool associated with this subnet."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/266"
+      },
+      {
+        "$ref": "#/267"
+      },
+      {
+        "$ref": "#/268"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/270"
+      },
+      {
+        "$ref": "#/271"
+      },
+      {
+        "$ref": "#/272"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubnetSharedPublicIpAddressConfiguration",
+    "properties": {
+      "allowedPorts": {
+        "type": {
+          "$ref": "#/279"
+        },
+        "flags": 0,
+        "description": "Backend ports that virtual machines on this subnet are allowed to expose"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Port",
+    "properties": {
+      "transportProtocol": {
+        "type": {
+          "$ref": "#/278"
+        },
+        "flags": 0,
+        "description": "Protocol type of the port."
+      },
+      "backendPort": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Backend port of the target virtual machine."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Tcp"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Udp"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/276"
+      },
+      {
+        "$ref": "#/277"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/275"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/265"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/virtualnetworks@2018-09-15",
+    "body": {
+      "$ref": "#/255"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/servicerunners"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/servicerunners",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/282"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/283"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/285"
+        },
+        "flags": 0,
+        "description": "The identity of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IdentityProperties",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/290"
+        },
+        "flags": 0,
+        "description": "Managed identity."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The principal id of resource identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The tenant identifier of resource."
+      },
+      "clientSecretUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The client secret URL of the identity."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/286"
+      },
+      {
+        "$ref": "#/287"
+      },
+      {
+        "$ref": "#/288"
+      },
+      {
+        "$ref": "#/289"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/servicerunners@2018-09-15",
+    "body": {
+      "$ref": "#/284"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DevTestLab/labs/costs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2018-09-15"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DevTestLab/labs/costs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/292"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/293"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/295"
+        },
+        "flags": 1,
+        "description": "The properties of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The geo-location where the resource lives"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabCostProperties",
+    "properties": {
+      "targetCost": {
+        "type": {
+          "$ref": "#/296"
+        },
+        "flags": 0,
+        "description": "The target cost properties"
+      },
+      "labCostSummary": {
+        "type": {
+          "$ref": "#/312"
+        },
+        "flags": 2,
+        "description": "The lab cost summary component of the cost data."
+      },
+      "labCostDetails": {
+        "type": {
+          "$ref": "#/318"
+        },
+        "flags": 2,
+        "description": "The lab cost details component of the cost data."
+      },
+      "resourceCosts": {
+        "type": {
+          "$ref": "#/320"
+        },
+        "flags": 2,
+        "description": "The resource cost component of the cost data."
+      },
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The currency code of the cost."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The start time of the cost data."
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The end time of the cost data."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The creation date of the cost."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning status of the resource."
+      },
+      "uniqueIdentifier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique immutable identifier of a resource (Guid)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TargetCostProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/299"
+        },
+        "flags": 0,
+        "description": "Target cost status"
+      },
+      "target": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Lab target cost"
+      },
+      "costThresholds": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 0,
+        "description": "Cost thresholds."
+      },
+      "cycleStartDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reporting cycle start date."
+      },
+      "cycleEndDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reporting cycle end date."
+      },
+      "cycleType": {
+        "type": {
+          "$ref": "#/311"
+        },
+        "flags": 0,
+        "description": "Reporting cycle type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/297"
+      },
+      {
+        "$ref": "#/298"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CostThresholdProperties",
+    "properties": {
+      "thresholdId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ID of the cost threshold item."
+      },
+      "percentageThreshold": {
+        "type": {
+          "$ref": "#/301"
+        },
+        "flags": 0,
+        "description": "The value of the percentage cost threshold."
+      },
+      "displayOnChart": {
+        "type": {
+          "$ref": "#/304"
+        },
+        "flags": 0,
+        "description": "Indicates whether this threshold will be displayed on cost charts."
+      },
+      "sendNotificationWhenExceeded": {
+        "type": {
+          "$ref": "#/307"
+        },
+        "flags": 0,
+        "description": "Indicates whether notifications will be sent when this threshold is exceeded."
+      },
+      "notificationSent": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Indicates the datetime when notifications were last sent for this threshold."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PercentageCostThresholdProperties",
+    "properties": {
+      "thresholdValue": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The cost threshold value."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/302"
+      },
+      {
+        "$ref": "#/303"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/305"
+      },
+      {
+        "$ref": "#/306"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/300"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CalendarMonth"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/309"
+      },
+      {
+        "$ref": "#/310"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabCostSummaryProperties",
+    "properties": {
+      "estimatedLabCost": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The cost component of the cost item."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabCostDetailsProperties",
+    "properties": {
+      "date": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The date of the cost item."
+      },
+      "cost": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The cost component of the cost item."
+      },
+      "costType": {
+        "type": {
+          "$ref": "#/317"
+        },
+        "flags": 0,
+        "description": "The type of the cost."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unavailable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Reported"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Projected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/314"
+      },
+      {
+        "$ref": "#/315"
+      },
+      {
+        "$ref": "#/316"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/313"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabResourceCostProperties",
+    "properties": {
+      "resourcename": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the resource."
+      },
+      "resourceUId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The unique identifier of the resource."
+      },
+      "resourceCost": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The cost component of the resource cost item."
+      },
+      "resourceType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The logical resource type (ex. virtualmachine, storageaccount)"
+      },
+      "resourceOwner": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The owner of the resource (ex. janedoe@microsoft.com)"
+      },
+      "resourcePricingTier": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The category of the resource (ex. Premium_LRS, Standard_DS1)"
+      },
+      "resourceStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The status of the resource (ex. Active)"
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ID of the resource"
+      },
+      "externalResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ID of the external resource"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/319"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DevTestLab/labs/costs@2018-09-15",
+    "body": {
+      "$ref": "#/294"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "claimAnyVm",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "createEnvironment",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/126"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExportResourceUsageParameters",
+    "properties": {
+      "blobStorageAbsoluteSasUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The blob storage absolute sas uri with write permission to the container which the usage data needs to be uploaded to."
+      },
+      "usageStartDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The start time of the usage. If not provided, usage will be reported since the beginning of data collection."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "exportResourceUsage",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/324"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GenerateUploadUriParameter",
+    "properties": {
+      "blobName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The blob name of the upload URI."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GenerateUploadUriResponse",
+    "properties": {
+      "uploadUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The upload URI for the VHD."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateUploadUri",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/327"
+    },
+    "input": {
+      "$ref": "#/326"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ImportLabVirtualMachineRequest",
+    "properties": {
+      "sourceVirtualMachineResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The full resource ID of the virtual machine to be imported."
+      },
+      "destinationVirtualMachineName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the virtual machine in the destination lab"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "importVirtualMachine",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/329"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabVhdList",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/333"
+        },
+        "flags": 1,
+        "description": "The LabVhd items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LabVhd",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The URI to the VHD."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/332"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listVhds",
+    "resourceType": "Microsoft.DevTestLab/labs",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/331"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "execute",
+    "resourceType": "Microsoft.DevTestLab/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RetargetScheduleProperties",
+    "properties": {
+      "currentResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource Id of the virtual machine on which the schedule operates"
+      },
+      "targetResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource Id of the virtual machine that the schedule should be retargeted to"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "retarget",
+    "resourceType": "Microsoft.DevTestLab/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/336"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "execute",
+    "resourceType": "Microsoft.DevTestLab/labs/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ScheduleList",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/340"
+        },
+        "flags": 1,
+        "description": "The Schedule items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/232"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listApplicable",
+    "resourceType": "Microsoft.DevTestLab/labs/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/339"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "execute",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "execute",
+    "resourceType": "Microsoft.DevTestLab/labs/users/servicefabrics/schedules",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GenerateArmTemplateRequest",
+    "properties": {
+      "virtualMachineName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource name of the virtual machine."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/346"
+        },
+        "flags": 0,
+        "description": "The parameters of the ARM template."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location of the virtual machine."
+      },
+      "fileUploadOptions": {
+        "type": {
+          "$ref": "#/349"
+        },
+        "flags": 0,
+        "description": "Options for uploading the files for the artifact. UploadFilesAndGenerateSasTokens is the default value."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ParameterInfo",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the artifact parameter."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The value of the artifact parameter."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/345"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UploadFilesAndGenerateSasTokens"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/347"
+      },
+      {
+        "$ref": "#/348"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ArmTemplateInfo",
+    "properties": {
+      "template": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "The template's contents."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "The parameters of the ARM template."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateArmTemplate",
+    "resourceType": "Microsoft.DevTestLab/labs/artifactsources/artifacts",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/350"
+    },
+    "input": {
+      "$ref": "#/344"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NotifyParameters",
+    "properties": {
+      "eventName": {
+        "type": {
+          "$ref": "#/355"
+        },
+        "flags": 0,
+        "description": "The type of event (i.e. AutoShutdown, Cost)"
+      },
+      "jsonPayload": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Properties for the notification in json format."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoShutdown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cost"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/353"
+      },
+      {
+        "$ref": "#/354"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "notify",
+    "resourceType": "Microsoft.DevTestLab/labs/notificationchannels",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/352"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AttachDiskProperties",
+    "properties": {
+      "leasedByLabVmId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the Lab virtual machine to which the disk is attached."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "attach",
+    "resourceType": "Microsoft.DevTestLab/labs/users/disks",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/357"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DetachDiskProperties",
+    "properties": {
+      "leasedByLabVmId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the Lab VM to which the disk is attached."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "detach",
+    "resourceType": "Microsoft.DevTestLab/labs/users/disks",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/359"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listApplicableSchedules",
+    "resourceType": "Microsoft.DevTestLab/labs/users/servicefabrics",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/230"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "start",
+    "resourceType": "Microsoft.DevTestLab/labs/users/servicefabrics",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stop",
+    "resourceType": "Microsoft.DevTestLab/labs/users/servicefabrics",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "addDataDisk",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/142"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplyArtifactsRequest",
+    "properties": {
+      "artifacts": {
+        "type": {
+          "$ref": "#/366"
+        },
+        "flags": 0,
+        "description": "The list of artifacts to apply."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/130"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "applyArtifacts",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/365"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "claim",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DetachDataDiskProperties",
+    "properties": {
+      "existingLabDiskId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the disk resource ID to detach from virtual machine."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "detachDataDisk",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/369"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RdpConnection",
+    "properties": {
+      "contents": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The contents of the .rdp file"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getRdpFileContents",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/371"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listApplicableSchedules",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/230"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "redeploy",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResizeLabVirtualMachineProperties",
+    "properties": {
+      "size": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the size of the virtual machine."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resize",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    },
+    "input": {
+      "$ref": "#/375"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restart",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "start",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stop",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "transferDisks",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "unClaim",
+    "resourceType": "Microsoft.DevTestLab/labs/virtualmachines",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EvaluatePoliciesRequest",
+    "properties": {
+      "policies": {
+        "type": {
+          "$ref": "#/384"
+        },
+        "flags": 0,
+        "description": "Policies to evaluate."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EvaluatePoliciesProperties",
+    "properties": {
+      "factName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The fact name."
+      },
+      "factData": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The fact data."
+      },
+      "valueOffset": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The value offset."
+      },
+      "userObjectId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The user for which policies will be evaluated"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/383"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EvaluatePoliciesResponse",
+    "properties": {
+      "results": {
+        "type": {
+          "$ref": "#/389"
+        },
+        "flags": 0,
+        "description": "Results of evaluating a policy set."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicySetResult",
+    "properties": {
+      "hasError": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "A value indicating whether this policy set evaluation has discovered violations."
+      },
+      "policyViolations": {
+        "type": {
+          "$ref": "#/388"
+        },
+        "flags": 0,
+        "description": "The list of policy violations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyViolation",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The code of the policy violation."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The message of the policy violation."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/387"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/386"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "evaluatePolicies",
+    "resourceType": "Microsoft.DevTestLab/labs/policysets",
+    "apiVersion": "2018-09-15",
+    "output": {
+      "$ref": "#/385"
+    },
+    "input": {
+      "$ref": "#/382"
+    }
+  }
+]
