@@ -444,7 +444,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/43"
+          "$ref": "#/40"
         },
         "flags": 0,
         "description": "The identities assigned to this resource by the user."
@@ -495,6 +495,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/43"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "UserAssignedIdentity",
     "properties": {
       "principalId": {
@@ -520,20 +528,12 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/40"
+        "$ref": "#/41"
       },
       {
-        "$ref": "#/41"
+        "$ref": "#/42"
       }
     ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/42"
-    }
   },
   {
     "$type": "ObjectType",

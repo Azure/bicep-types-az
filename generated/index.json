@@ -5217,6 +5217,33 @@
     "Microsoft.StorageSync/storageSyncServices/workflows@2022-06-01": {
       "$ref": "_legacy/storagesync/microsoft.storagesync/2022-06-01/types.json#/165"
     },
+    "Microsoft.Subscription/subscriptionDefinitions@2017-11-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2017-11-01-preview/types.json#/5"
+    },
+    "Microsoft.Subscription/subscriptionOperations@2017-11-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2017-11-01-preview/types.json#/10"
+    },
+    "Microsoft.Subscription/aliases@2019-10-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.json#/12"
+    },
+    "Microsoft.Subscription/aliases@2020-09-01": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2020-09-01/types.json#/12"
+    },
+    "Microsoft.Subscription/aliases@2021-10-01": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/30"
+    },
+    "Microsoft.Subscription/policies@2021-10-01": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/40"
+    },
+    "Microsoft.Subscription/aliases@2024-08-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/30"
+    },
+    "Microsoft.Subscription/policies@2024-08-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/40"
+    },
+    "Microsoft.Subscription/changeTenantRequest@2024-08-01-preview": {
+      "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/46"
+    },
     "Microsoft.Support/supportTickets@2019-05-01-preview": {
       "$ref": "_legacy/support/microsoft.support/2019-05-01-preview/types.json#/22"
     },
@@ -6302,6 +6329,15 @@
     },
     "Microsoft.StorageSync/storageSyncServices/workflows@2025-12-01": {
       "$ref": "_tsp/storagesync/microsoft.storagesync/2025-12-01/types.json#/194"
+    },
+    "Microsoft.Subscription/aliases@2025-11-01-preview": {
+      "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/29"
+    },
+    "Microsoft.Subscription/changeTenantRequest@2025-11-01-preview": {
+      "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/42"
+    },
+    "Microsoft.Subscription/policies@2025-11-01-preview": {
+      "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/52"
     },
     "Microsoft.Support/services@2024-04-01": {
       "$ref": "_tsp/support/microsoft.support/2024-04-01/types.json#/17"
@@ -104169,42 +104205,6 @@
     "Microsoft.StreamAnalytics/streamingjobs/transformations@2021-10-01-preview": {
       "$ref": "streamanalytics/microsoft.streamanalytics/2021-10-01-preview/types.json#/321"
     },
-    "Microsoft.Subscription/subscriptionDefinitions@2017-11-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2017-11-01-preview/types.json#/5"
-    },
-    "Microsoft.Subscription/subscriptionOperations@2017-11-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2017-11-01-preview/types.json#/10"
-    },
-    "Microsoft.Subscription/aliases@2019-10-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2019-10-01-preview/types.json#/12"
-    },
-    "Microsoft.Subscription/aliases@2020-09-01": {
-      "$ref": "subscription/microsoft.subscription/2020-09-01/types.json#/12"
-    },
-    "Microsoft.Subscription/aliases@2021-10-01": {
-      "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/30"
-    },
-    "Microsoft.Subscription/policies@2021-10-01": {
-      "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/40"
-    },
-    "Microsoft.Subscription/aliases@2024-08-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/30"
-    },
-    "Microsoft.Subscription/policies@2024-08-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/40"
-    },
-    "Microsoft.Subscription/changeTenantRequest@2024-08-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/46"
-    },
-    "Microsoft.Subscription/aliases@2025-11-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/30"
-    },
-    "Microsoft.Subscription/policies@2025-11-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/40"
-    },
-    "Microsoft.Subscription/changeTenantRequest@2025-11-01-preview": {
-      "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/51"
-    },
     "Microsoft.Synapse/workspaces/bigDataPools@2019-06-01-preview": {
       "$ref": "synapse/microsoft.synapse/2019-06-01-preview/types.json#/25"
     },
@@ -121499,6 +121499,130 @@
       "2025-12-01": [
         {
           "$ref": "_tsp/storagesync/microsoft.storagesync/2025-12-01/types.json#/217"
+        }
+      ]
+    },
+    "microsoft.subscription": {
+      "2018-03-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2018-03-01-preview/types.json#/10"
+        }
+      ],
+      "2018-11-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2018-11-01-preview/types.json#/6"
+        }
+      ],
+      "2019-03-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-03-01-preview/types.json#/2"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-03-01-preview/types.json#/5"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-03-01-preview/types.json#/7"
+        }
+      ],
+      "2019-10-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.json#/22"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.json#/24"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.json#/27"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.json#/29"
+        }
+      ],
+      "2020-01-01": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-01-01/types.json#/8"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-01-01/types.json#/10"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-01-01/types.json#/13"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-01-01/types.json#/15"
+        }
+      ],
+      "2020-09-01": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-09-01/types.json#/14"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-09-01/types.json#/17"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2020-09-01/types.json#/19"
+        }
+      ],
+      "2021-10-01": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/42"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/45"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/47"
+        }
+      ],
+      "2024-08-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/48"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/51"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/53"
+        }
+      ],
+      "2025-11-01-preview": [
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/54"
+        },
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/57"
+        },
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/59"
+        }
+      ]
+    },
+    "microsoft.subscription/subscriptions": {
+      "2021-10-01": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2021-10-01/types.json#/52"
+        }
+      ],
+      "2024-08-01-preview": [
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/58"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/59"
+        },
+        {
+          "$ref": "_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.json#/61"
+        }
+      ],
+      "2025-11-01-preview": [
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/63"
+        },
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/64"
+        },
+        {
+          "$ref": "_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.json#/71"
         }
       ]
     },
@@ -239014,130 +239138,6 @@
       "2020-03-01": [
         {
           "$ref": "streamanalytics/microsoft.streamanalytics/2020-03-01/types.json#/298"
-        }
-      ]
-    },
-    "microsoft.subscription": {
-      "2018-03-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2018-03-01-preview/types.json#/10"
-        }
-      ],
-      "2018-11-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2018-11-01-preview/types.json#/6"
-        }
-      ],
-      "2019-03-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2019-03-01-preview/types.json#/2"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2019-03-01-preview/types.json#/5"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2019-03-01-preview/types.json#/7"
-        }
-      ],
-      "2019-10-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2019-10-01-preview/types.json#/22"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2019-10-01-preview/types.json#/24"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2019-10-01-preview/types.json#/27"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2019-10-01-preview/types.json#/29"
-        }
-      ],
-      "2020-01-01": [
-        {
-          "$ref": "subscription/microsoft.subscription/2020-01-01/types.json#/8"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2020-01-01/types.json#/10"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2020-01-01/types.json#/13"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2020-01-01/types.json#/15"
-        }
-      ],
-      "2020-09-01": [
-        {
-          "$ref": "subscription/microsoft.subscription/2020-09-01/types.json#/14"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2020-09-01/types.json#/17"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2020-09-01/types.json#/19"
-        }
-      ],
-      "2021-10-01": [
-        {
-          "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/42"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/45"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/47"
-        }
-      ],
-      "2024-08-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/48"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/51"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/53"
-        }
-      ],
-      "2025-11-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/65"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/67"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/70"
-        }
-      ]
-    },
-    "microsoft.subscription/subscriptions": {
-      "2021-10-01": [
-        {
-          "$ref": "subscription/microsoft.subscription/2021-10-01/types.json#/52"
-        }
-      ],
-      "2024-08-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/58"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/59"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2024-08-01-preview/types.json#/61"
-        }
-      ],
-      "2025-11-01-preview": [
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/53"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/59"
-        },
-        {
-          "$ref": "subscription/microsoft.subscription/2025-11-01-preview/types.json#/63"
         }
       ]
     },

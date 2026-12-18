@@ -76,12 +76,7 @@
 ### Properties
 * **displayName**: string (Required): The friendly name of the subscription.
 * **managementGroupId**: string: Management group Id for the subscription.
-* **tags**: [AcceptOwnershipRequestPropertiesTags](#acceptownershiprequestpropertiestags): Tags for the subscription
-
-## AcceptOwnershipRequestPropertiesTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **tags**: [Record](#record): Tags for the subscription
 
 ## CanceledSubscriptionId
 ### Properties
@@ -96,12 +91,7 @@
 * **managementGroupId**: string: Management group Id for the subscription.
 * **subscriptionOwnerId**: string: Owner Id of the subscription
 * **subscriptionTenantId**: string: Tenant Id of the subscription
-* **tags**: [PutAliasRequestAdditionalPropertiesTags](#putaliasrequestadditionalpropertiestags): Tags for the subscription
-
-## PutAliasRequestAdditionalPropertiesTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **tags**: [Record](#record): Tags for the subscription
 
 ## PutAliasRequestPropertiesOrSubscriptionAliasResponseProperties
 ### Properties
@@ -119,17 +109,17 @@ For Legacy EA - /billingAccounts/{billingAccountName}/enrollmentAccounts/{enroll
 * **resellerId**: string: Reseller Id
 * **subscriptionId**: string: This parameter can be used to create alias for existing subscription Id
 * **subscriptionOwnerId**: string (ReadOnly): Owner Id of the subscription
-* **tags**: [SubscriptionAliasResponsePropertiesTags](#subscriptionaliasresponsepropertiestags) (ReadOnly): Tags for the subscription
+* **tags**: [Record](#record) (ReadOnly): Tags for the subscription
 * **workload**: 'DevTest' | 'Production' | string: The workload type of the subscription. It can be either Production or DevTest.
+
+## Record
+### Properties
+### Additional Properties
+* **Additional Properties Type**: string
 
 ## RenamedSubscriptionId
 ### Properties
 * **subscriptionId**: string (ReadOnly): The ID of the subscriptions that is being renamed
-
-## SubscriptionAliasResponsePropertiesTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
 
 ## SubscriptionName
 ### Properties
@@ -146,7 +136,7 @@ For Legacy EA - /billingAccounts/{billingAccountName}/enrollmentAccounts/{enroll
 
 ## TargetDirectoryRequestPropertiesOrTargetDirectoryResultProperties
 ### Properties
-* **acceptedDate**: string (ReadOnly): The UTC date and time when the transfer request was accepted
+* **acceptedDate**: null | string (ReadOnly): The UTC date and time when the transfer request was accepted
 * **createdDate**: string (ReadOnly): The UTC date and time when the transfer request was created
 * **destinationOwnerId**: string: The destination OwnerId, can be object id or email address
 * **destinationTenantId**: string: The destination Tenant id where subscription needs to be accepted
@@ -159,7 +149,7 @@ For Legacy EA - /billingAccounts/{billingAccountName}/enrollmentAccounts/{enroll
 
 ## TargetDirectoryResultProperties
 ### Properties
-* **acceptedDate**: string (ReadOnly): The UTC date and time when the transfer request was accepted
+* **acceptedDate**: null | string (ReadOnly): The UTC date and time when the transfer request was accepted
 * **createdDate**: string (ReadOnly): The UTC date and time when the transfer request was created
 * **destinationOwnerId**: string {pattern: "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"} (ReadOnly): Destination Owner Id where Subscription will be accepted.
 * **destinationTenantId**: string {pattern: "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"} (ReadOnly): Destination Tenant Id where Subscription will be accepted.
@@ -176,4 +166,3 @@ For Legacy EA - /billingAccounts/{billingAccountName}/enrollmentAccounts/{enroll
 * **blockSubscriptionsLeavingTenant**: bool: Blocks the leaving of subscriptions from user's tenant.
 * **exemptedPrincipals**: (string {minLength: 36, maxLength: 36, pattern: "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"})[]: List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant.
 * **policyId**: string (ReadOnly): Policy Id.
-

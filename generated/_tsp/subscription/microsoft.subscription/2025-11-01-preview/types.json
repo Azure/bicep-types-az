@@ -51,7 +51,7 @@
       },
       "systemData": {
         "type": {
-          "$ref": "#/19"
+          "$ref": "#/18"
         },
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
@@ -148,7 +148,7 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/18"
+          "$ref": "#/9"
         },
         "flags": 2,
         "description": "Tags for the subscription"
@@ -167,13 +167,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/0"
+      },
+      {
         "$ref": "#/5"
       },
       {
         "$ref": "#/6"
-      },
-      {
-        "$ref": "#/0"
       }
     ]
   },
@@ -213,7 +213,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "PutAliasRequestAdditionalPropertiesTags",
+    "name": "Record",
     "properties": {},
     "additionalProperties": {
       "$ref": "#/0"
@@ -235,6 +235,9 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/0"
+      },
+      {
         "$ref": "#/10"
       },
       {
@@ -242,9 +245,6 @@
       },
       {
         "$ref": "#/12"
-      },
-      {
-        "$ref": "#/0"
       }
     ]
   },
@@ -264,6 +264,9 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/0"
+      },
+      {
         "$ref": "#/14"
       },
       {
@@ -271,19 +274,8 @@
       },
       {
         "$ref": "#/16"
-      },
-      {
-        "$ref": "#/0"
       }
     ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "SubscriptionAliasResponsePropertiesTags",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/0"
-    }
   },
   {
     "$type": "ObjectType",
@@ -298,7 +290,7 @@
       },
       "createdByType": {
         "type": {
-          "$ref": "#/24"
+          "$ref": "#/23"
         },
         "flags": 0,
         "description": "The type of identity that created the resource."
@@ -319,7 +311,7 @@
       },
       "lastModifiedByType": {
         "type": {
-          "$ref": "#/29"
+          "$ref": "#/28"
         },
         "flags": 0,
         "description": "The type of identity that last modified the resource."
@@ -353,6 +345,9 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/19"
+      },
+      {
         "$ref": "#/20"
       },
       {
@@ -360,9 +355,6 @@
       },
       {
         "$ref": "#/22"
-      },
-      {
-        "$ref": "#/23"
       },
       {
         "$ref": "#/0"
@@ -389,6 +381,9 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/24"
+      },
+      {
         "$ref": "#/25"
       },
       {
@@ -396,9 +391,6 @@
       },
       {
         "$ref": "#/27"
-      },
-      {
-        "$ref": "#/28"
       },
       {
         "$ref": "#/0"
@@ -412,151 +404,6 @@
       "$ref": "#/3"
     },
     "readableScopes": 1,
-    "writableScopes": 1
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "default"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Microsoft.Subscription/policies"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "2025-11-01-preview"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Microsoft.Subscription/policies",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 10,
-        "description": "The resource id"
-      },
-      "name": {
-        "type": {
-          "$ref": "#/31"
-        },
-        "flags": 9,
-        "description": "The resource name"
-      },
-      "type": {
-        "type": {
-          "$ref": "#/32"
-        },
-        "flags": 10,
-        "description": "The resource type"
-      },
-      "apiVersion": {
-        "type": {
-          "$ref": "#/33"
-        },
-        "flags": 10,
-        "description": "The resource api version"
-      },
-      "blockSubscriptionsLeavingTenant": {
-        "type": {
-          "$ref": "#/35"
-        },
-        "flags": 4,
-        "description": "Blocks the leaving of subscriptions from user's tenant."
-      },
-      "blockSubscriptionsIntoTenant": {
-        "type": {
-          "$ref": "#/35"
-        },
-        "flags": 4,
-        "description": "Blocks the entering of subscriptions into user's tenant."
-      },
-      "exemptedPrincipals": {
-        "type": {
-          "$ref": "#/37"
-        },
-        "flags": 4,
-        "description": "List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant."
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/38"
-        },
-        "flags": 2,
-        "description": "Tenant policy properties."
-      },
-      "systemData": {
-        "type": {
-          "$ref": "#/19"
-        },
-        "flags": 2,
-        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
-      }
-    }
-  },
-  {
-    "$type": "BooleanType"
-  },
-  {
-    "$type": "StringType",
-    "minLength": 36,
-    "maxLength": 36,
-    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/36"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TenantPolicy",
-    "properties": {
-      "policyId": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "Policy Id."
-      },
-      "blockSubscriptionsLeavingTenant": {
-        "type": {
-          "$ref": "#/35"
-        },
-        "flags": 0,
-        "description": "Blocks the leaving of subscriptions from user's tenant."
-      },
-      "blockSubscriptionsIntoTenant": {
-        "type": {
-          "$ref": "#/35"
-        },
-        "flags": 0,
-        "description": "Blocks the entering of subscriptions into user's tenant."
-      },
-      "exemptedPrincipals": {
-        "type": {
-          "$ref": "#/39"
-        },
-        "flags": 0,
-        "description": "List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant."
-      }
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/36"
-    }
-  },
-  {
-    "$type": "ResourceType",
-    "name": "Microsoft.Subscription/policies@2025-11-01-preview",
-    "body": {
-      "$ref": "#/34"
-    },
-    "readableScopes": 17,
     "writableScopes": 1
   },
   {
@@ -584,35 +431,35 @@
       },
       "name": {
         "type": {
-          "$ref": "#/41"
+          "$ref": "#/30"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/42"
+          "$ref": "#/31"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/43"
+          "$ref": "#/32"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/45"
+          "$ref": "#/34"
         },
         "flags": 0,
         "description": "Target Directory request properties."
       },
       "systemData": {
         "type": {
-          "$ref": "#/19"
+          "$ref": "#/18"
         },
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
@@ -639,7 +486,7 @@
       },
       "subscriptionId": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/35"
         },
         "flags": 2,
         "description": "The id of the subscription being transferred."
@@ -653,7 +500,7 @@
       },
       "acceptedDate": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/37"
         },
         "flags": 2,
         "description": "The UTC date and time when the transfer request was accepted"
@@ -667,21 +514,21 @@
       },
       "sourceOwnerId": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/35"
         },
         "flags": 2,
         "description": "The object id of the user who initiated the transfer request."
       },
       "sourceTenantId": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/35"
         },
         "flags": 2,
         "description": "The id of the tenant where the subscription originally resided."
       },
       "status": {
         "type": {
-          "$ref": "#/50"
+          "$ref": "#/41"
         },
         "flags": 2,
         "description": "Status of the subscription transfer operation."
@@ -700,6 +547,20 @@
     "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
   },
   {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/36"
+      }
+    ]
+  },
+  {
     "$type": "StringLiteralType",
     "value": "Initialized"
   },
@@ -715,16 +576,16 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/47"
-      },
-      {
-        "$ref": "#/48"
-      },
-      {
-        "$ref": "#/49"
-      },
-      {
         "$ref": "#/0"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
       }
     ]
   },
@@ -732,135 +593,236 @@
     "$type": "ResourceType",
     "name": "Microsoft.Subscription/changeTenantRequest@2025-11-01-preview",
     "body": {
-      "$ref": "#/44"
+      "$ref": "#/33"
     },
     "readableScopes": 4,
     "writableScopes": 4
   },
   {
-    "$type": "AnyType"
+    "$type": "StringLiteralType",
+    "value": "default"
   },
   {
-    "$type": "ResourceFunctionType",
-    "name": "acceptChangeTenant",
-    "resourceType": "Microsoft.Subscription/subscriptions",
-    "apiVersion": "2025-11-01-preview",
-    "output": {
-      "$ref": "#/52"
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Subscription/policies"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-11-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Subscription/policies",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "blockSubscriptionsLeavingTenant": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 4,
+        "description": "Blocks the leaving of subscriptions from user's tenant."
+      },
+      "blockSubscriptionsIntoTenant": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 4,
+        "description": "Blocks the entering of subscriptions into user's tenant."
+      },
+      "exemptedPrincipals": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 4,
+        "description": "List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 2,
+        "description": "Tenant policy properties."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/48"
     }
   },
   {
     "$type": "ObjectType",
-    "name": "TargetDirectoryResultProperties",
+    "name": "TenantPolicy",
     "properties": {
-      "destinationTenantId": {
-        "type": {
-          "$ref": "#/46"
-        },
-        "flags": 2,
-        "description": "Destination Tenant Id where Subscription will be accepted."
-      },
-      "destinationOwnerId": {
-        "type": {
-          "$ref": "#/46"
-        },
-        "flags": 2,
-        "description": "Destination Owner Id where Subscription will be accepted."
-      },
-      "subscriptionId": {
-        "type": {
-          "$ref": "#/46"
-        },
-        "flags": 2,
-        "description": "The id of the subscription being transferred."
-      },
-      "createdDate": {
+      "policyId": {
         "type": {
           "$ref": "#/0"
         },
         "flags": 2,
-        "description": "The UTC date and time when the transfer request was created"
+        "description": "Policy Id."
       },
-      "acceptedDate": {
+      "blockSubscriptionsLeavingTenant": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/47"
         },
-        "flags": 2,
-        "description": "The UTC date and time when the transfer request was accepted"
+        "flags": 0,
+        "description": "Blocks the leaving of subscriptions from user's tenant."
       },
-      "sourceOwnerEmail": {
+      "blockSubscriptionsIntoTenant": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/47"
         },
-        "flags": 2,
-        "description": "The email address of the user who initiated the transfer request. If the request was generated by a Service Principal, this field may be null."
+        "flags": 0,
+        "description": "Blocks the entering of subscriptions into user's tenant."
       },
-      "sourceOwnerId": {
+      "exemptedPrincipals": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/51"
         },
-        "flags": 2,
-        "description": "The object id of the user who initiated the transfer request."
-      },
-      "sourceTenantId": {
-        "type": {
-          "$ref": "#/46"
-        },
-        "flags": 2,
-        "description": "The id of the tenant where the subscription originally resided."
-      },
-      "status": {
-        "type": {
-          "$ref": "#/58"
-        },
-        "flags": 2,
-        "description": "Status of the subscription transfer operation."
-      },
-      "expiresOn": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "Subscription Initiate Request Expiry time"
+        "flags": 0,
+        "description": "List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant."
       }
     }
   },
   {
-    "$type": "StringLiteralType",
-    "value": "Initialized"
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/48"
+    }
   },
   {
-    "$type": "StringLiteralType",
-    "value": "InProgress"
+    "$type": "ResourceType",
+    "name": "Microsoft.Subscription/policies@2025-11-01-preview",
+    "body": {
+      "$ref": "#/46"
+    },
+    "readableScopes": 17,
+    "writableScopes": 1
   },
   {
-    "$type": "StringLiteralType",
-    "value": "Completed"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/55"
-      },
-      {
-        "$ref": "#/56"
-      },
-      {
-        "$ref": "#/57"
-      },
-      {
-        "$ref": "#/0"
+    "$type": "ObjectType",
+    "name": "CanceledSubscriptionId",
+    "properties": {
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The ID of the canceled subscription"
       }
-    ]
+    }
   },
   {
     "$type": "ResourceFunctionType",
-    "name": "changeTenantStatus",
-    "resourceType": "Microsoft.Subscription/subscriptions",
+    "name": "cancel",
+    "resourceType": "Microsoft.Subscription",
     "apiVersion": "2025-11-01-preview",
     "output": {
-      "$ref": "#/54"
+      "$ref": "#/53"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubscriptionName",
+    "properties": {
+      "subscriptionName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "New subscription name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RenamedSubscriptionId",
+    "properties": {
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The ID of the subscriptions that is being renamed"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "rename",
+    "resourceType": "Microsoft.Subscription",
+    "apiVersion": "2025-11-01-preview",
+    "output": {
+      "$ref": "#/56"
+    },
+    "input": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnabledSubscriptionId",
+    "properties": {
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The ID of the subscriptions that is being enabled"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "enable",
+    "resourceType": "Microsoft.Subscription",
+    "apiVersion": "2025-11-01-preview",
+    "output": {
+      "$ref": "#/58"
     }
   },
   {
@@ -896,7 +858,7 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/62"
+          "$ref": "#/9"
         },
         "flags": 0,
         "description": "Tags for the subscription"
@@ -904,12 +866,7 @@
     }
   },
   {
-    "$type": "ObjectType",
-    "name": "AcceptOwnershipRequestPropertiesTags",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/0"
-    }
+    "$type": "AnyType"
   },
   {
     "$type": "ResourceFunctionType",
@@ -917,92 +874,144 @@
     "resourceType": "Microsoft.Subscription/subscriptions",
     "apiVersion": "2025-11-01-preview",
     "output": {
-      "$ref": "#/52"
+      "$ref": "#/62"
     },
     "input": {
       "$ref": "#/60"
     }
   },
   {
+    "$type": "ResourceFunctionType",
+    "name": "acceptChangeTenant",
+    "resourceType": "Microsoft.Subscription/subscriptions",
+    "apiVersion": "2025-11-01-preview",
+    "output": {
+      "$ref": "#/62"
+    }
+  },
+  {
     "$type": "ObjectType",
-    "name": "CanceledSubscriptionId",
+    "name": "TargetDirectoryResultProperties",
     "properties": {
+      "destinationTenantId": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 2,
+        "description": "Destination Tenant Id where Subscription will be accepted."
+      },
+      "destinationOwnerId": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 2,
+        "description": "Destination Owner Id where Subscription will be accepted."
+      },
       "subscriptionId": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 2,
+        "description": "The id of the subscription being transferred."
+      },
+      "createdDate": {
         "type": {
           "$ref": "#/0"
         },
         "flags": 2,
-        "description": "The ID of the canceled subscription"
-      }
-    }
-  },
-  {
-    "$type": "ResourceFunctionType",
-    "name": "cancel",
-    "resourceType": "Microsoft.Subscription",
-    "apiVersion": "2025-11-01-preview",
-    "output": {
-      "$ref": "#/64"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "EnabledSubscriptionId",
-    "properties": {
-      "subscriptionId": {
+        "description": "The UTC date and time when the transfer request was created"
+      },
+      "acceptedDate": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "The UTC date and time when the transfer request was accepted"
+      },
+      "sourceOwnerEmail": {
         "type": {
           "$ref": "#/0"
         },
         "flags": 2,
-        "description": "The ID of the subscriptions that is being enabled"
-      }
-    }
-  },
-  {
-    "$type": "ResourceFunctionType",
-    "name": "enable",
-    "resourceType": "Microsoft.Subscription",
-    "apiVersion": "2025-11-01-preview",
-    "output": {
-      "$ref": "#/66"
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "SubscriptionName",
-    "properties": {
-      "subscriptionName": {
+        "description": "The email address of the user who initiated the transfer request. If the request was generated by a Service Principal, this field may be null."
+      },
+      "sourceOwnerId": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/35"
         },
-        "flags": 0,
-        "description": "New subscription name"
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "RenamedSubscriptionId",
-    "properties": {
-      "subscriptionId": {
+        "flags": 2,
+        "description": "The object id of the user who initiated the transfer request."
+      },
+      "sourceTenantId": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 2,
+        "description": "The id of the tenant where the subscription originally resided."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 2,
+        "description": "Status of the subscription transfer operation."
+      },
+      "expiresOn": {
         "type": {
           "$ref": "#/0"
         },
         "flags": 2,
-        "description": "The ID of the subscriptions that is being renamed"
+        "description": "Subscription Initiate Request Expiry time"
       }
     }
   },
   {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/36"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Initialized"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      }
+    ]
+  },
+  {
     "$type": "ResourceFunctionType",
-    "name": "rename",
-    "resourceType": "Microsoft.Subscription",
+    "name": "changeTenantStatus",
+    "resourceType": "Microsoft.Subscription/subscriptions",
     "apiVersion": "2025-11-01-preview",
     "output": {
-      "$ref": "#/69"
-    },
-    "input": {
-      "$ref": "#/68"
+      "$ref": "#/65"
     }
   }
 ]

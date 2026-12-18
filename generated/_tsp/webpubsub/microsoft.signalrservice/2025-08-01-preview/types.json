@@ -2117,7 +2117,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/184"
+          "$ref": "#/183"
         },
         "flags": 0,
         "description": "Get or set the user assigned identities"
@@ -2169,6 +2169,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/184"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "UserAssignedIdentityProperty",
     "properties": {
       "principalId": {
@@ -2185,14 +2193,6 @@
         "flags": 2,
         "description": "Get the client id for the user assigned identity"
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/183"
     }
   },
   {

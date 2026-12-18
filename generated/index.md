@@ -40768,26 +40768,26 @@
 
 ## microsoft.subscription
 ### microsoft.subscription/aliases
-* **Link**: [2019-10-01-preview](subscription/microsoft.subscription/2019-10-01-preview/types.md#resource-microsoftsubscriptionaliases2019-10-01-preview)
-* **Link**: [2020-09-01](subscription/microsoft.subscription/2020-09-01/types.md#resource-microsoftsubscriptionaliases2020-09-01)
-* **Link**: [2021-10-01](subscription/microsoft.subscription/2021-10-01/types.md#resource-microsoftsubscriptionaliases2021-10-01)
-* **Link**: [2024-08-01-preview](subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionaliases2024-08-01-preview)
-* **Link**: [2025-11-01-preview](subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionaliases2025-11-01-preview)
+* **Link**: [2019-10-01-preview](_legacy/subscription/microsoft.subscription/2019-10-01-preview/types.md#resource-microsoftsubscriptionaliases2019-10-01-preview)
+* **Link**: [2020-09-01](_legacy/subscription/microsoft.subscription/2020-09-01/types.md#resource-microsoftsubscriptionaliases2020-09-01)
+* **Link**: [2021-10-01](_legacy/subscription/microsoft.subscription/2021-10-01/types.md#resource-microsoftsubscriptionaliases2021-10-01)
+* **Link**: [2024-08-01-preview](_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionaliases2024-08-01-preview)
+* **Link**: [2025-11-01-preview](_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionaliases2025-11-01-preview)
 
 ### microsoft.subscription/changetenantrequest
-* **Link**: [2024-08-01-preview](subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionchangetenantrequest2024-08-01-preview)
-* **Link**: [2025-11-01-preview](subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionchangetenantrequest2025-11-01-preview)
+* **Link**: [2024-08-01-preview](_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionchangetenantrequest2024-08-01-preview)
+* **Link**: [2025-11-01-preview](_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionchangetenantrequest2025-11-01-preview)
 
 ### microsoft.subscription/policies
-* **Link**: [2021-10-01](subscription/microsoft.subscription/2021-10-01/types.md#resource-microsoftsubscriptionpolicies2021-10-01)
-* **Link**: [2024-08-01-preview](subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionpolicies2024-08-01-preview)
-* **Link**: [2025-11-01-preview](subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionpolicies2025-11-01-preview)
+* **Link**: [2021-10-01](_legacy/subscription/microsoft.subscription/2021-10-01/types.md#resource-microsoftsubscriptionpolicies2021-10-01)
+* **Link**: [2024-08-01-preview](_legacy/subscription/microsoft.subscription/2024-08-01-preview/types.md#resource-microsoftsubscriptionpolicies2024-08-01-preview)
+* **Link**: [2025-11-01-preview](_tsp/subscription/microsoft.subscription/2025-11-01-preview/types.md#resource-microsoftsubscriptionpolicies2025-11-01-preview)
 
 ### microsoft.subscription/subscriptiondefinitions
-* **Link**: [2017-11-01-preview](subscription/microsoft.subscription/2017-11-01-preview/types.md#resource-microsoftsubscriptionsubscriptiondefinitions2017-11-01-preview)
+* **Link**: [2017-11-01-preview](_legacy/subscription/microsoft.subscription/2017-11-01-preview/types.md#resource-microsoftsubscriptionsubscriptiondefinitions2017-11-01-preview)
 
 ### microsoft.subscription/subscriptionoperations
-* **Link**: [2017-11-01-preview](subscription/microsoft.subscription/2017-11-01-preview/types.md#resource-microsoftsubscriptionsubscriptionoperations2017-11-01-preview)
+* **Link**: [2017-11-01-preview](_legacy/subscription/microsoft.subscription/2017-11-01-preview/types.md#resource-microsoftsubscriptionsubscriptionoperations2017-11-01-preview)
 
 ## microsoft.subscriptions.admin
 ### microsoft.subscriptions.admin/delegatedproviders

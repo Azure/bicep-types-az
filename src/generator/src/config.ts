@@ -16,6 +16,7 @@ const config: GeneratorConfig = {
     storagecache: true,
     storagediscovery: true,
     storagesync: true,
+    subscription: true,
     support: true,
     terraform: true,
     verifiedid: true,

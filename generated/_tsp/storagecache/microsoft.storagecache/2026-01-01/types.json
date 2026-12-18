@@ -1342,7 +1342,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/103"
         },
         "flags": 0,
         "description": "A dictionary where each key is a user assigned identity resource ID, and each key's value is an empty dictionary."
@@ -1370,6 +1370,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/104"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "userAssignedIdentitiesValue",
     "properties": {
       "principalId": {
@@ -1386,14 +1394,6 @@
         "flags": 2,
         "description": "The client ID of the user-assigned identity."
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/103"
     }
   },
   {
@@ -3738,7 +3738,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/103"
         },
         "flags": 0,
         "description": "A dictionary where each key is a user assigned identity resource ID, and each key's value is an empty dictionary."

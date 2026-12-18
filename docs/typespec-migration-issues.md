@@ -79,7 +79,7 @@ All 12 should be re-tested after #2942 merges; some also noted secondary issues 
 | `policyinsights` | #2933 | Final project emitted only actions, overwriting earlier 2018-07-01-preview remediations/functions | Unblocked by #2942 — needs re-test |
 | `portalservices` | #2933 | Extensions project overwrote copilot settings project output | Unblocked by #2942 — needs re-test |
 | `security` | #2934 | 35 ARM projects overwrote `_tsp/security` | Unblocked by #2942 — needs re-test |
-| `workloads` | #2932 | 3 ARM projects overwrote output; remaining SAP Virtual Instance also lost metadata actions and added required inputs | Partially unblocked by #2942 — needs re-test |
+| `workloads` | #2932 | 3 ARM projects overwrote output; remaining SAP Virtual Instance also lost metadata actions and added required inputs | Retested after #2942: project outputs merge, but 21 indexed entries are still missing, including connector and monitor resources and SAP metadata actions |
 
 ### 2. Blocked by emitter bugs fixed in #2942 from other batches (16 base paths)
 
@@ -102,9 +102,9 @@ These were skipped in batches that did not have another batch's emitter fix. Re-
 | `postgresqlhsc` | #2933 | Missing `serverGroupsv2/coordinatorConfigurations` and `privateEndpointConnections` | Library-namespace resource discovery | Needs re-test after #2942 |
 | `saas` | #2934 | Tenant resource marked writable despite exposing only PATCH/DELETE | `PUT`-only write detection | Needs re-test after #2942 |
 | `scvmm` | #2934 | Extension scopes narrowed and wire-cased checkpoint/storage QoS fields dropped | Unified `getScopeFromPath` & `resolveEncodedName` | Needs re-test after #2942 |
-| `subscription` | #2932 | Tenant-policy lost a scope; `acceptChangeTenant` and `changeTenantStatus` not preserved under indexed names | Unified `getScopeFromPath` & route action names | Needs re-test after #2942 |
+| `subscription` | #2932 | Tenant-policy lost a scope; `acceptChangeTenant` and `changeTenantStatus` not preserved under indexed names | Unified `getScopeFromPath` & route action names | Retested after #2942: migrated with scopes and actions preserved |
 
-### 3. No ARM resources emitted by TypeSpec (6 base paths)
+### 3. No ARM resources emitted by TypeSpec (5 base paths)
 
 These cannot be migrated until the upstream TypeSpec specs define ARM resources using standard ARM templates.
 
@@ -115,9 +115,8 @@ These cannot be migrated until the upstream TypeSpec specs define ARM resources 
 | `frontdoor` | #2937 | Defines a local `model Resource` instead of ARM library templates; no ARM resources registered | Upstream spec / emitter gap |
 | `purviewpolicy` | #2941 | TypeSpec compiles with `no-arm-resources` | Upstream spec (stay on AutoRest) |
 | `solutions` | #2934 | TypeSpec completes without emitting ARM resource types | Upstream spec (stay on AutoRest) |
-| `trafficmanager` | #2932 | Emits provider functions only; no deployable/readable ARM resources | Upstream spec / emitter gap |
 
-### 4. Open emitter gaps & spec coverage/contract regressions (25 base paths)
+### 4. Open emitter gaps & spec coverage/contract regressions (26 base paths)
 
 These need further investigation (either new emitter fixes or upstream TypeSpec spec fixes / conscious contract decisions).
 
@@ -145,6 +144,7 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `servicelinker` | #2934 | Drops indexed connector resources/actions, narrows scopes (partially addressed in #2942), changes discriminator contracts | Resource/action discovery & schema | Open |
 | `sql` | #2934 | Drops 48 indexed resources/functions (SQL Agent, Automatic Tuning, etc.) and changes integer types to strings | Spec coverage & schema diff | Open |
 | `storage` | #2934 | Narrows inventory and management policy names from arbitrary strings to singleton literals across 5 versions | Singleton literal vs. string name | Open |
-| `storagemover` | #2932 | Credential discriminators narrowed from extensible strings to specific literals | Spec-level decision (TypeSpec vs. Swagger) | Open |
-| `vmware` | #2932 | Location and service-component actions lost (partially addressed in #2942); script-execution parameters acquire required fields | Action discovery & schema diff | Open |
-| `web` | #2932 | Overlapping `2025-03-01` version drops site/slot, config, and workflow resources/actions and changes scope/writeability | Spec coverage / resource discovery | Open |
+| `storagemover` | #2932 | Credential discriminators narrowed from extensible strings to specific literals | Spec-level decision (TypeSpec vs. Swagger) | Retested after #2942: 11 union removals |
+| `trafficmanager` | #2932 | TypeSpec now emits ARM resources, but geography hierarchies, endpoint child types, and other entries are still missing | Spec coverage / resource discovery | Retested after #2942: 10 indexed entries removed |
+| `vmware` | #2932 | Location and service-component actions are preserved, but writable `scriptExecutions.properties.namedOutputs` values narrow from `any` to objects | Spec contract (TypeSpec vs. Swagger) | Retested after #2942: writable contract still narrows |
+| `web` | #2932 | Overlapping `2025-03-01` version drops site/slot, config, and workflow resources/actions and changes scope/writeability | Spec coverage / resource discovery | Retested after #2942: 25 indexed entries removed and 4 breaking scope/flag changes |
