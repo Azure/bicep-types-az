@@ -13,6 +13,19 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    saas: true,
+    scvmm: true,
+    search: true,
+    serialconsole: true,
+    servicefabric: true,
+    servicelinker: true,
+    servicenetworking: true,
+    signalr: true,
+    sovereign: true,
+    sphere: true,
+    splitio: true,
+    sqlvirtualmachine: true,
+    storageactions: true,
   }
 }
 
