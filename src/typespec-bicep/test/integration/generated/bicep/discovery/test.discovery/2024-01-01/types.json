@@ -878,6 +878,173 @@
     "writableScopes": 8
   },
   {
+    "$type": "StringLiteralType",
+    "value": "key"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.Discovery/vaults/credentials"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.Discovery/vaults/credentials",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KeyCredentialProperties",
+    "properties": {
+      "keyValue": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "password"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.Discovery/vaults/credentials"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.Discovery/vaults/credentials",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PasswordCredentialProperties",
+    "properties": {
+      "password": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "test.discovery/vaults/credentials",
+    "discriminator": "name",
+    "baseProperties": {},
+    "elements": {
+      "key": {
+        "$ref": "#/69"
+      },
+      "password": {
+        "$ref": "#/74"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.Discovery/vaults/credentials@2024-01-01",
+    "body": {
+      "$ref": "#/76"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
     "$type": "ObjectType",
     "name": "ApproveRequest",
     "properties": {
@@ -936,10 +1103,10 @@
     "resourceType": "Test.Discovery/locations/transfers",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/67"
+      "$ref": "#/79"
     },
     "input": {
-      "$ref": "#/66"
+      "$ref": "#/78"
     }
   },
   {
@@ -951,7 +1118,7 @@
     "resourceType": "Test.Discovery/widgets",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/69"
+      "$ref": "#/81"
     }
   },
   {
@@ -960,10 +1127,10 @@
     "resourceType": "Test.Discovery",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/66"
+      "$ref": "#/78"
     },
     "input": {
-      "$ref": "#/66"
+      "$ref": "#/78"
     }
   },
   {
@@ -984,10 +1151,10 @@
     "resourceType": "Test.Discovery",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/72"
+      "$ref": "#/84"
     },
     "input": {
-      "$ref": "#/69"
+      "$ref": "#/81"
     }
   }
 ]

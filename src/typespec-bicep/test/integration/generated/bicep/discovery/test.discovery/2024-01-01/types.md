@@ -55,6 +55,32 @@
 * **tags**: [Record](#record): Resource tags.
 * **type**: 'Test.Discovery/vaults' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.Discovery/vaults/credentials@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+* **Discriminator**: name
+
+### Base Properties
+
+### Test.Discovery/vaults/credentials
+#### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: 'key' (Required, DeployTimeConstant): The resource name
+* **properties**: [KeyCredentialProperties](#keycredentialproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.Discovery/vaults/credentials' (ReadOnly, DeployTimeConstant): The resource type
+
+### Test.Discovery/vaults/credentials
+#### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: 'password' (Required, DeployTimeConstant): The resource name
+* **properties**: [PasswordCredentialProperties](#passwordcredentialproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.Discovery/vaults/credentials' (ReadOnly, DeployTimeConstant): The resource type
+
+
 ## Resource Test.Discovery/vaults/privateEndpointConnections@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
@@ -125,6 +151,14 @@
 ## HashResult
 ### Properties
 * **hash**: string
+
+## KeyCredentialProperties
+### Properties
+* **keyValue**: string
+
+## PasswordCredentialProperties
+### Properties
+* **password**: string
 
 ## PrivateEndpoint
 ### Properties

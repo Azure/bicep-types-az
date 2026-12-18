@@ -367,6 +367,20 @@ describe("separate request and response models", () => {
 });
 
 describe("scope validation tests", () => {
+  it("emits singletons sharing a resource type as a discriminated union on name", async () => {
+    const types = readTypesJson(await readFile(path.join(outputBaseDir, "bicep/discovery/test.discovery/2024-01-01/types.json"), "utf8"));
+    const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Discovery/vaults/credentials@2024-01-01");
+    if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+      throw new Error("Expected a credentials resource");
+    }
+    const body = types[resource.body.index];
+    if (body.type !== TypeBaseKind.DiscriminatedObjectType) {
+      throw new Error("Expected a discriminated object");
+    }
+    expect(body.discriminator).toBe("name");
+    expect(Object.keys(body.elements).sort()).toEqual(["key", "password"]);
+  });
+
   it("should generate modern scope properties (readableScopes/writableScopes)", async () => {
     // Find the generated types.json for Test.Rp1
     const typesJsonPath = path.join(outputBaseDir, "bicep/basic/test.rp1/2021-10-31/types.json");
