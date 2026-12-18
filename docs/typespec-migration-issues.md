@@ -1,0 +1,150 @@
+# TypeSpec Migration Issues & Fix Status
+
+Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bicep`), and per-service issues encountered while migrating Azure resource providers from AutoRest/Swagger to TypeSpec (sample PR #2929, batch PRs #2931–#2941, and consolidated fixes PR #2942).
+
+## Summary
+
+- **Batch migration coverage (#2931–#2941):** 156 of 215 base paths migrated; 59 skipped.
+- **Consolidated fixes PR (#2942):** Resolves the multi-project output collision bug, data-plane project filtering, semantic diff discriminated-element comparison, and all emitter fixes discovered across #2929 and #2931–#2941.
+- **Expected impact of #2942 on skipped services:** Many of the 59 skipped base paths were blocked by bugs fixed in #2942 (12 by multi-project output overwrites alone, plus additional services blocked by emitter fixes that lived in other batch branches) and should be re-tested once rebased on #2942.
+
+---
+
+## Fixes Status
+
+### Generator & Semantic Diff (`src/generator`)
+
+| Issue | Fix | Status |
+| --- | --- | --- |
+| Multiple TypeSpec projects under one `basePath` overwrote each other's output (`replaceRecursive` wiped `_tsp/<basePath>` per project) and collided when emitting the same `<provider>/<api-version>/types.json` (e.g. `applicationinsights`, `alertsmanagement`, `awsconnector`) | Clear each shared `outputDir` once up-front and merge outputs via `mergeTypeSpecOutput` / `mergeTypeFiles` (rebasing `TypeReference` indices, regenerating `types.md`, appending `log.out`) | Fixed in #2942 |
+| Data-plane TypeSpec projects under mixed service folders were picked up for ARM generation | Skip projects under `data-plane` paths or with `azure-resource-provider-folder: "data-plane"` in `tspconfig.yaml` (preserving `<Service>.Management` projects) | Fixed in #2942 |
+| Semantic diff reported false-positive missing base properties on discriminated elements after subtype deduplication | Merge inherited base properties into each discriminated element before comparing (`compareElement`) | Fixed in #2942 |
+
+### TypeSpec Emitter — Path, Scope & Action Helpers (`src/typespec-bicep/src/resource-helpers.ts`)
+
+| Issue | Fix | Status |
+| --- | --- | --- |
+| Unconstrained `{scope}/providers/...` and `{resourceUri}/providers/...` routes narrowed to `Extension` instead of all scopes | Unified `getScopeFromPath` using parent-scope classification: unconstrained `{scope}`/`{resourceUri}` → `All`, management groups and direct children → `Tenant`, nested `/providers/` → `Extension`, `/subscriptions/{id}/resourceGroups/{name}` → `Subscription` | Fixed in #2942 |
+| Nested extension resources and actions extracted the first `/providers/` segment instead of the target provider | Use the last `/providers/` segment in `getTypeSegmentsFromPath`, `getActionTypeSegmentsFromPath`, and `getProviderNamespaceFromPath` | Fixed in #2942 |
+| `/subscriptions/{id}/resourceGroups/{name}` routes not mapped to `Microsoft.Resources/resourceGroups` | Added `isResourceGroupPath` and `resourceGroups` handling in `getResolvedTypeSegments` | Fixed in #2942 |
+| Location-scoped provider actions (e.g. `/subscriptions/{id}/providers/{ns}/locations/{loc}/...`) emitted against the provider root instead of `<ns>/locations` | Extract `locations` segment in `getActionTypeSegmentsFromPath` and attach `resourceType` on `ProviderOperationDefinition` | Fixed in #2942 |
+| Parameterized provider namespaces (`{providerNamespace}`) and nested action paths (`.../action` under child routes) produced invalid or missing types | Added `hasParameterizedProviderNamespace`, `getActionNameFromPath`, `isProviderOrResourceActionPath`, and `getNestedActionTypeSegments` | Fixed in #2942 |
+
+### TypeSpec Emitter — Resource & Action Discovery (`src/typespec-bicep/src/resources.ts`)
+
+| Issue | Fix | Status |
+| --- | --- | --- |
+| Client-language-only operations (`@Azure.ClientGenerator.Core.scope("csharp")`) polluted resource/action discovery | Filter out client-language-only operations from `httpOperations`, `resolvedResources`, and `getResolvedScopes` | Fixed in #2942 |
+| ARM resources defined in imported library namespaces (e.g. `PrivateEndpoints<>` / shared ARM templates) were missed | Discover library-namespace resources via `getUsedLibraryNamespaces` and `getRestResourceOperation`, defaulting `armProviderNamespace` to the service namespace | Fixed in #2942 |
+| PATCH-only resources were marked writable; POST `createOrUpdate` operations were misclassified as writes | Require `verb === "put"` for write operations (`isWriteOperation`), making PATCH-only resources read-only and POST `createOrUpdate` an action | Fixed in #2942 |
+| Constant-name child resources, multi-parent / alternate collection paths, singleton lifecycle routes, and `@parentResource` chains were missed or leaked across sibling types | Updated `resolvedRepresentsModel` and per-type `buildResourcePaths`, processing resources with resolved matches before fallbacks | Fixed in #2942 |
+| PUT-only alias sub-resources, `@customAzureResource` models, ARM envelope GET-only routes, and non-ARM-resource PUT routes (e.g. Key Vault `accessPolicies`) were dropped | Added explicit discovery passes for each pattern | Fixed in #2942 |
+| Data-plane services (without `@armProviderNamespace`) emitted `Azure.Core` actions as ARM functions | Skip action discovery when `serviceProviderNamespace` is absent | Fixed in #2942 |
+| Actions were emitted under TypeSpec operation names instead of route action names, or missed when namespace-level, nested, bare-routed, duplicated, or on non-deployable resources | Use route action names and provider namespaces; emit namespace-level, nested, non-deployable, and remaining unresolved POST actions while skipping collection actions, parameterized segments, and `microsoft.thiswillbereplaced` | Fixed in #2942 |
+
+### TypeSpec Emitter — Type Generation (`src/typespec-bicep/src/type-generator.ts`)
+
+| Issue | Fix | Status |
+| --- | --- | --- |
+| Non-string `@encode` wire types (e.g. `@encode("seconds", int32) duration`, `unixTimestamp`) were emitted as `string` | Added `parseEncodedWireType` for both properties and scalars | Fixed in #2942 |
+| Named array models (`model Foo is Bar[]`) and model-level `@minItems`/`@maxItems` were emitted as objects or lost constraints | Use `isArrayModelType(model)` and read `getMinItems`/`getMaxItems` from both property and model | Fixed in #2942 |
+| `@encodedName("application/json", ...)` wire names were ignored on properties and discriminators | Resolve JSON wire names with `resolveEncodedName` in `getAllProperties` and `getDiscriminatorProperty` | Fixed in #2942 |
+| `@path` parameters on `@customAzureResource` models and `never` properties (e.g. `ProxyResource<never>`) appeared in resource bodies | Skip `isPathParam` properties in `processResourceBody` and `isNeverType` properties in `parseObjectProperty` | Fixed in #2942 |
+| Non-deployable resources (`writableScopes === ScopeType.None`) emitted writable top-level properties | Mark top-level properties read-only when `descriptor.writableScopes === ScopeType.None` | Fixed in #2942 |
+| Constraints (`@secret`, `@pattern`, length/numeric/array bounds, `@encode`) on nullable `T \| null` properties were dropped; float bounds were unrounded | Apply constraints to the non-null member in `parseConstrainedPropertyType`; round float bounds inward via `Math.ceil`/`Math.floor` | Fixed in #2942 |
+| `UnionVariant` and `ModelProperty` type references fell back to `any` | Unwrap `type.type` in `parseType` | Fixed in #2942 |
+| Inherited `Record` / indexer `additionalProperties` from `baseModel` were lost | Walk `baseModel` chain via `getInheritedIndexer` | Fixed in #2942 |
+| Legacy `x-ms-secret` OpenAPI extension was not treated as `{sensitive}` | Check `getExtensions(program, prop).get("x-ms-secret") === true` | Fixed in #2942 |
+| Discriminated subtypes duplicated base-model properties; discriminated resources included the discriminator in base properties | Exclude ancestor properties in `variantDefinitions` / `excludedAncestors` and skip discriminator in resource base properties | Fixed in #2942 |
+| Same-`(type, constantName)` multi-scope definitions or action-only duplicate definitions caused resources to be skipped | Collapse same-`(type, constantName)` definitions via `collapseDefinitionScopes` (keeping the more derived `properties` model) and prefer definitions with `hasPathLifecycle !== false` | Fixed in #2942 |
+
+---
+
+## Skipped Base Paths from Batch PRs (#2931–#2941)
+
+### 1. Blocked by multi-project output overwrites (12 base paths)
+
+All 12 should be re-tested after #2942 merges; some also noted secondary issues to verify on re-run.
+
+| Base path | Batch PR | Original reason | Status |
+| --- | --- | --- | --- |
+| `containerregistry` | #2931 | Registry Tasks overwrote Registry output (24 dropped contracts) | Unblocked by #2942 — needs re-test |
+| `containerservice` | #2931 | Multiple TypeSpec projects overwrote each other (184 missing entries) | Unblocked by #2942 — needs re-test |
+| `contosowidgetmanager` | #2931 | Second TypeSpec project overwrote ARM project output | Unblocked by #2942 — needs re-test |
+| `cost-management` | #2931 | Price Estimation overwrote Cost Management ARM output | Unblocked by #2942 — needs re-test |
+| `gcpconnector` | #2937 | 7 projects emitting the same provider/API version overwrote `_tsp/gcpconnector` | Unblocked by #2942 — needs re-test |
+| `guestconfiguration` | #2937 | Multiple projects overwrote `_tsp/guestconfiguration` | Unblocked by #2942 — needs re-test |
+| `kubernetesconfiguration` | #2935 | 7 ARM projects overwrote `_tsp/kubernetesconfiguration` | Unblocked by #2942 — needs re-test |
+| `networksecurity` | #2933 | `agentFabric` and `neuroShield` overwrote output; `etag` wire-name casing also changed (also fixed in #2942) | Unblocked by #2942 — needs re-test |
+| `policyinsights` | #2933 | Final project emitted only actions, overwriting earlier 2018-07-01-preview remediations/functions | Unblocked by #2942 — needs re-test |
+| `portalservices` | #2933 | Extensions project overwrote copilot settings project output | Unblocked by #2942 — needs re-test |
+| `security` | #2934 | 35 ARM projects overwrote `_tsp/security` | Unblocked by #2942 — needs re-test |
+| `workloads` | #2932 | 3 ARM projects overwrote output; remaining SAP Virtual Instance also lost metadata actions and added required inputs | Partially unblocked by #2942 — needs re-test |
+
+### 2. Blocked by emitter bugs fixed in #2942 from other batches (16 base paths)
+
+These were skipped in batches that did not have another batch's emitter fix. Re-test after #2942 merges to see which are fully resolved vs. still have residual diffs.
+
+| Base path | Batch PR | Original reason | Related #2942 fix | Status |
+| --- | --- | --- | --- | --- |
+| `advisor` | #2936 | Missing `configurations` resource and `generateRecommendations`/`predict` provider functions | Action discovery & resource discovery | Needs re-test after #2942 |
+| `apimanagement` | #2936 | `aigateways`, `privateEndpointConnections`/`privateLinkResources` skipped (name type); 17 resources missing | Library-namespace discovery & multi-project merge | Needs re-test after #2942 |
+| `app` | #2936 | Missing `detectorProperties`, containerApps `start`/`stop`, provider functions, `privateLinkResources@2026-07-01` | Library-namespace discovery, actions & multi-project merge | Needs re-test after #2942 |
+| `appcomplianceautomation` | #2936 | 6 provider-level functions missing | Provider action discovery | Needs re-test after #2942 |
+| `appconfiguration` | #2936 | Missing `snapshots`, `locations` `checkNameAvailability`, NSP `reconcile` | Location-scoped & resource action discovery | Needs re-test after #2942 |
+| `attestation` | #2936 | Missing `privateEndpointConnections@2021-06-01` (name type) | Library-namespace resource discovery | Needs re-test after #2942 |
+| `authorization` | #2936 | Missing accessReview actions and `roleDefinitions@2022-04-01` | Action discovery, unified scopes & multi-project merge | Needs re-test after #2942 |
+| `azure-native-integrations` | #2936 | Missing `activateSaaS` provider function | Provider action discovery | Needs re-test after #2942 |
+| `confluent` | #2931 | Agreements and 74 organization access/validation functions missing | Action & resource discovery | Needs re-test after #2942 |
+| `consumption` | #2931 | Budget, Credits, and Price Sheet scopes narrowed | Unified `getScopeFromPath` (`{scope}` → `All`) | Needs re-test after #2942 |
+| `datadog` | #2931 | Agreements and `activateSaaS` provider function missing | Provider action discovery | Needs re-test after #2942 |
+| `postgresql` | #2933 | Missing `flexibleServers/privateEndpointConnections` across 5 versions | Library-namespace (`PrivateEndpoints<>`) discovery | Needs re-test after #2942 |
+| `postgresqlhsc` | #2933 | Missing `serverGroupsv2/coordinatorConfigurations` and `privateEndpointConnections` | Library-namespace resource discovery | Needs re-test after #2942 |
+| `saas` | #2934 | Tenant resource marked writable despite exposing only PATCH/DELETE | `PUT`-only write detection | Needs re-test after #2942 |
+| `scvmm` | #2934 | Extension scopes narrowed and wire-cased checkpoint/storage QoS fields dropped | Unified `getScopeFromPath` & `resolveEncodedName` | Needs re-test after #2942 |
+| `subscription` | #2932 | Tenant-policy lost a scope; `acceptChangeTenant` and `changeTenantStatus` not preserved under indexed names | Unified `getScopeFromPath` & route action names | Needs re-test after #2942 |
+
+### 3. No ARM resources emitted by TypeSpec (6 base paths)
+
+These cannot be migrated until the upstream TypeSpec specs define ARM resources using standard ARM templates.
+
+| Base path | Batch PR | Reason | Status |
+| --- | --- | --- | --- |
+| `ai` | #2936 | Data-plane TypeSpec projects only; no ARM resources | Upstream spec (stay on AutoRest) |
+| `commerce` | #2940 | TypeSpec compiles with `no-arm-resources` (`main` also only has `log.out`) | Upstream spec (stay on AutoRest) |
+| `frontdoor` | #2937 | Defines a local `model Resource` instead of ARM library templates; no ARM resources registered | Upstream spec / emitter gap |
+| `purviewpolicy` | #2941 | TypeSpec compiles with `no-arm-resources` | Upstream spec (stay on AutoRest) |
+| `solutions` | #2934 | TypeSpec completes without emitting ARM resource types | Upstream spec (stay on AutoRest) |
+| `trafficmanager` | #2932 | Emits provider functions only; no deployable/readable ARM resources | Upstream spec / emitter gap |
+
+### 4. Open emitter gaps & spec coverage/contract regressions (25 base paths)
+
+These need further investigation (either new emitter fixes or upstream TypeSpec spec fixes / conscious contract decisions).
+
+| Base path | Batch PR | Issue | Category | Status |
+| --- | --- | --- | --- | --- |
+| `applicationinsights` | #2936 | Missing `workbooks/revisions@2023-06-01` | Resource discovery / spec coverage | Open |
+| `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23` | Resource discovery / spec coverage | Open |
+| `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Open |
+| `computebulkactions` | #2931 | Cannot determine name type for `launchBulkInstancesOperations`; no ARM resource indexed | Name-type resolution | Open |
+| `containerinstance` | #2931 | Container groups, profile revisions, and container actions disappear (35 removed entries) | Resource/action discovery | Open |
+| `databox` | #2931 | Missing `availableSkus`, newly required job properties, narrower `validateAddress` enum | Spec diff / action discovery | Open |
+| `databoxedge` | #2931 | Operation status resource and security settings update function missing; addon `kind` becomes required | Resource/action discovery & schema | Open |
+| `datafactory` | #2931 | Missing runtime/run actions, new required dataset fields, widespread narrowing of expression-capable inputs | Spec diff / schema narrowing | Open |
+| `datamigration` | #2931 | Missing `databaseMigrations`, `serviceTasks`, and related actions (7 removed entries) | Resource/action discovery | Open |
+| `horizondb` | #2935 | Discriminated singleton `clusters/authentications` sharing a segment with a list-only model is lost (bogus top-level `authentications` emitted); `privateEndpointConnections` & `logCaptureConfigurations` writeability addressed in #2942 | Discriminated singleton modeling | Open (partial fix in #2942) |
+| `network` | #2939 | TypeSpec projects do not yet cover 100 indexed resources and 741 functions produced by AutoRest | Upstream TypeSpec coverage | Open |
+| `networkcloud` | #2933 | LRO action responses (`OperationStatusResult`) fall back to `any` (`memorySizeGB` wire casing fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942) |
+| `operationalinsights` | #2933 | Missing `workspaces/dataSources` and workspace schema/intelligence-pack actions in both overlapping versions | Resource/action discovery | Open |
+| `platformvalidation` | #2933 | `cloudValidations.properties.managedOnBehalfOfConfiguration.moboBrokerResources` becomes read-only on a writable resource | Visibility / schema diff | Open |
+| `portal` | #2933 | Dashboard metadata and markdown-part inputs modeled as empty objects instead of open objects | Open-object (`unknown`/empty model) handling | Open |
+| `privatedns` | #2933 | 8 record-set types lose resource-group writable scope in both overlapping versions | Parameterized segment / write detection | Open |
+| `securityinsights` | #2934 | Drops indexed entries, narrows extension scopes (partially addressed in #2942), makes optional properties required | Resource discovery & schema | Open |
+| `servicebus` | #2934 | Failover LRO action loses typed final result (PATCH-only DR authorization rules fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942) |
+| `servicefabricmanagedclusters` | #2934 | `partitionDescription` and `serviceTypeName` become required in service variants | Schema diff (TypeSpec vs. Swagger) | Open |
+| `servicelinker` | #2934 | Drops indexed connector resources/actions, narrows scopes (partially addressed in #2942), changes discriminator contracts | Resource/action discovery & schema | Open |
+| `sql` | #2934 | Drops 48 indexed resources/functions (SQL Agent, Automatic Tuning, etc.) and changes integer types to strings | Spec coverage & schema diff | Open |
+| `storage` | #2934 | Narrows inventory and management policy names from arbitrary strings to singleton literals across 5 versions | Singleton literal vs. string name | Open |
+| `storagemover` | #2932 | Credential discriminators narrowed from extensible strings to specific literals | Spec-level decision (TypeSpec vs. Swagger) | Open |
+| `vmware` | #2932 | Location and service-component actions lost (partially addressed in #2942); script-execution parameters acquire required fields | Action discovery & schema diff | Open |
+| `web` | #2932 | Overlapping `2025-03-01` version drops site/slot, config, and workflow resources/actions and changes scope/writeability | Spec coverage / resource discovery | Open |
