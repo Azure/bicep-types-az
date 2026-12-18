@@ -1,0 +1,2603 @@
+[
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 87,
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-]*\\.[a-fA-F0-9\\-]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces/privateEndpointConnections"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces/privateEndpointConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Private Endpoint Connection properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnectionProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "State of Private Endpoint Connection."
+      },
+      "privateEndpoint": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "Represents a Private Endpoint that is connected to Notification Hubs namespace using Private Endpoint Connection."
+      },
+      "groupIds": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "List of group ids. For Notification Hubs, it always contains a single \"namespace\" element."
+      },
+      "privateLinkServiceConnectionState": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "State of the Private Link Service connection."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UpdatingByProxy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DeletingByProxy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RemotePrivateEndpointConnection",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "ARM resource ID of the Private Endpoint. This may belong to different subscription and resource group than a Notification Hubs namespace."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RemotePrivateLinkServiceConnectionState",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "State of Private Link Connection."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Human-friendly description."
+      },
+      "actionsRequired": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Human-friendly description of required actions."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disconnected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces/privateEndpointConnections@2023-10-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 50,
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 0,
+        "description": "Represents namespace properties."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 1,
+        "description": "The Sku description for a namespace"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NamespaceProperties",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Name of the Notification Hubs namespace. This is immutable property, set automatically\nby the service when the namespace is created."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "Defines values for OperationProvisioningState."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "Namespace status."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 2,
+        "description": "Gets or sets whether or not the namespace is currently enabled."
+      },
+      "critical": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 2,
+        "description": "Gets or sets whether or not the namespace is set as Critical."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Namespace subscription id."
+      },
+      "region": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Region. The value is always set to the same value as Namespace.Location, so we are deprecating\nthis property."
+      },
+      "metricId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Azure Insights Metrics id."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Time when the namespace was created."
+      },
+      "updatedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Time when the namespace was updated."
+      },
+      "namespaceType": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "Defines values for NamespaceType."
+      },
+      "replicationRegion": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "Allowed replication region"
+      },
+      "zoneRedundancy": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 0,
+        "description": "Namespace SKU name."
+      },
+      "networkAcls": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "A collection of network authorization rules."
+      },
+      "pnsCredentials": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Collection of Notification Hub or Notification Hub Namespace PNS credentials."
+      },
+      "serviceBusEndpoint": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets or sets endpoint you can use to perform NotificationHub\noperations."
+      },
+      "privateEndpointConnections": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 2,
+        "description": "Private Endpoint Connections for namespace"
+      },
+      "scaleUnit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets scaleUnit where the namespace gets created"
+      },
+      "dataCenter": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Deprecated."
+      },
+      "publicNetworkAccess": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 0,
+        "description": "Type of public network access."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Created"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Suspended"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Messaging"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotificationHub"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WestUs2"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NorthEurope"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AustraliaEast"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BrazilSouth"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SouthEastAsia"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SouthAfricaNorth"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkAcls",
+    "properties": {
+      "ipRules": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "List of IP rules."
+      },
+      "publicNetworkRule": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "A default (public Internet) network authorization rule, which contains rights if no other network rule matches."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IpRule",
+    "properties": {
+      "ipMask": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 1,
+        "description": "IP mask."
+      },
+      "rights": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 1,
+        "description": "List of access rights."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Send"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Listen"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/76"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PublicInternetAuthorizationRule",
+    "properties": {
+      "rights": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 1,
+        "description": "List of access rights."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Send"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Listen"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/80"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/83"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PnsCredentials",
+    "properties": {
+      "admCredential": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub AdmCredential."
+      },
+      "apnsCredential": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub ApnsCredential."
+      },
+      "baiduCredential": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub BaiduCredential."
+      },
+      "browserCredential": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub BrowserCredential."
+      },
+      "gcmCredential": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub GcmCredential."
+      },
+      "mpnsCredential": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub MpnsCredential."
+      },
+      "wnsCredential": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub WnsCredential."
+      },
+      "xiaomiCredential": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub XiaomiCredential."
+      },
+      "fcmV1Credential": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub FcmV1Credential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AdmCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub AdmCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AdmCredentialProperties",
+    "properties": {
+      "clientId": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the client identifier."
+      },
+      "clientSecret": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the credential secret access key."
+      },
+      "authTokenUrl": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the URL of the authorization token."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true,
+    "minLength": 1
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApnsCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub ApnsCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApnsCredentialProperties",
+    "properties": {
+      "apnsCertificate": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the APNS certificate."
+      },
+      "certificateKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the certificate key."
+      },
+      "endpoint": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the endpoint of this credential."
+      },
+      "thumbprint": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the APNS certificate Thumbprint"
+      },
+      "keyId": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets a 10-character key identifier (kid) key, obtained from\nyour developer account"
+      },
+      "appName": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the name of the application"
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the issuer (iss) registered claim key, whose value is\nyour 10-character Team ID, obtained from your developer account"
+      },
+      "token": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets provider Authentication Token, obtained through your\ndeveloper account"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BaiduCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub BaiduCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BaiduCredentialProperties",
+    "properties": {
+      "baiduApiKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets baidu Api Key."
+      },
+      "baiduEndPoint": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets baidu Endpoint."
+      },
+      "baiduSecretKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets baidu Secret Key"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BrowserCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub BrowserCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BrowserCredentialProperties",
+    "properties": {
+      "subject": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets web push subject."
+      },
+      "vapidPrivateKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets VAPID private key."
+      },
+      "vapidPublicKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets VAPID public key."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GcmCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub GcmCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GcmCredentialProperties",
+    "properties": {
+      "gcmEndpoint": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the GCM endpoint."
+      },
+      "googleApiKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the Google API key."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MpnsCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub MpnsCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MpnsCredentialProperties",
+    "properties": {
+      "mpnsCertificate": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the MPNS certificate."
+      },
+      "certificateKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the certificate key for this credential."
+      },
+      "thumbprint": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets the MPNS certificate Thumbprint"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WnsCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub WnsCredential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WnsCredentialProperties",
+    "properties": {
+      "packageSid": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the package ID for this credential."
+      },
+      "secretKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the secret key."
+      },
+      "windowsLiveEndpoint": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the Windows Live endpoint."
+      },
+      "certificateKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Ges or sets the WNS Certificate Key."
+      },
+      "wnsCertificate": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets the WNS Certificate."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "XiaomiCredential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub XiaomiCredentialProperties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "XiaomiCredentialProperties",
+    "properties": {
+      "appSecret": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets app secret."
+      },
+      "endpoint": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets or sets xiaomi service endpoint."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FcmV1Credential",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 1,
+        "description": "Description of a NotificationHub FcmV1Credential."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FcmV1CredentialProperties",
+    "properties": {
+      "clientEmail": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets client email."
+      },
+      "privateKey": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets private key."
+      },
+      "projectId": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "Gets or sets project id."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnectionResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Private Endpoint Connection properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/106"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Sku",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 1,
+        "description": "Namespace SKU name."
+      },
+      "tier": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets the tier of particular sku"
+      },
+      "size": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets the Sku size"
+      },
+      "family": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets the Sku Family"
+      },
+      "capacity": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 0,
+        "description": "Gets or sets the capacity of the resource"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Free"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Basic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/113"
+      },
+      {
+        "$ref": "#/114"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces@2023-10-01-preview",
+    "body": {
+      "$ref": "#/38"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 256,
+    "pattern": "^[a-zA-Z0-9!()*-._]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces/authorizationRules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces/authorizationRules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "SharedAccessAuthorizationRule properties."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SharedAccessAuthorizationRuleProperties",
+    "properties": {
+      "rights": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 1,
+        "description": "Gets or sets the rights associated with the rule."
+      },
+      "primaryKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets a base64-encoded 256-bit primary key for signing and\nvalidating the SAS token."
+      },
+      "secondaryKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Gets a base64-encoded 256-bit primary key for signing and\nvalidating the SAS token."
+      },
+      "keyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets a string that describes the authorization rule."
+      },
+      "modifiedTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets the last modified time for this rule"
+      },
+      "createdTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets the created time for this rule"
+      },
+      "claimType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets a string that describes the claim type"
+      },
+      "claimValue": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets a string that describes the claim value"
+      },
+      "revision": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 2,
+        "description": "Gets the revision number for the rule"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Send"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Listen"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/126"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces/authorizationRules@2023-10-01-preview",
+    "body": {
+      "$ref": "#/121"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces/notificationHubs/authorizationRules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces/notificationHubs/authorizationRules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "SharedAccessAuthorizationRule properties."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces/notificationHubs/authorizationRules@2023-10-01-preview",
+    "body": {
+      "$ref": "#/131"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 265,
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-./_]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces/notificationHubs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces/notificationHubs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "NotificationHub properties."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "The Sku description for a namespace"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NotificationHubProperties",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets the NotificationHub name."
+      },
+      "registrationTtl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets the RegistrationTtl of the created NotificationHub"
+      },
+      "authorizationRules": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 2,
+        "description": "Gets or sets the AuthorizationRules of the created NotificationHub"
+      },
+      "apnsCredential": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub ApnsCredential."
+      },
+      "wnsCredential": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub WnsCredential."
+      },
+      "gcmCredential": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub GcmCredential."
+      },
+      "mpnsCredential": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub MpnsCredential."
+      },
+      "admCredential": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub AdmCredential."
+      },
+      "baiduCredential": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub BaiduCredential."
+      },
+      "browserCredential": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub BrowserCredential."
+      },
+      "xiaomiCredential": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub XiaomiCredential."
+      },
+      "fcmV1Credential": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "Description of a NotificationHub FcmV1Credential."
+      },
+      "dailyMaxActiveDevices": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 2
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/122"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces/notificationHubs@2023-10-01-preview",
+    "body": {
+      "$ref": "#/136"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^namespace$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NotificationHubs/namespaces/privateLinkResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NotificationHubs/namespaces/privateLinkResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/142"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 2,
+        "description": "Represents properties of Private Link Resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkResourceProperties",
+    "properties": {
+      "groupId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "A Group Id for Private Link. For Notification Hubs, it is always set to \"namespace\"."
+      },
+      "requiredMembers": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 2,
+        "description": "Required members. For Notification Hubs, it's always a collection with a single \"namespace\" item."
+      },
+      "requiredZoneNames": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 2,
+        "description": "Required DNS zone names. For Notification Hubs, it contains two CNames for Service Bus and Notification Hubs zones."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NotificationHubs/namespaces/privateLinkResources@2023-10-01-preview",
+    "body": {
+      "$ref": "#/143"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckAvailabilityParameters",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets resource Id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 1,
+        "description": "Gets or sets resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets resource type"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Gets or sets resource location"
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Gets or sets resource tags"
+      },
+      "isAvailiable": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "Not used and deprecated since API version 2023-01-01-preview"
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "The Sku description for a namespace"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckAvailabilityResult",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "isAvailiable": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "Gets or sets true if the name is available and can be used to\ncreate new Namespace/NotificationHub. Otherwise false."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "The Sku description for a namespace"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNotificationHubAvailability",
+    "resourceType": "Microsoft.NotificationHubs/namespaces",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/149"
+    },
+    "input": {
+      "$ref": "#/148"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PnsCredentialsResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Collection of Notification Hub or Notification Hub Namespace PNS credentials."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "pnsCredentials",
+    "resourceType": "Microsoft.NotificationHubs/namespaces",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/151"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceListKeys",
+    "properties": {
+      "primaryConnectionString": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "Gets or sets primaryConnectionString of the AuthorizationRule."
+      },
+      "secondaryConnectionString": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "Gets or sets secondaryConnectionString of the created\nAuthorizationRule"
+      },
+      "primaryKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "Gets or sets primaryKey of the created AuthorizationRule."
+      },
+      "secondaryKey": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "Gets or sets secondaryKey of the created AuthorizationRule"
+      },
+      "keyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Gets or sets keyName of the created AuthorizationRule"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listKeys",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/authorizationRules",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/153"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyKeyResource",
+    "properties": {
+      "policyKey": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 1,
+        "description": "Type of Shared Access Policy Key (primary or secondary)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrimaryKey"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SecondaryKey"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/157"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "regenerateKeys",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/authorizationRules",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/153"
+    },
+    "input": {
+      "$ref": "#/155"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listKeys",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/notificationHubs/authorizationRules",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/153"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "regenerateKeys",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/notificationHubs/authorizationRules",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/153"
+    },
+    "input": {
+      "$ref": "#/155"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DebugSendResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "Result of DebugSend operations."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Deprecated - only for compatibility."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DebugSendResult",
+    "properties": {
+      "success": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 2,
+        "description": "Gets or sets successful send"
+      },
+      "failure": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 2,
+        "description": "Gets or sets send failure"
+      },
+      "results": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 2,
+        "description": "Gets or sets actual failure description"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RegistrationResult",
+    "properties": {
+      "applicationPlatform": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "PNS type."
+      },
+      "pnsHandle": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "PNS handle."
+      },
+      "registrationId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Registration id."
+      },
+      "outcome": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Notification outcome."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/164"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "debugsend",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/notificationHubs",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/162"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "pnsCredentials",
+    "resourceType": "Microsoft.NotificationHubs/namespaces/notificationHubs",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/151"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNamespaceAvailability",
+    "resourceType": "Microsoft.NotificationHubs",
+    "apiVersion": "2023-10-01-preview",
+    "output": {
+      "$ref": "#/149"
+    },
+    "input": {
+      "$ref": "#/148"
+    }
+  }
+]

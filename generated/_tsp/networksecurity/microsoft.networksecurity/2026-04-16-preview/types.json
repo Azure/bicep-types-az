@@ -1,0 +1,2194 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9-]{3,24}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NetworkSecurity/agentFabrics"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-04-16-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NetworkSecurity/agentFabrics",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentFabricProperties",
+    "properties": {
+      "defaultPolicyGroups": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "The default policy groups to apply to all members of this fabric."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      },
+      {
+        "$ref": "#/25"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NetworkSecurity/agentFabrics@2026-04-16-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NetworkSecurity/agentFabrics/members"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-04-16-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NetworkSecurity/agentFabrics/members",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MemberProperties",
+    "properties": {
+      "workload": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "The workload configuration of the member. Set at creation and immutable\nthereafter; to change the workload, delete and recreate the member."
+      },
+      "spiffeId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The SPIFFE ID that identifies this member's workload identity, system-assigned by the service\nat creation time. It takes the form `spiffe://<trustDomain>/<agentFabricName>/<memberName>`,\nusing the owning fabric's trust domain (or the default `microsoft.agentfabric` when unset), with\nall segments lower-cased to conform to the SPIFFE ID scheme. Read-only."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/55"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "WorkloadBase",
+    "discriminator": "type",
+    "baseProperties": {
+      "workloadId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The unique identifier assigned to the workload by the resource provider."
+      }
+    },
+    "elements": {
+      "Foundry": {
+        "$ref": "#/33"
+      },
+      "AgentFabricSandbox": {
+        "$ref": "#/36"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FoundryWorkload",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 1,
+        "description": "The workload type."
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The Azure Resource Manager resource ID of the Foundry resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Foundry"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Foundry"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentFabricSandboxWorkload",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 1,
+        "description": "The workload type."
+      },
+      "image": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 1,
+        "description": "The container image to run for the workload."
+      },
+      "resources": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The compute resources allocated to the workload."
+      },
+      "agentIdentity": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 0,
+        "description": "The Entra agent identity associated with the workload."
+      },
+      "endpoints": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The network endpoints exposed by the workload."
+      },
+      "domain": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The resolvable DNS name assigned to the workload."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AgentFabricSandbox"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentFabricSandboxImage",
+    "properties": {
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The image reference URI (e.g., registry/repository:tag)."
+      },
+      "digest": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The image content digest used to pin an exact image version."
+      },
+      "pullPolicy": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 0,
+        "description": "The policy controlling when the image is pulled."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Always"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "IfNotPresent"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentFabricSandboxResources",
+    "properties": {
+      "cpu": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The amount of CPU to allocate to the workload."
+      },
+      "memory": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The amount of memory to allocate to the workload."
+      },
+      "disk": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The amount of disk to allocate to the workload."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentIdentity",
+    "properties": {
+      "tenantId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The Azure tenant ID that owns the agent identity."
+      },
+      "agentId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The Entra agent ID representing the workload's identity."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AgentFabricSandboxEndpoint",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the endpoint."
+      },
+      "port": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 1,
+        "description": "The port the endpoint listens on."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/44"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AgentFabricSandbox"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NetworkSecurity/agentFabrics/members@2026-04-16-preview",
+    "body": {
+      "$ref": "#/30"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.NetworkSecurity/policyGroups"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-04-16-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.NetworkSecurity/policyGroups",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyGroupProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy group."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The description of the policy group."
+      },
+      "priority": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The priority of the policy group."
+      },
+      "networkSecurityPolicies": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "The list of network security policies."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/203"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "NetworkSecurityPolicyBase",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "FqdnFiltering": {
+        "$ref": "#/62"
+      },
+      "UrlFiltering": {
+        "$ref": "#/84"
+      },
+      "Mcp": {
+        "$ref": "#/126"
+      },
+      "TlsInspection": {
+        "$ref": "#/160"
+      },
+      "ContentInspection": {
+        "$ref": "#/172"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FqdnFilteringPolicy",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 1,
+        "description": "The network security policy type."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The name of the policy."
+      },
+      "priority": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The priority of the policy."
+      },
+      "direction": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 0,
+        "description": "The direction of traffic for the policy."
+      },
+      "ports": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 0,
+        "description": "The ports for the policy."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 1,
+        "description": "The source details for the policy."
+      },
+      "destination": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "The destination details for the policy."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FqdnFiltering"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Outbound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inbound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Both"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/45"
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "FqdnFilteringSource",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/70"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/74"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FqdnFilteringWorkloadIdPatternsSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FqdnFilteringAddressPrefixesSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "FqdnFilteringDestination",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "Fqdns": {
+        "$ref": "#/79"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FqdnFilteringFqdnsDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "fqdns": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 1,
+        "description": "The fully qualified domain names that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FqdnFiltering"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringPolicy",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 1,
+        "description": "The network security policy type."
+      },
+      "defaultAction": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 1,
+        "description": "The default action to take when no rule in the policy matches."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 1,
+        "description": "The source details for the policy."
+      },
+      "destination": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "The destination details for the policy."
+      },
+      "rules": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 1,
+        "description": "The list of URL filtering rules."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UrlFiltering"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/87"
+      }
+    ]
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "UrlFilteringSource",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/90"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/94"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringWorkloadIdPatternsSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringAddressPrefixesSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "UrlFilteringDestination",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/99"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/103"
+      },
+      "Fqdns": {
+        "$ref": "#/107"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringWorkloadIdPatternsDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringAddressPrefixesDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringFqdnsDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "fqdns": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 1,
+        "description": "The fully qualified domain names that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UrlFilteringRule",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the rule."
+      },
+      "priority": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 1,
+        "description": "The priority of the rule. Rules are evaluated in ascending priority order."
+      },
+      "hostname": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The hostname matched by the rule. If omitted, the rule matches any hostname."
+      },
+      "method": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "The HTTP method matched by the rule. If omitted, the rule matches any method."
+      },
+      "paths": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "The URL paths matched by the rule. If omitted, the rule matches any path."
+      },
+      "action": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 1,
+        "description": "The action to take when the rule matches."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GET"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "POST"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PUT"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DELETE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PATCH"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HEAD"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OPTIONS"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/113"
+      },
+      {
+        "$ref": "#/114"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/111"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UrlFiltering"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicy",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 1,
+        "description": "The network security policy type."
+      },
+      "defaultAction": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 1,
+        "description": "The default action to take when no rule in the policy matches."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 1,
+        "description": "The source(s) that this policy applies to."
+      },
+      "destination": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 1,
+        "description": "The MCP server(s) that this policy applies to."
+      },
+      "rules": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 1,
+        "description": "The list of MCP rules."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Mcp"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      }
+    ]
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "McpPolicySource",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/132"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/136"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicyWorkloadIdPatternsSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicyAddressPrefixesSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "McpPolicyDestination",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/141"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/145"
+      },
+      "Fqdns": {
+        "$ref": "#/149"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicyWorkloadIdPatternsDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicyAddressPrefixesDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpPolicyFqdnsDestination",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 1,
+        "description": "The type of destination selector."
+      },
+      "fqdns": {
+        "type": {
+          "$ref": "#/151"
+        },
+        "flags": 1,
+        "description": "The fully qualified domain names that identify the destination(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Fqdns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "McpRule",
+    "properties": {
+      "action": {
+        "type": {
+          "$ref": "#/156"
+        },
+        "flags": 1,
+        "description": "The action to take for the specified MCP tools."
+      },
+      "tools": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 1,
+        "description": "The MCP tool names that the rule applies to."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/154"
+      },
+      {
+        "$ref": "#/155"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/153"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Mcp"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TlsInspectionPolicy",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 1,
+        "description": "The network security policy type."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 1,
+        "description": "The source details for the policy."
+      },
+      "certificate": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 1,
+        "description": "The certificate configuration used for TLS inspection."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TlsInspection"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "TlsInspectionPolicySource",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/163"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TlsInspectionPolicyWorkloadIdPatternsSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "TlsInspectionCertificateBase",
+    "discriminator": "mode",
+    "baseProperties": {},
+    "elements": {
+      "AzureManagedCA": {
+        "$ref": "#/168"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureManagedCaCertificate",
+    "properties": {
+      "mode": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 1,
+        "description": "The source mode of the TLS inspection certificate."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureManagedCA"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureManagedCA"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TlsInspection"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ContentInspectionPolicy",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 1,
+        "description": "The network security policy type."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 1,
+        "description": "The source details for the policy."
+      },
+      "promptInjectionProtection": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "The prompt injection protection configuration."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ContentInspection"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ContentInspectionPolicySource",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "WorkloadIdPatterns": {
+        "$ref": "#/175"
+      },
+      "AddressPrefixes": {
+        "$ref": "#/179"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ContentInspectionPolicyWorkloadIdPatternsSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/178"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "patterns": {
+        "type": {
+          "$ref": "#/177"
+        },
+        "flags": 1,
+        "description": "The workload ID patterns that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorkloadIdPatterns"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ContentInspectionPolicyAddressPrefixesSource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 1,
+        "description": "The type of source selector."
+      },
+      "prefixes": {
+        "type": {
+          "$ref": "#/181"
+        },
+        "flags": 1,
+        "description": "The IP address prefixes, in CIDR notation, that identify the source(s)."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AddressPrefixes"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PromptInjectionProtection",
+    "properties": {
+      "sensitivity": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 0,
+        "description": "The sensitivity level of prompt injection detection."
+      },
+      "promptLocations": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 0,
+        "description": "The JSONPath expressions selecting the parts of the request body to scan for prompt injection."
+      },
+      "responseLocations": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 0,
+        "description": "The JSONPath expressions selecting the parts of the response body to scan for prompt injection."
+      },
+      "onDetection": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 1,
+        "description": "The action to take when prompt injection is detected."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Low"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Medium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "High"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/186"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BlockAndAlert"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Alert"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sanitize"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ContentInspection"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/61"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/196"
+      },
+      {
+        "$ref": "#/197"
+      },
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.NetworkSecurity/policyGroups@2026-04-16-preview",
+    "body": {
+      "$ref": "#/59"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  }
+]

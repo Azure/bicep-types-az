@@ -1,0 +1,11 @@
+Generating types for 'specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/programenrollment/resource-manager/Microsoft.ProgramEnrollment/ProgramEnrollment'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 416ms <output>/
+
+Compilation completed successfully.
+
