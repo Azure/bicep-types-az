@@ -524,7 +524,7 @@
       },
       "grafanaPlugins": {
         "type": {
-          "$ref": "#/84"
+          "$ref": "#/83"
         },
         "flags": 0,
         "description": "Installed plugin list of the Grafana instance. Key is plugin id, value is plugin definition."
@@ -1060,6 +1060,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/84"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "GrafanaPlugin",
     "properties": {
       "pluginId": {
@@ -1069,14 +1077,6 @@
         "flags": 2,
         "description": "Grafana plugin id"
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/83"
     }
   },
   {
@@ -1156,7 +1156,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/98"
+          "$ref": "#/97"
         },
         "flags": 0,
         "description": "The identities assigned to this resource by the user."
@@ -1207,6 +1207,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/98"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "UserAssignedIdentity",
     "properties": {
       "principalId": {
@@ -1223,14 +1231,6 @@
         "flags": 2,
         "description": "The client ID of the assigned identity."
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record2",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/97"
     }
   },
   {
@@ -1923,7 +1923,7 @@
         "type": {
           "$ref": "#/157"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Resource properties."
       }
     }

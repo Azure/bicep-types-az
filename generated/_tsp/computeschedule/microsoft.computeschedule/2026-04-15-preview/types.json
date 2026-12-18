@@ -900,7 +900,7 @@
         "type": {
           "$ref": "#/89"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -2552,7 +2552,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/203"
+          "$ref": "#/202"
         },
         "flags": 0,
         "description": "The list of user identities associated with the Virtual Machine. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}'."
@@ -2594,6 +2594,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/203"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "UserAssignedIdentitiesValue",
     "properties": {
       "principalId": {
@@ -2610,14 +2618,6 @@
         "flags": 2,
         "description": "The client id of user assigned identity."
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/202"
     }
   },
   {

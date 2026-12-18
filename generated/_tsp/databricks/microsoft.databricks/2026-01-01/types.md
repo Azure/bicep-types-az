@@ -46,7 +46,7 @@
 * **apiVersion**: '2026-01-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [GroupIdInformationProperties](#groupidinformationproperties) (Required): The group id properties.
+* **properties**: [GroupIdInformationProperties](#groupidinformationproperties) (ReadOnly): The group id properties.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Databricks/workspaces/privateLinkResources' (ReadOnly, DeployTimeConstant): The resource type
 

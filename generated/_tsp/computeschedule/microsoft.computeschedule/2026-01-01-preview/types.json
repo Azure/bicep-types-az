@@ -886,7 +886,7 @@
         "type": {
           "$ref": "#/87"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }

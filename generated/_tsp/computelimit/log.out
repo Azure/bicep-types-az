@@ -5,7 +5,7 @@ TypeSpec compiler v1.19.0
 - Compiling...
 ⚠ Compiling
 - Running @azure-tools/typespec-bicep...
-✔ @azure-tools/typespec-bicep 4806ms <temp>/computelimit/
+✔ @azure-tools/typespec-bicep 3835ms <temp>/computelimit/
 Diagnostics were reported during compilation:
 
 warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
@@ -23,5 +23,8 @@ warning incompatible-library: Multiple versions of "@typespec/rest" library were
 warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
   - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
   - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
 
-Found 5 warnings.
+Found 6 warnings.
