@@ -689,7 +689,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Test.EdgeCases/Namespaces/privateLinkResources"
+    "value": "Test.EdgeCases/Namespaces/snapshots"
   },
   {
     "$type": "StringLiteralType",
@@ -697,7 +697,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Test.EdgeCases/Namespaces/privateLinkResources",
+    "name": "Test.EdgeCases/Namespaces/snapshots",
     "properties": {
       "id": {
         "type": {
@@ -745,42 +745,33 @@
   },
   {
     "$type": "ObjectType",
-    "name": "PrivateLinkResourceProperties",
+    "name": "SnapshotProperties",
     "properties": {
-      "groupId": {
+      "label": {
         "type": {
           "$ref": "#/0"
         },
-        "flags": 2,
-        "description": "Group ID"
-      },
-      "requiredMembers": {
-        "type": {
-          "$ref": "#/55"
-        },
-        "flags": 2,
-        "description": "Required members"
+        "flags": 0,
+        "description": "The snapshot label."
       }
     }
   },
   {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/0"
-    }
-  },
-  {
     "$type": "ResourceType",
-    "name": "Test.EdgeCases/Namespaces/privateLinkResources@2024-01-01",
+    "name": "Test.EdgeCases/Namespaces/snapshots@2024-01-01",
     "body": {
       "$ref": "#/53"
     },
     "readableScopes": 8,
-    "writableScopes": 0
+    "writableScopes": 8
   },
   {
     "$type": "StringLiteralType",
-    "value": "Test.EdgeCases/parents/customRouteResources"
+    "value": "maxHours"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.EdgeCases/Namespaces/limits"
   },
   {
     "$type": "StringLiteralType",
@@ -788,7 +779,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Test.EdgeCases/parents/customRouteResources",
+    "name": "Test.EdgeCases/Namespaces/limits",
     "properties": {
       "id": {
         "type": {
@@ -799,7 +790,7 @@
       },
       "name": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/56"
         },
         "flags": 9,
         "description": "The resource name"
@@ -836,19 +827,20 @@
   },
   {
     "$type": "ObjectType",
-    "name": "CustomRouteProperties",
+    "name": "LimitProperties",
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/33"
         },
-        "flags": 0
+        "flags": 0,
+        "description": "The limit value."
       }
     }
   },
   {
     "$type": "ResourceType",
-    "name": "Test.EdgeCases/parents/customRouteResources@2024-01-01",
+    "name": "Test.EdgeCases/Namespaces/limits@2024-01-01",
     "body": {
       "$ref": "#/59"
     },
@@ -857,7 +849,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Test.EdgeCases/alternateParents/customRouteResources"
+    "value": "Test.EdgeCases/Namespaces/privateLinkResources"
   },
   {
     "$type": "StringLiteralType",
@@ -865,7 +857,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Test.EdgeCases/alternateParents/customRouteResources",
+    "name": "Test.EdgeCases/Namespaces/privateLinkResources",
     "properties": {
       "id": {
         "type": {
@@ -904,7 +896,175 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/65"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkResourceProperties",
+    "properties": {
+      "groupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Group ID"
+      },
+      "requiredMembers": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "Required members"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.EdgeCases/Namespaces/privateLinkResources@2024-01-01",
+    "body": {
+      "$ref": "#/64"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.EdgeCases/parents/customRouteResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.EdgeCases/parents/customRouteResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomRouteProperties",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.EdgeCases/parents/customRouteResources@2024-01-01",
+    "body": {
+      "$ref": "#/70"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.EdgeCases/alternateParents/customRouteResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.EdgeCases/alternateParents/customRouteResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/71"
         },
         "flags": 2,
         "description": "The resource-specific properties for this resource."
@@ -915,7 +1075,7 @@
     "$type": "ResourceType",
     "name": "Test.EdgeCases/alternateParents/customRouteResources@2024-01-01",
     "body": {
-      "$ref": "#/64"
+      "$ref": "#/75"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -948,14 +1108,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/66"
+          "$ref": "#/77"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/67"
+          "$ref": "#/78"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -969,7 +1129,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/71"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -980,7 +1140,7 @@
     "$type": "ResourceType",
     "name": "Test.EdgeCases/Namespaces/First@2024-01-01",
     "body": {
-      "$ref": "#/68"
+      "$ref": "#/79"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1013,14 +1173,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/70"
+          "$ref": "#/81"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/71"
+          "$ref": "#/82"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -1034,7 +1194,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/71"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -1045,7 +1205,7 @@
     "$type": "ResourceType",
     "name": "Test.EdgeCases/Namespaces/Second@2024-01-01",
     "body": {
-      "$ref": "#/72"
+      "$ref": "#/83"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -1056,7 +1216,7 @@
     "properties": {
       "keys": {
         "type": {
-          "$ref": "#/76"
+          "$ref": "#/87"
         },
         "flags": 0,
         "description": "The list of keys."
@@ -1093,7 +1253,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/75"
+      "$ref": "#/86"
     }
   },
   {
@@ -1102,7 +1262,7 @@
     "resourceType": "Test.EdgeCases/Namespaces",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/74"
+      "$ref": "#/85"
     }
   },
   {
@@ -1114,10 +1274,80 @@
     "resourceType": "Test.EdgeCases/Namespaces",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/78"
+      "$ref": "#/89"
     },
     "input": {
-      "$ref": "#/75"
+      "$ref": "#/86"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LimitRequest",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 1,
+        "description": "The new limit value."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LimitResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 3,
+        "description": "The limit name."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "maxHours"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "set",
+    "resourceType": "Test.EdgeCases/Namespaces/limits",
+    "apiVersion": "2024-01-01",
+    "output": {
+      "$ref": "#/92"
+    },
+    "input": {
+      "$ref": "#/91"
     }
   }
 ]
