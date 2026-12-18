@@ -1,7 +1,7 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-import { ScopeType } from "@azure/bicep-types";
+import { All, ScopeType } from "@azure/bicep-types";
 import type { ResourceDescriptor } from "./resources.js";
 import type { Enum, Type } from "@typespec/compiler";
 import type { ArmResourceDetails, ArmResourceKind } from "@azure-tools/typespec-azure-resource-manager";
@@ -13,7 +13,12 @@ export function getFullyQualifiedType(descriptor: ResourceDescriptor): string {
   return [descriptor.namespace, ...descriptor.typeSegments].join("/");
 }
 
-export function getResolvedTypeSegments(resolvedTypes: string[], collectionName: string | undefined): string[] {
+export function getResolvedTypeSegments(resolvedTypes: string[], collectionName: string | undefined, instancePath?: string): string[] {
+  // Resource groups are not modeled as a provider API, but are deployable as Microsoft.Resources/resourceGroups.
+  if (instancePath && isResourceGroupPath(instancePath)) {
+    return ["resourceGroups"];
+  }
+
   const typeSegments = [...resolvedTypes];
   if (collectionName && typeSegments.at(-1)?.toLowerCase() !== collectionName.toLowerCase()) {
     typeSegments.push(collectionName);
@@ -26,9 +31,44 @@ export function isResourceInstancePath(path: string): boolean {
   return path.split("/").filter(Boolean).at(-1)?.startsWith("{") === true;
 }
 
+/**
+ * Whether the path is the resource group instance path (`/subscriptions/{subscriptionId}/resourceGroups/{name}`).
+ */
+export function isResourceGroupPath(path: string): boolean {
+  return /^\/subscriptions\/\{[^/]+\}\/resourceGroups\/\{[^/]+\}$/i.test(path);
+}
+
+// Extension routes (e.g. ".../billingAccounts/{name}/providers/Microsoft.Foo/bars/{bar}")
+// nest the resource provider under the last "providers" segment.
+function getLastProvidersIndex(segments: string[]): number {
+  for (let i = segments.length - 1; i >= 0; i--) {
+    if (segments[i].toLowerCase() === "providers") {
+      return i;
+    }
+  }
+  return -1;
+}
+
+export function getProviderNamespaceFromPath(path: string): string | undefined {
+  const segments = path.split("/").filter(Boolean);
+  const providerIndex = getLastProvidersIndex(segments);
+  const namespace = providerIndex >= 0 ? segments[providerIndex + 1] : undefined;
+  return namespace && !namespace.startsWith("{") ? namespace : undefined;
+}
+
+/**
+ * Whether the route's last `/providers/` segment is followed by a caller-supplied namespace
+ * (e.g. `/subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}/register`).
+ */
+export function hasParameterizedProviderNamespace(path: string): boolean {
+  const segments = path.split("/").filter(Boolean);
+  const providerIndex = getLastProvidersIndex(segments);
+  return providerIndex >= 0 && !!segments[providerIndex + 1]?.startsWith("{");
+}
+
 export function getTypeSegmentsFromPath(path: string): string[] | undefined {
   const segments = path.split("/").filter(Boolean);
-  const providerIndex = segments.findIndex((segment) => segment.toLowerCase() === "providers");
+  const providerIndex = getLastProvidersIndex(segments);
   if (providerIndex < 0 || providerIndex + 2 >= segments.length) {
     return undefined;
   }
@@ -38,36 +78,91 @@ export function getTypeSegmentsFromPath(path: string): string[] | undefined {
   return typeSegments.length > 0 ? typeSegments : undefined;
 }
 
+export function getActionNameFromPath(path: string): string | undefined {
+  const actionName = path.split("/").filter(Boolean).at(-1);
+  return actionName && !actionName.startsWith("{") ? actionName : undefined;
+}
+
+export function getActionTypeSegmentsFromPath(path: string): string[] {
+  const segments = path.split("/").filter(Boolean);
+  const providerIndex = getLastProvidersIndex(segments);
+  if (providerIndex < 0 || providerIndex + 3 >= segments.length) {
+    return [];
+  }
+
+  // Exclude the provider namespace (providerIndex + 1) and the trailing action segment.
+  const parentPath = segments.slice(providerIndex + 2, -1);
+  if (parentPath.length === 0 || parentPath.length % 2 !== 0) {
+    return [];
+  }
+
+  return parentPath.filter((_, index) => index % 2 === 0);
+}
+
 /**
- * Determine scope from an HTTP path by analyzing the path prefix.
+ * Whether a POST route is an action on the provider or on a resource instance, i.e. `/providers/{namespace}`
+ * followed by `{type}/{name}` pairs and a literal action name. Actions on collections (e.g. `.../jobs/export`) are excluded.
+ */
+export function isProviderOrResourceActionPath(path: string): boolean {
+  const segments = path.split("/").filter(Boolean);
+  const providerIndex = getLastProvidersIndex(segments);
+  if (providerIndex < 0 || providerIndex + 2 >= segments.length || hasParameterizedProviderNamespace(path)) {
+    return false;
+  }
+  if (segments.at(-1)?.startsWith("{")) {
+    return false;
+  }
+  return segments.slice(providerIndex + 2, -1).length % 2 === 0;
+}
+
+/**
+ * Get the type segments of child resources between a resource instance path and an action on it,
+ * e.g. ["offers"] for "{instance}/offers/{offerId}/acknowledgeNotification".
+ */
+export function getNestedActionTypeSegments(resourceInstancePath: string, actionPath: string): string[] {
+  if (!actionPath.toLowerCase().startsWith(`${resourceInstancePath.toLowerCase()}/`)) {
+    return [];
+  }
+
+  const nestedSegments = actionPath.slice(resourceInstancePath.length).split("/").filter(Boolean).slice(0, -1);
+  if (nestedSegments.length === 0 || nestedSegments.length % 2 !== 0
+    || nestedSegments.some((segment, index) => segment.startsWith("{") !== (index % 2 === 1))) {
+    return [];
+  }
+
+  return nestedSegments.filter((_, index) => index % 2 === 0);
+}
+
+/**
+ * Get the scope of a resource path from its parent scope (the prefix before the last `/providers/` segment),
+ * using the same rules as autorest.bicep. A parent scope that is a single parameter (e.g. `/{scope}`) is ambiguous
+ * and maps to every scope.
  */
 export function getScopeFromPath(path: string): ScopeType {
-  // Management group: /providers/Microsoft.Management/managementGroups/{mgId}/providers/...
-  if (path.match(/\/providers\/Microsoft\.Management\/managementGroups\//i)) {
-    return ScopeType.ManagementGroup;
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  const providersIndex = normalizedPath.toLowerCase().lastIndexOf("/providers/");
+  if (providersIndex < 0) {
+    return isResourceGroupPath(normalizedPath) ? ScopeType.Subscription : ScopeType.ResourceGroup;
   }
 
-  // Resource group: /subscriptions/{sub}/resourceGroups/{rg}/providers/...
-  if (path.match(/\/subscriptions\/[^/]+\/resourceGroups\//i)) {
-    return ScopeType.ResourceGroup;
-  }
-
-  // Subscription: /subscriptions/{sub}/providers/...
-  if (path.match(/\/subscriptions\/[^/]+\/providers\//i)) {
-    return ScopeType.Subscription;
-  }
-
-  // Tenant: /providers/... (no subscription or RG prefix)
-  if (path.match(/^\/providers\//i)) {
+  const parentScope = normalizedPath.substring(0, providersIndex + 1);
+  if (parentScope === "/") {
     return ScopeType.Tenant;
   }
-
-  // Extension scope: {resourceUri}/providers/...
-  if (path.match(/\{[^}]+\}\/providers\//i)) {
+  if (/^\/providers\/Microsoft\.Management\/managementGroups\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.ManagementGroup;
+  }
+  if (/^\/subscriptions\/[^/]+\/resourceGroups\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.ResourceGroup;
+  }
+  if (/^\/subscriptions\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.Subscription;
+  }
+  if (/\/providers\//i.test(parentScope)) {
     return ScopeType.Extension;
   }
 
-  return ScopeType.ResourceGroup;
+  return All;
 }
 
 /**

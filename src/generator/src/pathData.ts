@@ -1,7 +1,8 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 import path from 'path';
-import { existsSync } from 'fs';
+import { existsSync, readFileSync } from 'fs';
+import * as yaml from 'js-yaml';
 import { isTypeSpecEnabled } from './config';
 import { findRecursive, lowerCaseCompare } from './utils';
 
@@ -20,6 +21,10 @@ export type PathData = CommonPathData & (
   | { kind: 'typespec'; typeSpecConfigPath: string }
   | { kind: 'autorest'; readmePath: string; bicepReadmePath: string }
 );
+
+type TypeSpecConfig = {
+  options?: Record<string, Record<string, unknown> | undefined>;
+};
 
 type SourcePath =
   | { kind: 'typespec'; basePath: string; typeSpecConfigPath: string }
@@ -66,7 +71,9 @@ async function findSourcePaths(specsPath: string): Promise<SourcePath[]> {
     const basePath = getBasePath(filePath);
 
     if (isTypeSpecEnabled(basePath)) {
-      return fileName === 'tspconfig.yaml' && existsSync(path.join(path.dirname(filePath), 'main.tsp'));
+      return fileName === 'tspconfig.yaml' &&
+        existsSync(path.join(path.dirname(filePath), 'main.tsp')) &&
+        !isDataPlaneTypeSpecProject(filePath);
     }
 
     return fileName === 'readme.md' && filePath.split(path.sep).includes('resource-manager');
@@ -78,6 +85,16 @@ async function findSourcePaths(specsPath: string): Promise<SourcePath[]> {
       ? { kind: 'typespec', basePath, typeSpecConfigPath: filePath }
       : { kind: 'autorest', basePath, readmePath: filePath };
   });
+}
+
+function isDataPlaneTypeSpecProject(configPath: string): boolean {
+  if (configPath.split(path.sep).includes('data-plane')) {
+    return true;
+  }
+
+  const contents = readFileSync(configPath, { encoding: 'utf8' });
+  const config = contents.trim() ? yaml.load(contents) as TypeSpecConfig | undefined : undefined;
+  return config?.options?.['@azure-tools/typespec-autorest']?.['azure-resource-provider-folder'] === 'data-plane';
 }
 
 function getSourcePath(source: SourcePath): string {

@@ -498,21 +498,21 @@
         "type": {
           "$ref": "#/16"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Resource tags."
       },
       "location": {
         "type": {
           "$ref": "#/2"
         },
-        "flags": 1,
+        "flags": 2,
         "description": "The geo-location where the resource lives"
       },
       "properties": {
         "type": {
           "$ref": "#/35"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -948,20 +948,6 @@
     "$type": "ObjectType",
     "name": "BranchWithInheritedProps",
     "properties": {
-      "foo": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The foo property"
-      },
-      "bar": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The bar property"
-      },
       "type": {
         "type": {
           "$ref": "#/59"
@@ -997,20 +983,6 @@
     "$type": "ObjectType",
     "name": "BranchWithAllInlineProps",
     "properties": {
-      "foo": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The foo property"
-      },
-      "bar": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The bar property"
-      },
       "type": {
         "type": {
           "$ref": "#/62"
@@ -1053,20 +1025,6 @@
     "$type": "ObjectType",
     "name": "BranchWithOverride",
     "properties": {
-      "foo": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The foo property"
-      },
-      "bar": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0,
-        "description": "The bar property"
-      },
       "type": {
         "type": {
           "$ref": "#/65"

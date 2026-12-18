@@ -7,7 +7,7 @@
 * **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [CustomRouteProperties](#customrouteproperties): The resource-specific properties for this resource.
+* **properties**: [CustomRouteProperties](#customrouteproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.EdgeCases/alternateParents/customRouteResources' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -25,8 +25,8 @@
 * **type**: 'Test.EdgeCases/constrainedResources' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Test.EdgeCases/extensionTestResources@2024-01-01
-* **Readable Scope(s)**: Extension
-* **Writable Scope(s)**: Extension
+* **Readable Scope(s)**: Tenant, ManagementGroup, Subscription, ResourceGroup, Extension
+* **Writable Scope(s)**: Tenant, ManagementGroup, Subscription, ResourceGroup, Extension
 ### Properties
 * **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
@@ -77,7 +77,7 @@
 * **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [PrivateLinkResourceProperties](#privatelinkresourceproperties): The resource-specific properties for this resource.
+* **properties**: [PrivateLinkResourceProperties](#privatelinkresourceproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.EdgeCases/Namespaces/privateLinkResources' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -99,7 +99,7 @@
 * **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [CustomRouteProperties](#customrouteproperties): The resource-specific properties for this resource.
+* **properties**: [CustomRouteProperties](#customrouteproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.EdgeCases/parents/customRouteResources' (ReadOnly, DeployTimeConstant): The resource type
 

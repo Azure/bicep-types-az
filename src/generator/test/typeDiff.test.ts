@@ -127,6 +127,23 @@ describe('semantic type diff', () => {
     ]);
   });
 
+  it('compares discriminated elements with their inherited base properties', () => {
+    function model(f: TypeFactory, inline: boolean, required: Flags) {
+      const target = property(f.addStringType(), Flags.Required);
+      const element = f.addObjectType('Restore', {
+        ...(inline ? { target } : {}),
+        point: property(f.addStringType(), required),
+        kind: property(f.addStringLiteralType('Restore'), Flags.Required),
+      });
+      return f.addDiscriminatedObjectType('Request', 'kind', { target }, { Restore: element });
+    }
+    const a = new TypeFactory();
+    const b = new TypeFactory();
+    expect(compareTypes(a.types, model(a, false, Flags.None), b.types, model(b, true, Flags.Required), 'request')).toEqual([
+      expect.objectContaining({ path: 'request[kind=Restore].point', kind: 'flagsChanged', severity: 'breaking' }),
+    ]);
+  });
+
   it('reports scope restrictions, enum removals and constraint changes', () => {
     const f = new TypeFactory();
     const a = f.addStringLiteralType('a');

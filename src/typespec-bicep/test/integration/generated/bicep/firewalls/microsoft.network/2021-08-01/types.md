@@ -262,10 +262,8 @@
 
 ### ApplicationRule
 #### Properties
-* **description**: string: Description of the rule.
 * **destinationAddresses**: string[]: List of destination addresses for this rule.
 * **fqdnTags**: string[]: List of FQDN Tags for this rule.
-* **name**: string: Name of the rule.
 * **protocols**: [FirewallPolicyRuleApplicationProtocol](#firewallpolicyruleapplicationprotocol)[]: Array of Application Protocols.
 * **ruleType**: 'ApplicationRule' (Required): Rule type.
 * **sourceAddresses**: string[]: List of source IP addresses for this rule.
@@ -277,11 +275,9 @@
 
 ### NatRule
 #### Properties
-* **description**: string: Description of the rule.
 * **destinationAddresses**: string[]: List of destination IP addresses or Service Tags.
 * **destinationPorts**: string[]: List of destination ports.
 * **ipProtocols**: ('Any' | 'ICMP' | 'TCP' | 'UDP' | string)[]: Array of FirewallPolicyRuleNetworkProtocols.
-* **name**: string: Name of the rule.
 * **ruleType**: 'NatRule' (Required): Rule type.
 * **sourceAddresses**: string[]: List of source IP addresses for this rule.
 * **sourceIpGroups**: string[]: List of source IpGroups for this rule.
@@ -291,13 +287,11 @@
 
 ### NetworkRule
 #### Properties
-* **description**: string: Description of the rule.
 * **destinationAddresses**: string[]: List of destination IP addresses or Service Tags.
 * **destinationFqdns**: string[]: List of destination FQDNs.
 * **destinationIpGroups**: string[]: List of destination IpGroups for this rule.
 * **destinationPorts**: string[]: List of destination ports.
 * **ipProtocols**: ('Any' | 'ICMP' | 'TCP' | 'UDP' | string)[]: Array of FirewallPolicyRuleNetworkProtocols.
-* **name**: string: Name of the rule.
 * **ruleType**: 'NetworkRule' (Required): Rule type.
 * **sourceAddresses**: string[]: List of source IP addresses for this rule.
 * **sourceIpGroups**: string[]: List of source IpGroups for this rule.
@@ -318,16 +312,12 @@
 ### FirewallPolicyFilterRuleCollection
 #### Properties
 * **action**: [FirewallPolicyFilterRuleCollectionAction](#firewallpolicyfilterrulecollectionaction): The action type of a Filter rule collection.
-* **name**: string: The name of the rule collection.
-* **priority**: int {minValue: 100, maxValue: 65000}: Priority of the Firewall Policy Rule Collection resource.
 * **ruleCollectionType**: 'FirewallPolicyFilterRuleCollection' (Required): The type of rule collection.
 * **rules**: [FirewallPolicyRule](#firewallpolicyrule)[]: List of rules included in a rule collection.
 
 ### FirewallPolicyNatRuleCollection
 #### Properties
 * **action**: [FirewallPolicyNatRuleCollectionAction](#firewallpolicynatrulecollectionaction): The action type of a Nat rule collection.
-* **name**: string: The name of the rule collection.
-* **priority**: int {minValue: 100, maxValue: 65000}: Priority of the Firewall Policy Rule Collection resource.
 * **ruleCollectionType**: 'FirewallPolicyNatRuleCollection' (Required): The type of rule collection.
 * **rules**: [FirewallPolicyRule](#firewallpolicyrule)[]: List of rules included in a rule collection.
 

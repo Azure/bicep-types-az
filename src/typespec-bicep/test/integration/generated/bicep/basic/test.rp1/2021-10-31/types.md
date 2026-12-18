@@ -19,11 +19,11 @@
 ### Properties
 * **apiVersion**: '2021-10-31' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string (Required): The geo-location where the resource lives
+* **location**: string (ReadOnly): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [ReadOnlyTestTypeProperties](#readonlytesttypeproperties): The resource-specific properties for this resource.
+* **properties**: [ReadOnlyTestTypeProperties](#readonlytesttypeproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
-* **tags**: [Record](#record): Resource tags.
+* **tags**: [Record](#record) (ReadOnly): Resource tags.
 * **type**: 'Test.Rp1/readOnlyTestType' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Test.Rp1/subscriptionScopeType@2021-10-31
@@ -104,25 +104,19 @@
 
 ### BranchWithInheritedProps
 #### Properties
-* **bar**: string: The bar property
 * **baz**: string: The baz property
-* **foo**: string: The foo property
 * **quux**: string: A property defined inline
 * **type**: 'inherited' (Required): The variant type
 
 ### BranchWithAllInlineProps
 #### Properties
-* **bar**: string: The bar property
 * **buzz**: string: The buzz property
 * **fizz**: string: The fizz property
-* **foo**: string: The foo property
 * **pop**: string: The pop property
 * **type**: 'inline' (Required): The variant type
 
 ### BranchWithOverride
 #### Properties
-* **bar**: string: The bar property
-* **foo**: string: The foo property
 * **fooOverride**: int: The overridden foo integer property
 * **type**: 'override' (Required): The variant type
 

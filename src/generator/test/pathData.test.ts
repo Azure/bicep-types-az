@@ -49,6 +49,20 @@ describe('getPathData', () => {
     ]);
   });
 
+  it('ignores data-plane TypeSpec projects', async () => {
+    const managementConfig = await createTypeSpecProject('dns/resource-manager/Microsoft.Network/Dns');
+    await createTypeSpecProject('dns/data-plane/datamap');
+    await createTypeSpecProject('dns/Azure.Dns', `options:
+  "@azure-tools/typespec-autorest":
+    azure-resource-provider-folder: "data-plane"
+`);
+
+    const result = await getPathData(specsPath, undefined, inputBaseDir, tmpOutputPath, outputBaseDir);
+
+    expect(result.map(entry => entry.kind === 'typespec' && entry.typeSpecConfigPath)).toEqual([managementConfig]);
+    expect(result[0].outputDir).toBe(`${outputBaseDir}/_tsp/dns`);
+  });
+
   it('returns resource-manager readmes with deterministic suffixes for AutoRest base paths', async () => {
     const firstReadme = await createFile('compute/resource-manager/readme.md');
     const secondReadme = await createFile('compute/secondary/resource-manager/readme.md');
@@ -79,16 +93,16 @@ describe('getPathData', () => {
       .rejects.toBe(`Unable to find specs in folder ${inputBaseDir}`);
   });
 
-  async function createTypeSpecProject(relativeDir: string): Promise<string> {
-    const configPath = await createFile(`${relativeDir}/tspconfig.yaml`);
+  async function createTypeSpecProject(relativeDir: string, config = ''): Promise<string> {
+    const configPath = await createFile(`${relativeDir}/tspconfig.yaml`, config);
     await createFile(`${relativeDir}/main.tsp`);
     return configPath;
   }
 
-  async function createFile(relativePath: string): Promise<string> {
+  async function createFile(relativePath: string, contents = ''): Promise<string> {
     const filePath = path.join(specsPath, relativePath);
     await mkdir(path.dirname(filePath), { recursive: true });
-    await writeFile(filePath, '');
+    await writeFile(filePath, contents);
     return filePath;
   }
 });

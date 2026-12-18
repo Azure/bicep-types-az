@@ -11,7 +11,7 @@ import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDire
 const outputBaseDir = path.resolve(`${__dirname}/generated`);
 
 // Add any new spec paths under ./specs to this list
-const specs = ["basic", "firewalls", "edge-cases", "separate-bodies"];
+const specs = ["basic", "firewalls", "edge-cases", "separate-bodies", "discovery", "legacy-actions", "resource-routes"];
 
 describe("API versioning", () => {
   it("emits separate schemas for every version, applying versioned models and operations", async () => {
@@ -44,8 +44,36 @@ describe("API versioning", () => {
         expect(markdown).not.toContain(isCurrent ? "listOldKeys" : "listKeys");
         expect(markdown).toContain(`**${isCurrent ? "newKey" : "oldKey"}**: string`);
         expect(markdown).not.toContain(`**${isCurrent ? "oldKey" : "newKey"}**`);
-        expect(markdown.includes("checkNameAvailability")).toBe(isCurrent);
+        expect(markdown.includes(`## Function checkNameAvailability (Test.Versioning@${version})`)).toBe(isCurrent);
+        expect(markdown).not.toContain("checkNameAvailabilityForSubscription");
       }
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("data-plane projects", () => {
+  it("does not emit Azure.Core resource actions as ARM functions", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-data-plane-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/data-plane/main.tsp"), outputDir);
+      expect(await readdir(outputDir)).toEqual([]);
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("encoded scalars", () => {
+  it("uses the numeric wire type for durations encoded as seconds", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-encoded-scalars-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/encoded-scalars/main.tsp"), outputDir);
+      const markdown = await readFile(path.join(outputDir, "test.encodedscalars/2024-01-01/types.md"), "utf8");
+      expect(markdown).toContain("**timeoutSeconds**: int\n");
+      expect(markdown).toContain("**delaySeconds**: int\n");
+      expect(markdown).toContain("**interval**: string\n");
     } finally {
       await rm(outputDir, { recursive: true, force: true });
     }
@@ -308,7 +336,8 @@ describe("output structure tests", () => {
 
     expect(typesMd).toContain("## Resource Test.EdgeCases/parents/customRouteResources@2024-01-01");
     expect(typesMd).toContain("## Resource Test.EdgeCases/alternateParents/customRouteResources@2024-01-01");
-    expect(typesMd).toMatch(/## Resource Test\.EdgeCases\/extensionTestResources@2024-01-01\n\* \*\*Readable Scope\(s\)\*\*: Extension\n\* \*\*Writable Scope\(s\)\*\*: Extension/);
+    const allScopes = "Tenant, ManagementGroup, Subscription, ResourceGroup, Extension";
+    expect(typesMd).toContain(`## Resource Test.EdgeCases/extensionTestResources@2024-01-01\n* **Readable Scope(s)**: ${allScopes}\n* **Writable Scope(s)**: ${allScopes}`);
     expect(typesMd).toContain("**kind**: 'first-value' (Required)");
     expect(typesMd).toContain("**kind**: 'second-value' (Required)");
     expect(typesMd).toContain("**password**: string {sensitive}");

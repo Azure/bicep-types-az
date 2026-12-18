@@ -1,10 +1,12 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-import { Enum, getDiscriminatedUnionFromInheritance, getDiscriminator, getDoc, getFormat, getNamespaceFullName, getLifecycleVisibilityEnum, getMaxItems, getMaxLength,
-  getMaxValue, getMinItems, getMinLength, getMinValue, getPattern, getVisibilityForClass, IntrinsicType, isSecret, Model, ModelProperty,
-  NoTarget, Program, Scalar, Type, Union } from "@typespec/compiler";
-import { BicepType, DiscriminatedObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
+import { Enum, getDiscriminatedUnionFromInheritance, getDiscriminator, getDoc, getEncode, getFormat, getNamespaceFullName, getLifecycleVisibilityEnum, getMaxItems, getMaxLength,
+  getMaxValue, getMinItems, getMinLength, getMinValue, getPattern, getVisibilityForClass, IntrinsicType, isArrayModelType, isNeverType, isSecret, Model, ModelProperty,
+  NoTarget, Program, resolveEncodedName, Scalar, Type, Union } from "@typespec/compiler";
+import { isPathParam } from "@typespec/http";
+import { getExtensions } from "@typespec/openapi";
+import { BicepType, DiscriminatedObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, ScopeType, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
 import { ProviderDefinition, ResourceDefinition, ResourceDescriptor } from "./resources.js";
 import { getFullyQualifiedType } from "./resource-helpers.js";
 import { $lib } from "./lib.js";
@@ -51,6 +53,11 @@ function getNonEmptyPattern(program: Program, target: Scalar | ModelProperty): s
   return getPattern(program, target) || undefined;
 }
 
+// Some specs mark secrets with the legacy `x-ms-secret` OpenAPI extension instead of `@secret`; AutoRest treats both as sensitive.
+function hasSecretExtension(program: Program, prop: ModelProperty): boolean {
+  return getExtensions(program, prop).get("x-ms-secret") === true;
+}
+
 /** Resolve a scalar's own string/numeric constraints, applying uuid defaults where applicable. */
 function resolveScalarConstraints(program: Program, scalar: Scalar): StringConstraints & NumericConstraints {
   const isUuid = getFormat(program, scalar) === "uuid";
@@ -72,7 +79,7 @@ function resolvePropertyStringConstraints(program: Program, prop: ModelProperty,
   const isUuid = format === "uuid";
 
   return {
-    sensitive: isSecret(program, prop) || isSecret(program, baseType) ? true : undefined,
+    sensitive: isSecret(program, prop) || isSecret(program, baseType) || hasSecretExtension(program, prop) ? true : undefined,
     minLen: getMinLength(program, prop) ?? scalarConstraints?.minLen ?? (isUuid ? uuidLength : undefined),
     maxLen: getMaxLength(program, prop) ?? scalarConstraints?.maxLen ?? (isUuid ? uuidLength : undefined),
     pattern: getNonEmptyPattern(program, prop) ?? scalarConstraints?.pattern ?? (isUuid ? uuidPattern : undefined),
@@ -98,6 +105,8 @@ function resolvePropertyNumericConstraints(program: Program, prop: ModelProperty
 export function generateTypes(program: Program, definition: ProviderDefinition): BicepType[] {
   const factory = new TypeFactory();
   const modelDefinitions = new Map<Model, Map<Model, TypeReference>>();
+  // Definitions of discriminated subtypes, which exclude the base type's properties.
+  const variantDefinitions = new Map<Model, Map<Model, TypeReference>>();
   const mergedModelNames = new Map<Model, Map<Model, string>>();
   const modelNames = new Map<Model, string>();
   const usedModelNames = new Set<string>();
@@ -173,11 +182,16 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
       // Add properties from the model (including inherited ARM envelope properties)
       for (const { propName, putProp, getProp } of getObjectProperties(bodyModel, getModel ?? bodyModel)) {
-        if (resourceProperties[propName]) {
-          continue; // Skip standard properties (id, name, type, apiVersion)
+        if (resourceProperties[propName] || propName === discriminatorProp) {
+          continue; // Skip standard properties (id, name, type, apiVersion) and the discriminator, which variants declare
+        }
+        const bodyProp = putProp ?? getProp;
+        if (bodyProp && isPathParam(program, bodyProp)) {
+          continue; // Path keys are not part of the resource body
         }
 
-        const property = parseObjectProperty(putProp, getProp);
+        // Resources that cannot be deployed are read-only, so none of their top-level properties are settable.
+        const property = parseObjectProperty(descriptor.writableScopes === ScopeType.None ? undefined : putProp, getProp);
         if (property) {
           resourceProperties[propName] = property;
         }
@@ -197,14 +211,50 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   // --- Resource processing ---
 
+  /**
+   * Merge definitions that share a type and constant name (e.g. the same type
+   * exposed at tenant and subscription scope by different models), combining
+   * their scopes. Mirrors AutoRest's handling; the first definition's body wins
+   * unless a later one's `properties` model extends it.
+   */
+  function collapseDefinitionScopes(definitions: ResourceDefinition[]): ResourceDefinition[] {
+    const definitionsByName = new Map<string, ResourceDefinition>();
+    for (const definition of definitions) {
+      const name = definition.descriptor.constantName ?? "";
+      const existing = definitionsByName.get(name);
+      if (!existing) {
+        definitionsByName.set(name, definition);
+        continue;
+      }
+
+      definitionsByName.set(name, {
+        ...(isMoreDerivedResource(definition, existing) ? definition : existing),
+        descriptor: {
+          ...existing.descriptor,
+          readableScopes: existing.descriptor.readableScopes | definition.descriptor.readableScopes,
+          writableScopes: existing.descriptor.writableScopes | definition.descriptor.writableScopes,
+        },
+      });
+    }
+
+    return [...definitionsByName.values()];
+  }
+
   function processResource(
     fullyQualifiedType: string,
-    definitions: ResourceDefinition[],
+    allDefinitions: ResourceDefinition[],
   ): {
     descriptor: ResourceDescriptor;
     bodyType: TypeReference;
   } | null {
+    const definitions = collapseDefinitionScopes(allDefinitions);
     if (definitions.length > 1) {
+      // Prefer models with lifecycle operations at this path over models that only expose actions here.
+      const lifecycleDefinitions = definitions.filter((def) => def.hasPathLifecycle !== false);
+      if (lifecycleDefinitions.length === 1) {
+        return processResource(fullyQualifiedType, lifecycleDefinitions);
+      }
+
       // Multiple definitions for the same type — create discriminated type
       for (const def of definitions) {
         if (!def.descriptor.constantName) {
@@ -265,8 +315,8 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     for (const action of resourceActions) {
       const actionType = `${getFullyQualifiedType(action.descriptor)}`;
       let request: TypeReference | undefined;
-      if (action.requestModel) {
-        request = parseType(action.requestModel);
+      if (action.requestType) {
+        request = parseType(action.requestType);
         if (request === undefined) {
           logWarning(`Skipping resource action '${action.actionName}' on '${actionType}': unable to parse its request body type.`);
           continue;
@@ -285,8 +335,8 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     // Process provider-level operations
     for (const operation of providerOperations) {
       let request: TypeReference | undefined;
-      if (operation.requestModel) {
-        request = parseType(operation.requestModel);
+      if (operation.requestType) {
+        request = parseType(operation.requestType);
         if (request === undefined) {
           logWarning(`Skipping provider operation '${operation.operationName}': unable to parse its request body type.`);
           continue;
@@ -299,7 +349,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
         continue;
       }
 
-      factory.addResourceFunctionType(operation.operationName, operation.namespace, operation.apiVersion, response, request);
+      factory.addResourceFunctionType(operation.operationName, operation.resourceType, operation.apiVersion, response, request);
     }
 
     return factory.types;
@@ -309,19 +359,46 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   /** Parse a property's type, applying property-level constraints. */
   function parsePropertyType(prop: ModelProperty, getProp: ModelProperty = prop): TypeReference | undefined {
-    const baseType = prop.type;
-    const getType = getProp.type;
+    const nullableInnerType = getNullableInnerType(prop.type);
+    if (nullableInnerType && getNullableInnerType(getProp.type) === nullableInnerType) {
+      // Apply property-level constraints (e.g. @secret, @pattern) to the non-null member of `T | null`.
+      const memberTypes = [...(prop.type as Union).variants.values()].map((variant) =>
+        variant.type === nullableInnerType ? parseConstrainedPropertyType(prop, nullableInnerType, nullableInnerType) : factory.addNullType());
+      return memberTypes.every((memberType) => memberType !== undefined) ? factory.addUnionType(memberTypes as TypeReference[]) : undefined;
+    }
 
+    return parseConstrainedPropertyType(prop, prop.type, getProp.type);
+  }
+
+  function getNullableInnerType(type: Type): Type | undefined {
+    if (type.kind !== "Union") {
+      return undefined;
+    }
+    const variants = [...type.variants.values()].map((variant) => variant.type);
+    const nonNullVariants = variants.filter((variant) => !(variant.kind === "Intrinsic" && variant.name === "null"));
+    return variants.length === 2 && nonNullVariants.length === 1 ? nonNullVariants[0] : undefined;
+  }
+
+  function parseConstrainedPropertyType(prop: ModelProperty, baseType: Type, getType: Type): TypeReference | undefined {
     if (baseType.kind === "Model" && isArrayModel(baseType)) {
       const getItemType = getType.kind === "Model" && isArrayModel(getType) ? getType.indexer?.value : undefined;
       const itemType = baseType.indexer?.value ? parseType(baseType.indexer.value, getItemType) : undefined;
-      return factory.addArrayType(itemType ?? factory.addAnyType(), getMinItems(program, prop), getMaxItems(program, prop));
+      return factory.addArrayType(
+        itemType ?? factory.addAnyType(),
+        getMinItems(program, prop) ?? getMinItems(program, baseType),
+        getMaxItems(program, prop) ?? getMaxItems(program, baseType),
+      );
     }
 
-    if (baseType.kind === "Scalar" && isIntegerScalar(baseType)) {
+    const encodedType = parseEncodedWireType(getEncode(program, prop)?.type);
+    if (encodedType) {
+      return encodedType;
+    }
+
+    if (baseType.kind === "Scalar" && (isIntegerScalar(baseType) || isFloatScalar(baseType))) {
       const { minValue, maxValue } = resolvePropertyNumericConstraints(program, prop, baseType);
       if (minValue !== undefined || maxValue !== undefined) {
-        return factory.addIntegerType(minValue, maxValue);
+        return addNumericType(minValue, maxValue);
       }
     }
 
@@ -333,7 +410,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
       }
     }
 
-    return parseType(prop.type, getProp.type);
+    return parseType(baseType, getType);
   }
 
   function isStringScalar(scalar: Scalar): boolean {
@@ -342,6 +419,15 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   function isIntegerScalar(scalar: Scalar): boolean {
     return getScalarBaseKind(scalar) === "integer";
+  }
+
+  function isFloatScalar(scalar: Scalar): boolean {
+    return getScalarBaseKind(scalar) === "float";
+  }
+
+  // Bicep has no float type: round bounds inward to integers, matching autorest.bicep.
+  function addNumericType(minValue?: number, maxValue?: number): TypeReference {
+    return factory.addIntegerType(minValue === undefined ? undefined : Math.ceil(minValue), maxValue === undefined ? undefined : Math.floor(maxValue));
   }
 
   function parseType(type: Type, getType: Type = type): TypeReference | undefined {
@@ -362,6 +448,12 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
         return factory.addBooleanType();
       case "Union":
         return parseUnionType(type);
+      case "UnionVariant":
+        // e.g. a discriminator value written as `kind: KindUnion.Value`
+        return parseType(type.type);
+      case "ModelProperty":
+        // e.g. a property typed as another model's property: `url: OtherModel.value`
+        return parseType(type.type);
       case "Intrinsic":
         return parseIntrinsicType(type);
       default:
@@ -370,12 +462,12 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     }
   }
 
-  function parseModelType(model: Model, getModel: Model = model): TypeReference | undefined {
+  function parseModelType(model: Model, getModel: Model = model, excludedAncestors?: Set<Model>): TypeReference | undefined {
     // Handle well-known built-in models
     if (isArrayModel(model)) {
       const elementType = model.indexer?.value;
       const itemType = elementType ? parseType(elementType, getModel.indexer?.value) : factory.addAnyType();
-      return factory.addArrayType(itemType ?? factory.addAnyType());
+      return factory.addArrayType(itemType ?? factory.addAnyType(), getMinItems(program, model), getMaxItems(program, model));
     }
 
     if (isRecordModel(model)) {
@@ -393,7 +485,8 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
     // Check for cached named definition
     const modelName = getMergedModelName(model, getModel);
-    const existing = modelDefinitions.get(model)?.get(getModel);
+    const definitionCache = excludedAncestors ? variantDefinitions : modelDefinitions;
+    const existing = definitionCache.get(model)?.get(getModel);
     if (existing) {
       return existing;
     }
@@ -403,8 +496,9 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     const discriminatorProp = getDiscriminatorProperty(model);
 
     let additionalProperties: TypeReference | undefined;
-    if (model.indexer?.value) {
-      additionalProperties = parseType(model.indexer.value, getModel.indexer?.value);
+    const indexer = getInheritedIndexer(model);
+    if (indexer?.value) {
+      additionalProperties = parseType(indexer.value, getInheritedIndexer(getModel)?.value);
     }
 
     let definition: TypeReference;
@@ -415,10 +509,10 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     }
 
     // Cache before recursing to handle circular references
-    cacheModelDefinition(model, getModel, definition);
+    cacheModelDefinition(model, getModel, definition, definitionCache);
 
     // Add properties
-    for (const { propName, putProp, getProp } of getObjectProperties(model, getModel)) {
+    for (const { propName, putProp, getProp } of getObjectProperties(model, getModel, excludedAncestors)) {
       if (discriminatorProp && propName === discriminatorProp) {
         continue; // Skip discriminator property
       }
@@ -438,7 +532,20 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     return definition;
   }
 
+  /** Values such as `@encode("unixTimestamp", int32) utcDateTime` are sent as their non-string wire type. */
+  function parseEncodedWireType(wireType: Scalar | undefined): TypeReference | undefined {
+    if (!wireType || getScalarBaseKind(wireType) === "string") {
+      return undefined;
+    }
+    return parseScalarType(wireType);
+  }
+
   function parseScalarType(scalar: Scalar): TypeReference {
+    const encodedType = parseEncodedWireType(getEncode(program, scalar)?.type);
+    if (encodedType) {
+      return encodedType;
+    }
+
     const { sensitive, minLen, maxLen, pattern, minValue, maxValue } = resolveScalarConstraints(program, scalar);
 
     switch (getScalarBaseKind(scalar)) {
@@ -450,7 +557,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
       case "integer":
         return factory.addIntegerType(minValue, maxValue);
       case "float":
-        return factory.addIntegerType(); // Bicep doesn't have float; use int
+        return addNumericType(minValue, maxValue);
       case "null":
         return factory.addNullType();
       default:
@@ -512,9 +619,9 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   // --- Property helpers ---
 
-  function* getObjectProperties(model: Model, getModel: Model) {
-    const putProperties = new Map(getAllProperties(model));
-    const getProperties = new Map(getAllProperties(getModel));
+  function* getObjectProperties(model: Model, getModel: Model, excludedAncestors?: Set<Model>) {
+    const putProperties = new Map(getAllProperties(model, excludedAncestors));
+    const getProperties = new Map(getAllProperties(getModel, excludedAncestors));
     for (const propName of new Set([...putProperties.keys(), ...getProperties.keys()])) {
       yield { propName, putProp: putProperties.get(propName), getProp: getProperties.get(propName) };
     }
@@ -522,7 +629,8 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   function parseObjectProperty(putProp: ModelProperty | undefined, getProp: ModelProperty | undefined): ObjectTypeProperty | undefined {
     const prop = putProp ?? getProp;
-    if (!prop) {
+    if (!prop || isNeverType(prop.type)) {
+      // `never` properties (e.g. `ProxyResource<never>`'s `properties`) are absent from the payload.
       return undefined;
     }
     const propertyType = parsePropertyType(prop, getProp ?? prop);
@@ -577,7 +685,8 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
   function getDiscriminatorProperty(model: Model): string | undefined {
     const discriminator = getDiscriminator(program, model);
     if (discriminator) {
-      return discriminator.propertyName;
+      const property = new Map([...getAllProperties(model)].map(([, prop]) => [prop.name, prop])).get(discriminator.propertyName);
+      return property ? resolveEncodedName(program, property, "application/json") : discriminator.propertyName;
     }
     return undefined;
   }
@@ -592,8 +701,10 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     program.reportDiagnostics(getDiagnostics);
 
     const variants = new Map([...getDiscriminatedUnion.variants, ...discriminatedUnion.variants]);
+    // Like autorest.bicep, variants only declare the properties not already defined by the base type.
+    const excludedAncestors = new Set([...getModelAncestry(model), ...getModelAncestry(getModel)]);
     for (const [discriminatorValue, derived] of variants) {
-      const objectTypeRef = parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived);
+      const objectTypeRef = parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived, excludedAncestors);
       if (objectTypeRef === undefined) {
         logWarning(`Skipping subtype '${String(discriminatorValue)}' of discriminated type '${discriminatedObjectType.name}': unable to parse its model.`);
         continue;
@@ -617,11 +728,11 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
 
   // --- Model helpers ---
 
-  function cacheModelDefinition(model: Model, getModel: Model, definition: TypeReference): void {
-    let definitions = modelDefinitions.get(model);
+  function cacheModelDefinition(model: Model, getModel: Model, definition: TypeReference, cache = modelDefinitions): void {
+    let definitions = cache.get(model);
     if (!definitions) {
       definitions = new Map();
-      modelDefinitions.set(model, definitions);
+      cache.set(model, definitions);
     }
     definitions.set(getModel, definition);
   }
@@ -673,22 +784,38 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
   }
 
   function isArrayModel(model: Model): boolean {
-    return model.name === "Array" && model.indexer !== undefined;
+    // Also matches named arrays, e.g. `model Certificates is bytes[]`.
+    return model.indexer !== undefined && isArrayModelType(model);
   }
 
   function isRecordModel(model: Model): boolean {
     return model.name === "Record" && model.indexer !== undefined;
   }
 
-  function* getAllProperties(model: Model): IterableIterator<[string, ModelProperty]> {
-    // Include inherited properties from base models
-    if (model.baseModel) {
-      yield* getAllProperties(model.baseModel);
+  function getInheritedIndexer(model: Model): Model["indexer"] {
+    for (let current: Model | undefined = model; current; current = current.baseModel) {
+      if (current.indexer) {
+        return current.indexer;
+      }
+    }
+    return undefined;
+  }
+
+  function* getModelAncestry(model: Model): IterableIterator<Model> {
+    for (let current: Model | undefined = model; current; current = current.baseModel) {
+      yield current;
+    }
+  }
+
+  function* getAllProperties(model: Model, excludedAncestors?: Set<Model>): IterableIterator<[string, ModelProperty]> {
+    // Include inherited properties from base models, except those of excluded ancestors
+    if (model.baseModel && !excludedAncestors?.has(model.baseModel)) {
+      yield* getAllProperties(model.baseModel, excludedAncestors);
     }
 
-    // Include own properties
-    for (const [name, prop] of model.properties) {
-      yield [name, prop];
+    // Include own properties, keyed by their JSON wire name
+    for (const prop of model.properties.values()) {
+      yield [resolveEncodedName(program, prop, "application/json"), prop];
     }
   }
 
@@ -703,4 +830,20 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
   }
 
   return generate();
+}
+
+/** Whether `candidate`'s `properties` model extends (directly or indirectly) `other`'s. */
+function isMoreDerivedResource(candidate: ResourceDefinition, other: ResourceDefinition): boolean {
+  const candidateProperties = candidate.getModel?.properties.get("properties")?.type;
+  const otherProperties = other.getModel?.properties.get("properties")?.type;
+  if (candidateProperties?.kind !== "Model" || otherProperties?.kind !== "Model") {
+    return false;
+  }
+
+  for (let base = candidateProperties.baseModel; base; base = base.baseModel) {
+    if (base === otherProperties) {
+      return true;
+    }
+  }
+  return false;
 }

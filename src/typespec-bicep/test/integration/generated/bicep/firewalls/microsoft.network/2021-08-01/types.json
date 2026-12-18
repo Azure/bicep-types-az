@@ -2381,20 +2381,6 @@
     "$type": "ObjectType",
     "name": "FirewallPolicyNatRuleCollection",
     "properties": {
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "The name of the rule collection."
-      },
-      "priority": {
-        "type": {
-          "$ref": "#/19"
-        },
-        "flags": 0,
-        "description": "Priority of the Firewall Policy Rule Collection resource."
-      },
       "ruleCollectionType": {
         "type": {
           "$ref": "#/238"
@@ -2486,20 +2472,6 @@
     "$type": "ObjectType",
     "name": "ApplicationRule",
     "properties": {
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Name of the rule."
-      },
-      "description": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Description of the rule."
-      },
       "ruleType": {
         "type": {
           "$ref": "#/208"
@@ -2681,20 +2653,6 @@
     "$type": "ObjectType",
     "name": "NatRule",
     "properties": {
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Name of the rule."
-      },
-      "description": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Description of the rule."
-      },
       "ruleType": {
         "type": {
           "$ref": "#/221"
@@ -2838,20 +2796,6 @@
     "$type": "ObjectType",
     "name": "NetworkRule",
     "properties": {
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Name of the rule."
-      },
-      "description": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "Description of the rule."
-      },
       "ruleType": {
         "type": {
           "$ref": "#/236"
@@ -3010,20 +2954,6 @@
     "$type": "ObjectType",
     "name": "FirewallPolicyFilterRuleCollection",
     "properties": {
-      "name": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 0,
-        "description": "The name of the rule collection."
-      },
-      "priority": {
-        "type": {
-          "$ref": "#/19"
-        },
-        "flags": 0,
-        "description": "Priority of the Firewall Policy Rule Collection resource."
-      },
       "ruleCollectionType": {
         "type": {
           "$ref": "#/246"

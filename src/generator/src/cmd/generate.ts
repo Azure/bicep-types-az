@@ -12,6 +12,7 @@ import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown,
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
+import { mergeTypeSpecOutput } from '../typeSpecOutput';
 
 const rootDir = `${__dirname}/../../../../`;
 
@@ -58,6 +59,11 @@ executeSynchronous(async () => {
     await executeCmd(defaultLogger, isVerboseLoggingLevel(logLevel), inputBaseDir, pnpmBinary, ['install']);
   }
 
+  // Multiple TypeSpec projects can share an output folder, so clear each one once up-front and merge into it.
+  for (const outputDir of new Set(pathData.filter(entry => entry.kind === 'typespec').map(entry => entry.outputDir))) {
+    await rm(outputDir, { recursive: true, force: true, });
+  }
+
   for (const entry of pathData) {
     const { relativeSourcePath, tmpOutputDir, outputDir } = entry;
     await rm(tmpOutputDir, { recursive: true, force: true, });
@@ -73,7 +79,7 @@ executeSynchronous(async () => {
         logger.out(`Running TypeSpec emitter for '${relativeProject}'\n`);
         await runTypeSpec(logger, projectDir, tmpOutputDir, isVerboseLoggingLevel(logLevel));
 
-        await replaceRecursive(tmpOutputDir, outputDir);
+        await mergeTypeSpecOutput(tmpOutputDir, outputDir);
       } else {
         await generateAutorestConfig(logger, entry.readmePath, entry.bicepReadmePath);
         await runAutorest(logger, entry.readmePath, tmpOutputDir, logLevel, waitForDebugger);

@@ -113,6 +113,36 @@ class TypeComparer {
     }
   }
 
+  // Bicep merges base properties into every element, so compare each element's effective properties.
+  // Properties defined only in both bases are already covered by the base comparison.
+  private compareElement(
+    leftBase: Record<string, ObjectTypeProperty>, left: TypeReference | undefined,
+    rightBase: Record<string, ObjectTypeProperty>, right: TypeReference | undefined,
+    path: string, usage: Usage,
+  ) {
+    const a = left && resolve(this.before, left);
+    const b = right && resolve(this.after, right);
+    if (a?.type !== Kind.ObjectType || b?.type !== Kind.ObjectType) {
+      this.visit(left, right, path, usage);
+      return;
+    }
+    const pair = `${left!.index}:${right!.index}:${usage}:element`;
+    if (this.seen.has(pair)) {
+      return;
+    }
+    this.seen.add(pair);
+    const count = this.changes.length;
+    const owned = new Set([...Object.keys(a.properties), ...Object.keys(b.properties)]);
+    const pick = (base: Record<string, ObjectTypeProperty>, props: Record<string, ObjectTypeProperty>) =>
+      Object.fromEntries(Object.entries({ ...base, ...props }).filter(([key]) => owned.has(key)));
+    this.field(path, 'sensitive', !!a.sensitive, !!b.sensitive);
+    this.compareProperties(pick(leftBase, a.properties), pick(rightBase, b.properties), path, usage);
+    this.visit(a.additionalProperties, b.additionalProperties, `${path}[*]`, usage);
+    if (this.changes.length !== count) {
+      this.seen.delete(pair);
+    }
+  }
+
   private compareUnions(oldRef: TypeReference, newRef: TypeReference, path: string, usage: Usage) {
     const left = members(this.before, oldRef);
     const right = members(this.after, newRef);
@@ -192,7 +222,7 @@ class TypeComparer {
       this.field(path, 'discriminator', a.discriminator, b.discriminator);
       this.compareProperties(a.baseProperties, b.baseProperties, path, usage);
       for (const key of keys(a.elements, b.elements)) {
-        this.visit(own(a.elements, key), own(b.elements, key), `${path}[${a.discriminator}=${key}]`, usage);
+        this.compareElement(a.baseProperties, own(a.elements, key), b.baseProperties, own(b.elements, key), `${path}[${a.discriminator}=${key}]`, usage);
       }
     } else if (a.type === Kind.ArrayType && b.type === a.type) {
       this.visit(a.itemType, b.itemType, `${path}[]`, usage);
