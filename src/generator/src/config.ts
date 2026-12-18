@@ -13,6 +13,26 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    help: true,
+    horizondb: true,
+    hybridaks: true,
+    hybridcompute: true,
+    hybridconnectivity: true,
+    hybridkubernetes: true,
+    imagebuilder: true,
+    informatica: true,
+    iothub: true,
+    iotoperations: true,
+    iotoperationsdataprocessor: true,
+    iotoperationsmq: true,
+    iotoperationsorchestrator: true,
+    keyvault: true,
+    kubernetesconfiguration: true,
+    liftrarize: true,
+    liftrcommvault: true,
+    liftrhyperexecute: true,
+    liftrmongodb: true,
+    liftrpinecone: true,
   }
 }
 
