@@ -1,0 +1,11 @@
+Generating types for 'specification/playwrighttesting/PlaywrightTesting.Management/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/playwrighttesting/PlaywrightTesting.Management'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 385ms <output>/
+
+Compilation completed successfully.
+
