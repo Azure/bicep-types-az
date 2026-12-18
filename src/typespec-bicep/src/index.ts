@@ -19,8 +19,8 @@ export { $lib } from "./lib.js";
  * but takes a TypeSpec EmitContext instead of an AutorestExtensionHost.
  *
  * It extracts ARM resource definitions from the TypeSpec program,
- * generates Bicep type definitions (or ARM schema), and writes
- * the output files to the emitter output directory.
+ * generates Bicep type definitions, and writes `types.json` and `types.md`
+ * to the emitter output directory.
  */
 export async function $onEmit(context: EmitContext<BicepEmitterOptions>): Promise<void> {
   if (context.program.compilerOptions.noEmit || context.program.hasError()) {

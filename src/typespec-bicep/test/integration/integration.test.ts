@@ -145,6 +145,15 @@ describe("regression fixes", () => {
       expect(beta.type).toBe(TypeBaseKind.ObjectType);
       if (beta.type !== TypeBaseKind.ObjectType) throw new Error("Expected Beta variant object");
       expect(beta.properties.betaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+
+      // 6: Error responses declared before success responses are ignored during response model discovery.
+      const aliases = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/aliases@2024-01-01");
+      expect(aliases?.type).toBe(TypeBaseKind.ResourceType);
+      if (!aliases || aliases.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/aliases");
+      const aliasBody = types[aliases.body.index];
+      if (aliasBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected aliases body object");
+      expect(aliasBody.properties.errorMessage).toBeUndefined();
+      expect(aliasBody.properties.aliasValue).toBeDefined();
     } finally {
       await rm(outputDir, { recursive: true, force: true });
     }

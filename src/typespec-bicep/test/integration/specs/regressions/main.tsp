@@ -72,6 +72,18 @@ model OtherProviderJobBody {
   otherOnlyField: string;
 }
 
+// 6. Error response declared before success response on a GET custom route.
+@error
+model CustomErrorModel {
+  errorMessage: string;
+}
+
+@Azure.ResourceManager.Legacy.customAzureResource
+model CustomAliasResource extends Azure.ResourceManager.Foundations.ProxyResource {
+  ...ResourceNameParameter<CustomAliasResource, KeyName = "aliasName", SegmentName = "aliases">;
+  aliasValue?: string;
+}
+
 interface Operations extends Azure.ResourceManager.Operations {}
 
 @armResourceOperations
@@ -96,6 +108,13 @@ interface ReadOnlyPolymorphics {
 }
 
 interface CustomHttpRoutes {
+  // Error model declared before success model on a GET route; must not register CustomErrorModel as a resource.
+  @get
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.Regressions/aliases/{aliasName}")
+  getAlias(
+    ...Azure.ResourceManager.Foundations.BaseParameters<Job>,
+    @path aliasName: string,
+  ): CustomErrorModel | CustomAliasResource;
   // Cross-provider PUT for "jobs" under Test.OtherProvider.
   @put
   @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.OtherProvider/jobs/{jobName}")
