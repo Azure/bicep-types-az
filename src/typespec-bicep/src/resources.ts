@@ -11,7 +11,7 @@ import { getActionDetails, getResourceOperation as getRestResourceOperation } fr
 import { ProviderDefinition, ResourceDefinition } from "./definitions.js";
 import { buildHttpResourceIndex, HttpResourceIndex } from "./http-resource-index.js";
 import { BicepEmitterOptions, $lib } from "./lib.js";
-import { filterClientScopedResolvedResource, getInstanceNameParameter, getOperationRequestModel, getPublicLifecycleOperations,
+import { filterClientScopedResolvedResource, getInstanceNameParameter, getOperationRequestModel, getOperationRequestType, getPublicLifecycleOperations,
   getResponseBodyModels, getWriteOperations, hasLifecycleOperations, isClientScopedOperation } from "./operation-helpers.js";
 import { ProviderRegistry } from "./provider-registry.js";
 import { discoverResourceActions, getNestedActionResources, processProviderOperation, registerResidualPostActions } from "./resource-actions.js";
@@ -287,7 +287,8 @@ function processArmResource(
         },
         putModel: getOperationRequestModel(createOperation?.httpOperation)
           ?? httpIndex.byKey.get(fullyQualifiedType)?.putModel
-          ?? (resourcePath.writableScopes !== ScopeType.None ? model : undefined),
+          // A bodyless PUT (e.g. one that triggers a backup) doesn't accept any resource properties.
+          ?? (resourcePath.writableScopes !== ScopeType.None && !(createOperation && !getOperationRequestType(createOperation.httpOperation)) ? model : undefined),
         getModel: model,
         nameProperty: resourcePath.nameProperty ?? getProperty(model, "name"),
         hasPathLifecycle: resourcePath.resolved ? hasLifecycleOperations(resourcePath.resolved) : undefined,
