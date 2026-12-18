@@ -267,8 +267,10 @@ function processArmResource(
 
       // Resources without resolved ARM routes are inferred from HTTP routes or
       // collection names, so they must not collide with a resolved definition
-      // (e.g. a read-only response projection of another resource).
-      if (resolvedMatches.length === 0 && provider.resourcesByType[fullyQualifiedType]?.length) {
+      // (e.g. a read-only response projection of another resource). Singletons
+      // with distinct fixed names share a type without colliding.
+      if (resolvedMatches.length === 0 && provider.resourcesByType[fullyQualifiedType]?.some((existing) =>
+        !singletonKey || !existing.descriptor.constantName || existing.descriptor.constantName === singletonKey)) {
         continue;
       }
 
