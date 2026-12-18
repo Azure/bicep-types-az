@@ -1,31 +1,31 @@
 # Bicep Types
 ## anyscale.platform
 ### anyscale.platform/agreements
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformagreements2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformagreements2026-09-01)
 
 ### anyscale.platform/clouds
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformclouds2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformclouds2026-09-01)
 
 ### anyscale.platform/clouds/cloudresources
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscloudresources2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscloudresources2026-09-01)
 
 ### anyscale.platform/clouds/computeconfigs
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscomputeconfigs2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscomputeconfigs2026-09-01)
 
 ### anyscale.platform/clouds/containerimages
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscontainerimages2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudscontainerimages2026-09-01)
 
 ### anyscale.platform/clouds/projects
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojects2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojects2026-09-01)
 
 ### anyscale.platform/clouds/projects/jobs
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsjobs2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsjobs2026-09-01)
 
 ### anyscale.platform/clouds/projects/services
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsservices2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsservices2026-09-01)
 
 ### anyscale.platform/clouds/projects/workspaces
-* **Link**: [2026-09-01](anyscale_0/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsworkspaces2026-09-01)
+* **Link**: [2026-09-01](_tsp/anyscale/anyscale.platform/2026-09-01/types.md#resource-anyscaleplatformcloudsprojectsworkspaces2026-09-01)
 
 ## arizeai.observabilityeval
 ### arizeai.observabilityeval/organizations
@@ -162,10 +162,10 @@
 
 ## kore.agentplatform
 ### kore.agentplatform/organizations
-* **Link**: [2026-07-01-preview](azure-native-integrations/kore.agentplatform/2026-07-01-preview/types.md#resource-koreagentplatformorganizations2026-07-01-preview)
+* **Link**: [2026-07-01-preview](_tsp/azure-native-integrations/kore.agentplatform/2026-07-01-preview/types.md#resource-koreagentplatformorganizations2026-07-01-preview)
 
 ### kore.agentplatform/organizations/workspaces
-* **Link**: [2026-07-01-preview](azure-native-integrations/kore.agentplatform/2026-07-01-preview/types.md#resource-koreagentplatformorganizationsworkspaces2026-07-01-preview)
+* **Link**: [2026-07-01-preview](_tsp/azure-native-integrations/kore.agentplatform/2026-07-01-preview/types.md#resource-koreagentplatformorganizationsworkspaces2026-07-01-preview)
 
 ## lambdatest.hyperexecute
 ### lambdatest.hyperexecute/organizations
@@ -224,98 +224,98 @@
 
 ## microsoft.advisor
 ### microsoft.advisor/advisorscore
-* **Link**: [2022-10-01](advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisoradvisorscore2022-10-01)
-* **Link**: [2023-01-01](advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisoradvisorscore2023-01-01)
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisoradvisorscore2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisoradvisorscore2024-11-18-preview)
-* **Link**: [2025-01-01](advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisoradvisorscore2025-01-01)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisoradvisorscore2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisoradvisorscore2026-10-01)
+* **Link**: [2022-10-01](_legacy/advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisoradvisorscore2022-10-01)
+* **Link**: [2023-01-01](_legacy/advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisoradvisorscore2023-01-01)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisoradvisorscore2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisoradvisorscore2024-11-18-preview)
+* **Link**: [2025-01-01](_legacy/advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisoradvisorscore2025-01-01)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisoradvisorscore2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisoradvisorscore2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisoradvisorscore2026-10-01)
 
 ### microsoft.advisor/assessments
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorassessments2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorassessments2024-11-18-preview)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorassessments2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorassessments2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorassessments2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorassessments2026-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorassessments2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorassessments2024-11-18-preview)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorassessments2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorassessments2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorassessments2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorassessments2026-08-01-preview)
 
 ### microsoft.advisor/configurations
-* **Link**: [2020-01-01](advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorconfigurations2020-01-01)
-* **Link**: [2022-09-01](advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorconfigurations2022-09-01)
-* **Link**: [2022-10-01](advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorconfigurations2022-10-01)
-* **Link**: [2023-01-01](advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorconfigurations2023-01-01)
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorconfigurations2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorconfigurations2024-11-18-preview)
-* **Link**: [2025-01-01](advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorconfigurations2025-01-01)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorconfigurations2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorconfigurations2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorconfigurations2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorconfigurations2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorconfigurations2026-10-01)
+* **Link**: [2020-01-01](_legacy/advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorconfigurations2020-01-01)
+* **Link**: [2022-09-01](_legacy/advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorconfigurations2022-09-01)
+* **Link**: [2022-10-01](_legacy/advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorconfigurations2022-10-01)
+* **Link**: [2023-01-01](_legacy/advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorconfigurations2023-01-01)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorconfigurations2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorconfigurations2024-11-18-preview)
+* **Link**: [2025-01-01](_legacy/advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorconfigurations2025-01-01)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorconfigurations2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorconfigurations2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorconfigurations2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorconfigurations2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorconfigurations2026-10-01)
 
 ### microsoft.advisor/metadata
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisormetadata2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisormetadata2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisormetadata2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisormetadata2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisormetadata2026-10-01)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisormetadata2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisormetadata2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisormetadata2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisormetadata2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisormetadata2026-10-01)
 
 ### microsoft.advisor/recommendations
-* **Link**: [2017-03-31](advisor/microsoft.advisor/2017-03-31/types.md#resource-microsoftadvisorrecommendations2017-03-31)
-* **Link**: [2017-04-19](advisor/microsoft.advisor/2017-04-19/types.md#resource-microsoftadvisorrecommendations2017-04-19)
-* **Link**: [2020-01-01](advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorrecommendations2020-01-01)
-* **Link**: [2022-09-01](advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorrecommendations2022-09-01)
-* **Link**: [2022-10-01](advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorrecommendations2022-10-01)
-* **Link**: [2023-01-01](advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorrecommendations2023-01-01)
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorrecommendations2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorrecommendations2024-11-18-preview)
-* **Link**: [2025-01-01](advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorrecommendations2025-01-01)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorrecommendations2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorrecommendations2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorrecommendations2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorrecommendations2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorrecommendations2026-10-01)
+* **Link**: [2017-03-31](_legacy/advisor/microsoft.advisor/2017-03-31/types.md#resource-microsoftadvisorrecommendations2017-03-31)
+* **Link**: [2017-04-19](_legacy/advisor/microsoft.advisor/2017-04-19/types.md#resource-microsoftadvisorrecommendations2017-04-19)
+* **Link**: [2020-01-01](_legacy/advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorrecommendations2020-01-01)
+* **Link**: [2022-09-01](_legacy/advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorrecommendations2022-09-01)
+* **Link**: [2022-10-01](_legacy/advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorrecommendations2022-10-01)
+* **Link**: [2023-01-01](_legacy/advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorrecommendations2023-01-01)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorrecommendations2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorrecommendations2024-11-18-preview)
+* **Link**: [2025-01-01](_legacy/advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorrecommendations2025-01-01)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorrecommendations2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorrecommendations2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorrecommendations2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorrecommendations2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorrecommendations2026-10-01)
 
 ### microsoft.advisor/recommendations/suppressions
-* **Link**: [2016-07-12-preview](advisor/microsoft.advisor/2016-07-12-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2016-07-12-preview)
-* **Link**: [2017-03-31](advisor/microsoft.advisor/2017-03-31/types.md#resource-microsoftadvisorrecommendationssuppressions2017-03-31)
-* **Link**: [2017-04-19](advisor/microsoft.advisor/2017-04-19/types.md#resource-microsoftadvisorrecommendationssuppressions2017-04-19)
-* **Link**: [2020-01-01](advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2020-01-01)
-* **Link**: [2022-09-01](advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorrecommendationssuppressions2022-09-01)
-* **Link**: [2022-10-01](advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorrecommendationssuppressions2022-10-01)
-* **Link**: [2023-01-01](advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2023-01-01)
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2024-11-18-preview)
-* **Link**: [2025-01-01](advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2025-01-01)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorrecommendationssuppressions2026-10-01)
+* **Link**: [2016-07-12-preview](_legacy/advisor/microsoft.advisor/2016-07-12-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2016-07-12-preview)
+* **Link**: [2017-03-31](_legacy/advisor/microsoft.advisor/2017-03-31/types.md#resource-microsoftadvisorrecommendationssuppressions2017-03-31)
+* **Link**: [2017-04-19](_legacy/advisor/microsoft.advisor/2017-04-19/types.md#resource-microsoftadvisorrecommendationssuppressions2017-04-19)
+* **Link**: [2020-01-01](_legacy/advisor/microsoft.advisor/2020-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2020-01-01)
+* **Link**: [2022-09-01](_legacy/advisor/microsoft.advisor/2022-09-01/types.md#resource-microsoftadvisorrecommendationssuppressions2022-09-01)
+* **Link**: [2022-10-01](_legacy/advisor/microsoft.advisor/2022-10-01/types.md#resource-microsoftadvisorrecommendationssuppressions2022-10-01)
+* **Link**: [2023-01-01](_legacy/advisor/microsoft.advisor/2023-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2023-01-01)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2024-11-18-preview)
+* **Link**: [2025-01-01](_legacy/advisor/microsoft.advisor/2025-01-01/types.md#resource-microsoftadvisorrecommendationssuppressions2025-01-01)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorrecommendationssuppressions2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorrecommendationssuppressions2026-10-01)
 
 ### microsoft.advisor/resiliencyreviews
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorresiliencyreviews2024-11-18-preview)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-02-01-preview)
-* **Link**: [2026-03-01-preview](advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-03-01-preview)
-* **Link**: [2026-08-01-preview](advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-08-01-preview)
-* **Link**: [2026-10-01](advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorresiliencyreviews2026-10-01)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisorresiliencyreviews2024-11-18-preview)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-02-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/advisor/microsoft.advisor/2026-03-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-03-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/advisor/microsoft.advisor/2026-08-01-preview/types.md#resource-microsoftadvisorresiliencyreviews2026-08-01-preview)
+* **Link**: [2026-10-01](_tsp/advisor/microsoft.advisor/2026-10-01/types.md#resource-microsoftadvisorresiliencyreviews2026-10-01)
 
 ### microsoft.advisor/triagerecommendations
-* **Link**: [2023-09-01-preview](advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisortriagerecommendations2023-09-01-preview)
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisortriagerecommendations2024-11-18-preview)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisortriagerecommendations2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisortriagerecommendations2026-02-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/advisor/microsoft.advisor/2023-09-01-preview/types.md#resource-microsoftadvisortriagerecommendations2023-09-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisortriagerecommendations2024-11-18-preview)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisortriagerecommendations2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisortriagerecommendations2026-02-01-preview)
 
 ### microsoft.advisor/triageresources
-* **Link**: [2024-11-18-preview](advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisortriageresources2024-11-18-preview)
-* **Link**: [2025-05-01-preview](advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisortriageresources2025-05-01-preview)
-* **Link**: [2026-02-01-preview](advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisortriageresources2026-02-01-preview)
+* **Link**: [2024-11-18-preview](_legacy/advisor/microsoft.advisor/2024-11-18-preview/types.md#resource-microsoftadvisortriageresources2024-11-18-preview)
+* **Link**: [2025-05-01-preview](_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.md#resource-microsoftadvisortriageresources2025-05-01-preview)
+* **Link**: [2026-02-01-preview](_tsp/advisor/microsoft.advisor/2026-02-01-preview/types.md#resource-microsoftadvisortriageresources2026-02-01-preview)
 
 ## microsoft.agfoodplatform
 ### microsoft.agfoodplatform/farmbeats
@@ -358,36 +358,36 @@
 
 ## microsoft.alertsmanagement
 ### microsoft.alertsmanagement/actionrules
-* **Link**: [2019-05-05-preview](alertsmanagement_0/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementactionrules2019-05-05-preview)
-* **Link**: [2021-08-08](alertsmanagement_0/microsoft.alertsmanagement/2021-08-08/types.md#resource-microsoftalertsmanagementactionrules2021-08-08)
-* **Link**: [2021-08-08-preview](alertsmanagement_0/microsoft.alertsmanagement/2021-08-08-preview/types.md#resource-microsoftalertsmanagementactionrules2021-08-08-preview)
+* **Link**: [2019-05-05-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementactionrules2019-05-05-preview)
+* **Link**: [2021-08-08](_tsp/alertsmanagement/microsoft.alertsmanagement/2021-08-08/types.md#resource-microsoftalertsmanagementactionrules2021-08-08)
+* **Link**: [2021-08-08-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2021-08-08-preview/types.md#resource-microsoftalertsmanagementactionrules2021-08-08-preview)
 
 ### microsoft.alertsmanagement/alerts
-* **Link**: [2018-05-05](alertsmanagement_2/microsoft.alertsmanagement/2018-05-05/types.md#resource-microsoftalertsmanagementalerts2018-05-05)
-* **Link**: [2018-05-05-preview](alertsmanagement_2/microsoft.alertsmanagement/2018-05-05-preview/types.md#resource-microsoftalertsmanagementalerts2018-05-05-preview)
-* **Link**: [2019-03-01](alertsmanagement_2/microsoft.alertsmanagement/2019-03-01/types.md#resource-microsoftalertsmanagementalerts2019-03-01)
-* **Link**: [2019-05-05-preview](alertsmanagement_2/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementalerts2019-05-05-preview)
-* **Link**: [2025-05-25-preview](alertsmanagement_2/microsoft.alertsmanagement/2025-05-25-preview/types.md#resource-microsoftalertsmanagementalerts2025-05-25-preview)
+* **Link**: [2018-05-05](_legacy/alertsmanagement/microsoft.alertsmanagement/2018-05-05/types.md#resource-microsoftalertsmanagementalerts2018-05-05)
+* **Link**: [2018-05-05-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2018-05-05-preview/types.md#resource-microsoftalertsmanagementalerts2018-05-05-preview)
+* **Link**: [2019-03-01](_legacy/alertsmanagement/microsoft.alertsmanagement/2019-03-01/types.md#resource-microsoftalertsmanagementalerts2019-03-01)
+* **Link**: [2019-05-05-preview](_legacy/alertsmanagement_2/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementalerts2019-05-05-preview)
+* **Link**: [2025-05-25-preview](_tsp/alertsmanagement/microsoft.alertsmanagement/2025-05-25-preview/types.md#resource-microsoftalertsmanagementalerts2025-05-25-preview)
 
 ### microsoft.alertsmanagement/issues
-* **Link**: [2025-03-01-preview](alertsmanagement_3/microsoft.alertsmanagement/2025-03-01-preview/types.md#resource-microsoftalertsmanagementissues2025-03-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2025-03-01-preview/types.md#resource-microsoftalertsmanagementissues2025-03-01-preview)
 
 ### microsoft.alertsmanagement/prometheusrulegroups
-* **Link**: [2021-07-22-preview](alertsmanagement_5/microsoft.alertsmanagement/2021-07-22-preview/types.md#resource-microsoftalertsmanagementprometheusrulegroups2021-07-22-preview)
-* **Link**: [2023-03-01](alertsmanagement_5/microsoft.alertsmanagement/2023-03-01/types.md#resource-microsoftalertsmanagementprometheusrulegroups2023-03-01)
+* **Link**: [2021-07-22-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2021-07-22-preview/types.md#resource-microsoftalertsmanagementprometheusrulegroups2021-07-22-preview)
+* **Link**: [2023-03-01](_tsp/alertsmanagement/microsoft.alertsmanagement/2023-03-01/types.md#resource-microsoftalertsmanagementprometheusrulegroups2023-03-01)
 
 ### microsoft.alertsmanagement/smartdetectoralertrules
-* **Link**: [2019-03-01](alertsmanagement_3/microsoft.alertsmanagement/2019-03-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2019-03-01)
-* **Link**: [2019-06-01](alertsmanagement_3/microsoft.alertsmanagement/2019-06-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2019-06-01)
-* **Link**: [2021-04-01](alertsmanagement_3/microsoft.alertsmanagement/2021-04-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2021-04-01)
+* **Link**: [2019-03-01](_legacy/alertsmanagement_3/microsoft.alertsmanagement/2019-03-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2019-03-01)
+* **Link**: [2019-06-01](_legacy/alertsmanagement/microsoft.alertsmanagement/2019-06-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2019-06-01)
+* **Link**: [2021-04-01](_legacy/alertsmanagement/microsoft.alertsmanagement/2021-04-01/types.md#resource-microsoftalertsmanagementsmartdetectoralertrules2021-04-01)
 
 ### microsoft.alertsmanagement/smartgroups
-* **Link**: [2018-05-05](alertsmanagement_2/microsoft.alertsmanagement/2018-05-05/types.md#resource-microsoftalertsmanagementsmartgroups2018-05-05)
-* **Link**: [2018-05-05-preview](alertsmanagement_2/microsoft.alertsmanagement/2018-05-05-preview/types.md#resource-microsoftalertsmanagementsmartgroups2018-05-05-preview)
-* **Link**: [2019-05-05-preview](alertsmanagement_3/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementsmartgroups2019-05-05-preview)
+* **Link**: [2018-05-05](_legacy/alertsmanagement/microsoft.alertsmanagement/2018-05-05/types.md#resource-microsoftalertsmanagementsmartgroups2018-05-05)
+* **Link**: [2018-05-05-preview](_legacy/alertsmanagement/microsoft.alertsmanagement/2018-05-05-preview/types.md#resource-microsoftalertsmanagementsmartgroups2018-05-05-preview)
+* **Link**: [2019-05-05-preview](_legacy/alertsmanagement_3/microsoft.alertsmanagement/2019-05-05-preview/types.md#resource-microsoftalertsmanagementsmartgroups2019-05-05-preview)
 
 ### microsoft.alertsmanagement/tenantactivitylogalerts
-* **Link**: [2023-04-01-preview](alertsmanagement_6/microsoft.alertsmanagement/2023-04-01-preview/types.md#resource-microsoftalertsmanagementtenantactivitylogalerts2023-04-01-preview)
+* **Link**: [2023-04-01-preview](_tsp/alertsmanagement/microsoft.alertsmanagement/2023-04-01-preview/types.md#resource-microsoftalertsmanagementtenantactivitylogalerts2023-04-01-preview)
 
 ## microsoft.analysisservices
 ### microsoft.analysisservices/servers
@@ -397,52 +397,52 @@
 
 ## microsoft.apicenter
 ### microsoft.apicenter/deletedservices
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterdeletedservices2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterdeletedservices2024-06-01-preview)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterdeletedservices2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterdeletedservices2024-06-01-preview)
 
 ### microsoft.apicenter/services
-* **Link**: [2023-07-01-preview](apicenter_0/microsoft.apicenter/2023-07-01-preview/types.md#resource-microsoftapicenterservices2023-07-01-preview)
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservices2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservices2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservices2024-06-01-preview)
+* **Link**: [2023-07-01-preview](_legacy/apicenter/microsoft.apicenter/2023-07-01-preview/types.md#resource-microsoftapicenterservices2023-07-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservices2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservices2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservices2024-06-01-preview)
 
 ### microsoft.apicenter/services/metadataschemas
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesmetadataschemas2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesmetadataschemas2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesmetadataschemas2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesmetadataschemas2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesmetadataschemas2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesmetadataschemas2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspaces2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspaces2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspaces2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspaces2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspaces2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspaces2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/apis
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapis2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapis2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapis2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapis2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapis2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapis2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/apis/deployments
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisdeployments2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/apis/versions
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversions2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/apis/versions/definitions
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisversionsdefinitions2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/apisources
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisources2024-06-01-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesapisources2024-06-01-preview)
 
 ### microsoft.apicenter/services/workspaces/environments
-* **Link**: [2024-03-01](apicenter_0/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-03-01)
-* **Link**: [2024-03-15-preview](apicenter_0/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-03-15-preview)
-* **Link**: [2024-06-01-preview](apicenter_0/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-06-01-preview)
+* **Link**: [2024-03-01](_tsp/apicenter/microsoft.apicenter/2024-03-01/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-03-01)
+* **Link**: [2024-03-15-preview](_tsp/apicenter/microsoft.apicenter/2024-03-15-preview/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-03-15-preview)
+* **Link**: [2024-06-01-preview](_tsp/apicenter/microsoft.apicenter/2024-06-01-preview/types.md#resource-microsoftapicenterservicesworkspacesenvironments2024-06-01-preview)
 
 ## microsoft.apimanagement
 ### microsoft.apimanagement/aigateways
@@ -3031,111 +3031,116 @@
 
 ## microsoft.appcomplianceautomation
 ### microsoft.appcomplianceautomation/reports
-* **Link**: [2022-11-16-preview](appcomplianceautomation_0/microsoft.appcomplianceautomation/2022-11-16-preview/types.md#resource-microsoftappcomplianceautomationreports2022-11-16-preview)
-* **Link**: [2024-06-27](appcomplianceautomation_0/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreports2024-06-27)
+* **Link**: [2022-11-16-preview](_legacy/appcomplianceautomation/microsoft.appcomplianceautomation/2022-11-16-preview/types.md#resource-microsoftappcomplianceautomationreports2022-11-16-preview)
+* **Link**: [2024-06-27](_tsp/appcomplianceautomation/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreports2024-06-27)
 
 ### microsoft.appcomplianceautomation/reports/evidences
-* **Link**: [2024-06-27](appcomplianceautomation_0/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportsevidences2024-06-27)
+* **Link**: [2024-06-27](_tsp/appcomplianceautomation/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportsevidences2024-06-27)
 
 ### microsoft.appcomplianceautomation/reports/scopingconfigurations
-* **Link**: [2024-06-27](appcomplianceautomation_0/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportsscopingconfigurations2024-06-27)
+* **Link**: [2024-06-27](_tsp/appcomplianceautomation/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportsscopingconfigurations2024-06-27)
 
 ### microsoft.appcomplianceautomation/reports/snapshots
-* **Link**: [2022-11-16-preview](appcomplianceautomation_0/microsoft.appcomplianceautomation/2022-11-16-preview/types.md#resource-microsoftappcomplianceautomationreportssnapshots2022-11-16-preview)
-* **Link**: [2024-06-27](appcomplianceautomation_0/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportssnapshots2024-06-27)
+* **Link**: [2022-11-16-preview](_legacy/appcomplianceautomation/microsoft.appcomplianceautomation/2022-11-16-preview/types.md#resource-microsoftappcomplianceautomationreportssnapshots2022-11-16-preview)
+* **Link**: [2024-06-27](_tsp/appcomplianceautomation/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportssnapshots2024-06-27)
 
 ### microsoft.appcomplianceautomation/reports/webhooks
-* **Link**: [2024-06-27](appcomplianceautomation_0/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportswebhooks2024-06-27)
+* **Link**: [2024-06-27](_tsp/appcomplianceautomation/microsoft.appcomplianceautomation/2024-06-27/types.md#resource-microsoftappcomplianceautomationreportswebhooks2024-06-27)
 
 ## microsoft.appconfiguration
 ### microsoft.appconfiguration/configurationstores
-* **Link**: [2019-02-01-preview](appconfiguration/microsoft.appconfiguration/2019-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2019-02-01-preview)
-* **Link**: [2019-10-01](appconfiguration/microsoft.appconfiguration/2019-10-01/types.md#resource-microsoftappconfigurationconfigurationstores2019-10-01)
-* **Link**: [2019-11-01-preview](appconfiguration/microsoft.appconfiguration/2019-11-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2019-11-01-preview)
-* **Link**: [2020-06-01](appconfiguration/microsoft.appconfiguration/2020-06-01/types.md#resource-microsoftappconfigurationconfigurationstores2020-06-01)
-* **Link**: [2020-07-01-preview](appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2020-07-01-preview)
-* **Link**: [2021-03-01-preview](appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2021-03-01-preview)
-* **Link**: [2021-10-01-preview](appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2021-10-01-preview)
-* **Link**: [2022-03-01-preview](appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2022-03-01-preview)
-* **Link**: [2022-05-01](appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstores2022-05-01)
-* **Link**: [2023-03-01](appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstores2023-03-01)
-* **Link**: [2023-08-01-preview](appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2023-08-01-preview)
-* **Link**: [2023-09-01-preview](appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2023-09-01-preview)
-* **Link**: [2024-05-01](appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstores2024-05-01)
-* **Link**: [2024-06-01](appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstores2024-06-01)
-* **Link**: [2024-06-15-preview](appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstores2024-06-15-preview)
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-08-01-preview)
+* **Link**: [2019-02-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2019-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2019-02-01-preview)
+* **Link**: [2019-10-01](_legacy/appconfiguration/microsoft.appconfiguration/2019-10-01/types.md#resource-microsoftappconfigurationconfigurationstores2019-10-01)
+* **Link**: [2019-11-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2019-11-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2019-11-01-preview)
+* **Link**: [2020-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2020-06-01/types.md#resource-microsoftappconfigurationconfigurationstores2020-06-01)
+* **Link**: [2020-07-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2020-07-01-preview)
+* **Link**: [2021-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2021-03-01-preview)
+* **Link**: [2021-10-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2021-10-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2022-03-01-preview)
+* **Link**: [2022-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstores2022-05-01)
+* **Link**: [2023-03-01](_legacy/appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstores2023-03-01)
+* **Link**: [2023-08-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2023-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2023-09-01-preview)
+* **Link**: [2024-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstores2024-05-01)
+* **Link**: [2024-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstores2024-06-01)
+* **Link**: [2024-06-15-preview](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstores2024-06-15-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstores2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/keyvalues
-* **Link**: [2020-07-01-preview](appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2020-07-01-preview)
-* **Link**: [2021-03-01-preview](appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2021-03-01-preview)
-* **Link**: [2021-10-01-preview](appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2021-10-01-preview)
-* **Link**: [2022-03-01-preview](appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2022-03-01-preview)
-* **Link**: [2022-05-01](appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2022-05-01)
-* **Link**: [2023-03-01](appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-03-01)
-* **Link**: [2023-08-01-preview](appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-08-01-preview)
-* **Link**: [2023-09-01-preview](appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-09-01-preview)
-* **Link**: [2024-05-01](appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-05-01)
-* **Link**: [2024-06-01](appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-06-01)
-* **Link**: [2024-06-15-preview](appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-06-15-preview)
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-08-01-preview)
+* **Link**: [2020-07-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2020-07-01-preview)
+* **Link**: [2021-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2021-03-01-preview)
+* **Link**: [2021-10-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2021-10-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2022-03-01-preview)
+* **Link**: [2022-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2022-05-01)
+* **Link**: [2023-03-01](_legacy/appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-03-01)
+* **Link**: [2023-08-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2023-09-01-preview)
+* **Link**: [2024-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-05-01)
+* **Link**: [2024-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-06-01)
+* **Link**: [2024-06-15-preview](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2024-06-15-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoreskeyvalues2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/networksecurityperimeterconfigurations
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresnetworksecurityperimeterconfigurations2025-08-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresnetworksecurityperimeterconfigurations2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/privateendpointconnections
-* **Link**: [2019-11-01-preview](appconfiguration/microsoft.appconfiguration/2019-11-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2019-11-01-preview)
-* **Link**: [2020-06-01](appconfiguration/microsoft.appconfiguration/2020-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2020-06-01)
-* **Link**: [2020-07-01-preview](appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2020-07-01-preview)
-* **Link**: [2021-03-01-preview](appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2021-03-01-preview)
-* **Link**: [2021-10-01-preview](appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2021-10-01-preview)
-* **Link**: [2022-03-01-preview](appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2022-03-01-preview)
-* **Link**: [2022-05-01](appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2022-05-01)
-* **Link**: [2023-03-01](appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-03-01)
-* **Link**: [2023-08-01-preview](appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-08-01-preview)
-* **Link**: [2023-09-01-preview](appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-09-01-preview)
-* **Link**: [2024-05-01](appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-05-01)
-* **Link**: [2024-06-01](appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-06-01)
-* **Link**: [2024-06-15-preview](appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-06-15-preview)
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-08-01-preview)
+* **Link**: [2019-11-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2019-11-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2019-11-01-preview)
+* **Link**: [2020-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2020-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2020-06-01)
+* **Link**: [2020-07-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2020-07-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2020-07-01-preview)
+* **Link**: [2021-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2021-03-01-preview)
+* **Link**: [2021-10-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2021-10-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2021-10-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2022-03-01-preview)
+* **Link**: [2022-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2022-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2022-05-01)
+* **Link**: [2023-03-01](_legacy/appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-03-01)
+* **Link**: [2023-08-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2023-09-01-preview)
+* **Link**: [2024-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-05-01)
+* **Link**: [2024-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-06-01)
+* **Link**: [2024-06-15-preview](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2024-06-15-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivateendpointconnections2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/privatelinkresources
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-08-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresprivatelinkresources2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/replicas
-* **Link**: [2022-03-01-preview](appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2022-03-01-preview)
-* **Link**: [2023-03-01](appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-03-01)
-* **Link**: [2023-08-01-preview](appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-08-01-preview)
-* **Link**: [2023-09-01-preview](appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-09-01-preview)
-* **Link**: [2024-05-01](appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-05-01)
-* **Link**: [2024-06-01](appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-06-01)
-* **Link**: [2024-06-15-preview](appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-06-15-preview)
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-08-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2022-03-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2022-03-01-preview)
+* **Link**: [2023-03-01](_legacy/appconfiguration/microsoft.appconfiguration/2023-03-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-03-01)
+* **Link**: [2023-08-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2023-09-01-preview)
+* **Link**: [2024-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-05-01)
+* **Link**: [2024-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-06-01)
+* **Link**: [2024-06-15-preview](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2024-06-15-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoresreplicas2025-08-01-preview)
 
 ### microsoft.appconfiguration/configurationstores/snapshots
-* **Link**: [2023-08-01-preview](appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2023-08-01-preview)
-* **Link**: [2023-09-01-preview](appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2023-09-01-preview)
-* **Link**: [2024-05-01](appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-05-01)
-* **Link**: [2024-06-01](appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-06-01)
-* **Link**: [2024-06-15-preview](appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-06-15-preview)
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-08-01-preview)
+* **Link**: [2023-08-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2023-08-01-preview)
+* **Link**: [2023-09-01-preview](_legacy/appconfiguration/microsoft.appconfiguration/2023-09-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2023-09-01-preview)
+* **Link**: [2024-05-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-05-01/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-05-01)
+* **Link**: [2024-06-01](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-01/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-06-01)
+* **Link**: [2024-06-15-preview](_legacy/appconfiguration/microsoft.appconfiguration/2024-06-15-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2024-06-15-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationconfigurationstoressnapshots2025-08-01-preview)
+
+### microsoft.appconfiguration/deletedconfigurationstores
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationdeletedconfigurationstores2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationdeletedconfigurationstores2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationdeletedconfigurationstores2025-08-01-preview)
 
 ### microsoft.appconfiguration/locations/deletedconfigurationstores
-* **Link**: [2025-02-01-preview](appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-02-01-preview)
-* **Link**: [2025-06-01-preview](appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-06-01-preview)
-* **Link**: [2025-08-01-preview](appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-08-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-02-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-02-01-preview)
+* **Link**: [2025-06-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-06-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-06-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/appconfiguration/microsoft.appconfiguration/2025-08-01-preview/types.md#resource-microsoftappconfigurationlocationsdeletedconfigurationstores2025-08-01-preview)
 
 ## microsoft.applink
 ### microsoft.applink/applinks
@@ -3698,15 +3703,15 @@
 
 ## microsoft.attestation
 ### microsoft.attestation/attestationproviders
-* **Link**: [2018-09-01-preview](attestation/microsoft.attestation/2018-09-01-preview/types.md#resource-microsoftattestationattestationproviders2018-09-01-preview)
-* **Link**: [2020-10-01](attestation/microsoft.attestation/2020-10-01/types.md#resource-microsoftattestationattestationproviders2020-10-01)
-* **Link**: [2021-06-01](attestation/microsoft.attestation/2021-06-01/types.md#resource-microsoftattestationattestationproviders2021-06-01)
-* **Link**: [2021-06-01-preview](attestation/microsoft.attestation/2021-06-01-preview/types.md#resource-microsoftattestationattestationproviders2021-06-01-preview)
+* **Link**: [2018-09-01-preview](_legacy/attestation/microsoft.attestation/2018-09-01-preview/types.md#resource-microsoftattestationattestationproviders2018-09-01-preview)
+* **Link**: [2020-10-01](_legacy/attestation/microsoft.attestation/2020-10-01/types.md#resource-microsoftattestationattestationproviders2020-10-01)
+* **Link**: [2021-06-01](_tsp/attestation/microsoft.attestation/2021-06-01/types.md#resource-microsoftattestationattestationproviders2021-06-01)
+* **Link**: [2021-06-01-preview](_legacy/attestation/microsoft.attestation/2021-06-01-preview/types.md#resource-microsoftattestationattestationproviders2021-06-01-preview)
 
 ### microsoft.attestation/attestationproviders/privateendpointconnections
-* **Link**: [2020-10-01](attestation/microsoft.attestation/2020-10-01/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2020-10-01)
-* **Link**: [2021-06-01](attestation/microsoft.attestation/2021-06-01/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2021-06-01)
-* **Link**: [2021-06-01-preview](attestation/microsoft.attestation/2021-06-01-preview/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2021-06-01-preview)
+* **Link**: [2020-10-01](_legacy/attestation/microsoft.attestation/2020-10-01/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2020-10-01)
+* **Link**: [2021-06-01](_tsp/attestation/microsoft.attestation/2021-06-01/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2021-06-01)
+* **Link**: [2021-06-01-preview](_legacy/attestation/microsoft.attestation/2021-06-01-preview/types.md#resource-microsoftattestationattestationprovidersprivateendpointconnections2021-06-01-preview)
 
 ## microsoft.authorization
 ### microsoft.authorization/accessreviewhistorydefinitions
@@ -4505,340 +4510,340 @@
 
 ## microsoft.awsconnector
 ### microsoft.awsconnector/accessanalyzeranalyzers
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoraccessanalyzeranalyzers2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoraccessanalyzeranalyzers2024-12-01)
 
 ### microsoft.awsconnector/acmcertificatesummaries
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoracmcertificatesummaries2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoracmcertificatesummaries2024-12-01)
 
 ### microsoft.awsconnector/apigatewayrestapis
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorapigatewayrestapis2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorapigatewayrestapis2024-12-01)
 
 ### microsoft.awsconnector/apigatewaystages
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorapigatewaystages2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorapigatewaystages2024-12-01)
 
 ### microsoft.awsconnector/appsyncgraphqlapis
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorappsyncgraphqlapis2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorappsyncgraphqlapis2024-12-01)
 
 ### microsoft.awsconnector/autoscalingautoscalinggroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorautoscalingautoscalinggroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorautoscalingautoscalinggroups2024-12-01)
 
 ### microsoft.awsconnector/cloudformationstacks
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudformationstacks2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudformationstacks2024-12-01)
 
 ### microsoft.awsconnector/cloudformationstacksets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudformationstacksets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudformationstacksets2024-12-01)
 
 ### microsoft.awsconnector/cloudfrontdistributions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudfrontdistributions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudfrontdistributions2024-12-01)
 
 ### microsoft.awsconnector/cloudtrailtrails
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudtrailtrails2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudtrailtrails2024-12-01)
 
 ### microsoft.awsconnector/cloudwatchalarms
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudwatchalarms2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcloudwatchalarms2024-12-01)
 
 ### microsoft.awsconnector/codebuildprojects
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcodebuildprojects2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcodebuildprojects2024-12-01)
 
 ### microsoft.awsconnector/codebuildsourcecredentialsinfos
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcodebuildsourcecredentialsinfos2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorcodebuildsourcecredentialsinfos2024-12-01)
 
 ### microsoft.awsconnector/configserviceconfigurationrecorders
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigserviceconfigurationrecorders2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigserviceconfigurationrecorders2024-12-01)
 
 ### microsoft.awsconnector/configserviceconfigurationrecorderstatuses
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigserviceconfigurationrecorderstatuses2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigserviceconfigurationrecorderstatuses2024-12-01)
 
 ### microsoft.awsconnector/configservicedeliverychannels
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigservicedeliverychannels2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorconfigservicedeliverychannels2024-12-01)
 
 ### microsoft.awsconnector/databasemigrationservicereplicationinstances
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordatabasemigrationservicereplicationinstances2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordatabasemigrationservicereplicationinstances2024-12-01)
 
 ### microsoft.awsconnector/daxclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordaxclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordaxclusters2024-12-01)
 
 ### microsoft.awsconnector/dynamodbcontinuousbackupsdescriptions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordynamodbcontinuousbackupsdescriptions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordynamodbcontinuousbackupsdescriptions2024-12-01)
 
 ### microsoft.awsconnector/dynamodbtables
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordynamodbtables2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectordynamodbtables2024-12-01)
 
 ### microsoft.awsconnector/ec2accountattributes
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2accountattributes2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2accountattributes2024-12-01)
 
 ### microsoft.awsconnector/ec2addresses
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2addresses2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2addresses2024-12-01)
 
 ### microsoft.awsconnector/ec2flowlogs
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2flowlogs2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2flowlogs2024-12-01)
 
 ### microsoft.awsconnector/ec2images
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2images2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2images2024-12-01)
 
 ### microsoft.awsconnector/ec2instances
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2instances2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2instances2024-12-01)
 
 ### microsoft.awsconnector/ec2instancestatuses
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2instancestatuses2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2instancestatuses2024-12-01)
 
 ### microsoft.awsconnector/ec2ipams
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2ipams2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2ipams2024-12-01)
 
 ### microsoft.awsconnector/ec2keypairs
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2keypairs2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2keypairs2024-12-01)
 
 ### microsoft.awsconnector/ec2networkacls
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2networkacls2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2networkacls2024-12-01)
 
 ### microsoft.awsconnector/ec2networkinterfaces
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2networkinterfaces2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2networkinterfaces2024-12-01)
 
 ### microsoft.awsconnector/ec2routetables
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2routetables2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2routetables2024-12-01)
 
 ### microsoft.awsconnector/ec2securitygroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2securitygroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2securitygroups2024-12-01)
 
 ### microsoft.awsconnector/ec2snapshots
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2snapshots2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2snapshots2024-12-01)
 
 ### microsoft.awsconnector/ec2subnets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2subnets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2subnets2024-12-01)
 
 ### microsoft.awsconnector/ec2volumes
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2volumes2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2volumes2024-12-01)
 
 ### microsoft.awsconnector/ec2vpcendpoints
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcendpoints2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcendpoints2024-12-01)
 
 ### microsoft.awsconnector/ec2vpcpeeringconnections
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcpeeringconnections2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcpeeringconnections2024-12-01)
 
 ### microsoft.awsconnector/ec2vpcs
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcs2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorec2vpcs2024-12-01)
 
 ### microsoft.awsconnector/ecrimagedetails
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecrimagedetails2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecrimagedetails2024-12-01)
 
 ### microsoft.awsconnector/ecrrepositories
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecrrepositories2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecrrepositories2024-12-01)
 
 ### microsoft.awsconnector/ecsclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecsclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecsclusters2024-12-01)
 
 ### microsoft.awsconnector/ecsservices
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecsservices2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecsservices2024-12-01)
 
 ### microsoft.awsconnector/ecstaskdefinitions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecstaskdefinitions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorecstaskdefinitions2024-12-01)
 
 ### microsoft.awsconnector/efsfilesystems
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorefsfilesystems2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorefsfilesystems2024-12-01)
 
 ### microsoft.awsconnector/efsmounttargets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorefsmounttargets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorefsmounttargets2024-12-01)
 
 ### microsoft.awsconnector/eksclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoreksclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoreksclusters2024-12-01)
 
 ### microsoft.awsconnector/eksnodegroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoreksnodegroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoreksnodegroups2024-12-01)
 
 ### microsoft.awsconnector/elasticbeanstalkapplications
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkapplications2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkapplications2024-12-01)
 
 ### microsoft.awsconnector/elasticbeanstalkconfigurationtemplates
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkconfigurationtemplates2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkconfigurationtemplates2024-12-01)
 
 ### microsoft.awsconnector/elasticbeanstalkenvironments
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkenvironments2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticbeanstalkenvironments2024-12-01)
 
 ### microsoft.awsconnector/elasticloadbalancingv2listeners
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2listeners2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2listeners2024-12-01)
 
 ### microsoft.awsconnector/elasticloadbalancingv2loadbalancers
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2loadbalancers2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2loadbalancers2024-12-01)
 
 ### microsoft.awsconnector/elasticloadbalancingv2targetgroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2targetgroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2targetgroups2024-12-01)
 
 ### microsoft.awsconnector/elasticloadbalancingv2targethealthdescriptions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2targethealthdescriptions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorelasticloadbalancingv2targethealthdescriptions2024-12-01)
 
 ### microsoft.awsconnector/emrclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoremrclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoremrclusters2024-12-01)
 
 ### microsoft.awsconnector/guarddutydetectors
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorguarddutydetectors2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorguarddutydetectors2024-12-01)
 
 ### microsoft.awsconnector/iamaccesskeylastuseds
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamaccesskeylastuseds2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamaccesskeylastuseds2024-12-01)
 
 ### microsoft.awsconnector/iamaccesskeymetadata
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamaccesskeymetadata2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamaccesskeymetadata2024-12-01)
 
 ### microsoft.awsconnector/iamgroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamgroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamgroups2024-12-01)
 
 ### microsoft.awsconnector/iaminstanceprofiles
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriaminstanceprofiles2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriaminstanceprofiles2024-12-01)
 
 ### microsoft.awsconnector/iammfadevices
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriammfadevices2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriammfadevices2024-12-01)
 
 ### microsoft.awsconnector/iampasswordpolicies
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriampasswordpolicies2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriampasswordpolicies2024-12-01)
 
 ### microsoft.awsconnector/iampolicyversions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriampolicyversions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriampolicyversions2024-12-01)
 
 ### microsoft.awsconnector/iamroles
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamroles2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamroles2024-12-01)
 
 ### microsoft.awsconnector/iamservercertificates
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamservercertificates2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamservercertificates2024-12-01)
 
 ### microsoft.awsconnector/iamvirtualmfadevices
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamvirtualmfadevices2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoriamvirtualmfadevices2024-12-01)
 
 ### microsoft.awsconnector/kmsaliases
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorkmsaliases2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorkmsaliases2024-12-01)
 
 ### microsoft.awsconnector/kmskeys
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorkmskeys2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorkmskeys2024-12-01)
 
 ### microsoft.awsconnector/lambdafunctioncodelocations
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlambdafunctioncodelocations2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlambdafunctioncodelocations2024-12-01)
 
 ### microsoft.awsconnector/lambdafunctions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlambdafunctions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlambdafunctions2024-12-01)
 
 ### microsoft.awsconnector/lightsailbuckets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlightsailbuckets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlightsailbuckets2024-12-01)
 
 ### microsoft.awsconnector/lightsailinstances
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlightsailinstances2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlightsailinstances2024-12-01)
 
 ### microsoft.awsconnector/logsloggroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogsloggroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogsloggroups2024-12-01)
 
 ### microsoft.awsconnector/logslogstreams
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogslogstreams2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogslogstreams2024-12-01)
 
 ### microsoft.awsconnector/logsmetricfilters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogsmetricfilters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogsmetricfilters2024-12-01)
 
 ### microsoft.awsconnector/logssubscriptionfilters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogssubscriptionfilters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorlogssubscriptionfilters2024-12-01)
 
 ### microsoft.awsconnector/macie2jobsummaries
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectormacie2jobsummaries2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectormacie2jobsummaries2024-12-01)
 
 ### microsoft.awsconnector/macieallowlists
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectormacieallowlists2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectormacieallowlists2024-12-01)
 
 ### microsoft.awsconnector/networkfirewallfirewallpolicies
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallfirewallpolicies2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallfirewallpolicies2024-12-01)
 
 ### microsoft.awsconnector/networkfirewallfirewalls
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallfirewalls2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallfirewalls2024-12-01)
 
 ### microsoft.awsconnector/networkfirewallrulegroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallrulegroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectornetworkfirewallrulegroups2024-12-01)
 
 ### microsoft.awsconnector/opensearchdomainstatuses
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoropensearchdomainstatuses2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectoropensearchdomainstatuses2024-12-01)
 
 ### microsoft.awsconnector/organizationsaccounts
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectororganizationsaccounts2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectororganizationsaccounts2024-12-01)
 
 ### microsoft.awsconnector/organizationsorganizations
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectororganizationsorganizations2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectororganizationsorganizations2024-12-01)
 
 ### microsoft.awsconnector/rdsdbclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbclusters2024-12-01)
 
 ### microsoft.awsconnector/rdsdbinstances
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbinstances2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbinstances2024-12-01)
 
 ### microsoft.awsconnector/rdsdbsnapshotattributesresults
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbsnapshotattributesresults2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbsnapshotattributesresults2024-12-01)
 
 ### microsoft.awsconnector/rdsdbsnapshots
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbsnapshots2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsdbsnapshots2024-12-01)
 
 ### microsoft.awsconnector/rdseventsubscriptions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdseventsubscriptions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdseventsubscriptions2024-12-01)
 
 ### microsoft.awsconnector/rdsexporttasks
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsexporttasks2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorrdsexporttasks2024-12-01)
 
 ### microsoft.awsconnector/redshiftclusterparametergroups
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorredshiftclusterparametergroups2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorredshiftclusterparametergroups2024-12-01)
 
 ### microsoft.awsconnector/redshiftclusters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorredshiftclusters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorredshiftclusters2024-12-01)
 
 ### microsoft.awsconnector/route53domainsdomainsummaries
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53domainsdomainsummaries2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53domainsdomainsummaries2024-12-01)
 
 ### microsoft.awsconnector/route53hostedzones
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53hostedzones2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53hostedzones2024-12-01)
 
 ### microsoft.awsconnector/route53resourcerecordsets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53resourcerecordsets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorroute53resourcerecordsets2024-12-01)
 
 ### microsoft.awsconnector/s3accesscontrolpolicies
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3accesscontrolpolicies2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3accesscontrolpolicies2024-12-01)
 
 ### microsoft.awsconnector/s3accesspoints
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3accesspoints2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3accesspoints2024-12-01)
 
 ### microsoft.awsconnector/s3bucketpolicies
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3bucketpolicies2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3bucketpolicies2024-12-01)
 
 ### microsoft.awsconnector/s3buckets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3buckets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3buckets2024-12-01)
 
 ### microsoft.awsconnector/s3controlmultiregionaccesspointpolicydocuments
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3controlmultiregionaccesspointpolicydocuments2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectors3controlmultiregionaccesspointpolicydocuments2024-12-01)
 
 ### microsoft.awsconnector/sagemakerapps
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsagemakerapps2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsagemakerapps2024-12-01)
 
 ### microsoft.awsconnector/sagemakernotebookinstancesummaries
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsagemakernotebookinstancesummaries2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsagemakernotebookinstancesummaries2024-12-01)
 
 ### microsoft.awsconnector/secretsmanagerresourcepolicies
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsecretsmanagerresourcepolicies2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsecretsmanagerresourcepolicies2024-12-01)
 
 ### microsoft.awsconnector/secretsmanagersecrets
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsecretsmanagersecrets2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsecretsmanagersecrets2024-12-01)
 
 ### microsoft.awsconnector/snssubscriptions
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsnssubscriptions2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsnssubscriptions2024-12-01)
 
 ### microsoft.awsconnector/snstopics
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsnstopics2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsnstopics2024-12-01)
 
 ### microsoft.awsconnector/sqsqueues
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsqsqueues2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorsqsqueues2024-12-01)
 
 ### microsoft.awsconnector/ssminstanceinformations
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssminstanceinformations2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssminstanceinformations2024-12-01)
 
 ### microsoft.awsconnector/ssmparameters
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssmparameters2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssmparameters2024-12-01)
 
 ### microsoft.awsconnector/ssmresourcecompliancesummaryitems
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssmresourcecompliancesummaryitems2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorssmresourcecompliancesummaryitems2024-12-01)
 
 ### microsoft.awsconnector/wafv2loggingconfigurations
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorwafv2loggingconfigurations2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorwafv2loggingconfigurations2024-12-01)
 
 ### microsoft.awsconnector/wafwebaclsummaries
-* **Link**: [2024-12-01](awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorwafwebaclsummaries2024-12-01)
+* **Link**: [2024-12-01](_tsp/awsconnector/microsoft.awsconnector/2024-12-01/types.md#resource-microsoftawsconnectorwafwebaclsummaries2024-12-01)
 
 ## microsoft.azureactivedirectory
 ### microsoft.azureactivedirectory/b2cdirectories
@@ -4858,114 +4863,114 @@
 
 ## microsoft.azurearcdata
 ### microsoft.azurearcdata/datacontrollers
-* **Link**: [2021-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2021-06-01-preview)
-* **Link**: [2021-07-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2021-07-01-preview)
-* **Link**: [2021-08-01](azurearcdata_0/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatadatacontrollers2021-08-01)
-* **Link**: [2021-11-01](azurearcdata_0/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatadatacontrollers2021-11-01)
-* **Link**: [2022-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2022-03-01-preview)
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatadatacontrollers2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatadatacontrollers2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatadatacontrollers2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatadatacontrollers2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2026-03-01-preview)
+* **Link**: [2021-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2021-06-01-preview)
+* **Link**: [2021-07-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2021-07-01-preview)
+* **Link**: [2021-08-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatadatacontrollers2021-08-01)
+* **Link**: [2021-11-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatadatacontrollers2021-11-01)
+* **Link**: [2022-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2022-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatadatacontrollers2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatadatacontrollers2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatadatacontrollers2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatadatacontrollers2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollers2026-03-01-preview)
 
 ### microsoft.azurearcdata/datacontrollers/activedirectoryconnectors
-* **Link**: [2022-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2022-03-01-preview)
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2026-03-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2022-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatadatacontrollersactivedirectoryconnectors2026-03-01-preview)
 
 ### microsoft.azurearcdata/postgresinstances
-* **Link**: [2021-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2021-06-01-preview)
-* **Link**: [2021-07-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2021-07-01-preview)
-* **Link**: [2022-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2022-03-01-preview)
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatapostgresinstances2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatapostgresinstances2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatapostgresinstances2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatapostgresinstances2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2026-03-01-preview)
+* **Link**: [2021-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2021-06-01-preview)
+* **Link**: [2021-07-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2021-07-01-preview)
+* **Link**: [2022-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2022-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatapostgresinstances2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatapostgresinstances2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatapostgresinstances2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatapostgresinstances2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatapostgresinstances2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlmanagedinstances
-* **Link**: [2021-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-06-01-preview)
-* **Link**: [2021-07-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-07-01-preview)
-* **Link**: [2021-08-01](azurearcdata_0/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-08-01)
-* **Link**: [2021-11-01](azurearcdata_0/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-11-01)
-* **Link**: [2022-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2022-03-01-preview)
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2026-03-01-preview)
+* **Link**: [2021-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-06-01-preview)
+* **Link**: [2021-07-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-07-01-preview)
+* **Link**: [2021-08-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-08-01)
+* **Link**: [2021-11-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2021-11-01)
+* **Link**: [2022-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2022-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstances2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstances2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlmanagedinstances/failovergroups
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2026-03-01-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlmanagedinstancesfailovergroups2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlserveresulicenses
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserveresulicenses2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2026-03-01-preview)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserveresulicenses2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserveresulicenses2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlserverinstances
-* **Link**: [2021-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2021-06-01-preview)
-* **Link**: [2021-07-01-preview](azurearcdata_0/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2021-07-01-preview)
-* **Link**: [2021-08-01](azurearcdata_0/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatasqlserverinstances2021-08-01)
-* **Link**: [2021-11-01](azurearcdata_0/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatasqlserverinstances2021-11-01)
-* **Link**: [2022-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2022-03-01-preview)
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstances2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstances2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2026-03-01-preview)
+* **Link**: [2021-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2021-06-01-preview)
+* **Link**: [2021-07-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2021-07-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2021-07-01-preview)
+* **Link**: [2021-08-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-08-01/types.md#resource-microsoftazurearcdatasqlserverinstances2021-08-01)
+* **Link**: [2021-11-01](_legacy/azurearcdata/microsoft.azurearcdata/2021-11-01/types.md#resource-microsoftazurearcdatasqlserverinstances2021-11-01)
+* **Link**: [2022-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2022-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstances2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstances2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstances2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlserverinstances/availabilitygroups
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2026-03-01-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesavailabilitygroups2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlserverinstances/databases
-* **Link**: [2022-06-15-preview](azurearcdata_0/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2022-06-15-preview)
-* **Link**: [2023-01-15-preview](azurearcdata_0/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2023-01-15-preview)
-* **Link**: [2024-01-01](azurearcdata_0/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2024-01-01)
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2026-03-01-preview)
+* **Link**: [2022-06-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2022-06-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2022-06-15-preview)
+* **Link**: [2023-01-15-preview](_legacy/azurearcdata/microsoft.azurearcdata/2023-01-15-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2023-01-15-preview)
+* **Link**: [2024-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2024-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2024-01-01)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverinstancesdatabases2026-03-01-preview)
 
 ### microsoft.azurearcdata/sqlserverlicenses
-* **Link**: [2024-05-01-preview](azurearcdata_0/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2024-05-01-preview)
-* **Link**: [2025-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2025-03-01-preview)
-* **Link**: [2025-06-01-preview](azurearcdata_0/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2025-06-01-preview)
-* **Link**: [2026-01-01](azurearcdata_0/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverlicenses2026-01-01)
-* **Link**: [2026-03-01-preview](azurearcdata_0/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2026-03-01-preview)
+* **Link**: [2024-05-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2024-05-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2024-05-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2025-03-01-preview)
+* **Link**: [2025-06-01-preview](_legacy/azurearcdata/microsoft.azurearcdata/2025-06-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2025-06-01-preview)
+* **Link**: [2026-01-01](_legacy/azurearcdata/microsoft.azurearcdata/2026-01-01/types.md#resource-microsoftazurearcdatasqlserverlicenses2026-01-01)
+* **Link**: [2026-03-01-preview](_tsp/azurearcdata/microsoft.azurearcdata/2026-03-01-preview/types.md#resource-microsoftazurearcdatasqlserverlicenses2026-03-01-preview)
 
 ## microsoft.azurebridge.admin
 ### microsoft.azurebridge.admin/activations
@@ -4988,58 +4993,58 @@
 
 ## microsoft.azuredatatransfer
 ### microsoft.azuredatatransfer/connections
-* **Link**: [2023-10-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferconnections2023-10-11-preview)
-* **Link**: [2024-01-25](azuredatatransfer_0/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferconnections2024-01-25)
-* **Link**: [2024-05-07](azuredatatransfer_0/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferconnections2024-05-07)
-* **Link**: [2024-09-11](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferconnections2024-09-11)
-* **Link**: [2024-09-27](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferconnections2024-09-27)
-* **Link**: [2025-03-01-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferconnections2025-03-01-preview)
-* **Link**: [2025-04-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferconnections2025-04-11-preview)
-* **Link**: [2025-05-21](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferconnections2025-05-21)
-* **Link**: [2025-05-30-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferconnections2025-05-30-preview)
-* **Link**: [2025-10-10-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferconnections2025-10-10-preview)
-* **Link**: [2026-02-06-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferconnections2026-02-06-preview)
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferconnections2026-06-29-preview)
+* **Link**: [2023-10-11-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferconnections2023-10-11-preview)
+* **Link**: [2024-01-25](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferconnections2024-01-25)
+* **Link**: [2024-05-07](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferconnections2024-05-07)
+* **Link**: [2024-09-11](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferconnections2024-09-11)
+* **Link**: [2024-09-27](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferconnections2024-09-27)
+* **Link**: [2025-03-01-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferconnections2025-03-01-preview)
+* **Link**: [2025-04-11-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferconnections2025-04-11-preview)
+* **Link**: [2025-05-21](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferconnections2025-05-21)
+* **Link**: [2025-05-30-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferconnections2025-05-30-preview)
+* **Link**: [2025-10-10-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferconnections2025-10-10-preview)
+* **Link**: [2026-02-06-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferconnections2026-02-06-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferconnections2026-06-29-preview)
 
 ### microsoft.azuredatatransfer/connections/flows
-* **Link**: [2023-10-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2023-10-11-preview)
-* **Link**: [2024-01-25](azuredatatransfer_0/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferconnectionsflows2024-01-25)
-* **Link**: [2024-05-07](azuredatatransfer_0/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferconnectionsflows2024-05-07)
-* **Link**: [2024-09-11](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferconnectionsflows2024-09-11)
-* **Link**: [2024-09-27](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferconnectionsflows2024-09-27)
-* **Link**: [2025-03-01-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-03-01-preview)
-* **Link**: [2025-04-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-04-11-preview)
-* **Link**: [2025-05-21](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferconnectionsflows2025-05-21)
-* **Link**: [2025-05-30-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-05-30-preview)
-* **Link**: [2025-10-10-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-10-10-preview)
-* **Link**: [2026-02-06-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2026-02-06-preview)
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2026-06-29-preview)
+* **Link**: [2023-10-11-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2023-10-11-preview)
+* **Link**: [2024-01-25](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferconnectionsflows2024-01-25)
+* **Link**: [2024-05-07](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferconnectionsflows2024-05-07)
+* **Link**: [2024-09-11](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferconnectionsflows2024-09-11)
+* **Link**: [2024-09-27](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferconnectionsflows2024-09-27)
+* **Link**: [2025-03-01-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-03-01-preview)
+* **Link**: [2025-04-11-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-04-11-preview)
+* **Link**: [2025-05-21](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferconnectionsflows2025-05-21)
+* **Link**: [2025-05-30-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-05-30-preview)
+* **Link**: [2025-10-10-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2025-10-10-preview)
+* **Link**: [2026-02-06-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2026-02-06-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferconnectionsflows2026-06-29-preview)
 
 ### microsoft.azuredatatransfer/messagingtransferflows
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransfermessagingtransferflows2026-06-29-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransfermessagingtransferflows2026-06-29-preview)
 
 ### microsoft.azuredatatransfer/pipelines
-* **Link**: [2023-10-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferpipelines2023-10-11-preview)
-* **Link**: [2024-01-25](azuredatatransfer_0/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferpipelines2024-01-25)
-* **Link**: [2024-05-07](azuredatatransfer_0/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferpipelines2024-05-07)
-* **Link**: [2024-09-11](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferpipelines2024-09-11)
-* **Link**: [2024-09-27](azuredatatransfer_0/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferpipelines2024-09-27)
-* **Link**: [2025-03-01-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferpipelines2025-03-01-preview)
-* **Link**: [2025-04-11-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferpipelines2025-04-11-preview)
-* **Link**: [2025-05-21](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferpipelines2025-05-21)
-* **Link**: [2025-05-30-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferpipelines2025-05-30-preview)
-* **Link**: [2025-10-10-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferpipelines2025-10-10-preview)
-* **Link**: [2026-02-06-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferpipelines2026-02-06-preview)
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferpipelines2026-06-29-preview)
+* **Link**: [2023-10-11-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2023-10-11-preview/types.md#resource-microsoftazuredatatransferpipelines2023-10-11-preview)
+* **Link**: [2024-01-25](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-01-25/types.md#resource-microsoftazuredatatransferpipelines2024-01-25)
+* **Link**: [2024-05-07](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-05-07/types.md#resource-microsoftazuredatatransferpipelines2024-05-07)
+* **Link**: [2024-09-11](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-11/types.md#resource-microsoftazuredatatransferpipelines2024-09-11)
+* **Link**: [2024-09-27](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2024-09-27/types.md#resource-microsoftazuredatatransferpipelines2024-09-27)
+* **Link**: [2025-03-01-preview](_legacy/azuredatatransfer/microsoft.azuredatatransfer/2025-03-01-preview/types.md#resource-microsoftazuredatatransferpipelines2025-03-01-preview)
+* **Link**: [2025-04-11-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-04-11-preview/types.md#resource-microsoftazuredatatransferpipelines2025-04-11-preview)
+* **Link**: [2025-05-21](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-21/types.md#resource-microsoftazuredatatransferpipelines2025-05-21)
+* **Link**: [2025-05-30-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferpipelines2025-05-30-preview)
+* **Link**: [2025-10-10-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferpipelines2025-10-10-preview)
+* **Link**: [2026-02-06-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferpipelines2026-02-06-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferpipelines2026-06-29-preview)
 
 ### microsoft.azuredatatransfer/pipelines/flowprofiles
-* **Link**: [2025-05-30-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2025-05-30-preview)
-* **Link**: [2025-10-10-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2025-10-10-preview)
-* **Link**: [2026-02-06-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2026-02-06-preview)
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2026-06-29-preview)
+* **Link**: [2025-05-30-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-05-30-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2025-05-30-preview)
+* **Link**: [2025-10-10-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2025-10-10-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2025-10-10-preview)
+* **Link**: [2026-02-06-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-02-06-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2026-02-06-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferpipelinesflowprofiles2026-06-29-preview)
 
 ### microsoft.azuredatatransfer/storagetransferflows
-* **Link**: [2026-06-29-preview](azuredatatransfer_0/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferstoragetransferflows2026-06-29-preview)
+* **Link**: [2026-06-29-preview](_tsp/azuredatatransfer/microsoft.azuredatatransfer/2026-06-29-preview/types.md#resource-microsoftazuredatatransferstoragetransferflows2026-06-29-preview)
 
 ## microsoft.azurefleet
 ### microsoft.azurefleet/fleets
@@ -13713,14 +13718,14 @@
 
 ## microsoft.dependencymap
 ### microsoft.dependencymap/maps
-* **Link**: [2025-01-31-preview](azuredependencymap_0/microsoft.dependencymap/2025-01-31-preview/types.md#resource-microsoftdependencymapmaps2025-01-31-preview)
-* **Link**: [2025-05-01-preview](azuredependencymap_0/microsoft.dependencymap/2025-05-01-preview/types.md#resource-microsoftdependencymapmaps2025-05-01-preview)
-* **Link**: [2025-07-01-preview](azuredependencymap_0/microsoft.dependencymap/2025-07-01-preview/types.md#resource-microsoftdependencymapmaps2025-07-01-preview)
+* **Link**: [2025-01-31-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-01-31-preview/types.md#resource-microsoftdependencymapmaps2025-01-31-preview)
+* **Link**: [2025-05-01-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-05-01-preview/types.md#resource-microsoftdependencymapmaps2025-05-01-preview)
+* **Link**: [2025-07-01-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-07-01-preview/types.md#resource-microsoftdependencymapmaps2025-07-01-preview)
 
 ### microsoft.dependencymap/maps/discoverysources
-* **Link**: [2025-01-31-preview](azuredependencymap_0/microsoft.dependencymap/2025-01-31-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-01-31-preview)
-* **Link**: [2025-05-01-preview](azuredependencymap_0/microsoft.dependencymap/2025-05-01-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-05-01-preview)
-* **Link**: [2025-07-01-preview](azuredependencymap_0/microsoft.dependencymap/2025-07-01-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-07-01-preview)
+* **Link**: [2025-01-31-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-01-31-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-01-31-preview)
+* **Link**: [2025-05-01-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-05-01-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-05-01-preview)
+* **Link**: [2025-07-01-preview](_tsp/azuredependencymap/microsoft.dependencymap/2025-07-01-preview/types.md#resource-microsoftdependencymapmapsdiscoverysources2025-07-01-preview)
 
 ## microsoft.deployment.admin
 ### microsoft.deployment.admin/locations
@@ -20542,165 +20547,165 @@
 
 ## microsoft.kusto
 ### microsoft.kusto/clusters
-* **Link**: [2018-09-07-preview](azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclusters2018-09-07-preview)
-* **Link**: [2019-01-21](azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclusters2019-01-21)
-* **Link**: [2019-05-15](azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclusters2019-05-15)
-* **Link**: [2019-09-07](azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclusters2019-09-07)
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclusters2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclusters2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclusters2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclusters2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclusters2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclusters2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclusters2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclusters2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclusters2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclusters2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclusters2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclusters2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclusters2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclusters2025-02-14)
+* **Link**: [2018-09-07-preview](_legacy/azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclusters2018-09-07-preview)
+* **Link**: [2019-01-21](_legacy/azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclusters2019-01-21)
+* **Link**: [2019-05-15](_legacy/azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclusters2019-05-15)
+* **Link**: [2019-09-07](_legacy/azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclusters2019-09-07)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclusters2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclusters2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclusters2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclusters2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclusters2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclusters2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclusters2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclusters2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclusters2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclusters2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclusters2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclusters2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclusters2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclusters2025-02-14)
 
 ### microsoft.kusto/clusters/attacheddatabaseconfigurations
-* **Link**: [2019-09-07](azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2019-09-07)
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2025-02-14)
+* **Link**: [2019-09-07](_legacy/azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2019-09-07)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersattacheddatabaseconfigurations2025-02-14)
 
 ### microsoft.kusto/clusters/databases
-* **Link**: [2018-09-07-preview](azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclustersdatabases2018-09-07-preview)
-* **Link**: [2019-01-21](azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclustersdatabases2019-01-21)
-* **Link**: [2019-05-15](azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclustersdatabases2019-05-15)
-* **Link**: [2019-09-07](azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersdatabases2019-09-07)
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabases2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabases2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabases2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabases2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabases2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabases2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabases2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabases2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabases2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabases2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabases2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabases2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabases2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabases2025-02-14)
+* **Link**: [2018-09-07-preview](_legacy/azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclustersdatabases2018-09-07-preview)
+* **Link**: [2019-01-21](_legacy/azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclustersdatabases2019-01-21)
+* **Link**: [2019-05-15](_legacy/azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclustersdatabases2019-05-15)
+* **Link**: [2019-09-07](_legacy/azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersdatabases2019-09-07)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabases2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabases2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabases2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabases2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabases2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabases2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabases2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabases2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabases2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabases2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabases2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabases2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabases2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabases2025-02-14)
 
 ### microsoft.kusto/clusters/databases/dataconnections
-* **Link**: [2019-01-21](azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-01-21)
-* **Link**: [2019-05-15](azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-05-15)
-* **Link**: [2019-09-07](azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-09-07)
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesdataconnections2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesdataconnections2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesdataconnections2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesdataconnections2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesdataconnections2025-02-14)
+* **Link**: [2019-01-21](_legacy/azure-kusto/microsoft.kusto/2019-01-21/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-01-21)
+* **Link**: [2019-05-15](_legacy/azure-kusto/microsoft.kusto/2019-05-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-05-15)
+* **Link**: [2019-09-07](_legacy/azure-kusto/microsoft.kusto/2019-09-07/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-09-07)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabasesdataconnections2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabasesdataconnections2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesdataconnections2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesdataconnections2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesdataconnections2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesdataconnections2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesdataconnections2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesdataconnections2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesdataconnections2025-02-14)
 
 ### microsoft.kusto/clusters/databases/eventhubconnections
-* **Link**: [2018-09-07-preview](azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclustersdatabaseseventhubconnections2018-09-07-preview)
+* **Link**: [2018-09-07-preview](_legacy/azure-kusto/microsoft.kusto/2018-09-07-preview/types.md#resource-microsoftkustoclustersdatabaseseventhubconnections2018-09-07-preview)
 
 ### microsoft.kusto/clusters/databases/principalassignments
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2025-02-14)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesprincipalassignments2025-02-14)
 
 ### microsoft.kusto/clusters/databases/scripts
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesscripts2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesscripts2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesscripts2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesscripts2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesscripts2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesscripts2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesscripts2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesscripts2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesscripts2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesscripts2025-02-14)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersdatabasesscripts2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersdatabasesscripts2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersdatabasesscripts2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersdatabasesscripts2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersdatabasesscripts2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersdatabasesscripts2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersdatabasesscripts2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersdatabasesscripts2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersdatabasesscripts2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersdatabasesscripts2025-02-14)
 
 ### microsoft.kusto/clusters/managedprivateendpoints
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2025-02-14)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersmanagedprivateendpoints2025-02-14)
 
 ### microsoft.kusto/clusters/principalassignments
-* **Link**: [2019-11-09](azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersprincipalassignments2019-11-09)
-* **Link**: [2020-02-15](azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersprincipalassignments2020-02-15)
-* **Link**: [2020-06-14](azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersprincipalassignments2020-06-14)
-* **Link**: [2020-09-18](azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersprincipalassignments2020-09-18)
-* **Link**: [2021-01-01](azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersprincipalassignments2021-01-01)
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprincipalassignments2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprincipalassignments2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprincipalassignments2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprincipalassignments2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprincipalassignments2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprincipalassignments2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprincipalassignments2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprincipalassignments2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprincipalassignments2025-02-14)
+* **Link**: [2019-11-09](_legacy/azure-kusto/microsoft.kusto/2019-11-09/types.md#resource-microsoftkustoclustersprincipalassignments2019-11-09)
+* **Link**: [2020-02-15](_legacy/azure-kusto/microsoft.kusto/2020-02-15/types.md#resource-microsoftkustoclustersprincipalassignments2020-02-15)
+* **Link**: [2020-06-14](_legacy/azure-kusto/microsoft.kusto/2020-06-14/types.md#resource-microsoftkustoclustersprincipalassignments2020-06-14)
+* **Link**: [2020-09-18](_legacy/azure-kusto/microsoft.kusto/2020-09-18/types.md#resource-microsoftkustoclustersprincipalassignments2020-09-18)
+* **Link**: [2021-01-01](_legacy/azure-kusto/microsoft.kusto/2021-01-01/types.md#resource-microsoftkustoclustersprincipalassignments2021-01-01)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprincipalassignments2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprincipalassignments2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprincipalassignments2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprincipalassignments2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprincipalassignments2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprincipalassignments2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprincipalassignments2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprincipalassignments2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprincipalassignments2025-02-14)
 
 ### microsoft.kusto/clusters/privateendpointconnections
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprivateendpointconnections2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprivateendpointconnections2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprivateendpointconnections2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprivateendpointconnections2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprivateendpointconnections2025-02-14)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprivateendpointconnections2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprivateendpointconnections2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprivateendpointconnections2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprivateendpointconnections2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprivateendpointconnections2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprivateendpointconnections2025-02-14)
 
 ### microsoft.kusto/clusters/privatelinkresources
-* **Link**: [2021-08-27](azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprivatelinkresources2021-08-27)
-* **Link**: [2022-02-01](azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprivatelinkresources2022-02-01)
-* **Link**: [2022-07-07](azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprivatelinkresources2022-07-07)
-* **Link**: [2022-11-11](azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprivatelinkresources2022-11-11)
-* **Link**: [2022-12-29](azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprivatelinkresources2022-12-29)
-* **Link**: [2023-05-02](azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprivatelinkresources2023-05-02)
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprivatelinkresources2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprivatelinkresources2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprivatelinkresources2025-02-14)
+* **Link**: [2021-08-27](_legacy/azure-kusto/microsoft.kusto/2021-08-27/types.md#resource-microsoftkustoclustersprivatelinkresources2021-08-27)
+* **Link**: [2022-02-01](_legacy/azure-kusto/microsoft.kusto/2022-02-01/types.md#resource-microsoftkustoclustersprivatelinkresources2022-02-01)
+* **Link**: [2022-07-07](_legacy/azure-kusto/microsoft.kusto/2022-07-07/types.md#resource-microsoftkustoclustersprivatelinkresources2022-07-07)
+* **Link**: [2022-11-11](_legacy/azure-kusto/microsoft.kusto/2022-11-11/types.md#resource-microsoftkustoclustersprivatelinkresources2022-11-11)
+* **Link**: [2022-12-29](_legacy/azure-kusto/microsoft.kusto/2022-12-29/types.md#resource-microsoftkustoclustersprivatelinkresources2022-12-29)
+* **Link**: [2023-05-02](_legacy/azure-kusto/microsoft.kusto/2023-05-02/types.md#resource-microsoftkustoclustersprivatelinkresources2023-05-02)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclustersprivatelinkresources2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclustersprivatelinkresources2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclustersprivatelinkresources2025-02-14)
 
 ### microsoft.kusto/clusters/sandboxcustomimages
-* **Link**: [2023-08-15](azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclusterssandboxcustomimages2023-08-15)
-* **Link**: [2024-04-13](azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclusterssandboxcustomimages2024-04-13)
-* **Link**: [2025-02-14](azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclusterssandboxcustomimages2025-02-14)
+* **Link**: [2023-08-15](_legacy/azure-kusto/microsoft.kusto/2023-08-15/types.md#resource-microsoftkustoclusterssandboxcustomimages2023-08-15)
+* **Link**: [2024-04-13](_legacy/azure-kusto/microsoft.kusto/2024-04-13/types.md#resource-microsoftkustoclusterssandboxcustomimages2024-04-13)
+* **Link**: [2025-02-14](_tsp/azure-kusto/microsoft.kusto/2025-02-14/types.md#resource-microsoftkustoclusterssandboxcustomimages2025-02-14)
 
 ## microsoft.labservices
 ### microsoft.labservices/labaccounts
