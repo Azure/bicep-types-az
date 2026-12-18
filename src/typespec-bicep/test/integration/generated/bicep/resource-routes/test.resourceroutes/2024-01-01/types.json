@@ -612,6 +612,170 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/hubs/gadgets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/hubs/gadgets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GadgetProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      },
+      "secretValue": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 4
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/hubs/gadgets@2024-01-01",
+    "body": {
+      "$ref": "#/45"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/hubs/mirrors/gadgets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/hubs/mirrors/gadgets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GadgetProjectionProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/hubs/mirrors/gadgets@2024-01-01",
+    "body": {
+      "$ref": "#/51"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "add"
   },
   {
@@ -625,10 +789,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/43"
+        "$ref": "#/54"
       },
       {
-        "$ref": "#/44"
+        "$ref": "#/55"
       }
     ]
   },
@@ -653,28 +817,28 @@
       },
       "name": {
         "type": {
-          "$ref": "#/45"
+          "$ref": "#/56"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/57"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/47"
+          "$ref": "#/58"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/49"
+          "$ref": "#/60"
         },
         "flags": 1
       }
@@ -696,7 +860,7 @@
     "$type": "ResourceType",
     "name": "Test.ResourceRoutes/hubs/policies@2024-01-01",
     "body": {
-      "$ref": "#/48"
+      "$ref": "#/59"
     },
     "readableScopes": 0,
     "writableScopes": 8
@@ -729,6 +893,18 @@
     "$type": "ResourceFunctionType",
     "name": "exportData",
     "resourceType": "Test.ResourceRoutes/hubs",
+    "apiVersion": "2024-01-01",
+    "output": {
+      "$ref": "#/37"
+    },
+    "input": {
+      "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restore",
+    "resourceType": "Test.ResourceRoutes/hubs/mirrors/gadgets",
     "apiVersion": "2024-01-01",
     "output": {
       "$ref": "#/37"
@@ -819,10 +995,10 @@
     "resourceType": "Test.ResourceRoutes",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/56"
+      "$ref": "#/68"
     },
     "input": {
-      "$ref": "#/56"
+      "$ref": "#/68"
     }
   }
 ]
