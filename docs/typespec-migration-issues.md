@@ -57,6 +57,7 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 | Legacy `x-ms-secret` OpenAPI extension was not treated as `{sensitive}` | Check `getExtensions(program, prop).get("x-ms-secret") === true` | Fixed in #2942 |
 | Discriminated subtypes duplicated base-model properties; discriminated resources included the discriminator in base properties | Exclude ancestor properties in `variantDefinitions` / `excludedAncestors` and skip discriminator in resource base properties | Fixed in #2942 |
 | Same-`(type, constantName)` multi-scope definitions or action-only duplicate definitions caused resources to be skipped | Collapse same-`(type, constantName)` definitions via `collapseDefinitionScopes` (keeping the more derived `properties` model) and prefer definitions with `hasPathLifecycle !== false` | Fixed in #2942 |
+| Collapsing a read projection with a model only referenced by actions on the same route kept the action-only model's body (dataprotection `crossTenantVaultMappings/backupInstances` exposed `SecretStoreResource.value` instead of the value-less cross-tenant projection) | Prefer the definition with lifecycle operations at the path in `collapseDefinitionScopes` before falling back to the more derived model | Fixed in #2938 |
 
 ---
 
