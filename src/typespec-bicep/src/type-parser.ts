@@ -13,7 +13,7 @@ import { addNumericType, getScalarBaseKind, parseEncodedWireType, parseScalarTyp
  */
 export class TypeParser {
   private readonly registry = new ModelRegistry();
-  private readonly activeArrays = new Set<Model>();
+  private activeArrays = new Set<Model>();
 
   constructor(
     private readonly program: Program,
@@ -189,7 +189,9 @@ export class TypeParser {
       this.registry.register(model, getModel, ref);
       const valueType = model.indexer?.value;
       if (valueType) {
-        (this.factory.lookupType(ref) as ObjectType).additionalProperties = this.parseType(valueType, getModel.indexer?.value);
+        this.withFreshArrayCycleScope(() => {
+          (this.factory.lookupType(ref) as ObjectType).additionalProperties = this.parseType(valueType, getModel.indexer?.value);
+        });
       }
       return ref;
     }
@@ -216,30 +218,47 @@ export class TypeParser {
     // Cache before recursing to handle circular references (including inherited indexers)
     this.registry.register(model, getModel, definition, slot);
 
-    if (!discriminatorProp) {
-      const indexer = getInheritedIndexer(model);
-      if (indexer?.value) {
-        (this.factory.lookupType(definition) as ObjectType).additionalProperties = this.parseType(indexer.value, getInheritedIndexer(getModel)?.value);
-      }
-    }
-
-    for (const { propName, putProp, getProp } of getObjectProperties(this.program, model, getModel, excludedAncestors)) {
-      if (discriminatorProp && propName === discriminatorProp) {
-        continue;
+    this.withFreshArrayCycleScope(() => {
+      if (!discriminatorProp) {
+        const indexer = getInheritedIndexer(model);
+        if (indexer?.value) {
+          (this.factory.lookupType(definition) as ObjectType).additionalProperties = this.parseType(indexer.value, getInheritedIndexer(getModel)?.value);
+        }
       }
 
-      const property = this.parseObjectProperty(readOnly ? undefined : putProp, getProp);
-      if (property) {
-        properties[propName] = property;
-      }
-    }
+      for (const { propName, putProp, getProp } of getObjectProperties(this.program, model, getModel, excludedAncestors)) {
+        if (discriminatorProp && propName === discriminatorProp) {
+          continue;
+        }
 
-    if (discriminatorProp) {
-      const discriminatedType = this.factory.lookupType(definition) as DiscriminatedObjectType;
-      this.handlePolymorphicType(discriminatedType, model, getModel, readOnly);
-    }
+        const property = this.parseObjectProperty(readOnly ? undefined : putProp, getProp);
+        if (property) {
+          properties[propName] = property;
+        }
+      }
+
+      if (discriminatorProp) {
+        const discriminatedType = this.factory.lookupType(definition) as DiscriminatedObjectType;
+        this.handlePolymorphicType(discriminatedType, model, getModel, readOnly);
+      }
+    });
 
     return definition;
+  }
+
+  /**
+   * Resets active array cycle tracking when entering a named ObjectType/DiscriminatedObjectType,
+   * since object-mediated cycles (e.g. `Configuration { configurations?: Configuration[] }`)
+   * terminate via ModelRegistry and do not recurse in writeMarkdown.
+   */
+  private withFreshArrayCycleScope<T>(fn: () => T): T {
+    const previous = this.activeArrays;
+    this.activeArrays = new Set();
+    try {
+      return fn();
+    } finally {
+      this.activeArrays = previous;
+    }
   }
 
   private parseEnumType(enumType: Enum): TypeReference {

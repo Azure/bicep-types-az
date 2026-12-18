@@ -29,6 +29,11 @@ model MutualA is MutualB[];
 
 model MutualB is MutualA[];
 
+model RecursiveConfiguration {
+  classification?: string;
+  configurations?: RecursiveConfiguration[];
+}
+
 // 7. Derived model matching multiple discriminator values.
 @discriminator("kind")
 model MultiBase {
@@ -49,6 +54,7 @@ model JobProperties {
   map?: RecursiveMap;
   list?: RecursiveList;
   mutual?: MutualA;
+  configurations?: RecursiveConfiguration[];
   multi?: MultiBase;
 }
 

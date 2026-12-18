@@ -4,8 +4,8 @@
 import path from "path";
 import { tmpdir } from "os";
 import { mkdtemp, readFile, readdir, rm } from "fs/promises";
-import { describe, it, expect } from "vitest";
-import { ObjectTypePropertyFlags, readTypesJson, ScopeType, TypeBaseKind, TypeReference } from "@azure/bicep-types";
+import { describe, it, expect, beforeAll, afterAll } from "vitest";
+import { BicepType, ObjectType, ObjectTypePropertyFlags, readTypesJson, ResourceType, ScopeType, TypeBaseKind, TypeReference } from "@azure/bicep-types";
 import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDirectories } from "./utils";
 
 const outputBaseDir = path.resolve(`${__dirname}/generated`);
@@ -66,157 +66,193 @@ describe("data-plane projects", () => {
 });
 
 describe("encoded scalars", () => {
-  it("uses the numeric wire type for durations encoded as seconds", async () => {
-    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-encoded-scalars-"));
-    try {
-      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/encoded-scalars/main.tsp"), outputDir);
-      const markdown = await readFile(path.join(outputDir, "test.encodedscalars/2024-01-01/types.md"), "utf8");
-      expect(markdown).toContain("**timeoutSeconds**: int\n");
-      expect(markdown).toContain("**delaySeconds**: int\n");
-      expect(markdown).toContain("**interval**: string\n");
-      expect(markdown).toContain("**stringEncodedId**: string\n");
-      expect(markdown).toContain("**stringEncodedFlag**: string\n");
-      expect(markdown).toContain("**scalarEncodedInt**: string\n");
-    } finally {
-      await rm(outputDir, { recursive: true, force: true });
-    }
+  let outputDir: string;
+  let markdown: string;
+
+  beforeAll(async () => {
+    outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-encoded-scalars-"));
+    await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/encoded-scalars/main.tsp"), outputDir);
+    markdown = await readFile(path.join(outputDir, "test.encodedscalars/2024-01-01/types.md"), "utf8");
+  });
+
+  afterAll(async () => {
+    await rm(outputDir, { recursive: true, force: true });
+  });
+
+  it("uses the numeric wire type for durations encoded as seconds", () => {
+    expect(markdown).toContain("**timeoutSeconds**: int\n");
+    expect(markdown).toContain("**delaySeconds**: int\n");
+    expect(markdown).toContain("**interval**: string\n");
+  });
+
+  it("uses string wire type for numeric and boolean values encoded as string", () => {
+    expect(markdown).toContain("**stringEncodedId**: string\n");
+    expect(markdown).toContain("**stringEncodedFlag**: string\n");
+    expect(markdown).toContain("**scalarEncodedInt**: string\n");
   });
 });
 
 describe("regression fixes", () => {
-  it("handles recursive records, cross-provider isolation, mixed client scopes, multi-scope PUTs, and read-only discriminated variants", async () => {
-    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-regressions-"));
-    try {
-      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/regressions/main.tsp"), outputDir);
-      const types = readTypesJson(await readFile(path.join(outputDir, "test.regressions/2024-01-01/types.json"), "utf8"));
+  let outputDir: string;
+  let types: BicepType[];
 
-      // 1 & 2: Recursive inherited dictionaries compile without overflow, and Test.Regressions/jobs stays read-only despite Test.OtherProvider/jobs PUT.
-      const jobs = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/jobs@2024-01-01");
-      expect(jobs?.type).toBe(TypeBaseKind.ResourceType);
-      if (!jobs || jobs.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/jobs");
-      expect(jobs.readableScopes).toBe(ScopeType.ResourceGroup);
-      expect(jobs.writableScopes).toBe(ScopeType.None);
+  function getResource(name: string): ResourceType {
+    const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === name);
+    expect(resource?.type).toBe(TypeBaseKind.ResourceType);
+    if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+      throw new Error(`Missing resource ${name}`);
+    }
+    return resource;
+  }
 
-      const jobsBody = types[jobs.body.index];
-      if (jobsBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected jobs body object");
-      expect(jobsBody.properties.otherOnlyField).toBeUndefined();
-      const jobProps = types[jobsBody.properties.properties.type.index];
-      if (jobProps.type !== TypeBaseKind.ObjectType) throw new Error("Expected JobProperties object");
-      const treeRef = jobProps.properties.tree.type;
-      const tree = types[treeRef.index];
-      expect(tree.type).toBe(TypeBaseKind.ObjectType);
-      if (tree.type === TypeBaseKind.ObjectType) {
-        expect(tree.additionalProperties?.index).toBe(treeRef.index);
+  function getObject(ref: TypeReference, label: string): ObjectType {
+    const type = types[ref.index];
+    expect(type.type).toBe(TypeBaseKind.ObjectType);
+    if (type.type !== TypeBaseKind.ObjectType) {
+      throw new Error(`Expected ${label} ObjectType`);
+    }
+    return type;
+  }
+
+  function getJobProperties(): ObjectType {
+    const jobs = getResource("Test.Regressions/jobs@2024-01-01");
+    const jobsBody = getObject(jobs.body, "jobs body");
+    return getObject(jobsBody.properties.properties.type, "JobProperties");
+  }
+
+  beforeAll(async () => {
+    outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-regressions-"));
+    await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/regressions/main.tsp"), outputDir);
+    types = readTypesJson(await readFile(path.join(outputDir, "test.regressions/2024-01-01/types.json"), "utf8"));
+  });
+
+  afterAll(async () => {
+    await rm(outputDir, { recursive: true, force: true });
+  });
+
+  it("isolates cross-provider HTTP resource metadata with matching collection names", () => {
+    const jobs = getResource("Test.Regressions/jobs@2024-01-01");
+    expect(jobs.readableScopes).toBe(ScopeType.ResourceGroup);
+    expect(jobs.writableScopes).toBe(ScopeType.None);
+    const jobsBody = getObject(jobs.body, "jobs body");
+    expect(jobsBody.properties.otherOnlyField).toBeUndefined();
+  });
+
+  it("compiles recursive Record models without stack overflow", () => {
+    const jobProps = getJobProperties();
+    const treeRef = jobProps.properties.tree.type;
+    const tree = getObject(treeRef, "RecursiveTree");
+    expect(tree.additionalProperties?.index).toBe(treeRef.index);
+
+    const mapRef = jobProps.properties.map.type;
+    const map = getObject(mapRef, "RecursiveMap");
+    expect(map.additionalProperties?.index).toBe(mapRef.index);
+  });
+
+  it("breaks direct and mutual array-only recursive cycles with any", () => {
+    const jobProps = getJobProperties();
+    const list = types[jobProps.properties.list.type.index];
+    expect(list.type).toBe(TypeBaseKind.ArrayType);
+    if (list.type === TypeBaseKind.ArrayType) {
+      expect(types[list.itemType.index].type).toBe(TypeBaseKind.AnyType);
+    }
+
+    const mutualA = types[jobProps.properties.mutual.type.index];
+    expect(mutualA.type).toBe(TypeBaseKind.ArrayType);
+    if (mutualA.type === TypeBaseKind.ArrayType) {
+      const mutualB = types[mutualA.itemType.index];
+      expect(mutualB.type).toBe(TypeBaseKind.ArrayType);
+      if (mutualB.type === TypeBaseKind.ArrayType) {
+        expect(types[mutualB.itemType.index].type).toBe(TypeBaseKind.AnyType);
       }
-      const mapRef = jobProps.properties.map.type;
-      const map = types[mapRef.index];
-      expect(map.type).toBe(TypeBaseKind.ObjectType);
-      if (map.type === TypeBaseKind.ObjectType) {
-        expect(map.additionalProperties?.index).toBe(mapRef.index);
-      }
+    }
+  });
 
-      // Direct and mutual recursive named arrays compile and serialize without stack overflow.
-      const list = types[jobProps.properties.list.type.index];
-      expect(list.type).toBe(TypeBaseKind.ArrayType);
-      if (list.type === TypeBaseKind.ArrayType) {
-        expect(types[list.itemType.index].type).toBe(TypeBaseKind.AnyType);
-      }
-      const mutualA = types[jobProps.properties.mutual.type.index];
-      expect(mutualA.type).toBe(TypeBaseKind.ArrayType);
-      if (mutualA.type === TypeBaseKind.ArrayType) {
-        const mutualB = types[mutualA.itemType.index];
-        expect(mutualB.type).toBe(TypeBaseKind.ArrayType);
-        if (mutualB.type === TypeBaseKind.ArrayType) {
-          expect(types[mutualB.itemType.index].type).toBe(TypeBaseKind.AnyType);
-        }
-      }
+  it("preserves element types for object-mediated recursive arrays", () => {
+    const jobProps = getJobProperties();
+    const configurationsArray = types[jobProps.properties.configurations.type.index];
+    expect(configurationsArray.type).toBe(TypeBaseKind.ArrayType);
+    if (configurationsArray.type !== TypeBaseKind.ArrayType) throw new Error("Expected configurations ArrayType");
 
-      // Derived model with multiple discriminator values emits distinct variants with matching literals.
-      const multi = types[jobProps.properties.multi.type.index];
-      expect(multi.type).toBe(TypeBaseKind.DiscriminatedObjectType);
-      if (multi.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected MultiBase DiscriminatedObjectType");
-      expect(multi.elements.One.index).not.toBe(multi.elements.Two.index);
-      const multiOne = types[multi.elements.One.index];
-      const multiTwo = types[multi.elements.Two.index];
-      if (multiOne.type !== TypeBaseKind.ObjectType || multiTwo.type !== TypeBaseKind.ObjectType) throw new Error("Expected variant objects");
-      expect(types[multiOne.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "One" });
-      expect(types[multiTwo.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "Two" });
+    const configurationObj = getObject(configurationsArray.itemType, "RecursiveConfiguration");
+    const nestedConfigurations = types[configurationObj.properties.configurations.type.index];
+    expect(nestedConfigurations.type).toBe(TypeBaseKind.ArrayType);
+    if (nestedConfigurations.type !== TypeBaseKind.ArrayType) throw new Error("Expected nested configurations ArrayType");
+    expect(nestedConfigurations.itemType.index).toBe(configurationsArray.itemType.index);
+  });
 
-      // 3: Mixed public GET + client-scoped PUT/POST keeps the resource read-only and omits the client-scoped action.
-      const mixed = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/mixedResources@2024-01-01");
-      expect(mixed?.type).toBe(TypeBaseKind.ResourceType);
-      if (!mixed || mixed.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/mixedResources");
-      expect(mixed.readableScopes).toBe(ScopeType.ResourceGroup);
-      expect(mixed.writableScopes).toBe(ScopeType.None);
-      const clientOnlyAction = types.find((type) => type.type === TypeBaseKind.ResourceFunctionType && type.name === "runClientOnly");
-      expect(clientOnlyAction).toBeUndefined();
+  it("emits distinct variants for derived models matching multiple discriminator values", () => {
+    const jobProps = getJobProperties();
+    const multi = types[jobProps.properties.multi.type.index];
+    expect(multi.type).toBe(TypeBaseKind.DiscriminatedObjectType);
+    if (multi.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected MultiBase DiscriminatedObjectType");
 
-      // 4: Multi-scope PUT-only resource preserves both Tenant and Subscription writable scopes.
-      const accessPolicies = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/accessPolicies@2024-01-01");
-      expect(accessPolicies?.type).toBe(TypeBaseKind.ResourceType);
-      if (!accessPolicies || accessPolicies.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/accessPolicies");
-      expect(accessPolicies.readableScopes).toBe(ScopeType.None);
-      expect(accessPolicies.writableScopes).toBe(ScopeType.Tenant | ScopeType.Subscription);
+    expect(multi.elements.One.index).not.toBe(multi.elements.Two.index);
+    const multiOne = getObject(multi.elements.One, "MultiDerived One");
+    const multiTwo = getObject(multi.elements.Two, "MultiDerived Two");
+    expect(types[multiOne.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "One" });
+    expect(types[multiTwo.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "Two" });
+  });
 
-      // 5: Read-only discriminated resource marks variant properties ReadOnly.
-      const poly = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/polymorphics@2024-01-01");
-      expect(poly?.type).toBe(TypeBaseKind.ResourceType);
-      if (!poly || poly.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/polymorphics");
-      expect(poly.writableScopes).toBe(ScopeType.None);
-      const polyBody = types[poly.body.index];
-      expect(polyBody.type).toBe(TypeBaseKind.DiscriminatedObjectType);
-      if (polyBody.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected DiscriminatedObjectType");
-      expect(polyBody.baseProperties.properties.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
-      const alpha = types[polyBody.elements.Alpha.index];
-      expect(alpha.type).toBe(TypeBaseKind.ObjectType);
-      if (alpha.type !== TypeBaseKind.ObjectType) throw new Error("Expected Alpha variant object");
-      expect(alpha.properties.alphaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
-      const beta = types[polyBody.elements.Beta.index];
-      expect(beta.type).toBe(TypeBaseKind.ObjectType);
-      if (beta.type !== TypeBaseKind.ObjectType) throw new Error("Expected Beta variant object");
-      expect(beta.properties.betaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  it("excludes client-language-only operations from scopes and actions", () => {
+    const mixed = getResource("Test.Regressions/mixedResources@2024-01-01");
+    expect(mixed.readableScopes).toBe(ScopeType.ResourceGroup);
+    expect(mixed.writableScopes).toBe(ScopeType.None);
+    const clientOnlyAction = types.find((type) => type.type === TypeBaseKind.ResourceFunctionType && type.name === "runClientOnly");
+    expect(clientOnlyAction).toBeUndefined();
+  });
 
-      // 6: Error responses declared before success responses are ignored during response model discovery.
-      const aliases = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/aliases@2024-01-01");
-      expect(aliases?.type).toBe(TypeBaseKind.ResourceType);
-      if (!aliases || aliases.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/aliases");
-      const aliasBody = types[aliases.body.index];
-      if (aliasBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected aliases body object");
-      expect(aliasBody.properties.errorMessage).toBeUndefined();
-      expect(aliasBody.properties.aliasValue).toBeDefined();
+  it("merges scopes across multi-scope PUT-only custom routes", () => {
+    const accessPolicies = getResource("Test.Regressions/accessPolicies@2024-01-01");
+    expect(accessPolicies.readableScopes).toBe(ScopeType.None);
+    expect(accessPolicies.writableScopes).toBe(ScopeType.Tenant | ScopeType.Subscription);
+  });
 
-      // 7: Non-ARM HTTP PUT fallback paired with a distinct GET response exposes response-only properties.
-      const fallbackPairs = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/fallbackPairs@2024-01-01");
-      expect(fallbackPairs?.type).toBe(TypeBaseKind.ResourceType);
-      if (!fallbackPairs || fallbackPairs.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/fallbackPairs");
-      expect(fallbackPairs.readableScopes).toBe(ScopeType.Tenant);
-      expect(fallbackPairs.writableScopes).toBe(ScopeType.Tenant);
-      const fallbackBody = types[fallbackPairs.body.index];
-      if (fallbackBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected fallbackPairs body object");
-      expect(fallbackBody.properties.clientValue).toBeDefined();
-      expect(fallbackBody.properties.serverOnlyValue?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  it("marks discriminated variant properties read-only on non-deployable resources", () => {
+    const poly = getResource("Test.Regressions/polymorphics@2024-01-01");
+    expect(poly.writableScopes).toBe(ScopeType.None);
+    const polyBody = types[poly.body.index];
+    expect(polyBody.type).toBe(TypeBaseKind.DiscriminatedObjectType);
+    if (polyBody.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected DiscriminatedObjectType");
 
-      // 8: Nullable properties with distinct PUT and GET models merge both shapes and keep null.
-      const nullables = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/nullables@2024-01-01");
-      expect(nullables?.type).toBe(TypeBaseKind.ResourceType);
-      if (!nullables || nullables.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/nullables");
-      const nullablesBody = types[nullables.body.index];
-      if (nullablesBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected nullables body object");
-      const nullablesProps = types[nullablesBody.properties.properties.type.index];
-      if (nullablesProps.type !== TypeBaseKind.ObjectType) throw new Error("Expected SeparateNullable props");
-      const itemUnion = types[nullablesProps.properties.item.type.index];
-      expect(itemUnion.type).toBe(TypeBaseKind.UnionType);
-      if (itemUnion.type !== TypeBaseKind.UnionType) throw new Error("Expected UnionType for nullable item");
-      const itemMembers = itemUnion.elements.map((ref) => types[ref.index]);
-      expect(itemMembers.some((member) => member.type === TypeBaseKind.NullType)).toBe(true);
-      const mergedItem = itemMembers.find((member) => member.type === TypeBaseKind.ObjectType);
-      expect(mergedItem?.type).toBe(TypeBaseKind.ObjectType);
-      if (mergedItem && mergedItem.type === TypeBaseKind.ObjectType) {
-        expect(mergedItem.properties.shared).toBeDefined();
-        expect(mergedItem.properties.serverOnly?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
-      }
-    } finally {
-      await rm(outputDir, { recursive: true, force: true });
+    expect(polyBody.baseProperties.properties.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+    const alpha = getObject(polyBody.elements.Alpha, "Alpha variant");
+    expect(alpha.properties.alphaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+    const beta = getObject(polyBody.elements.Beta, "Beta variant");
+    expect(beta.properties.betaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  });
+
+  it("ignores error response models declared before 2xx success responses", () => {
+    const aliases = getResource("Test.Regressions/aliases@2024-01-01");
+    const aliasBody = getObject(aliases.body, "aliases body");
+    expect(aliasBody.properties.errorMessage).toBeUndefined();
+    expect(aliasBody.properties.aliasValue).toBeDefined();
+  });
+
+  it("preserves read-only GET properties on non-ARM HTTP PUT fallback routes", () => {
+    const fallbackPairs = getResource("Test.Regressions/fallbackPairs@2024-01-01");
+    expect(fallbackPairs.readableScopes).toBe(ScopeType.Tenant);
+    expect(fallbackPairs.writableScopes).toBe(ScopeType.Tenant);
+    const fallbackBody = getObject(fallbackPairs.body, "fallbackPairs body");
+    expect(fallbackBody.properties.clientValue).toBeDefined();
+    expect(fallbackBody.properties.serverOnlyValue?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  });
+
+  it("merges separate PUT and GET models on nullable properties while keeping null", () => {
+    const nullables = getResource("Test.Regressions/nullables@2024-01-01");
+    const nullablesBody = getObject(nullables.body, "nullables body");
+    const nullablesProps = getObject(nullablesBody.properties.properties.type, "SeparateNullable props");
+    const itemUnion = types[nullablesProps.properties.item.type.index];
+    expect(itemUnion.type).toBe(TypeBaseKind.UnionType);
+    if (itemUnion.type !== TypeBaseKind.UnionType) throw new Error("Expected UnionType for nullable item");
+
+    const itemMembers = itemUnion.elements.map((ref) => types[ref.index]);
+    expect(itemMembers.some((member) => member.type === TypeBaseKind.NullType)).toBe(true);
+    const mergedItem = itemMembers.find((member) => member.type === TypeBaseKind.ObjectType);
+    expect(mergedItem?.type).toBe(TypeBaseKind.ObjectType);
+    if (mergedItem && mergedItem.type === TypeBaseKind.ObjectType) {
+      expect(mergedItem.properties.shared).toBeDefined();
+      expect(mergedItem.properties.serverOnly?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
     }
   });
 });
