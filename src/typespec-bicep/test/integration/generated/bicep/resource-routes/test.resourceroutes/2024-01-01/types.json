@@ -456,6 +456,162 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/policyOwners"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/policyOwners",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ActionPayload",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/policyOwners@2024-01-01",
+    "body": {
+      "$ref": "#/36"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/policyOwners/policies"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/policyOwners/policies",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/policyOwners/policies@2024-01-01",
+    "body": {
+      "$ref": "#/41"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "add"
   },
   {
@@ -469,10 +625,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/34"
+        "$ref": "#/43"
       },
       {
-        "$ref": "#/35"
+        "$ref": "#/44"
       }
     ]
   },
@@ -497,28 +653,28 @@
       },
       "name": {
         "type": {
-          "$ref": "#/36"
+          "$ref": "#/45"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/37"
+          "$ref": "#/46"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/38"
+          "$ref": "#/47"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/40"
+          "$ref": "#/49"
         },
         "flags": 1
       }
@@ -540,22 +696,10 @@
     "$type": "ResourceType",
     "name": "Test.ResourceRoutes/hubs/policies@2024-01-01",
     "body": {
-      "$ref": "#/39"
+      "$ref": "#/48"
     },
     "readableScopes": 0,
     "writableScopes": 8
-  },
-  {
-    "$type": "ObjectType",
-    "name": "ActionPayload",
-    "properties": {
-      "value": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 0
-      }
-    }
   },
   {
     "$type": "ResourceFunctionType",
@@ -563,10 +707,10 @@
     "resourceType": "Test.ResourceRoutes/hubs",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     },
     "input": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     }
   },
   {
@@ -575,10 +719,10 @@
     "resourceType": "Test.ResourceRoutes/hubs",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     },
     "input": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     }
   },
   {
@@ -587,10 +731,10 @@
     "resourceType": "Test.ResourceRoutes/hubs",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     },
     "input": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     }
   },
   {
@@ -599,7 +743,7 @@
     "resourceType": "Test.ResourceRoutes/hubs/hubKeys",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     }
   },
   {
@@ -608,10 +752,10 @@
     "resourceType": "Test.ResourceRoutes/hubs/routing",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     },
     "input": {
-      "$ref": "#/42"
+      "$ref": "#/37"
     }
   },
   {
@@ -675,10 +819,10 @@
     "resourceType": "Test.ResourceRoutes",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/48"
+      "$ref": "#/56"
     },
     "input": {
-      "$ref": "#/48"
+      "$ref": "#/56"
     }
   }
 ]
