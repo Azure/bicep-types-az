@@ -1,0 +1,163 @@
+[
+  {
+    "$type": "ObjectType",
+    "name": "ResourcesHistoryRequest",
+    "properties": {
+      "subscriptions": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Azure subscriptions against which to execute the query."
+      },
+      "query": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 0,
+        "description": "The resources query."
+      },
+      "options": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 0,
+        "description": "The history request evaluation options"
+      },
+      "managementGroups": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "Azure management groups against which to execute the query. Example: [ 'mg1', 'mg2' ]"
+      }
+    }
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/1"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourcesHistoryRequestOptions",
+    "properties": {
+      "interval": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 0,
+        "description": "The time interval used to fetch history."
+      },
+      "$top": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 0,
+        "description": "The maximum number of rows that the query should return. Overrides the page size when ```$skipToken``` property is present."
+      },
+      "$skip": {
+        "type": {
+          "$ref": "#/6"
+        },
+        "flags": 0,
+        "description": "The number of rows to skip from the beginning of the results. Overrides the next page offset when ```$skipToken``` property is present."
+      },
+      "$skipToken": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 0,
+        "description": "Continuation token for pagination, capturing the next page size and offset, as well as the context of the query."
+      },
+      "resultFormat": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "Defines in which format query result returned."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DateTimeInterval",
+    "properties": {
+      "start": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 1,
+        "description": "A datetime indicating the inclusive/closed start of the time interval, i.e. `[`**`start`**`, end)`. Specifying a `start` that occurs chronologically after `end` will result in an error."
+      },
+      "end": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 1,
+        "description": "A datetime indicating the exclusive/open end of the time interval, i.e. `[start, `**`end`**`)`. Specifying an `end` that occurs chronologically before `start` will result in an error."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 1000
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "table"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "objectArray"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/1"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourcesHistoryResult",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/12"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resourcesHistory",
+    "resourceType": "Microsoft.ResourceGraph",
+    "apiVersion": "2021-06-01-preview",
+    "output": {
+      "$ref": "#/11"
+    },
+    "input": {
+      "$ref": "#/0"
+    }
+  }
+]

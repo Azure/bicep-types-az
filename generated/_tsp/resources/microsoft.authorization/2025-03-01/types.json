@@ -1,0 +1,2198 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[^<>%&:\\?/]*[^<>%&:\\?/ ]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/policyAssignments"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-03-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/policyAssignments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Properties for the policy assignment."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The location of the policy assignment. Only required when utilizing managed identity."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The managed identity associated with the policy assignment."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyAssignmentProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy assignment."
+      },
+      "policyDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The ID of the policy definition or policy set definition being assigned."
+      },
+      "definitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The version of the policy definition to use."
+      },
+      "latestDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The latest version of the policy definition available. This is only present if requested via the $expand query parameter."
+      },
+      "effectiveDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The effective version of the policy definition in use. This is only present if requested via the $expand query parameter."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The scope for the policy assignment."
+      },
+      "notScopes": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The policy's excluded scopes."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "The parameter values for the assigned policy rule. The keys are the parameter names."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "This message will be part of response in case of policy violation."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy assignment metadata. Metadata is an open ended object and is typically a collection of key value pairs."
+      },
+      "enforcementMode": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "The policy assignment enforcement mode. Possible values are Default, DoNotEnforce, and Enroll"
+      },
+      "nonComplianceMessages": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "The messages that describe why a resource is non-compliant with the policy."
+      },
+      "resourceSelectors": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The resource selector list to filter policies by resource properties."
+      },
+      "overrides": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 0,
+        "description": "The policy property value override."
+      },
+      "assignmentType": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "The type of policy assignment. Possible values are NotSpecified, System, SystemHidden, and Custom. Immutable."
+      },
+      "instanceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The instance ID of the policy assignment. This ID only and always changes when the assignment is deleted and recreated."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/19"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ParameterValuesValue",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The value of the parameter."
+      }
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DoNotEnforce"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enroll"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NonComplianceMessage",
+    "properties": {
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "A message that describes why a resource is non-compliant with the policy. This is shown in 'deny' error messages and on resource's non-compliant compliance results."
+      },
+      "policyDefinitionReferenceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition reference ID within a policy set definition the message is intended for. This is only applicable if the policy assignment assigns a policy set definition. If this is not provided the message applies to all policies assigned by this policy assignment."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/25"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceSelector",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The name of the resource selector."
+      },
+      "selectors": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "The list of the selector expressions."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Selector",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "The selector kind."
+      },
+      "in": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The list of values to filter in."
+      },
+      "notIn": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 0,
+        "description": "The list of values to filter out."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "resourceLocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "resourceType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "resourceWithoutLocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "policyDefinitionReferenceId"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/28"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/27"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Override",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 0,
+        "description": "The override kind."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The value to override the policy property."
+      },
+      "selectors": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "The list of the selector expressions."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "policyEffect"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "definitionVersion"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/28"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/38"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "System"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemHidden"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Identity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The principal ID of the resource identity.  This property will only be provided for a system assigned identity"
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the resource identity.  This property will only be provided for a system assigned identity"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "The identity type. This is the only required field when adding a system or user assigned identity to a resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "The user identity associated with the policy. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}'."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentitiesValue",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The principal id of user assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The client id of user assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/policyAssignments@2025-03-01",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/policyDefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-03-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/policyDefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The policy definition properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyDefinitionProperties",
+    "properties": {
+      "policyType": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "The type of policy definition. Possible values are NotSpecified, BuiltIn, Custom, and Static."
+      },
+      "mode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition mode. Some examples are All, Indexed, Microsoft.KeyVault.Data."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy definition."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition description."
+      },
+      "policyRule": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy rule."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy definition metadata.  Metadata is an open ended object and is typically a collection of key value pairs."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The parameter definitions for parameters used in the policy rule. The keys are the parameter names."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition version in #.#.# format."
+      },
+      "versions": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "A list of available versions for this policy definition."
+      },
+      "externalEvaluationEnforcementSettings": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "The details of the source of external evaluation results required by the policy during enforcement evaluation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BuiltIn"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Static"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/67"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ParameterDefinitionsValue",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "The data type of the parameter."
+      },
+      "allowedValues": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 0,
+        "description": "The allowed values for the parameter."
+      },
+      "defaultValue": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The default value for the parameter if no value is provided."
+      },
+      "schema": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "Provides validation of parameter inputs during assignment using a self-defined JSON schema. This property is only supported for object-type parameters and follows the Json.NET Schema 2019-09 implementation. You can learn more about using schemas at https://json-schema.org/ and test draft schemas at https://www.jsonschemavalidator.net/."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "General metadata for the parameter."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "String"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Array"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Object"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Boolean"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Integer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Float"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DateTime"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/20"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ParameterDefinitionsValueMetadata",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name for the parameter."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The description of the parameter."
+      },
+      "strongType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Used when assigning the policy definition through the portal. Provides a context aware list of values for the user to choose from."
+      },
+      "assignPermissions": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Set to true to have Azure portal create role assignments on the resource ID or resource scope value of this parameter during policy assignment. This property is useful in case you wish to assign permissions outside the assignment scope."
+      }
+    },
+    "additionalProperties": {
+      "$ref": "#/20"
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalEvaluationEnforcementSettings",
+    "properties": {
+      "missingTokenAction": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "What to do when evaluating an enforcement policy that requires an external evaluation and the token is missing. Possible values are Audit and Deny and language expressions are supported."
+      },
+      "resultLifespan": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The lifespan of the endpoint invocation result after which it's no longer valid. Value is expected to follow the ISO 8601 duration format and language expressions are supported."
+      },
+      "endpointSettings": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "The settings of an external endpoint providing evaluation results."
+      },
+      "roleDefinitionIds": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "An array of the role definition Ids the assignment's MSI will need in order to invoke the endpoint."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalEvaluationEndpointSettings",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The kind of the endpoint."
+      },
+      "details": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The details of the endpoint."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/policyDefinitions@2025-03-01",
+    "body": {
+      "$ref": "#/59"
+    },
+    "readableScopes": 7,
+    "writableScopes": 6
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/policyDefinitions/versions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-03-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/policyDefinitions/versions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The policy definition version properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyDefinitionVersionProperties",
+    "properties": {
+      "policyType": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "The type of policy definition. Possible values are NotSpecified, BuiltIn, Custom, and Static."
+      },
+      "mode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition mode. Some examples are All, Indexed, Microsoft.KeyVault.Data."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy definition."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition description."
+      },
+      "policyRule": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy rule."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy definition metadata.  Metadata is an open ended object and is typically a collection of key value pairs."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The parameter definitions for parameters used in the policy rule. The keys are the parameter names."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition version in #.#.# format."
+      },
+      "externalEvaluationEnforcementSettings": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "The details of the source of external evaluation results required by the policy during enforcement evaluation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BuiltIn"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Static"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      },
+      {
+        "$ref": "#/92"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/policyDefinitions/versions@2025-03-01",
+    "body": {
+      "$ref": "#/87"
+    },
+    "readableScopes": 7,
+    "writableScopes": 6
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/policySetDefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-03-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/policySetDefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "The policy set definition properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicySetDefinitionProperties",
+    "properties": {
+      "policyType": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 0,
+        "description": "The type of policy set definition. Possible values are NotSpecified, BuiltIn, Custom, and Static."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy set definition."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition description."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy set definition metadata.  Metadata is an open ended object and is typically a collection of key value pairs."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The policy set definition parameters that can be used in policy definition references."
+      },
+      "policyDefinitions": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 1,
+        "description": "An array of policy definition references."
+      },
+      "policyDefinitionGroups": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "The metadata describing groups of policy definition references within the policy set definition."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition version in #.#.# format."
+      },
+      "versions": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 0,
+        "description": "A list of available versions for this policy set definition."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BuiltIn"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Static"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyDefinitionReference",
+    "properties": {
+      "policyDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The ID of the policy definition or policy set definition."
+      },
+      "definitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The version of the policy definition to use."
+      },
+      "latestDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The latest version of the policy definition available. This is only present if requested via the $expand query parameter."
+      },
+      "effectiveDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The effective version of the policy definition in use. This is only present if requested via the $expand query parameter."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "The parameter values for the referenced policy rule. The keys are the parameter names."
+      },
+      "policyDefinitionReferenceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A unique id (within the policy set definition) for this policy definition reference."
+      },
+      "groupNames": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "The name of the groups that this policy definition reference belongs to."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/104"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyDefinitionGroup",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the group."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The group's display name."
+      },
+      "category": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The group's category."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The group's description."
+      },
+      "additionalMetadataId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A resource ID of a resource that contains additional metadata about the group."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/107"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/policySetDefinitions@2025-03-01",
+    "body": {
+      "$ref": "#/97"
+    },
+    "readableScopes": 7,
+    "writableScopes": 6
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/policySetDefinitions/versions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-03-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/policySetDefinitions/versions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 0,
+        "description": "The policy set definition version properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicySetDefinitionVersionProperties",
+    "properties": {
+      "policyType": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "The type of policy definition. Possible values are NotSpecified, BuiltIn, Custom, and Static."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the policy set definition."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition description."
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The policy set definition metadata.  Metadata is an open ended object and is typically a collection of key value pairs."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The policy set definition parameters that can be used in policy definition references."
+      },
+      "policyDefinitions": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 1,
+        "description": "An array of policy definition references."
+      },
+      "policyDefinitionGroups": {
+        "type": {
+          "$ref": "#/121"
+        },
+        "flags": 0,
+        "description": "The metadata describing groups of policy definition references within the policy set definition."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition version in #.#.# format."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BuiltIn"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Custom"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Static"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/104"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/107"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/policySetDefinitions/versions@2025-03-01",
+    "body": {
+      "$ref": "#/113"
+    },
+    "readableScopes": 7,
+    "writableScopes": 6
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyTokenRequest",
+    "properties": {
+      "operation": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 1,
+        "description": "The resource operation to acquire a token for."
+      },
+      "changeReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The change reference."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyTokenOperation",
+    "properties": {
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The request URI of the resource operation."
+      },
+      "httpMethod": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The http method of the resource operation."
+      },
+      "content": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The payload of the resource operation."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyTokenResponse",
+    "properties": {
+      "result": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 0,
+        "description": "The result of the completed token acquisition operation. Possible values are Succeeded and Failed."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Status message with additional details about the token acquisition operation result."
+      },
+      "retryAfter": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The date and time after which the client can try to acquire a token again in the case of retry-able failures."
+      },
+      "results": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 0,
+        "description": "An array of external evaluation endpoint invocation results."
+      },
+      "changeReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The change reference associated with the operation for which the token is acquired."
+      },
+      "token": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The issued policy token."
+      },
+      "tokenId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The unique Id assigned to the policy token."
+      },
+      "expiration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The expiration of the policy token."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalEvaluationEndpointInvocationResult",
+    "properties": {
+      "policyInfo": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 0,
+        "description": "The details of the policy requiring the external endpoint invocation."
+      },
+      "result": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "The result of the external endpoint. Possible values are Succeeded and Failed."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The status message with additional details about the invocation result."
+      },
+      "retryAfter": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The date and time after which a failed endpoint invocation can be retried."
+      },
+      "claims": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The set of claims that will be attached to the policy token as an attestation for the result of the endpoint invocation."
+      },
+      "expiration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The expiration of the results."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyLogInfo",
+    "properties": {
+      "policyDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition Id."
+      },
+      "policySetDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition Id."
+      },
+      "policyDefinitionReferenceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition instance Id inside a policy set."
+      },
+      "policySetDefinitionName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition name."
+      },
+      "policySetDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy set definition version."
+      },
+      "policyDefinitionName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition name."
+      },
+      "policyDefinitionVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition version."
+      },
+      "policyDefinitionEffect": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy definition action."
+      },
+      "policyAssignmentId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy assignment Id."
+      },
+      "policyAssignmentName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy assignment name."
+      },
+      "policyAssignmentVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy assignment version."
+      },
+      "policyAssignmentScope": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The policy assignment scope."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/131"
+      },
+      {
+        "$ref": "#/132"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "acquirePolicyToken",
+    "resourceType": "Microsoft.Authorization",
+    "apiVersion": "2025-03-01",
+    "output": {
+      "$ref": "#/125"
+    },
+    "input": {
+      "$ref": "#/123"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceListResult",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 1,
+        "description": "The PolicyDefinitionVersion items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyDefinitionVersion",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The policy definition version properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/137"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listPolicyDefinitionVersions",
+    "resourceType": "Microsoft.Authorization",
+    "apiVersion": "2025-03-01",
+    "output": {
+      "$ref": "#/136"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Azure.ResourceManager.ResourceListResult",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/142"
+        },
+        "flags": 1,
+        "description": "The PolicySetDefinitionVersion items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicySetDefinitionVersion",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 0,
+        "description": "The policy set definition version properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/141"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listPolicySetDefinitionVersions",
+    "resourceType": "Microsoft.Authorization",
+    "apiVersion": "2025-03-01",
+    "output": {
+      "$ref": "#/140"
+    }
+  }
+]

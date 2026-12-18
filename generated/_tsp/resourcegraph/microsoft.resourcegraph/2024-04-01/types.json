@@ -1,0 +1,731 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[^<>&:\\?]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ResourceGraph/queries"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-04-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ResourceGraph/queries",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Metadata describing a graph query for an Azure resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The location of the resource"
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "This will be used to handle Optimistic Concurrency. If not present, it will always overwrite the existing resource without checking conflict."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GraphQueryProperties",
+    "properties": {
+      "timeModified": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Date and time in UTC of the last modification that was made to this graph query definition."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The description of a graph query."
+      },
+      "query": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "KQL query that will be graph."
+      },
+      "resultKind": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 2,
+        "description": "Enum indicating a type of graph query."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "basic"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/17"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ResourceGraph/queries@2024-04-01",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "QueryRequest",
+    "properties": {
+      "subscriptions": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Azure subscriptions against which to execute the query."
+      },
+      "managementGroups": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "Azure management groups against which to execute the query. Example: [ 'mg1', 'mg2' ]"
+      },
+      "query": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 1,
+        "description": "The resources query."
+      },
+      "options": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "The query evaluation options"
+      },
+      "facets": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "An array of facet requests to be computed against the query result."
+      }
+    }
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/22"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/22"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "QueryRequestOptions",
+    "properties": {
+      "$skipToken": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "Continuation token for pagination, capturing the next page size and offset, as well as the context of the query."
+      },
+      "$top": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "The maximum number of rows that the query should return. Overrides the page size when ```$skipToken``` property is present."
+      },
+      "$skip": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "The number of rows to skip from the beginning of the results. Overrides the next page offset when ```$skipToken``` property is present."
+      },
+      "resultFormat": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "Defines in which format query result returned."
+      },
+      "allowPartialScopes": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Only applicable for tenant and management group level queries to decide whether to allow partial scopes for result in case the number of subscriptions exceed allowed limits."
+      },
+      "authorizationScopeFilter": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Defines what level of authorization resources should be returned based on the which subscriptions and management groups are passed as scopes."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 1000
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "table"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "objectArray"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AtScopeAndBelow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AtScopeAndAbove"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AtScopeExact"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AtScopeAboveAndBelow"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacetRequest",
+    "properties": {
+      "expression": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 1,
+        "description": "The column or list of columns to summarize by"
+      },
+      "options": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 0,
+        "description": "The options for facet evaluation"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacetRequestOptions",
+    "properties": {
+      "sortBy": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "The column name or query expression to sort on. Defaults to count if not present."
+      },
+      "sortOrder": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 0,
+        "description": "The sorting order by the selected column (count by default)."
+      },
+      "filter": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "Specifies the filter condition for the 'where' clause which will be run on main query's result, just before the actual faceting."
+      },
+      "$top": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "The maximum number of facet rows that should be returned."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "asc"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "desc"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "QueryResponse",
+    "properties": {
+      "totalRecords": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Number of total records matching the query."
+      },
+      "count": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Number of records returned in the current response. In the case of paging, this is the number of records in the current page."
+      },
+      "resultTruncated": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 1,
+        "description": "Indicates whether the query results are truncated."
+      },
+      "$skipToken": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "When present, the value can be passed to a subsequent query call (together with the same query and scopes used in the current request) to retrieve the next page of data."
+      },
+      "data": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 1,
+        "description": "Query output in JObject array or Table format."
+      },
+      "facets": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Query facets."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "true"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "false"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      }
+    ]
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "Facet",
+    "discriminator": "resultType",
+    "baseProperties": {
+      "expression": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 1,
+        "description": "Facet expression, same as in the corresponding facet request."
+      }
+    },
+    "elements": {
+      "FacetResult": {
+        "$ref": "#/50"
+      },
+      "FacetError": {
+        "$ref": "#/53"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacetResult",
+    "properties": {
+      "totalRecords": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Number of total records in the facet results."
+      },
+      "count": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Number of records returned in the facet response."
+      },
+      "data": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 1,
+        "description": "A JObject array or Table containing the desired facets. Only present if the facet is valid."
+      },
+      "resultType": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 1,
+        "description": "Result type"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacetResult"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacetResult"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacetError",
+    "properties": {
+      "errors": {
+        "type": {
+          "$ref": "#/55"
+        },
+        "flags": 1,
+        "description": "An array containing detected facet errors with details."
+      },
+      "resultType": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 1,
+        "description": "Result type"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ErrorDetails",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 1,
+        "description": "Error code identifying the specific error."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 1,
+        "description": "A human readable error message."
+      }
+    },
+    "additionalProperties": {
+      "$ref": "#/48"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/54"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacetError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacetError"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/49"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resources",
+    "resourceType": "Microsoft.ResourceGraph",
+    "apiVersion": "2024-04-01",
+    "output": {
+      "$ref": "#/43"
+    },
+    "input": {
+      "$ref": "#/21"
+    }
+  }
+]
