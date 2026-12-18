@@ -1,0 +1,4881 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-]*[a-zA-Z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/virtualEnclaves/workloads"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/virtualEnclaves/workloads",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkloadProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "resourceGroupCollection": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 0,
+        "description": "List of resource group ids."
+      },
+      "managedOnBehalfOfConfiguration": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "Managed On Behalf Of Configuration."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      },
+      {
+        "$ref": "#/25"
+      },
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedOnBehalfOfConfiguration",
+    "properties": {
+      "moboBrokerResources": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 2,
+        "description": "Managed-On-Behalf-Of broker resources"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MoboBrokerResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Resource identifier of a Managed-On-Behalf-Of broker resource"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/31"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/virtualEnclaves/workloads@2026-10-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/virtualEnclaves"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/virtualEnclaves",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VirtualEnclaveProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "communityResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Community Resource Id."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 2,
+        "description": "List of resource ids created by Virtual Enclave."
+      },
+      "managedResourceGroupName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Managed resource group name."
+      },
+      "managedOnBehalfOfConfiguration": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "Managed On Behalf Of Configuration."
+      },
+      "bastionEnabled": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Deploy Bastion service (True or False)."
+      },
+      "workloadResourceVisibility": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "Specifies whether resources in the workload resource group(s) are visible through standard RBAC"
+      },
+      "rbacInheritance": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 0,
+        "description": "Controls whether standard Azure RBAC role inheritance applies to the workload resource group(s)"
+      },
+      "enclaveRoleAssignments": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 0,
+        "description": "Enclave role assignments"
+      },
+      "workloadRoleAssignments": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "Workload role assignments"
+      },
+      "governedServiceList": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 0,
+        "description": "Enclave specific policies"
+      },
+      "addressSpaces": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "Customer-requested address spaces for the enclave. Supports multiple entries. Each entry specifies a prefixLength for the RP to allocate, or a custom addressSpace CIDR. The RP returns these entries exactly as provided; allocated values are reported in computedAddressSpaces."
+      },
+      "computedAddressSpaces": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 2,
+        "description": "Address spaces computed by the RP for the enclave. Contains an entry for each customer-requested address space with its allocated CIDR, followed by the product-managed address space."
+      },
+      "networkName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the enclave's virtual network."
+      },
+      "subnetConfigurations": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 0,
+        "description": "Subnet configurations for the enclave network."
+      },
+      "allowSubnetCommunication": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Whether subnets within the enclave can communicate with each other."
+      },
+      "enclaveDefaultSettings": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 0,
+        "description": "Enclave default settings."
+      },
+      "maintenanceModeConfiguration": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Maintenance Mode configuration."
+      },
+      "dedicatedHubResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "DedicatedHub Resource ID."
+      },
+      "approvalSettings": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 0,
+        "description": "Approval requirements for various actions on the enclave's resources."
+      },
+      "monitoringSettings": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "Virtual Enclave Monitoring Settings for diagnostic and virtual network flow logs"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentItem",
+    "properties": {
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Role definition identifier"
+      },
+      "principals": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "List of principal IDs to which to assign this role definition"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Condition under which the principal can be granted permission"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Principal",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The object id associated with the principal"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 1,
+        "description": "The type of the object id. We currently allow users, groups, and service principals"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/58"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/57"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/57"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GovernedServiceItem",
+    "properties": {
+      "serviceId": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 1,
+        "description": "Service ID"
+      },
+      "serviceName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Service name."
+      },
+      "option": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Governance option for this service (Allow, Deny, ExceptionOnly, or NotApplicable)."
+      },
+      "enforcement": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Initiative enforcement (Enabled or Disabled)."
+      },
+      "policyAction": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0,
+        "description": "Enforcement mode for policy. AuditOnly, Enforce, or None."
+      },
+      "initiatives": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 2,
+        "description": "Initiatives associated with this service."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AKS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppService"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureFirewalls"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ContainerRegistry"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDB"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DataConnectors"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Insights"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KeyVault"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Logic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MicrosoftSQL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monitoring"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PostgreSQL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrivateDNSZones"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServiceBus"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Storage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureLocal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      },
+      {
+        "$ref": "#/78"
+      },
+      {
+        "$ref": "#/79"
+      },
+      {
+        "$ref": "#/80"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ExceptionOnly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotApplicable"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/84"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/87"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AuditOnly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enforce"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/92"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AddressSpaceEntry",
+    "properties": {
+      "prefixLength": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "CIDR prefix length (e.g., 22, 23, 24). Determines the size of the address space."
+      },
+      "addressSpace": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "CIDR notation address space (e.g., '10.0.0.0/23'). Optional — if omitted, RP allocates based on prefixLength. If provided, used as-is (custom address space)."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 8,
+    "maxValue": 26
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/98"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ComputedAddressSpaceEntry",
+    "properties": {
+      "prefixLength": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "CIDR prefix length of the address space."
+      },
+      "addressSpace": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "CIDR notation address space allocated to the enclave (e.g., '10.0.0.0/23')."
+      },
+      "ownership": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "Indicates whether this address space is customer-managed or product-managed."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CustomerManaged"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProductManaged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/101"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubnetConfiguration",
+    "properties": {
+      "subnetName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Subnet name."
+      },
+      "subnetResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Subnet Resource ID."
+      },
+      "networkPrefixSize": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 1,
+        "description": "Network prefix size."
+      },
+      "subnetDelegation": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Subnet delegation."
+      },
+      "addressPrefix": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Address prefix."
+      },
+      "networkSecurityGroupResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Network security group ID."
+      },
+      "subnetPurpose": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "The purpose of the subnet, used to determine automatic configuration behavior."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "General"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AKS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AKSApiServer"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/107"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnclaveDefaultSettingsModel",
+    "properties": {
+      "keyVaultResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Key Vault Resource Id."
+      },
+      "storageAccountResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Storage Account Resource Id."
+      },
+      "logAnalyticsResourceIdCollection": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 2,
+        "description": "Log Analytics Resource Ids."
+      },
+      "diagnosticDestination": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "Diagnostic Destination."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CommunityOnly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnclaveOnly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Both"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unspecified"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MaintenanceModeConfigurationModel",
+    "properties": {
+      "mode": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 1,
+        "description": "Current mode of Maintenance Mode Configuration"
+      },
+      "principals": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 0,
+        "description": "The user, group or service principal object affected by Maintenance Mode"
+      },
+      "justification": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 0,
+        "description": "Justification for entering or exiting Maintenance Mode"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "On"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CanNotDelete"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Off"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "General"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Advanced"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/58"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Networking"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Governance"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Off"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VirtualEnclaveApprovalSettings",
+    "properties": {
+      "enclaveEndpointUpdate": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for enclave endpoint updates."
+      },
+      "connectionCreation": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for connection creation."
+      },
+      "connectionUpdate": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for connection updates."
+      },
+      "enclaveMaintenanceMode": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for enclave maintenance mode."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalSettingConfiguration",
+    "properties": {
+      "approvalPolicy": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "Approval policy (Required or NotRequired)."
+      },
+      "minimumApproversRequired": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "Minimum number of approvers required for this approval setting."
+      },
+      "mandatoryApprovers": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 0,
+        "description": "List of mandatory approvers for this approval setting."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Required"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotRequired"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MandatoryApprover",
+    "properties": {
+      "approverEntraId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "EntraId of the approver"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/138"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MonitoringSettingsModel",
+    "properties": {
+      "diagnosticDestinations": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "Log Analytics workspace destinations where diagnostic logs will be stored."
+      },
+      "flowLogDestination": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "Log Analytics workspace destination where virtual network flow logs will be stored."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MonitoringDestination",
+    "properties": {
+      "destinationType": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 1,
+        "description": "The type of monitoring workspace destination"
+      },
+      "customWorkspaceResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Log analytics workspace resource ID for custom workspace"
+      },
+      "diagnosticSettingsName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Custom name for diagnostic settings"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CommunityWorkspace"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnclaveWorkspace"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CustomWorkspace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/141"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/149"
+      },
+      {
+        "$ref": "#/150"
+      },
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/157"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/virtualEnclaves@2026-10-01-preview",
+    "body": {
+      "$ref": "#/36"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-_]*[a-zA-Z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/communities/dedicatedHubs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/communities/dedicatedHubs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DedicatedHubProperties",
+    "properties": {
+      "vHubResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Virtual Hub Resource ID"
+      },
+      "firewallResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Firewall Resource ID"
+      },
+      "firewallPolicyResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Firewall Policy Resource ID"
+      },
+      "designation": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 0,
+        "description": "Designation of hub resource allocation (Pooled or Reserved)"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/177"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pooled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Reserved"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/164"
+      },
+      {
+        "$ref": "#/165"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/169"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/170"
+      },
+      {
+        "$ref": "#/171"
+      },
+      {
+        "$ref": "#/172"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      },
+      {
+        "$ref": "#/175"
+      },
+      {
+        "$ref": "#/176"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/communities/dedicatedHubs@2026-10-01-preview",
+    "body": {
+      "$ref": "#/162"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/communities"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/communities",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/179"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/180"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CommunityProperties",
+    "properties": {
+      "addressSpace": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Address Space."
+      },
+      "dnsServers": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "DNS Servers."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 2,
+        "description": "List of resource ids created by communities."
+      },
+      "managedResourceGroupName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Managed resource group name."
+      },
+      "managedOnBehalfOfConfiguration": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "Managed On Behalf Of Configuration."
+      },
+      "governedServiceList": {
+        "type": {
+          "$ref": "#/196"
+        },
+        "flags": 0,
+        "description": "List of services governed by a community."
+      },
+      "policyOverride": {
+        "type": {
+          "$ref": "#/199"
+        },
+        "flags": 0,
+        "description": "Policy override setting for the community. Specifies whether to apply enclave-specific policies or disable policy enforcement."
+      },
+      "communityRoleAssignments": {
+        "type": {
+          "$ref": "#/200"
+        },
+        "flags": 0,
+        "description": "Community role assignments"
+      },
+      "firewallSku": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "SKU of the community's Azure Firewall (Basic, Standard, Premium). Standard is the default"
+      },
+      "subnetJoinPolicyMode": {
+        "type": {
+          "$ref": "#/207"
+        },
+        "flags": 0,
+        "description": "Desired enforcement mode for the subscription-scoped subnet join deny policy. Defaults to 'Deny' on api-version 2026-10-01-preview and later."
+      },
+      "approvalSettings": {
+        "type": {
+          "$ref": "#/208"
+        },
+        "flags": 0,
+        "description": "Granular approval requirements for various actions on the community's resources."
+      },
+      "maintenanceModeConfiguration": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Maintenance Mode configuration."
+      },
+      "dedicatedHubList": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 2,
+        "description": "DedicatedHub List."
+      },
+      "monitoringSettings": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "Community Monitoring Settings for diagnostic and virtual network flow logs"
+      },
+      "addressSpaces": {
+        "type": {
+          "$ref": "#/211"
+        },
+        "flags": 0,
+        "description": "Address spaces list"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/186"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/187"
+      },
+      {
+        "$ref": "#/188"
+      },
+      {
+        "$ref": "#/189"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      },
+      {
+        "$ref": "#/193"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enclave"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/197"
+      },
+      {
+        "$ref": "#/198"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/57"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Basic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Audit"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/205"
+      },
+      {
+        "$ref": "#/206"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalSettings",
+    "properties": {
+      "communityEndpointUpdate": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for community endpoint updates."
+      },
+      "enclaveEndpointUpdate": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for enclave endpoint updates."
+      },
+      "enclaveCreation": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for enclave creation."
+      },
+      "connectionCreation": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for connection creation."
+      },
+      "connectionUpdate": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for connection updates."
+      },
+      "communityMaintenanceMode": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for community maintenance mode."
+      },
+      "enclaveMaintenanceMode": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Approval configuration for enclave maintenance mode."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DedicatedHubResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 3,
+        "description": "The name of the Dedicated Hub Resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/209"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/communities@2026-10-01-preview",
+    "body": {
+      "$ref": "#/181"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/communities/transitHubs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/communities/transitHubs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/214"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/216"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TransitHubProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/227"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 0,
+        "description": "The state of the transitHub."
+      },
+      "transitOption": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 0,
+        "description": "The TransitOption of the transitHub."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 2,
+        "description": "List of resource ids modified by transitHubs."
+      },
+      "securityProvider": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 0,
+        "description": "Specifies the security provider for the transit hub."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/217"
+      },
+      {
+        "$ref": "#/218"
+      },
+      {
+        "$ref": "#/219"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/220"
+      },
+      {
+        "$ref": "#/221"
+      },
+      {
+        "$ref": "#/222"
+      },
+      {
+        "$ref": "#/223"
+      },
+      {
+        "$ref": "#/224"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/226"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingUpdate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/228"
+      },
+      {
+        "$ref": "#/229"
+      },
+      {
+        "$ref": "#/230"
+      },
+      {
+        "$ref": "#/231"
+      },
+      {
+        "$ref": "#/232"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TransitOption",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 0,
+        "description": "Transit Option Type."
+      },
+      "params": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "Transit Option Params"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ExpressRoute"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Gateway"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Peering"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/235"
+      },
+      {
+        "$ref": "#/236"
+      },
+      {
+        "$ref": "#/237"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TransitOptionParams",
+    "properties": {
+      "scaleUnits": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "Transit Option Params scaleUnits."
+      },
+      "remoteVirtualNetworkId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Transit Option Params remoteVirtualNetworkId."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureFirewall"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/241"
+      },
+      {
+        "$ref": "#/242"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/communities/transitHubs@2026-10-01-preview",
+    "body": {
+      "$ref": "#/215"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/enclaveConnections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/enclaveConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/248"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnclaveConnectionProperties",
+    "properties": {
+      "state": {
+        "type": {
+          "$ref": "#/258"
+        },
+        "flags": 2,
+        "description": "The state of the enclaveConnection."
+      },
+      "communityResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Community Resource Id."
+      },
+      "sourceResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Source Resource Id."
+      },
+      "sourceCidr": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Source CIDR."
+      },
+      "destinationEndpointId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Destination Endpoint Resource Id."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/269"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/270"
+        },
+        "flags": 2,
+        "description": "List of resource ids modified by enclave Connections."
+      },
+      "updateMode": {
+        "type": {
+          "$ref": "#/273"
+        },
+        "flags": 2,
+        "description": "Destination Endpoint supports automatic or manual updates."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingUpdate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Connected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disconnected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Reconciling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/249"
+      },
+      {
+        "$ref": "#/250"
+      },
+      {
+        "$ref": "#/251"
+      },
+      {
+        "$ref": "#/252"
+      },
+      {
+        "$ref": "#/253"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/261"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/263"
+      },
+      {
+        "$ref": "#/264"
+      },
+      {
+        "$ref": "#/265"
+      },
+      {
+        "$ref": "#/266"
+      },
+      {
+        "$ref": "#/267"
+      },
+      {
+        "$ref": "#/268"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Automatic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/271"
+      },
+      {
+        "$ref": "#/272"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/enclaveConnections@2026-10-01-preview",
+    "body": {
+      "$ref": "#/247"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/virtualEnclaves/enclaveEndpoints"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/virtualEnclaves/enclaveEndpoints",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/275"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/276"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/278"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnclaveEndpointProperties",
+    "properties": {
+      "ruleCollection": {
+        "type": {
+          "$ref": "#/288"
+        },
+        "flags": 1,
+        "description": "Enclave Endpoint Rule Collection."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/289"
+        },
+        "flags": 2,
+        "description": "List of resource ids created by community endpoint."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/300"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "updateMode": {
+        "type": {
+          "$ref": "#/303"
+        },
+        "flags": 0,
+        "description": "Whether update mode is automatic or manual."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnclaveEndpointDestinationRule",
+    "properties": {
+      "protocols": {
+        "type": {
+          "$ref": "#/287"
+        },
+        "flags": 0,
+        "description": "Protocols. Options specified by Endpoint Protocol Enum."
+      },
+      "endpointRuleName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Endpoint Rule Name."
+      },
+      "destination": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Destination address. Can include multiple CIDR/IP Addresses or fqdn tags or fqdns (for community endpoint) separated by commas."
+      },
+      "ports": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Port. Can include multiple ports separated by commas or a range indicated by a hyphen."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ANY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TCP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UDP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ICMP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ESP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AH"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/280"
+      },
+      {
+        "$ref": "#/281"
+      },
+      {
+        "$ref": "#/282"
+      },
+      {
+        "$ref": "#/283"
+      },
+      {
+        "$ref": "#/284"
+      },
+      {
+        "$ref": "#/285"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/286"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/279"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/290"
+      },
+      {
+        "$ref": "#/291"
+      },
+      {
+        "$ref": "#/292"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/293"
+      },
+      {
+        "$ref": "#/294"
+      },
+      {
+        "$ref": "#/295"
+      },
+      {
+        "$ref": "#/296"
+      },
+      {
+        "$ref": "#/297"
+      },
+      {
+        "$ref": "#/298"
+      },
+      {
+        "$ref": "#/299"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Automatic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/301"
+      },
+      {
+        "$ref": "#/302"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/virtualEnclaves/enclaveEndpoints@2026-10-01-preview",
+    "body": {
+      "$ref": "#/277"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/communities/communityEndpoints"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/communities/communityEndpoints",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/305"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/306"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CommunityEndpointProperties",
+    "properties": {
+      "ruleCollection": {
+        "type": {
+          "$ref": "#/329"
+        },
+        "flags": 1,
+        "description": "Community Endpoint Rule Collection."
+      },
+      "resourceCollection": {
+        "type": {
+          "$ref": "#/330"
+        },
+        "flags": 2,
+        "description": "List of resource ids created by community endpoint."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/341"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "updateMode": {
+        "type": {
+          "$ref": "#/344"
+        },
+        "flags": 0,
+        "description": "Whether update mode is automatic or manual."
+      },
+      "syncTo": {
+        "type": {
+          "$ref": "#/345"
+        },
+        "flags": 0,
+        "description": "Array of ARM resource IDs of destination communities to synchronize this endpoint's rules to. The RP creates and manages the destination CEPs automatically within each community. Maximum 100 destinations per source endpoint."
+      },
+      "syncFrom": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "ARM resource ID of the source Community Endpoint that manages this endpoint's rules via synchronization. This property is read-only and set by the RP on destination CEPs created by the sync process."
+      },
+      "syncStatus": {
+        "type": {
+          "$ref": "#/351"
+        },
+        "flags": 2,
+        "description": "The synchronization status of this Community Endpoint. Tracks sync state independently of provisioningState."
+      },
+      "syncDestinationStatuses": {
+        "type": {
+          "$ref": "#/359"
+        },
+        "flags": 2,
+        "description": "Per-destination synchronization status. Only populated on source CEPs that have syncTo configured."
+      },
+      "syncPerformedBy": {
+        "type": {
+          "$ref": "#/360"
+        },
+        "flags": 2,
+        "description": "Information about the principal who last configured or modified syncTo. Set by the RP and surfaced for audit transparency."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CommunityEndpointDestinationRule",
+    "properties": {
+      "destinationType": {
+        "type": {
+          "$ref": "#/315"
+        },
+        "flags": 0,
+        "description": "Destination Type."
+      },
+      "protocols": {
+        "type": {
+          "$ref": "#/325"
+        },
+        "flags": 0,
+        "description": "Protocols. Options specified by Endpoint Protocol Enum."
+      },
+      "transitHubResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Transit Hub Resource Id."
+      },
+      "direction": {
+        "type": {
+          "$ref": "#/328"
+        },
+        "flags": 0,
+        "description": "The direction of traffic for this rule. Defaults to Outbound if not specified."
+      },
+      "endpointRuleName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Endpoint Rule Name."
+      },
+      "destination": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Destination address. Can include multiple CIDR/IP Addresses or fqdn tags or fqdns (for community endpoint) separated by commas."
+      },
+      "ports": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Port. Can include multiple ports separated by commas or a range indicated by a hyphen."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FQDN"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FQDNTag"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "IPAddress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrivateNetwork"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServiceTag"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/310"
+      },
+      {
+        "$ref": "#/311"
+      },
+      {
+        "$ref": "#/312"
+      },
+      {
+        "$ref": "#/313"
+      },
+      {
+        "$ref": "#/314"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ANY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TCP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UDP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ICMP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ESP"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AH"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HTTPS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HTTP"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/316"
+      },
+      {
+        "$ref": "#/317"
+      },
+      {
+        "$ref": "#/318"
+      },
+      {
+        "$ref": "#/319"
+      },
+      {
+        "$ref": "#/320"
+      },
+      {
+        "$ref": "#/321"
+      },
+      {
+        "$ref": "#/322"
+      },
+      {
+        "$ref": "#/323"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/324"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Outbound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inbound"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/326"
+      },
+      {
+        "$ref": "#/327"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/309"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/331"
+      },
+      {
+        "$ref": "#/332"
+      },
+      {
+        "$ref": "#/333"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/334"
+      },
+      {
+        "$ref": "#/335"
+      },
+      {
+        "$ref": "#/336"
+      },
+      {
+        "$ref": "#/337"
+      },
+      {
+        "$ref": "#/338"
+      },
+      {
+        "$ref": "#/339"
+      },
+      {
+        "$ref": "#/340"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Automatic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manual"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/342"
+      },
+      {
+        "$ref": "#/343"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    },
+    "maxLength": 100
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotConfigured"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PartiallySucceeded"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/346"
+      },
+      {
+        "$ref": "#/347"
+      },
+      {
+        "$ref": "#/348"
+      },
+      {
+        "$ref": "#/349"
+      },
+      {
+        "$ref": "#/350"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SyncDestinationStatus",
+    "properties": {
+      "destinationId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "ARM resource ID of the destination Community Endpoint."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/358"
+        },
+        "flags": 3,
+        "description": "The synchronization status for this destination."
+      },
+      "errorMessage": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Error message if the sync to this destination failed."
+      },
+      "lastSyncTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Timestamp of the last successful sync to this destination."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotConfigured"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PartiallySucceeded"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/353"
+      },
+      {
+        "$ref": "#/354"
+      },
+      {
+        "$ref": "#/355"
+      },
+      {
+        "$ref": "#/356"
+      },
+      {
+        "$ref": "#/357"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/352"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SyncPerformedBy",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Object ID of the user principal who configured syncTo."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "The type of principal (e.g., User, ServicePrincipal)."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Tenant ID of the principal."
+      },
+      "performedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Timestamp when the syncTo was configured or last modified."
+      },
+      "correlationId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "ARM correlation ID from the source PUT that set up syncTo."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/communities/communityEndpoints@2026-10-01-preview",
+    "body": {
+      "$ref": "#/307"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Mission/approvals"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Mission/approvals",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/362"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/363"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/365"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/376"
+        },
+        "flags": 2,
+        "description": "Provisioning State."
+      },
+      "parentResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Parameter for optimizing query results"
+      },
+      "grandparentResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Parameter for optimizing query results"
+      },
+      "approvers": {
+        "type": {
+          "$ref": "#/382"
+        },
+        "flags": 0,
+        "description": "List of approvers for the approval request"
+      },
+      "ticketId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Ticket ID for the approval request"
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Approval request creation time"
+      },
+      "stateChangedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Approval request state change time, time at which approval request state changed from pending to approved or rejected."
+      },
+      "mandatoryApprovers": {
+        "type": {
+          "$ref": "#/383"
+        },
+        "flags": 2,
+        "description": "List of mandatory approvers for the approval request"
+      },
+      "minimumApproversRequired": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 2,
+        "description": "Minimum number of approvers required for the approval request"
+      },
+      "approversApprovedCount": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 2,
+        "description": "Current count of minimum approvers required"
+      },
+      "mandatoryApproversApprovedCount": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 2,
+        "description": "Current count of mandatory approvers that have approved"
+      },
+      "approvedByEntraIds": {
+        "type": {
+          "$ref": "#/384"
+        },
+        "flags": 2,
+        "description": "Array of Entra IDs of approvers who have approved the approval request"
+      },
+      "requestMetadata": {
+        "type": {
+          "$ref": "#/385"
+        },
+        "flags": 1,
+        "description": "Request metadata for the approval request."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/366"
+      },
+      {
+        "$ref": "#/367"
+      },
+      {
+        "$ref": "#/368"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/369"
+      },
+      {
+        "$ref": "#/370"
+      },
+      {
+        "$ref": "#/371"
+      },
+      {
+        "$ref": "#/372"
+      },
+      {
+        "$ref": "#/373"
+      },
+      {
+        "$ref": "#/374"
+      },
+      {
+        "$ref": "#/375"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Approver",
+    "properties": {
+      "approverEntraId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Entra ObjectID of the approver"
+      },
+      "actionPerformed": {
+        "type": {
+          "$ref": "#/380"
+        },
+        "flags": 0,
+        "description": "Action Performed by approver"
+      },
+      "lastUpdatedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "approval request last updated at"
+      },
+      "mandatoryApprovalGroupMembershipIds": {
+        "type": {
+          "$ref": "#/381"
+        },
+        "flags": 2,
+        "description": "Indicates if this approver is part of a mandatory approver group with list of Entra IDs"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/378"
+      },
+      {
+        "$ref": "#/379"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/377"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/138"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RequestMetadata",
+    "properties": {
+      "resourceAction": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource Action of the item being approved or declined."
+      },
+      "approvalCallbackRoute": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Route name for the approval callback"
+      },
+      "approvalCallbackPayload": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Payload to be sent upon any action on approval request"
+      },
+      "approvalStatus": {
+        "type": {
+          "$ref": "#/391"
+        },
+        "flags": 0,
+        "description": "Status of the approval. Uses ApprovalStatus enum."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/386"
+      },
+      {
+        "$ref": "#/387"
+      },
+      {
+        "$ref": "#/388"
+      },
+      {
+        "$ref": "#/389"
+      },
+      {
+        "$ref": "#/390"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Mission/approvals@2026-10-01-preview",
+    "body": {
+      "$ref": "#/364"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalCallbackRequest",
+    "properties": {
+      "resourceRequestAction": {
+        "type": {
+          "$ref": "#/398"
+        },
+        "flags": 1,
+        "description": "Resource request action indicating action which needed to be performed upon calling approval-callback post action"
+      },
+      "approvalStatus": {
+        "type": {
+          "$ref": "#/401"
+        },
+        "flags": 1,
+        "description": "Approval status indicating 'Approved' or 'Rejected'"
+      },
+      "approvalCallbackPayload": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Payload requested by client upon approval action"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Create"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Delete"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Update"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Reset"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/394"
+      },
+      {
+        "$ref": "#/395"
+      },
+      {
+        "$ref": "#/396"
+      },
+      {
+        "$ref": "#/397"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/399"
+      },
+      {
+        "$ref": "#/400"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalActionResponse",
+    "properties": {
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Confirmation message indicating the result of the operation."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalCreation",
+    "resourceType": "Microsoft.Mission/virtualEnclaves",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/393"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalDeletionCallbackRequest",
+    "properties": {
+      "resourceRequestAction": {
+        "type": {
+          "$ref": "#/408"
+        },
+        "flags": 1,
+        "description": "Resource request action indicating action which needed to be performed upon calling approval-deletion-callback post action"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Create"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Delete"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Update"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/405"
+      },
+      {
+        "$ref": "#/406"
+      },
+      {
+        "$ref": "#/407"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalDeletion",
+    "resourceType": "Microsoft.Mission/virtualEnclaves",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/404"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckAddressSpaceAvailabilityRequest",
+    "properties": {
+      "communityResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource Id of the Community"
+      },
+      "prefixLength": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "CIDR prefix length (e.g., 22, 23, 24). Determines the size of the address space to check."
+      },
+      "addressSpace": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specific CIDR address space to check availability for. If omitted, RP checks for any available space of the given prefixLength."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckAddressSpaceAvailabilityResponse",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 1,
+        "description": "Boolean representing whether the address space is available."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkAddressSpaceAvailability",
+    "resourceType": "Microsoft.Mission/communities",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/411"
+    },
+    "input": {
+      "$ref": "#/410"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalCreation",
+    "resourceType": "Microsoft.Mission/enclaveConnections",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/393"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalDeletion",
+    "resourceType": "Microsoft.Mission/enclaveConnections",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/404"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalCreation",
+    "resourceType": "Microsoft.Mission/virtualEnclaves/enclaveEndpoints",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/393"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalDeletion",
+    "resourceType": "Microsoft.Mission/virtualEnclaves/enclaveEndpoints",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/404"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalCreation",
+    "resourceType": "Microsoft.Mission/communities/communityEndpoints",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/393"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "handleApprovalDeletion",
+    "resourceType": "Microsoft.Mission/communities/communityEndpoints",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/404"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CommunityEndpointResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 3,
+        "description": "The name of the Community Endpoint Resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "sync",
+    "resourceType": "Microsoft.Mission/communities/communityEndpoints",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/419"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalActionRequest",
+    "properties": {
+      "approvalStatus": {
+        "type": {
+          "$ref": "#/424"
+        },
+        "flags": 1,
+        "description": "Approval status indicating 'Approved' or 'Rejected'"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/422"
+      },
+      {
+        "$ref": "#/423"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "notifyInitiator",
+    "resourceType": "Microsoft.Mission/approvals",
+    "apiVersion": "2026-10-01-preview",
+    "output": {
+      "$ref": "#/402"
+    },
+    "input": {
+      "$ref": "#/421"
+    }
+  }
+]
