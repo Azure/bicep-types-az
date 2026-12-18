@@ -70,6 +70,17 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.EdgeCases/Namespaces/First' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.EdgeCases/Namespaces/limits@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: None
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: 'maxHours' (Required, DeployTimeConstant): The resource name
+* **properties**: [LimitProperties](#limitproperties) (ReadOnly): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.EdgeCases/Namespaces/limits' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.EdgeCases/Namespaces/privateLinkResources@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
@@ -92,6 +103,17 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.EdgeCases/Namespaces/Second' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.EdgeCases/Namespaces/snapshots@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [SnapshotProperties](#snapshotproperties) (ReadOnly): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.EdgeCases/Namespaces/snapshots' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.EdgeCases/parents/customRouteResources@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
@@ -113,6 +135,12 @@
 * **ApiVersion**: 2024-01-01
 * **Input**: [KeyInfo](#keyinfo)
 * **Output**: any
+
+## Function set (Test.EdgeCases/Namespaces/limits@2024-01-01)
+* **Resource**: Test.EdgeCases/Namespaces/limits
+* **ApiVersion**: 2024-01-01
+* **Input**: [LimitRequest](#limitrequest)
+* **Output**: [LimitResource](#limitresource)
 
 ## AuthorizationRuleProperties
 ### Properties
@@ -151,6 +179,22 @@
 ### Properties
 * **keys**: [KeyInfo](#keyinfo)[]: The list of keys.
 * **nextLink**: string: The next link.
+
+## LimitProperties
+### Properties
+* **value**: int: The limit value.
+
+## LimitRequest
+### Properties
+* **value**: int (Required): The new limit value.
+
+## LimitResource
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [LimitProperties](#limitproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## NamespaceEndpoint
 ### Properties
@@ -191,6 +235,10 @@
 ## Shared
 ### Properties
 * **firstValue**: string
+
+## SnapshotProperties
+### Properties
+* **label**: string: The snapshot label.
 
 ## SystemData
 ### Properties

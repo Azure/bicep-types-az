@@ -205,6 +205,44 @@ model AuthorizationRuleProperties {
   rights?: string[];
 }
 
+@doc("A child resource created with a bodyless PUT.")
+@parentResource(NamespaceResource)
+model SnapshotResource is ProxyResource<SnapshotProperties> {
+  @doc("The snapshot name.")
+  @key("snapshotName")
+  @segment("snapshots")
+  @path
+  name: string;
+}
+
+@doc("Snapshot properties")
+model SnapshotProperties {
+  @doc("The snapshot label.")
+  label?: string;
+}
+
+@doc("A child resource that can only be read and updated through an action.")
+@parentResource(NamespaceResource)
+model LimitResource is ProxyResource<LimitProperties> {
+  @doc("The limit name.")
+  @key("limitName")
+  @segment("limits")
+  @path
+  name: "maxHours";
+}
+
+@doc("Limit properties")
+model LimitProperties {
+  @doc("The limit value.")
+  value?: int32;
+}
+
+@doc("Limit request")
+model LimitRequest {
+  @doc("The new limit value.")
+  value: int32;
+}
+
 // ============================================================
 // Scope None resources (should be skipped)
 // A resource that has only a list operation (no GET/PUT/DELETE)
@@ -371,4 +409,16 @@ interface AuthorizationRuleOperations {
 @armResourceOperations
 interface PrivateLinkResourceOperations {
   get is ArmResourceRead<PrivateLinkResource>;
+}
+
+@armResourceOperations
+interface SnapshotResourceOperations {
+  get is ArmResourceRead<SnapshotResource>;
+  create is Azure.ResourceManager.Legacy.CreateOrUpdateAsync<SnapshotResource, void, Response = ArmResourceUpdatedResponse<SnapshotResource>>;
+}
+
+@armResourceOperations
+interface LimitResourceOperations {
+  get is ArmResourceRead<LimitResource>;
+  set is ArmResourceActionSync<LimitResource, LimitRequest, LimitResource>;
 }
