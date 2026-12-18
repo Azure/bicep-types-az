@@ -64,9 +64,9 @@ describe('getPathData', () => {
   });
 
   it('returns resource-manager readmes with deterministic suffixes for AutoRest base paths', async () => {
-    const firstReadme = await createFile('compute/resource-manager/readme.md');
-    const secondReadme = await createFile('compute/secondary/resource-manager/readme.md');
-    await createTypeSpecProject('compute/resource-manager/Microsoft.Compute');
+    const firstReadme = await createFile('contoso/resource-manager/readme.md');
+    const secondReadme = await createFile('contoso/secondary/resource-manager/readme.md');
+    await createTypeSpecProject('contoso/resource-manager/Contoso.Widgets');
 
     const result = await getPathData(specsPath, undefined, inputBaseDir, tmpOutputPath, outputBaseDir);
 
@@ -76,14 +76,14 @@ describe('getPathData', () => {
       path.relative(inputBaseDir, secondReadme),
     ]);
     expect(result.map(entry => entry.outputDir)).toEqual([
-      `${outputBaseDir}/compute_0`,
-      `${outputBaseDir}/compute_1`,
+      `${outputBaseDir}/contoso_0`,
+      `${outputBaseDir}/contoso_1`,
     ]);
   });
 
   it('filters base paths case-insensitively and rejects an unmatched prefix', async () => {
     await createTypeSpecProject('dns/resource-manager/Microsoft.Network/Dns');
-    await createFile('compute/resource-manager/readme.md');
+    await createFile('contoso/resource-manager/readme.md');
 
     const result = await getPathData(specsPath, 'DNS', inputBaseDir, tmpOutputPath, outputBaseDir);
 
