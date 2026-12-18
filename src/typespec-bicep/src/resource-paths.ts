@@ -111,33 +111,32 @@ export function getResourceScopesFromArm(
   httpResourcesByKey: Map<string, HttpResourceEntry>,
 ): ResourceScopes {
   const hasWrite = getWriteOperations(lifecycle.createOrUpdate).length > 0;
+  const hasRead = !!lifecycle.read;
+
+  // Prefer the scope of a lifecycle operation's path over the resource kind default.
+  const firstLifecycleOperation = lifecycle.read ?? getWriteOperations(lifecycle.createOrUpdate)[0] ?? lifecycle.update;
+  const lifecycleScope = firstLifecycleOperation
+    ? getArmOperationScope(program, firstLifecycleOperation)
+    : getDefaultScopeFromKind(armResource.kind);
 
   if (resolvedMatches.length > 0) {
     let { readableScopes, writableScopes } = getResolvedScopes(resolvedMatches, httpResourcesByKey, true, armResource);
 
     // Resolved metadata supplies path-specific scopes, while lifecycle presence
     // remains authoritative in the ARM resource metadata.
-    const defaultScope = getDefaultScopeFromKind(armResource.kind);
-    if (lifecycle.read && readableScopes === ScopeType.None) {
-      readableScopes |= defaultScope;
+    if (hasRead && readableScopes === ScopeType.None) {
+      readableScopes |= lifecycleScope;
     }
     if (hasWrite && writableScopes === ScopeType.None) {
-      writableScopes |= defaultScope;
+      writableScopes |= lifecycleScope;
     }
 
     return { readableScopes, writableScopes };
   }
 
-  const hasRead = !!lifecycle.read;
-  let scope = getDefaultScopeFromKind(armResource.kind);
-  const firstLifecycleOperation = lifecycle.read ?? getWriteOperations(lifecycle.createOrUpdate)[0] ?? lifecycle.update;
-  if (firstLifecycleOperation) {
-    scope = getArmOperationScope(program, firstLifecycleOperation);
-  }
-
   return {
-    readableScopes: hasRead ? scope : ScopeType.None,
-    writableScopes: hasWrite ? scope : ScopeType.None,
+    readableScopes: hasRead ? lifecycleScope : ScopeType.None,
+    writableScopes: hasWrite ? lifecycleScope : ScopeType.None,
   };
 }
 
