@@ -4,14 +4,14 @@
 import path from "path";
 import { tmpdir } from "os";
 import { mkdtemp, readFile, readdir, rm } from "fs/promises";
-import { describe, it, expect } from "vitest";
-import { ObjectTypePropertyFlags, readTypesJson, TypeBaseKind, TypeReference } from "@azure/bicep-types";
+import { describe, it, expect, beforeAll, afterAll } from "vitest";
+import { BicepType, ObjectType, ObjectTypePropertyFlags, readTypesJson, ResourceType, ScopeType, TypeBaseKind, TypeReference } from "@azure/bicep-types";
 import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDirectories } from "./utils";
 
 const outputBaseDir = path.resolve(`${__dirname}/generated`);
 
 // Add any new spec paths under ./specs to this list
-const specs = ["basic", "firewalls", "edge-cases", "separate-bodies"];
+const specs = ["basic", "firewalls", "edge-cases", "separate-bodies", "discovery", "legacy-actions", "resource-routes"];
 
 describe("API versioning", () => {
   it("emits separate schemas for every version, applying versioned models and operations", async () => {
@@ -44,10 +44,218 @@ describe("API versioning", () => {
         expect(markdown).not.toContain(isCurrent ? "listOldKeys" : "listKeys");
         expect(markdown).toContain(`**${isCurrent ? "newKey" : "oldKey"}**: string`);
         expect(markdown).not.toContain(`**${isCurrent ? "oldKey" : "newKey"}**`);
-        expect(markdown.includes("checkNameAvailability")).toBe(isCurrent);
+        expect(markdown.includes(`## Function checkNameAvailability (Test.Versioning@${version})`)).toBe(isCurrent);
+        expect(markdown).not.toContain("checkNameAvailabilityForSubscription");
       }
     } finally {
       await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("data-plane projects", () => {
+  it("does not emit Azure.Core resource actions as ARM functions", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-data-plane-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/data-plane/main.tsp"), outputDir);
+      expect(await readdir(outputDir)).toEqual([]);
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("encoded scalars", () => {
+  let outputDir: string;
+  let markdown: string;
+
+  beforeAll(async () => {
+    outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-encoded-scalars-"));
+    await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/encoded-scalars/main.tsp"), outputDir);
+    markdown = await readFile(path.join(outputDir, "test.encodedscalars/2024-01-01/types.md"), "utf8");
+  });
+
+  afterAll(async () => {
+    await rm(outputDir, { recursive: true, force: true });
+  });
+
+  it("uses the numeric wire type for durations encoded as seconds", () => {
+    expect(markdown).toContain("**timeoutSeconds**: int\n");
+    expect(markdown).toContain("**delaySeconds**: int\n");
+    expect(markdown).toContain("**interval**: string\n");
+  });
+
+  it("uses string wire type for numeric and boolean values encoded as string", () => {
+    expect(markdown).toContain("**stringEncodedId**: string\n");
+    expect(markdown).toContain("**stringEncodedFlag**: string\n");
+    expect(markdown).toContain("**scalarEncodedInt**: string\n");
+    expect(markdown).toContain("**boundedScalarEncodedInt**: string\n");
+    expect(markdown).toContain("**secretPropScalarEncodedInt**: string {sensitive}\n");
+    expect(markdown).toContain("**secretScalarEncodedInt**: string {sensitive}\n");
+  });
+});
+
+describe("regression fixes", () => {
+  let outputDir: string;
+  let types: BicepType[];
+
+  function getResource(name: string): ResourceType {
+    const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === name);
+    expect(resource?.type).toBe(TypeBaseKind.ResourceType);
+    if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+      throw new Error(`Missing resource ${name}`);
+    }
+    return resource;
+  }
+
+  function getObject(ref: TypeReference, label: string): ObjectType {
+    const type = types[ref.index];
+    expect(type.type).toBe(TypeBaseKind.ObjectType);
+    if (type.type !== TypeBaseKind.ObjectType) {
+      throw new Error(`Expected ${label} ObjectType`);
+    }
+    return type;
+  }
+
+  function getJobProperties(): ObjectType {
+    const jobs = getResource("Test.Regressions/jobs@2024-01-01");
+    const jobsBody = getObject(jobs.body, "jobs body");
+    return getObject(jobsBody.properties.properties.type, "JobProperties");
+  }
+
+  beforeAll(async () => {
+    outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-regressions-"));
+    await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/regressions/main.tsp"), outputDir);
+    types = readTypesJson(await readFile(path.join(outputDir, "test.regressions/2024-01-01/types.json"), "utf8"));
+  });
+
+  afterAll(async () => {
+    await rm(outputDir, { recursive: true, force: true });
+  });
+
+  it("isolates cross-provider HTTP resource metadata with matching collection names", () => {
+    const jobs = getResource("Test.Regressions/jobs@2024-01-01");
+    expect(jobs.readableScopes).toBe(ScopeType.ResourceGroup);
+    expect(jobs.writableScopes).toBe(ScopeType.None);
+    const jobsBody = getObject(jobs.body, "jobs body");
+    expect(jobsBody.properties.otherOnlyField).toBeUndefined();
+  });
+
+  it("compiles recursive Record models without stack overflow", () => {
+    const jobProps = getJobProperties();
+    const treeRef = jobProps.properties.tree.type;
+    const tree = getObject(treeRef, "RecursiveTree");
+    expect(tree.additionalProperties?.index).toBe(treeRef.index);
+
+    const mapRef = jobProps.properties.map.type;
+    const map = getObject(mapRef, "RecursiveMap");
+    expect(map.additionalProperties?.index).toBe(mapRef.index);
+  });
+
+  it("breaks direct and mutual array-only recursive cycles with any", () => {
+    const jobProps = getJobProperties();
+    const list = types[jobProps.properties.list.type.index];
+    expect(list.type).toBe(TypeBaseKind.ArrayType);
+    if (list.type === TypeBaseKind.ArrayType) {
+      expect(types[list.itemType.index].type).toBe(TypeBaseKind.AnyType);
+    }
+
+    const mutualA = types[jobProps.properties.mutual.type.index];
+    expect(mutualA.type).toBe(TypeBaseKind.ArrayType);
+    if (mutualA.type === TypeBaseKind.ArrayType) {
+      const mutualB = types[mutualA.itemType.index];
+      expect(mutualB.type).toBe(TypeBaseKind.ArrayType);
+      if (mutualB.type === TypeBaseKind.ArrayType) {
+        expect(types[mutualB.itemType.index].type).toBe(TypeBaseKind.AnyType);
+      }
+    }
+  });
+
+  it("preserves element types for object-mediated recursive arrays", () => {
+    const jobProps = getJobProperties();
+    const configurationsArray = types[jobProps.properties.configurations.type.index];
+    expect(configurationsArray.type).toBe(TypeBaseKind.ArrayType);
+    if (configurationsArray.type !== TypeBaseKind.ArrayType) throw new Error("Expected configurations ArrayType");
+
+    const configurationObj = getObject(configurationsArray.itemType, "RecursiveConfiguration");
+    const nestedConfigurations = types[configurationObj.properties.configurations.type.index];
+    expect(nestedConfigurations.type).toBe(TypeBaseKind.ArrayType);
+    if (nestedConfigurations.type !== TypeBaseKind.ArrayType) throw new Error("Expected nested configurations ArrayType");
+    expect(nestedConfigurations.itemType.index).toBe(configurationsArray.itemType.index);
+  });
+
+  it("emits distinct variants for derived models matching multiple discriminator values", () => {
+    const jobProps = getJobProperties();
+    const multi = types[jobProps.properties.multi.type.index];
+    expect(multi.type).toBe(TypeBaseKind.DiscriminatedObjectType);
+    if (multi.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected MultiBase DiscriminatedObjectType");
+
+    expect(multi.elements.One.index).not.toBe(multi.elements.Two.index);
+    const multiOne = getObject(multi.elements.One, "MultiDerived One");
+    const multiTwo = getObject(multi.elements.Two, "MultiDerived Two");
+    expect(types[multiOne.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "One" });
+    expect(types[multiTwo.properties.kind.type.index]).toEqual({ type: TypeBaseKind.StringLiteralType, value: "Two" });
+  });
+
+  it("excludes client-language-only operations from scopes and actions", () => {
+    const mixed = getResource("Test.Regressions/mixedResources@2024-01-01");
+    expect(mixed.readableScopes).toBe(ScopeType.ResourceGroup);
+    expect(mixed.writableScopes).toBe(ScopeType.None);
+    const clientOnlyAction = types.find((type) => type.type === TypeBaseKind.ResourceFunctionType && type.name === "runClientOnly");
+    expect(clientOnlyAction).toBeUndefined();
+  });
+
+  it("merges scopes across multi-scope PUT-only custom routes", () => {
+    const accessPolicies = getResource("Test.Regressions/accessPolicies@2024-01-01");
+    expect(accessPolicies.readableScopes).toBe(ScopeType.None);
+    expect(accessPolicies.writableScopes).toBe(ScopeType.Tenant | ScopeType.Subscription);
+  });
+
+  it("marks discriminated variant properties read-only on non-deployable resources", () => {
+    const poly = getResource("Test.Regressions/polymorphics@2024-01-01");
+    expect(poly.writableScopes).toBe(ScopeType.None);
+    const polyBody = types[poly.body.index];
+    expect(polyBody.type).toBe(TypeBaseKind.DiscriminatedObjectType);
+    if (polyBody.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected DiscriminatedObjectType");
+
+    expect(polyBody.baseProperties.properties.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+    const alpha = getObject(polyBody.elements.Alpha, "Alpha variant");
+    expect(alpha.properties.alphaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+    const beta = getObject(polyBody.elements.Beta, "Beta variant");
+    expect(beta.properties.betaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  });
+
+  it("ignores error response models declared before 2xx success responses", () => {
+    const aliases = getResource("Test.Regressions/aliases@2024-01-01");
+    const aliasBody = getObject(aliases.body, "aliases body");
+    expect(aliasBody.properties.errorMessage).toBeUndefined();
+    expect(aliasBody.properties.aliasValue).toBeDefined();
+  });
+
+  it("preserves read-only GET properties on non-ARM HTTP PUT fallback routes", () => {
+    const fallbackPairs = getResource("Test.Regressions/fallbackPairs@2024-01-01");
+    expect(fallbackPairs.readableScopes).toBe(ScopeType.Tenant);
+    expect(fallbackPairs.writableScopes).toBe(ScopeType.Tenant);
+    const fallbackBody = getObject(fallbackPairs.body, "fallbackPairs body");
+    expect(fallbackBody.properties.clientValue).toBeDefined();
+    expect(fallbackBody.properties.serverOnlyValue?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+  });
+
+  it("merges separate PUT and GET models on nullable properties while keeping null", () => {
+    const nullables = getResource("Test.Regressions/nullables@2024-01-01");
+    const nullablesBody = getObject(nullables.body, "nullables body");
+    const nullablesProps = getObject(nullablesBody.properties.properties.type, "SeparateNullable props");
+    const itemUnion = types[nullablesProps.properties.item.type.index];
+    expect(itemUnion.type).toBe(TypeBaseKind.UnionType);
+    if (itemUnion.type !== TypeBaseKind.UnionType) throw new Error("Expected UnionType for nullable item");
+
+    const itemMembers = itemUnion.elements.map((ref) => types[ref.index]);
+    expect(itemMembers.some((member) => member.type === TypeBaseKind.NullType)).toBe(true);
+    const mergedItem = itemMembers.find((member) => member.type === TypeBaseKind.ObjectType);
+    expect(mergedItem?.type).toBe(TypeBaseKind.ObjectType);
+    if (mergedItem && mergedItem.type === TypeBaseKind.ObjectType) {
+      expect(mergedItem.properties.shared).toBeDefined();
+      expect(mergedItem.properties.serverOnly?.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
     }
   });
 });
@@ -308,7 +516,8 @@ describe("output structure tests", () => {
 
     expect(typesMd).toContain("## Resource Test.EdgeCases/parents/customRouteResources@2024-01-01");
     expect(typesMd).toContain("## Resource Test.EdgeCases/alternateParents/customRouteResources@2024-01-01");
-    expect(typesMd).toMatch(/## Resource Test\.EdgeCases\/extensionTestResources@2024-01-01\n\* \*\*Readable Scope\(s\)\*\*: Extension\n\* \*\*Writable Scope\(s\)\*\*: Extension/);
+    const allScopes = "Tenant, ManagementGroup, Subscription, ResourceGroup, Extension";
+    expect(typesMd).toContain(`## Resource Test.EdgeCases/extensionTestResources@2024-01-01\n* **Readable Scope(s)**: ${allScopes}\n* **Writable Scope(s)**: ${allScopes}`);
     expect(typesMd).toContain("**kind**: 'first-value' (Required)");
     expect(typesMd).toContain("**kind**: 'second-value' (Required)");
     expect(typesMd).toContain("**password**: string {sensitive}");

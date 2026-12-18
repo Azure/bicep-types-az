@@ -2,16 +2,22 @@
 // Licensed under the MIT License.
 
 import { describe, expect, it } from "vitest";
-import { ScopeType } from "@azure/bicep-types";
+import { All, ScopeType } from "@azure/bicep-types";
 import type { Enum, Type } from "@typespec/compiler";
 import type { ArmResourceDetails } from "@azure-tools/typespec-azure-resource-manager";
 import type { ArmResourceKind } from "@azure-tools/typespec-azure-resource-manager";
 import {
+  getActionNameFromPath,
+  getActionTypeSegmentsFromPath,
   getDefaultScopeFromKind,
   getFullyQualifiedType,
+  getNestedActionTypeSegments,
+  getProviderNamespaceFromPath,
   getResolvedTypeSegments,
   getScopeFromPath,
   getTypeSegmentsFromPath,
+  isProviderOrResourceActionPath,
+  isResourceGroupPath,
   isResourceInstancePath,
   expandParameterizedSegments,
   extractEnumValues,
@@ -138,10 +144,21 @@ describe("expandParameterizedSegments", () => {
 describe("getScopeFromPath", () => {
   it.each([
     ["/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}", ScopeType.ManagementGroup],
+    ["/providers/Microsoft.Management/managementGroups/{managementGroupId}", ScopeType.Tenant],
+    ["/providers/Microsoft.Management/managementGroups/{managementGroupId}/descendants/{name}", ScopeType.Tenant],
+    ["/providers/Microsoft.Management/managementGroups/{managementGroupId}/providers/Microsoft.Foo/bars/{bar}/providers/Microsoft.Bar/baz/{baz}", ScopeType.Extension],
+    ["/providers/Microsoft.Billing/billingAccounts/{name}/providers/Microsoft.BillingBenefits/catalogGroups/{group}", ScopeType.Extension],
     ["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}", ScopeType.ResourceGroup],
+    [
+      "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{accountName}/providers/Microsoft.Security/assessments/{name}",
+      ScopeType.Extension,
+    ],
     ["/subscriptions/{subscriptionId}/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}", ScopeType.Subscription],
+    ["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}", ScopeType.Subscription],
     ["/providers/Microsoft.Authorization/roleDefinitions/{roleDefinitionId}", ScopeType.Tenant],
-    ["{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentId}", ScopeType.Extension],
+    ["{scope}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentId}", All],
+    ["/{resourceUri}/providers/Microsoft.Authorization/roleAssignments/{roleAssignmentId}", All],
+    ["/{scope}/providers/Microsoft.Foo/bars/{bar}/providers/Microsoft.Bar/baz/{baz}", ScopeType.Extension],
     ["/unexpected/path", ScopeType.ResourceGroup],
   ])("returns %s for %s", (path, expectedScope) => {
     expect(getScopeFromPath(path)).toBe(expectedScope);
@@ -158,8 +175,16 @@ describe("resource path helpers", () => {
   });
 
   it.each([
+    ["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}", true],
+    ["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Storage/storageAccounts/{name}", false],
+  ])("identifies resource group paths: %s", (path, expected) => {
+    expect(isResourceGroupPath(path)).toBe(expected);
+  });
+
+  it.each([
     ["/subscriptions/{subscriptionId}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}", ["virtualNetworks"]],
     ["/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}/subnets/{subnetName}", ["virtualNetworks", "subnets"]],
+    ["/providers/Microsoft.Billing/billingAccounts/{name}/providers/Microsoft.BillingBenefits/catalogGroups/{group}", ["catalogGroups"]],
     ["/subscriptions/{subscriptionId}", undefined],
     ["/invalid/path", undefined],
   ])("extracts type segments from %s", (path, expectedSegments) => {
@@ -167,11 +192,60 @@ describe("resource path helpers", () => {
   });
 
   it.each([
-    [["virtualNetworks"], "virtualNetworks", ["virtualNetworks"]],
-    [["virtualNetworks"], "VirtualNetworks", ["virtualNetworks"]],
-    [["virtualNetworks", "subnets"], undefined, ["virtualNetworks", "subnets"]],
-  ])("normalizes resolved segments %j with collection %s", (resolvedTypes, collectionName, expectedSegments) => {
-    expect(getResolvedTypeSegments(resolvedTypes, collectionName)).toEqual(expectedSegments);
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Fabric/checkNameAvailability", []],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Fabric/locations/{location}/checkNameAvailability", ["locations"]],
+    ["/providers/Microsoft.Management/managementGroups/{mgId}/providers/Microsoft.Fabric/locations/{location}/checkNameAvailability", ["locations"]],
+    ["/invalid/path", []],
+  ])("extracts action parent type segments from %s", (path, expectedSegments) => {
+    expect(getActionTypeSegmentsFromPath(path)).toEqual(expectedSegments);
+  });
+
+  it.each([
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Fabric/checkNameAvailability", "checkNameAvailability"],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Fabric/workspaces/{name}", undefined],
+  ])("extracts action name from %s", (path, expected) => {
+    expect(getActionNameFromPath(path)).toBe(expected);
+  });
+
+  it.each([
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Capacity/checkNameAvailability", "Microsoft.Capacity"],
+    ["/providers/Microsoft.Billing/billingAccounts/{name}/providers/Microsoft.BillingBenefits/catalogGroups/{group}", "Microsoft.BillingBenefits"],
+    ["/subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}/register", undefined],
+  ])("extracts provider namespace from %s", (path, expected) => {
+    expect(getProviderNamespaceFromPath(path)).toBe(expected);
+  });
+
+  it.each([
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Test/checkNameAvailability", true],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Test/accounts/{name}/listKeys", true],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Test/jobs/export", false],
+    ["/subscriptions/{subscriptionId}/providers/{namespace}/register", false],
+  ])("identifies provider or resource action paths: %s", (path, expected) => {
+    expect(isProviderOrResourceActionPath(path)).toBe(expected);
+  });
+
+  it("extracts nested action type segments", () => {
+    expect(
+      getNestedActionTypeSegments(
+        "/providers/Microsoft.Marketplace/privateStores/{privateStoreId}",
+        "/providers/Microsoft.Marketplace/privateStores/{privateStoreId}/offers/{offerId}/acknowledgeNotification",
+      ),
+    ).toEqual(["offers"]);
+    expect(
+      getNestedActionTypeSegments(
+        "/providers/Microsoft.Marketplace/privateStores/{privateStoreId}",
+        "/providers/Microsoft.Marketplace/privateStores/{privateStoreId}/deltaModels/getStatus",
+      ),
+    ).toEqual([]);
+  });
+
+  it.each([
+    [["virtualNetworks"], "virtualNetworks", undefined, ["virtualNetworks"]],
+    [["virtualNetworks"], "VirtualNetworks", undefined, ["virtualNetworks"]],
+    [["virtualNetworks", "subnets"], undefined, undefined, ["virtualNetworks", "subnets"]],
+    [[], undefined, "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}", ["resourceGroups"]],
+  ])("normalizes resolved segments %j with collection %s", (resolvedTypes, collectionName, instancePath, expectedSegments) => {
+    expect(getResolvedTypeSegments(resolvedTypes, collectionName, instancePath)).toEqual(expectedSegments);
   });
 });
 

@@ -1,0 +1,324 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
+// Integration test spec for resources and actions exposed through routes
+// that don't map one-to-one onto an ARM resource model:
+//   Actions declared on a second operations interface with a different key name
+//   Actions on child routes and nested non-resource paths
+//   Provider-level actions declared against a resource
+//   Read-only nested instance routes (e.g. ".../versions/{version}")
+//   PUT routes whose body isn't an ARM resource model
+//   The same resource type exposed by two models at different scopes
+
+import "@typespec/http";
+import "@typespec/rest";
+import "@typespec/openapi";
+import "@azure-tools/typespec-azure-core";
+import "@azure-tools/typespec-azure-resource-manager";
+
+using TypeSpec.Http;
+using TypeSpec.Rest;
+using Azure.Core;
+using Azure.ResourceManager;
+
+@armProviderNamespace
+@service(#{
+  title: "Test.ResourceRoutes",
+})
+@doc("Test.ResourceRoutes spec for integration testing resource route discovery")
+namespace Test.ResourceRoutes;
+
+/** API Versions */
+enum Versions {
+  @doc("2024-01-01")
+  `2024-01-01`,
+}
+
+interface Operations extends Azure.ResourceManager.Operations {}
+
+model ActionPayload {
+  value?: string;
+}
+
+// ============================================================
+// Hub with actions on alternative and nested routes
+// ============================================================
+
+model HubProperties {
+  description?: string;
+}
+
+model Hub is TrackedResource<HubProperties> {
+  ...ResourceNameParameter<Hub, KeyName = "hubName", SegmentName = "hubs">;
+}
+
+@armResourceOperations
+interface Hubs {
+  get is ArmResourceRead<Hub>;
+  createOrUpdate is ArmResourceCreateOrReplaceAsync<Hub>;
+  validate is ArmResourceActionSync<Hub, ActionPayload, ActionPayload>;
+}
+
+alias HubLegacyOps = Azure.ResourceManager.Legacy.LegacyOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...ResourceGroupParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+  },
+  {
+    @path
+    @segment("hubs")
+    @key
+    resourceName: string;
+  }
+>;
+
+alias HubKeyOps = Azure.ResourceManager.Legacy.LegacyOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...ResourceGroupParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+
+    @path
+    @segment("hubs")
+    @key
+    resourceName: string;
+  },
+  {
+    @path
+    @segment("hubKeys")
+    @key
+    keyName: string;
+  }
+>;
+
+@armResourceOperations
+interface HubLegacyActions {
+  exportData is HubLegacyOps.ActionSync<Hub, ActionPayload, ActionPayload>;
+  listKeys is HubKeyOps.ActionSync<Hub, void, ActionPayload>;
+}
+
+#suppress "@azure-tools/typespec-azure-resource-manager/arm-resource-interface-requires-decorator" "Nested action route regression coverage"
+#suppress "@azure-tools/typespec-azure-core/use-standard-operations" "Nested action route regression coverage"
+interface HubRoutingOperations {
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/hubs/{hubName}/routing/routes/testAll")
+  @post
+  @armResourceAction(Hub)
+  testAll(
+    ...ApiVersionParameter,
+    ...SubscriptionIdParameter,
+    ...ResourceGroupParameter,
+    @path hubName: string,
+    @bodyRoot body: ActionPayload,
+  ): ArmResponse<ActionPayload> | ErrorResponse;
+}
+
+// ============================================================
+// Provider-level action declared against a resource
+// ============================================================
+
+alias SubscriptionProviderOps = Azure.ResourceManager.Legacy.ExtensionOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+  },
+  {},
+  {}
+>;
+
+#suppress "@azure-tools/typespec-azure-resource-manager/arm-resource-interface-requires-decorator" "Provider action regression coverage"
+interface HubProviderOperations {
+  @autoRoute
+  @action("validateHub")
+  validateHub is SubscriptionProviderOps.ActionSync<Hub, Request = Hub, Response = ArmResponse<Hub>>;
+}
+
+// ============================================================
+// Read-only nested instance route returning the parent's child model
+// ============================================================
+
+model CertificateProperties {
+  thumbprint?: string;
+}
+
+@parentResource(Hub)
+model Certificate is ProxyResource<CertificateProperties> {
+  ...ResourceNameParameter<Certificate, KeyName = "certificateName", SegmentName = "certificates">;
+}
+
+@armResourceOperations
+interface Certificates {
+  get is ArmResourceRead<Certificate>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<Certificate>;
+}
+
+@armResourceOperations
+interface CertificateVersionOps
+  extends Azure.ResourceManager.Legacy.LegacyOperations<
+      {
+        ...ApiVersionParameter,
+        ...SubscriptionIdParameter,
+        ...ResourceGroupParameter,
+        ...Azure.ResourceManager.Legacy.Provider,
+
+        @path
+        @segment("hubs")
+        @key
+        hubName: string,
+
+        @path
+        @segment("certificates")
+        @key
+        certificateName: string,
+      },
+      {
+        @path
+        @segment("versions")
+        @key
+        @pattern("^[a-f0-9]{32}$")
+        certificateVersion: string,
+      }
+    > {}
+
+@armResourceOperations
+interface CertificateVersions {
+  getVersion is CertificateVersionOps.Read<Certificate>;
+}
+
+// ============================================================
+// PUT route whose body isn't an ARM resource model
+// ============================================================
+
+union PolicyUpdateKind {
+  string,
+  Add: "add",
+  Remove: "remove",
+}
+
+model PolicyParameters {
+  @visibility(Lifecycle.Read)
+  id?: string;
+
+  @visibility(Lifecycle.Read)
+  name?: string;
+
+  @visibility(Lifecycle.Read)
+  type?: string;
+
+  properties: PolicyProperties;
+}
+
+model PolicyProperties {
+  objectId: string;
+}
+
+alias PolicyOps = Azure.ResourceManager.Legacy.RoutedOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...ResourceGroupParameter;
+
+    @path
+    @segment("hubs")
+    @key
+    hubName: string;
+  },
+  {
+    @path
+    @segment("policies")
+    operationKind: PolicyUpdateKind;
+  },
+  ResourceRoute = #{
+    route: "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/hubs/{hubName}/policies/{operationKind}",
+  }
+>;
+
+@armResourceOperations(#{ allowStaticRoutes: true })
+interface HubPolicies {
+  #suppress "@azure-tools/typespec-azure-resource-manager/arm-resource-operation-response" "Non-resource PUT regression coverage"
+  @put
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/hubs/{hubName}/policies/{operationKind}")
+  updatePolicy is PolicyOps.ActionSync<
+    Hub,
+    Request = PolicyParameters,
+    Response = ArmResponse<PolicyParameters>
+  >;
+}
+
+// ============================================================
+// Same resource type exposed by two models at different scopes
+// ============================================================
+
+model ExtensionVersionProperties {
+  @visibility(Lifecycle.Read)
+  version?: string;
+}
+
+model ExtensionVersionPropertiesV2 extends ExtensionVersionProperties {
+  @visibility(Lifecycle.Read)
+  architecture?: string;
+}
+
+@subscriptionResource
+@parentResource(SubscriptionLocationResource)
+model ExtensionVersion is ProxyResource<ExtensionVersionProperties> {
+  ...ResourceNameParameter<ExtensionVersion, KeyName = "version", SegmentName = "versions", NamePattern = "">;
+}
+
+@tenantResource
+@parentResource(TenantLocationResource)
+model ExtensionVersionV2 is ProxyResource<ExtensionVersionPropertiesV2> {
+  ...ResourceNameParameter<ExtensionVersionV2, KeyName = "version", SegmentName = "versions", NamePattern = "">;
+}
+
+alias ExtensionVersionOps = Azure.ResourceManager.Legacy.ExtensionOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+
+    @path
+    @segment("locations")
+    @key("location")
+    location: Azure.Core.azureLocation;
+  },
+  {},
+  {
+    @path
+    @segment("versions")
+    @key
+    version: string;
+  }
+>;
+
+alias ExtensionVersionV2Ops = Azure.ResourceManager.Legacy.ExtensionOperations<
+  {
+    ...ApiVersionParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+
+    @path
+    @segment("locations")
+    @key("location")
+    location: Azure.Core.azureLocation;
+  },
+  {},
+  {
+    @path
+    @segment("versions")
+    @key
+    version: string;
+  }
+>;
+
+@armResourceOperations
+interface ExtensionVersions {
+  get is ExtensionVersionOps.Read<ExtensionVersion>;
+}
+
+@armResourceOperations
+interface ExtensionVersionV2s {
+  get is ExtensionVersionV2Ops.Read<ExtensionVersionV2>;
+}

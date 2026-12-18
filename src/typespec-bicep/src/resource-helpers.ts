@@ -1,9 +1,9 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-import { ScopeType } from "@azure/bicep-types";
-import type { ResourceDescriptor } from "./resources.js";
-import type { Enum, Type } from "@typespec/compiler";
+import { All, ScopeType } from "@azure/bicep-types";
+import type { ResourceDescriptor } from "./definitions.js";
+import type { Type } from "@typespec/compiler";
 import type { ArmResourceDetails, ArmResourceKind } from "@azure-tools/typespec-azure-resource-manager";
 
 /**
@@ -13,7 +13,50 @@ export function getFullyQualifiedType(descriptor: ResourceDescriptor): string {
   return [descriptor.namespace, ...descriptor.typeSegments].join("/");
 }
 
-export function getResolvedTypeSegments(resolvedTypes: string[], collectionName: string | undefined): string[] {
+/**
+ * Normalized lowercase key for a resource type, optionally scoped to a provider namespace.
+ */
+export function resourceTypeKey(providerNamespace: string | undefined, typeSegments: string[]): string {
+  const segments = typeSegments.join("/").toLowerCase();
+  return providerNamespace ? `${providerNamespace.toLowerCase()}/${segments}` : segments;
+}
+
+/** Whether any type segment is still an unresolved path parameter such as `{recordType}`. */
+export function hasUnresolvedSegments(typeSegments: string[]): boolean {
+  return typeSegments.some((segment) => segment.startsWith("{"));
+}
+
+export interface ParsedArmPath {
+  segments: string[];
+  lastProvidersIndex: number;
+  providerToken: string | undefined;
+  tail: string[];
+}
+
+/**
+ * Split an HTTP route into non-empty segments and locate the last `providers` segment
+ * (extension routes nest the target provider under the last `providers` segment).
+ */
+export function parseArmPath(path: string): ParsedArmPath {
+  const segments = path.split("/").filter(Boolean);
+  let lastProvidersIndex = -1;
+  for (let i = segments.length - 1; i >= 0; i--) {
+    if (segments[i].toLowerCase() === "providers") {
+      lastProvidersIndex = i;
+      break;
+    }
+  }
+  const providerToken = lastProvidersIndex >= 0 ? segments[lastProvidersIndex + 1] : undefined;
+  const tail = lastProvidersIndex >= 0 ? segments.slice(lastProvidersIndex + 2) : [];
+  return { segments, lastProvidersIndex, providerToken, tail };
+}
+
+export function getResolvedTypeSegments(resolvedTypes: string[], collectionName: string | undefined, instancePath?: string): string[] {
+  // Resource groups are not modeled as a provider API, but are deployable as Microsoft.Resources/resourceGroups.
+  if (instancePath && isResourceGroupPath(instancePath)) {
+    return ["resourceGroups"];
+  }
+
   const typeSegments = [...resolvedTypes];
   if (collectionName && typeSegments.at(-1)?.toLowerCase() !== collectionName.toLowerCase()) {
     typeSegments.push(collectionName);
@@ -26,48 +69,114 @@ export function isResourceInstancePath(path: string): boolean {
   return path.split("/").filter(Boolean).at(-1)?.startsWith("{") === true;
 }
 
-export function getTypeSegmentsFromPath(path: string): string[] | undefined {
-  const segments = path.split("/").filter(Boolean);
-  const providerIndex = segments.findIndex((segment) => segment.toLowerCase() === "providers");
-  if (providerIndex < 0 || providerIndex + 2 >= segments.length) {
-    return undefined;
-  }
+/**
+ * Whether the path is the resource group instance path (`/subscriptions/{subscriptionId}/resourceGroups/{name}`).
+ */
+export function isResourceGroupPath(path: string): boolean {
+  return /^\/subscriptions\/\{[^/]+\}\/resourceGroups\/\{[^/]+\}$/i.test(path);
+}
 
-  const resourcePath = segments.slice(providerIndex + 2);
-  const typeSegments = resourcePath.filter((_, index) => index % 2 === 0);
-  return typeSegments.length > 0 ? typeSegments : undefined;
+export function getProviderNamespaceFromPath(path: string): string | undefined {
+  const { providerToken } = parseArmPath(path);
+  return providerToken && !providerToken.startsWith("{") ? providerToken : undefined;
 }
 
 /**
- * Determine scope from an HTTP path by analyzing the path prefix.
+ * Whether the route's last `/providers/` segment is followed by a caller-supplied namespace
+ * (e.g. `/subscriptions/{subscriptionId}/providers/{resourceProviderNamespace}/register`).
+ */
+export function hasParameterizedProviderNamespace(path: string): boolean {
+  return !!parseArmPath(path).providerToken?.startsWith("{");
+}
+
+export function getTypeSegmentsFromPath(path: string): string[] | undefined {
+  const { tail } = parseArmPath(path);
+  if (tail.length === 0) {
+    return undefined;
+  }
+
+  const typeSegments = tail.filter((_, index) => index % 2 === 0);
+  return typeSegments.length > 0 ? typeSegments : undefined;
+}
+
+export function getActionNameFromPath(path: string): string | undefined {
+  const actionName = path.split("/").filter(Boolean).at(-1);
+  return actionName && !actionName.startsWith("{") ? actionName : undefined;
+}
+
+export function getActionTypeSegmentsFromPath(path: string): string[] {
+  const { tail } = parseArmPath(path);
+  // Exclude the trailing action segment; remaining segments must form `{type}/{name}` pairs.
+  if (tail.length < 3 || (tail.length - 1) % 2 !== 0) {
+    return [];
+  }
+
+  return tail.slice(0, -1).filter((_, index) => index % 2 === 0);
+}
+
+/**
+ * Whether a POST route is an action on the provider or on a resource instance, i.e. `/providers/{namespace}`
+ * followed by `{type}/{name}` pairs and a literal action name. Actions on collections (e.g. `.../jobs/export`) are excluded.
+ */
+export function isProviderOrResourceActionPath(path: string): boolean {
+  const { segments, providerToken, tail } = parseArmPath(path);
+  if (!providerToken || providerToken.startsWith("{") || tail.length === 0) {
+    return false;
+  }
+  if (segments.at(-1)?.startsWith("{")) {
+    return false;
+  }
+  return (tail.length - 1) % 2 === 0;
+}
+
+/**
+ * Get the type segments of child resources between a resource instance path and an action on it,
+ * e.g. ["offers"] for "{instance}/offers/{offerId}/acknowledgeNotification".
+ */
+export function getNestedActionTypeSegments(resourceInstancePath: string, actionPath: string): string[] {
+  if (!actionPath.toLowerCase().startsWith(`${resourceInstancePath.toLowerCase()}/`)) {
+    return [];
+  }
+
+  const nestedSegments = actionPath.slice(resourceInstancePath.length).split("/").filter(Boolean).slice(0, -1);
+  if (nestedSegments.length === 0 || nestedSegments.length % 2 !== 0
+    || nestedSegments.some((segment, index) => segment.startsWith("{") !== (index % 2 === 1))) {
+    return [];
+  }
+
+  return nestedSegments.filter((_, index) => index % 2 === 0);
+}
+
+/**
+ * Get the scope of a resource path from its parent scope (the prefix before the last `/providers/` segment),
+ * using the same rules as autorest.bicep. A parent scope that is a single parameter (e.g. `/{scope}`) is ambiguous
+ * and maps to every scope.
  */
 export function getScopeFromPath(path: string): ScopeType {
-  // Management group: /providers/Microsoft.Management/managementGroups/{mgId}/providers/...
-  if (path.match(/\/providers\/Microsoft\.Management\/managementGroups\//i)) {
-    return ScopeType.ManagementGroup;
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  const providersIndex = normalizedPath.toLowerCase().lastIndexOf("/providers/");
+  if (providersIndex < 0) {
+    return isResourceGroupPath(normalizedPath) ? ScopeType.Subscription : ScopeType.ResourceGroup;
   }
 
-  // Resource group: /subscriptions/{sub}/resourceGroups/{rg}/providers/...
-  if (path.match(/\/subscriptions\/[^/]+\/resourceGroups\//i)) {
-    return ScopeType.ResourceGroup;
-  }
-
-  // Subscription: /subscriptions/{sub}/providers/...
-  if (path.match(/\/subscriptions\/[^/]+\/providers\//i)) {
-    return ScopeType.Subscription;
-  }
-
-  // Tenant: /providers/... (no subscription or RG prefix)
-  if (path.match(/^\/providers\//i)) {
+  const parentScope = normalizedPath.substring(0, providersIndex + 1);
+  if (parentScope === "/") {
     return ScopeType.Tenant;
   }
-
-  // Extension scope: {resourceUri}/providers/...
-  if (path.match(/\{[^}]+\}\/providers\//i)) {
+  if (/^\/providers\/Microsoft\.Management\/managementGroups\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.ManagementGroup;
+  }
+  if (/^\/subscriptions\/[^/]+\/resourceGroups\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.ResourceGroup;
+  }
+  if (/^\/subscriptions\/[^/]+\/$/i.test(parentScope)) {
+    return ScopeType.Subscription;
+  }
+  if (/\/providers\//i.test(parentScope)) {
     return ScopeType.Extension;
   }
 
-  return ScopeType.ResourceGroup;
+  return All;
 }
 
 /**
@@ -99,18 +208,14 @@ export function expandParameterizedSegments(typeSegments: string[], armResource:
 
 function resolvePathParameterEnum(paramName: string, armResource: ArmResourceDetails): string[] | undefined {
   const ops = armResource.operations;
-  const allOps: { httpOperation: { parameters: { parameters: { param: { name: string; type: Type } }[] } } }[] = [];
-
-  if (ops.lifecycle.read) allOps.push(ops.lifecycle.read);
-  if (ops.lifecycle.createOrUpdate) allOps.push(ops.lifecycle.createOrUpdate);
-  if (ops.lifecycle.update) allOps.push(ops.lifecycle.update);
-  if (ops.lifecycle.delete) allOps.push(ops.lifecycle.delete);
-  for (const action of Object.values(ops.actions)) {
-    allOps.push(action);
-  }
-  for (const list of Object.values(ops.lists)) {
-    allOps.push(list);
-  }
+  const allOps = [
+    ops.lifecycle.read,
+    ops.lifecycle.createOrUpdate,
+    ops.lifecycle.update,
+    ops.lifecycle.delete,
+    ...Object.values(ops.actions),
+    ...Object.values(ops.lists),
+  ].filter((op): op is NonNullable<typeof op> => op !== undefined);
 
   for (const op of allOps) {
     for (const httpParam of op.httpOperation.parameters.parameters) {
@@ -128,9 +233,8 @@ function resolvePathParameterEnum(paramName: string, armResource: ArmResourceDet
  */
 export function extractEnumValues(type: Type): string[] | undefined {
   if (type.kind === "Enum") {
-    const enumType = type as Enum;
     const values: string[] = [];
-    for (const member of enumType.members.values()) {
+    for (const member of type.members.values()) {
       const value = typeof member.value === "string" ? member.value : member.name;
       values.push(value);
     }

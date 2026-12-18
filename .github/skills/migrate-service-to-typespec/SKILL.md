@@ -19,6 +19,12 @@ sorted alphabetically — `_` sorts before letters). Old AutoRest folders are **
 automatically unless you run a *full* generation (no `--path-prefix`), so cleanup is a manual step
 during migration.
 
+## Before you start
+
+Check [docs/typespec-migration-issues.md](../../../docs/typespec-migration-issues.md) for any known
+emitter bugs, previously fixed issues, or documented blockers for the target service before
+starting a migration.
+
 ## Step 1 — Update the config
 
 Add the folder name (the top-level directory name under
@@ -185,7 +191,10 @@ step through `src/generator` and `src/typespec-bicep` code.
    unrelated folders were touched — a full run without `--path-prefix` will also emit types for
    every other spec folder, so avoid committing unrelated changes by only running with
    `--path-prefix` during migration, or by discarding unrelated diffs before committing.
-3. Include in the PR description: which folder/service was migrated, which API versions moved from
+3. Update [docs/typespec-migration-issues.md](../../../docs/typespec-migration-issues.md) if you
+   resolved a tracked issue, migrated a previously skipped service, or encountered a new emitter or
+   spec blocker that caused a service to be skipped.
+4. Include in the PR description: which folder/service was migrated, which API versions moved from
    AutoRest to TypeSpec (and any left on AutoRest, with why), and a summary of any semantic diffs
   found in Step 6 plus how they were resolved.
-4. Open the PR against `main` as usual (see repo `README.md` contribution section — CLA bot applies).
+5. Open the PR against `main` as usual (see repo `README.md` contribution section — CLA bot applies).

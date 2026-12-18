@@ -124,7 +124,7 @@ export async function runTypeSpecEmitter(logger: ILogger, tspMainFile: string, o
     const diagnostics = program.diagnostics
       .filter((d) => d.severity === "error")
       .map((d) => {
-        const loc = (d.target as SourceLocation)?.file.path ?? "";
+        const loc = (d.target as SourceLocation)?.file?.path ?? "";
         return `${d.code}: ${typeof d.message === "string" ? d.message : d.message}${loc}`;
       })
       .join("\n");

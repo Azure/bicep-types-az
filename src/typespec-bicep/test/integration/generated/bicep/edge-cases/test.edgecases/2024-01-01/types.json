@@ -508,8 +508,8 @@
     "body": {
       "$ref": "#/37"
     },
-    "readableScopes": 16,
-    "writableScopes": 16
+    "readableScopes": 31,
+    "writableScopes": 31
   },
   {
     "$type": "StringLiteralType",
@@ -738,7 +738,7 @@
         "type": {
           "$ref": "#/54"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -829,7 +829,7 @@
         "type": {
           "$ref": "#/60"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -906,7 +906,7 @@
         "type": {
           "$ref": "#/60"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }

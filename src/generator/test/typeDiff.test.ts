@@ -127,6 +127,23 @@ describe('semantic type diff', () => {
     ]);
   });
 
+  it('compares discriminated elements with their inherited base properties', () => {
+    function model(f: TypeFactory, inline: boolean, required: Flags) {
+      const target = property(f.addStringType(), Flags.Required);
+      const element = f.addObjectType('Restore', {
+        ...(inline ? { target } : {}),
+        point: property(f.addStringType(), required),
+        kind: property(f.addStringLiteralType('Restore'), Flags.Required),
+      });
+      return f.addDiscriminatedObjectType('Request', 'kind', { target }, { Restore: element });
+    }
+    const a = new TypeFactory();
+    const b = new TypeFactory();
+    expect(compareTypes(a.types, model(a, false, Flags.None), b.types, model(b, true, Flags.Required), 'request')).toEqual([
+      expect.objectContaining({ path: 'request[kind=Restore].point', kind: 'flagsChanged', severity: 'breaking' }),
+    ]);
+  });
+
   it('reports scope restrictions, enum removals and constraint changes', () => {
     const f = new TypeFactory();
     const a = f.addStringLiteralType('a');
@@ -141,6 +158,79 @@ describe('semantic type diff', () => {
       expect.objectContaining({ severity: 'breaking', kind: 'scopesChanged', field: 'writableScopes' }),
       { path: 'root.mode', severity: 'breaking', kind: 'unionMemberRemoved', value: '"b"' },
       { path: 'root.size', severity: 'review', kind: 'fieldChanged', field: 'minValue', before: 1, after: 2 },
+    ]);
+  });
+
+  it('does not let a clean discriminated element match hide a breaking inherited-property change under another parent', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+    const oldStr = before.addStringType();
+    const newStr = after.addStringType();
+    const oldA = before.addStringLiteralType('a');
+    const newA = after.addStringLiteralType('a');
+
+    // Same element object reused under two discriminated parents.
+    const oldElem = before.addObjectType('Shared', { kind: property(oldA, Flags.Required), x: property(oldStr) });
+    const newElem = after.addObjectType('Shared', { kind: property(newA, Flags.Required) });
+
+    // Parent 1: both bases have optional x -> effective x is optional in both (no diff).
+    const oldP1 = before.addDiscriminatedObjectType('P1', 'kind', { x: property(oldStr) }, { a: oldElem });
+    const newP1 = after.addDiscriminatedObjectType('P1', 'kind', { x: property(newStr) }, { a: newElem });
+
+    // Parent 2: both bases have required x, while oldElem overrode x to optional -> effective x becomes required (breaking).
+    const oldP2 = before.addDiscriminatedObjectType('P2', 'kind', { x: property(oldStr, Flags.Required) }, { a: oldElem });
+    const newP2 = after.addDiscriminatedObjectType('P2', 'kind', { x: property(newStr, Flags.Required) }, { a: newElem });
+
+    const oldRoot = before.addObjectType('Root', { first: property(oldP1), second: property(oldP2) });
+    const newRoot = after.addObjectType('Root', { first: property(newP1), second: property(newP2) });
+
+    expect(compareTypes(before.types, oldRoot, after.types, newRoot, 'root')).toEqual([
+      { path: 'root.second[kind=a].x', kind: 'flagsChanged', field: 'flags', before: Flags.None, after: Flags.Required, severity: 'breaking' },
+    ]);
+  });
+
+  it('treats moving a property between baseProperties and all discriminated variants as equivalent', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+
+    const oldA = before.addObjectType('A', { kind: property(before.addStringLiteralType('a'), Flags.Required) });
+    const oldB = before.addObjectType('B', { kind: property(before.addStringLiteralType('b'), Flags.Required) });
+    const oldDisc = before.addDiscriminatedObjectType('D', 'kind', { x: property(before.addStringType()) }, { a: oldA, b: oldB });
+
+    const newA = after.addObjectType('A', {
+      kind: property(after.addStringLiteralType('a'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newB = after.addObjectType('B', {
+      kind: property(after.addStringLiteralType('b'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newDisc = after.addDiscriminatedObjectType('D', 'kind', {}, { a: newA, b: newB });
+
+    // Moving from baseProperties to every variant and vice versa are both equivalent.
+    expect(compareTypes(before.types, oldDisc, after.types, newDisc, 'r')).toEqual([]);
+    expect(compareTypes(after.types, newDisc, before.types, oldDisc, 'r')).toEqual([]);
+  });
+
+  it('reports breaking removal when a base property is moved to only one of multiple variants', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+
+    const oldA = before.addObjectType('A', { kind: property(before.addStringLiteralType('a'), Flags.Required) });
+    const oldB = before.addObjectType('B', { kind: property(before.addStringLiteralType('b'), Flags.Required) });
+    const oldDisc = before.addDiscriminatedObjectType('D', 'kind', { x: property(before.addStringType()) }, { a: oldA, b: oldB });
+
+    const newA = after.addObjectType('A', {
+      kind: property(after.addStringLiteralType('a'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newB = after.addObjectType('B', {
+      kind: property(after.addStringLiteralType('b'), Flags.Required),
+    });
+    const newDisc = after.addDiscriminatedObjectType('D', 'kind', {}, { a: newA, b: newB });
+
+    expect(compareTypes(before.types, oldDisc, after.types, newDisc, 'r')).toEqual([
+      { path: 'r[kind=b].x', kind: 'propertyRemoved', severity: 'breaking' },
     ]);
   });
 });
