@@ -12,7 +12,7 @@ import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown,
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
-import { mergeTypeSpecOutput } from '../typeSpecOutput';
+import { TypeSpecOutputStaging } from '../typeSpecOutput';
 
 const rootDir = `${__dirname}/../../../../`;
 
@@ -59,10 +59,9 @@ executeSynchronous(async () => {
     await executeCmd(defaultLogger, isVerboseLoggingLevel(logLevel), inputBaseDir, pnpmBinary, ['install']);
   }
 
-  // Multiple TypeSpec projects can share an output folder, so clear each one once up-front and merge into it.
-  for (const outputDir of new Set(pathData.filter(entry => entry.kind === 'typespec').map(entry => entry.outputDir))) {
-    await rm(outputDir, { recursive: true, force: true, });
-  }
+  // Stage merged TypeSpec outputs per destination directory so a failed project
+  // never wipes previously valid generated types.
+  const typeSpecStaging = new TypeSpecOutputStaging(tmpOutputPath);
 
   for (const entry of pathData) {
     const { relativeSourcePath, tmpOutputDir, outputDir } = entry;
@@ -79,7 +78,7 @@ executeSynchronous(async () => {
         logger.out(`Running TypeSpec emitter for '${relativeProject}'\n`);
         await runTypeSpec(logger, projectDir, tmpOutputDir, isVerboseLoggingLevel(logLevel));
 
-        await mergeTypeSpecOutput(tmpOutputDir, outputDir);
+        await typeSpecStaging.merge(tmpOutputDir, outputDir);
       } else {
         await generateAutorestConfig(logger, entry.readmePath, entry.bicepReadmePath);
         await runAutorest(logger, entry.readmePath, tmpOutputDir, logLevel, waitForDebugger);
@@ -87,6 +86,9 @@ executeSynchronous(async () => {
         await replaceRecursive(tmpOutputDir, outputDir);
       }
     } catch (err) {
+      if (entry.kind === 'typespec') {
+        typeSpecStaging.markFailed(outputDir);
+      }
       logErr(logger, err);
       logOut(summaryLogger,
 `<details>
@@ -105,6 +107,8 @@ ${err}
       await rm(entry.bicepReadmePath, { force: true });
     }
   }
+
+  await typeSpecStaging.commitAll();
 
   await buildTypeIndex(defaultLogger, outputBaseDir);
 

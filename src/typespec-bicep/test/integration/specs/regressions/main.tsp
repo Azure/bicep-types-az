@@ -1,0 +1,125 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
+import "@typespec/http";
+import "@typespec/rest";
+import "@azure-tools/typespec-azure-resource-manager";
+import "../discovery/client-scope.tsp";
+
+using TypeSpec.Http;
+using TypeSpec.Rest;
+using Azure.ResourceManager;
+
+@armProviderNamespace
+@service(#{ title: "Test.Regressions" })
+namespace Test.Regressions;
+
+enum Versions {
+  `2024-01-01`,
+}
+
+// 1. Recursive inherited dictionary (`extends Record<T>` and `is Record<T>`).
+model RecursiveTree extends Record<RecursiveTree> {}
+
+model RecursiveMap is Record<RecursiveMap>;
+
+model Job is ProxyResource<JobProperties> {
+  ...ResourceNameParameter<Job, KeyName = "jobName", SegmentName = "jobs">;
+}
+
+model JobProperties {
+  tree?: RecursiveTree;
+  map?: RecursiveMap;
+}
+
+// 2. Mixed public GET + client-scoped PUT/POST action on the same resource.
+model MixedScopeResource is ProxyResource<MixedScopeProperties> {
+  ...ResourceNameParameter<MixedScopeResource, KeyName = "mixedName", SegmentName = "mixedResources">;
+}
+
+model MixedScopeProperties {
+  displayName?: string;
+}
+
+// 3. Read-only discriminated resource (GET-only polymorphic resource).
+@discriminator("kind")
+model ReadOnlyPolymorphic is ProxyResource<ReadOnlyPolymorphicProperties> {
+  ...ResourceNameParameter<ReadOnlyPolymorphic, KeyName = "polyName", SegmentName = "polymorphics">;
+  kind: string;
+}
+
+model ReadOnlyPolymorphicProperties {
+  baseValue?: string;
+}
+
+model AlphaPolymorphic extends ReadOnlyPolymorphic {
+  kind: "Alpha";
+  alphaSetting: string;
+}
+
+model BetaPolymorphic extends ReadOnlyPolymorphic {
+  kind: "Beta";
+  betaSetting?: int32;
+}
+
+// 4. Multi-scope PUT-only custom body (not an ARM resource model).
+model AccessPolicyBody {
+  policyValue: string;
+}
+
+// 5. Cross-provider HTTP PUT with the same collection name ("jobs") under another namespace.
+model OtherProviderJobBody {
+  otherOnlyField: string;
+}
+
+interface Operations extends Azure.ResourceManager.Operations {}
+
+@armResourceOperations
+interface Jobs {
+  // Public GET-only on Test.Regressions/jobs; must NOT inherit writable scope or body from Test.OtherProvider/jobs.
+  get is ArmResourceRead<Job>;
+}
+
+@armResourceOperations
+interface MixedScopeResources {
+  get is ArmResourceRead<MixedScopeResource>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<MixedScopeResource>;
+  runClientOnly is ArmResourceActionSync<MixedScopeResource, void, MixedScopeResource>;
+}
+
+@@Azure.ClientGenerator.Core.scope(MixedScopeResources.createOrUpdate, "csharp");
+@@Azure.ClientGenerator.Core.scope(MixedScopeResources.runClientOnly, "csharp");
+
+@armResourceOperations
+interface ReadOnlyPolymorphics {
+  get is ArmResourceRead<ReadOnlyPolymorphic>;
+}
+
+interface CustomHttpRoutes {
+  // Cross-provider PUT for "jobs" under Test.OtherProvider.
+  @put
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.OtherProvider/jobs/{jobName}")
+  putOtherProviderJob(
+    ...Azure.ResourceManager.Foundations.BaseParameters<Job>,
+    @path jobName: string,
+    @body body: OtherProviderJobBody,
+  ): OtherProviderJobBody;
+
+  // PUT-only resource exposed at both Tenant and Subscription scopes.
+  @put
+  @route("/providers/Test.Regressions/accessPolicies/{policyName}")
+  putTenantPolicy(
+    @query("api-version") apiVersion: string,
+    @path policyName: string,
+    @body body: AccessPolicyBody,
+  ): AccessPolicyBody;
+
+  @put
+  @route("/subscriptions/{subscriptionId}/providers/Test.Regressions/accessPolicies/{policyName}")
+  putSubscriptionPolicy(
+    @query("api-version") apiVersion: string,
+    @path subscriptionId: string,
+    @path policyName: string,
+    @body body: AccessPolicyBody,
+  ): AccessPolicyBody;
+}

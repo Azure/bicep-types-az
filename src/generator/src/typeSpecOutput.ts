@@ -2,9 +2,51 @@
 // Licensed under the MIT License.
 import path from 'path';
 import { existsSync } from 'fs';
-import { appendFile, copyFile, mkdir, readFile, writeFile } from 'fs/promises';
+import { appendFile, copyFile, mkdir, readFile, rm, writeFile } from 'fs/promises';
 import { BicepType, TypeReference, readTypesJson, writeMarkdown, writeTypesJson } from '@azure/bicep-types';
-import { findRecursive } from './utils';
+import { findRecursive, replaceRecursive } from './utils';
+
+/**
+ * Stages merged TypeSpec project outputs per destination directory and swaps them into place
+ * only when every project targeting that directory succeeds.
+ */
+export class TypeSpecOutputStaging {
+  private readonly stages = new Map<string, { stageDir: string; failed: boolean }>();
+  private nextId = 0;
+
+  constructor(private readonly tmpRoot: string) {}
+
+  private getStage(outputDir: string) {
+    let stage = this.stages.get(outputDir);
+    if (!stage) {
+      stage = { stageDir: path.join(this.tmpRoot, `_stage_${this.nextId++}`), failed: false };
+      this.stages.set(outputDir, stage);
+    }
+    return stage;
+  }
+
+  async merge(sourceBasePath: string, outputDir: string): Promise<void> {
+    const stage = this.getStage(outputDir);
+    await mergeTypeSpecOutput(sourceBasePath, stage.stageDir);
+  }
+
+  markFailed(outputDir: string): void {
+    this.getStage(outputDir).failed = true;
+  }
+
+  async commitAll(): Promise<void> {
+    for (const [outputDir, { stageDir, failed }] of this.stages) {
+      try {
+        if (!failed) {
+          await mkdir(stageDir, { recursive: true });
+          await replaceRecursive(stageDir, outputDir);
+        }
+      } finally {
+        await rm(stageDir, { recursive: true, force: true });
+      }
+    }
+  }
+}
 
 /**
  * Merges the output of a single TypeSpec project into the shared output folder for its base path.

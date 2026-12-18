@@ -6,7 +6,7 @@ import { Enum, getDiscriminatedUnionFromInheritance, getDiscriminator, getDoc, g
   NoTarget, Program, resolveEncodedName, Scalar, Type, Union } from "@typespec/compiler";
 import { isPathParam } from "@typespec/http";
 import { getExtensions } from "@typespec/openapi";
-import { BicepType, DiscriminatedObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, ScopeType, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
+import { BicepType, DiscriminatedObjectType, ObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, ScopeType, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
 import { ProviderDefinition, ResourceDefinition, ResourceDescriptor } from "./resources.js";
 import { getFullyQualifiedType } from "./resource-helpers.js";
 import { $lib } from "./lib.js";
@@ -107,6 +107,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
   const modelDefinitions = new Map<Model, Map<Model, TypeReference>>();
   // Definitions of discriminated subtypes, which exclude the base type's properties.
   const variantDefinitions = new Map<Model, Map<Model, TypeReference>>();
+  const readOnlyVariantDefinitions = new Map<Model, Map<Model, TypeReference>>();
   const mergedModelNames = new Map<Model, Map<Model, string>>();
   const modelNames = new Map<Model, string>();
   const usedModelNames = new Set<string>();
@@ -200,7 +201,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
       // Handle discriminated subtypes
       if (discriminatorProp) {
         const discriminatedType = factory.lookupType(resourceDefinition) as DiscriminatedObjectType;
-        handlePolymorphicType(discriminatedType, bodyModel, getModel ?? bodyModel);
+        handlePolymorphicType(discriminatedType, bodyModel, getModel ?? bodyModel, descriptor.writableScopes === ScopeType.None);
       }
     } else {
       resourceDefinition = factory.addObjectType(getFullyQualifiedType(descriptor), resourceProperties);
@@ -462,7 +463,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     }
   }
 
-  function parseModelType(model: Model, getModel: Model = model, excludedAncestors?: Set<Model>): TypeReference | undefined {
+  function parseModelType(model: Model, getModel: Model = model, excludedAncestors?: Set<Model>, readOnly = false): TypeReference | undefined {
     // Handle well-known built-in models
     if (isArrayModel(model)) {
       const elementType = model.indexer?.value;
@@ -476,16 +477,21 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
       if (existing) {
         return existing;
       }
-      const valueType = model.indexer?.value;
-      const additionalProps = valueType ? parseType(valueType, getModel.indexer?.value) : undefined;
-      const ref = factory.addObjectType(modelName || "Record", {}, additionalProps, isSecret(program, model) || undefined);
+      const ref = factory.addObjectType(modelName || "Record", {}, undefined, isSecret(program, model) || undefined);
+      // Cache before recursing to handle circular record types such as `model Tree is Record<Tree>`.
       cacheModelDefinition(model, getModel, ref);
+      const valueType = model.indexer?.value;
+      if (valueType) {
+        (factory.lookupType(ref) as ObjectType).additionalProperties = parseType(valueType, getModel.indexer?.value);
+      }
       return ref;
     }
 
     // Check for cached named definition
     const modelName = getMergedModelName(model, getModel);
-    const definitionCache = excludedAncestors ? variantDefinitions : modelDefinitions;
+    const definitionCache = excludedAncestors
+      ? (readOnly ? readOnlyVariantDefinitions : variantDefinitions)
+      : modelDefinitions;
     const existing = definitionCache.get(model)?.get(getModel);
     if (existing) {
       return existing;
@@ -495,21 +501,22 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     const properties: Record<string, ObjectTypeProperty> = {};
     const discriminatorProp = getDiscriminatorProperty(model);
 
-    let additionalProperties: TypeReference | undefined;
-    const indexer = getInheritedIndexer(model);
-    if (indexer?.value) {
-      additionalProperties = parseType(indexer.value, getInheritedIndexer(getModel)?.value);
-    }
-
     let definition: TypeReference;
     if (discriminatorProp) {
       definition = factory.addDiscriminatedObjectType(modelName, discriminatorProp, properties, {});
     } else {
-      definition = factory.addObjectType(modelName, properties, additionalProperties, isSecret(program, model) || undefined);
+      definition = factory.addObjectType(modelName, properties, undefined, isSecret(program, model) || undefined);
     }
 
-    // Cache before recursing to handle circular references
+    // Cache before recursing to handle circular references (including inherited indexers)
     cacheModelDefinition(model, getModel, definition, definitionCache);
+
+    if (!discriminatorProp) {
+      const indexer = getInheritedIndexer(model);
+      if (indexer?.value) {
+        (factory.lookupType(definition) as ObjectType).additionalProperties = parseType(indexer.value, getInheritedIndexer(getModel)?.value);
+      }
+    }
 
     // Add properties
     for (const { propName, putProp, getProp } of getObjectProperties(model, getModel, excludedAncestors)) {
@@ -517,7 +524,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
         continue; // Skip discriminator property
       }
 
-      const property = parseObjectProperty(putProp, getProp);
+      const property = parseObjectProperty(readOnly ? undefined : putProp, getProp);
       if (property) {
         properties[propName] = property;
       }
@@ -526,7 +533,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     // Handle discriminated subtypes
     if (discriminatorProp) {
       const discriminatedType = factory.lookupType(definition) as DiscriminatedObjectType;
-      handlePolymorphicType(discriminatedType, model, getModel);
+      handlePolymorphicType(discriminatedType, model, getModel, readOnly);
     }
 
     return definition;
@@ -691,7 +698,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     return undefined;
   }
 
-  function handlePolymorphicType(discriminatedObjectType: DiscriminatedObjectType, model: Model, getModel: Model = model): void {
+  function handlePolymorphicType(discriminatedObjectType: DiscriminatedObjectType, model: Model, getModel: Model = model, readOnly = false): void {
     const discriminator = getDiscriminator(program, model);
     if (!discriminator) return;
 
@@ -704,7 +711,7 @@ export function generateTypes(program: Program, definition: ProviderDefinition):
     // Like autorest.bicep, variants only declare the properties not already defined by the base type.
     const excludedAncestors = new Set([...getModelAncestry(model), ...getModelAncestry(getModel)]);
     for (const [discriminatorValue, derived] of variants) {
-      const objectTypeRef = parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived, excludedAncestors);
+      const objectTypeRef = parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived, excludedAncestors, readOnly);
       if (objectTypeRef === undefined) {
         logWarning(`Skipping subtype '${String(discriminatorValue)}' of discriminated type '${discriminatedObjectType.name}': unable to parse its model.`);
         continue;

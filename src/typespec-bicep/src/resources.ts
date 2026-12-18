@@ -136,13 +136,15 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
 
   const resolvedResources: ResolvedResource[] = armResources.flatMap((resource) =>
     resolveArmResourceOperations(program, resource.typespecType)
-      .filter((resolved) => !isClientScopedResolvedResource(resolved))
-      .map((resolved) => ({
-        ...resolved,
-        type: resource.typespecType,
-        kind: getPublicResourceKind(resource.typespecType) ?? "Other",
-        providerNamespace: resource.armProviderNamespace,
-      })),
+      .flatMap((resolved) => {
+        const filtered = filterClientScopedResolvedResource(resolved);
+        return filtered ? [{
+          ...filtered,
+          type: resource.typespecType,
+          kind: getPublicResourceKind(resource.typespecType) ?? "Other",
+          providerNamespace: resource.armProviderNamespace,
+        }] : [];
+      }),
   );
 
   // Data-plane services have no ARM provider namespace, so their operations are not ARM provider actions.
@@ -171,7 +173,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
     }
 
     const model = armResource.typespecType;
-    const lifecycle = resolveResourceOperations(program, model).lifecycle;
+    const lifecycle = getPublicLifecycleOperations(program, model);
     const apiVersion = version ?? getApiVersion(model.namespace) ?? getApiVersion(serviceNamespace);
     if (!apiVersion) {
       $lib.reportDiagnostic(program, {
@@ -271,7 +273,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
 
         const createOperation = getWriteOperations(resourcePath.resolved?.operations.lifecycle.createOrUpdate)[0]
           ?? (resourcePath.ownLifecycleOnly ? undefined : getWriteOperations(lifecycle.createOrUpdate)[0]);
-        const key = segments.join("/").toLowerCase();
+        const key = getHttpResourceKey(namespace, segments);
         const definition: ResourceDefinition = {
           descriptor: {
             namespace,
@@ -344,7 +346,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
       return;
     }
 
-    const scopes = httpResourceScopes.get(typeSegments.join("/").toLowerCase());
+    const scopes = httpResourceScopes.get(getHttpResourceKey(provider.namespace, typeSegments));
     if (!scopes || (scopes.readableScopes === ScopeType.None && scopes.writableScopes === ScopeType.None)) {
       return;
     }
@@ -458,9 +460,9 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
         continue;
       }
 
-      const key = route.typeSegments.join("/").toLowerCase();
+      const key = getHttpResourceKey(routeNamespace, route.typeSegments);
       const provider = getOrCreateProvider(providers, routeNamespace, apiVersion);
-      const fullyQualifiedType = `${routeNamespace}/${key}`.toLowerCase();
+      const fullyQualifiedType = `${routeNamespace}/${route.typeSegments.join("/")}`.toLowerCase();
       if (provider.resourcesByType[fullyQualifiedType]) {
         continue;
       }
@@ -489,18 +491,18 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
       if (!apiVersion) continue;
 
       const provider = getOrCreateProvider(providers, route.namespace, apiVersion);
-      const key = route.typeSegments.join("/").toLowerCase();
-      const fullyQualifiedType = `${route.namespace}/${key}`.toLowerCase();
+      const key = getHttpResourceKey(route.namespace, route.typeSegments);
+      const fullyQualifiedType = `${route.namespace}/${route.typeSegments.join("/")}`.toLowerCase();
       if (provider.resourcesByType[fullyQualifiedType]) continue;
 
-      const readableScopes = httpResourceScopes.get(key)?.readableScopes ?? ScopeType.None;
+      const scopes = httpResourceScopes.get(key);
       provider.resourcesByType[fullyQualifiedType] = [{
         descriptor: {
           namespace: route.namespace,
           typeSegments: route.typeSegments,
           apiVersion,
-          readableScopes,
-          writableScopes: route.writableScopes,
+          readableScopes: scopes?.readableScopes ?? ScopeType.None,
+          writableScopes: scopes?.writableScopes ?? route.writableScopes,
         },
         putModel: route.requestModel,
         getModel: route.requestModel,
@@ -628,17 +630,54 @@ function isClientScopedOperation(operation: Operation): boolean {
   });
 }
 
-function isClientScopedResolvedResource(resolved: Pick<ResolvedResource, "operations">): boolean {
+function filterClientScopedOperations<T extends { operation: Operation }>(operations: T[] | undefined): T[] | undefined {
+  return operations?.filter((operation) => !isClientScopedOperation(operation.operation));
+}
+
+function filterClientScopedResolvedResource<T extends Pick<ResolvedResource, "operations">>(resolved: T): T | undefined {
   const { lifecycle, actions, lists } = resolved.operations;
-  const operations = [
-    ...(lifecycle.read ?? []),
-    ...(lifecycle.createOrUpdate ?? []),
-    ...(lifecycle.update ?? []),
-    ...(lifecycle.delete ?? []),
-    ...actions,
-    ...lists,
-  ];
-  return operations.length > 0 && operations.every((operation) => isClientScopedOperation(operation.operation));
+  const hadOperations = !!(
+    lifecycle.read?.length || lifecycle.createOrUpdate?.length || lifecycle.update?.length || lifecycle.delete?.length
+    || actions.length || lists.length
+  );
+  const filteredLifecycle = {
+    ...lifecycle,
+    read: filterClientScopedOperations(lifecycle.read),
+    createOrUpdate: filterClientScopedOperations(lifecycle.createOrUpdate),
+    update: filterClientScopedOperations(lifecycle.update),
+    delete: filterClientScopedOperations(lifecycle.delete),
+  };
+  const filteredActions = filterClientScopedOperations(actions) ?? [];
+  const filteredLists = filterClientScopedOperations(lists) ?? [];
+  const hasRemainingOperations = !!(
+    filteredLifecycle.read?.length || filteredLifecycle.createOrUpdate?.length || filteredLifecycle.update?.length || filteredLifecycle.delete?.length
+    || filteredActions.length || filteredLists.length
+  );
+  if (hadOperations && !hasRemainingOperations) {
+    return undefined;
+  }
+  return {
+    ...resolved,
+    operations: {
+      ...resolved.operations,
+      lifecycle: filteredLifecycle,
+      actions: filteredActions,
+      lists: filteredLists,
+    },
+  };
+}
+
+function getPublicLifecycleOperations(program: Program, model: Model) {
+  const lifecycle = resolveResourceOperations(program, model).lifecycle;
+  const filterOp = <T extends { operation: Operation }>(op: T | undefined) =>
+    op && !isClientScopedOperation(op.operation) ? op : undefined;
+  return {
+    ...lifecycle,
+    read: filterOp(lifecycle.read),
+    createOrUpdate: filterOp(lifecycle.createOrUpdate),
+    update: filterOp(lifecycle.update),
+    delete: filterOp(lifecycle.delete),
+  };
 }
 
 /**
@@ -757,7 +796,7 @@ function buildResourcePaths(
 
   if (routeMatches.length > 0) {
     return routeMatches.map((route) => {
-      const httpScopes = httpResourceScopes.get(route.typeSegments.join("/").toLowerCase());
+      const httpScopes = httpResourceScopes.get(getHttpResourceKey(route.providerNamespace ?? armResource.armProviderNamespace, route.typeSegments));
       return {
         ...route,
         readableScopes: route.readableScopes | readableScopes,
@@ -787,7 +826,7 @@ function getSingletonRouteTypeSegments(program: Program, armResource: ArmResourc
     return undefined;
   }
 
-  const lifecycle = resolveResourceOperations(program, armResource.typespecType).lifecycle;
+  const lifecycle = getPublicLifecycleOperations(program, armResource.typespecType);
   const operation = lifecycle.read ?? lifecycle.createOrUpdate;
   const path = operation && getArmOperationPath(program, operation);
   const typeSegments = path ? getTypeSegmentsFromPath(path) : undefined;
@@ -821,6 +860,11 @@ function isArmResourceEnvelope(model: Model): boolean {
   return false;
 }
 
+function getHttpResourceKey(providerNamespace: string | undefined, typeSegments: string[]): string {
+  const segments = typeSegments.join("/").toLowerCase();
+  return providerNamespace ? `${providerNamespace.toLowerCase()}/${segments}` : segments;
+}
+
 /**
  * Finds resource instance GET/PUT routes that are implemented as HTTP operations.
  */
@@ -843,20 +887,20 @@ function getHttpResourceMetadata(program: Program, operations: HttpOperation[]):
     const typeSegments = getTypeSegmentsFromPath(operation.path);
     if (!typeSegments || typeSegments.some((segment) => segment.startsWith("{"))) continue;
 
-    const key = typeSegments.join("/").toLowerCase();
+    const providerNamespace = getProviderNamespaceFromPath(operation.path);
+    const key = getHttpResourceKey(providerNamespace, typeSegments);
     const scopes = httpResourceScopes.get(key) ?? {
       readableScopes: ScopeType.None,
       writableScopes: ScopeType.None,
     };
     const scope = getScopeFromPath(operation.path);
-    const providerNamespace = getProviderNamespaceFromPath(operation.path);
 
     if (operation.verb === "get") {
       scopes.readableScopes |= scope;
 
       for (const responseModel of getResponseBodyModels(operation)) {
         const existing = customResourceRoutes.get(responseModel) ?? [];
-        if (!existing.some((route) => route.typeSegments.join("/").toLowerCase() === key)) {
+        if (!existing.some((route) => getHttpResourceKey(route.providerNamespace, route.typeSegments) === key)) {
           existing.push({
             typeSegments,
             readableScopes: scope,
@@ -890,7 +934,7 @@ function getHttpResourceMetadata(program: Program, operations: HttpOperation[]):
   // A route is recorded from its GET response, so also apply any PUT on the same path.
   for (const routes of customResourceRoutes.values()) {
     for (const route of routes) {
-      route.writableScopes |= httpResourceScopes.get(route.typeSegments.join("/").toLowerCase())?.writableScopes ?? ScopeType.None;
+      route.writableScopes |= httpResourceScopes.get(getHttpResourceKey(route.providerNamespace, route.typeSegments))?.writableScopes ?? ScopeType.None;
     }
   }
 
@@ -929,7 +973,7 @@ function getResolvedScopes(
     writableScopes |= getOperationScopes(getWriteOperations(ops?.createOrUpdate));
 
     if (includeHttpScopes) {
-      const httpScopes = httpResourceScopes.get(resolved.resourceType.types.join("/").toLowerCase());
+      const httpScopes = httpResourceScopes.get(getHttpResourceKey(resolved.providerNamespace, resolved.resourceType.types));
       if (httpScopes) {
         readableScopes |= httpScopes.readableScopes;
         writableScopes |= httpScopes.writableScopes;
@@ -950,7 +994,7 @@ function getResourceScopesFromArm(
   resolvedMatches: ResolvedResource[],
   httpResourceScopes: Map<string, ResourceScopes>,
 ): { readableScopes: ScopeType; writableScopes: ScopeType } {
-  const lifecycle = resolveResourceOperations(_program, armResource.typespecType).lifecycle;
+  const lifecycle = getPublicLifecycleOperations(_program, armResource.typespecType);
   const hasWrite = getWriteOperations(lifecycle.createOrUpdate).length > 0;
 
   if (resolvedMatches.length > 0) {

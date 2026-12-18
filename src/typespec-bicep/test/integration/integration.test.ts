@@ -5,7 +5,7 @@ import path from "path";
 import { tmpdir } from "os";
 import { mkdtemp, readFile, readdir, rm } from "fs/promises";
 import { describe, it, expect } from "vitest";
-import { ObjectTypePropertyFlags, readTypesJson, TypeBaseKind, TypeReference } from "@azure/bicep-types";
+import { ObjectTypePropertyFlags, readTypesJson, ScopeType, TypeBaseKind, TypeReference } from "@azure/bicep-types";
 import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDirectories } from "./utils";
 
 const outputBaseDir = path.resolve(`${__dirname}/generated`);
@@ -74,6 +74,77 @@ describe("encoded scalars", () => {
       expect(markdown).toContain("**timeoutSeconds**: int\n");
       expect(markdown).toContain("**delaySeconds**: int\n");
       expect(markdown).toContain("**interval**: string\n");
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("regression fixes", () => {
+  it("handles recursive records, cross-provider isolation, mixed client scopes, multi-scope PUTs, and read-only discriminated variants", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-regressions-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/regressions/main.tsp"), outputDir);
+      const types = readTypesJson(await readFile(path.join(outputDir, "test.regressions/2024-01-01/types.json"), "utf8"));
+
+      // 1 & 2: Recursive inherited dictionaries compile without overflow, and Test.Regressions/jobs stays read-only despite Test.OtherProvider/jobs PUT.
+      const jobs = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/jobs@2024-01-01");
+      expect(jobs?.type).toBe(TypeBaseKind.ResourceType);
+      if (!jobs || jobs.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/jobs");
+      expect(jobs.readableScopes).toBe(ScopeType.ResourceGroup);
+      expect(jobs.writableScopes).toBe(ScopeType.None);
+
+      const jobsBody = types[jobs.body.index];
+      if (jobsBody.type !== TypeBaseKind.ObjectType) throw new Error("Expected jobs body object");
+      expect(jobsBody.properties.otherOnlyField).toBeUndefined();
+      const jobProps = types[jobsBody.properties.properties.type.index];
+      if (jobProps.type !== TypeBaseKind.ObjectType) throw new Error("Expected JobProperties object");
+      const treeRef = jobProps.properties.tree.type;
+      const tree = types[treeRef.index];
+      expect(tree.type).toBe(TypeBaseKind.ObjectType);
+      if (tree.type === TypeBaseKind.ObjectType) {
+        expect(tree.additionalProperties?.index).toBe(treeRef.index);
+      }
+      const mapRef = jobProps.properties.map.type;
+      const map = types[mapRef.index];
+      expect(map.type).toBe(TypeBaseKind.ObjectType);
+      if (map.type === TypeBaseKind.ObjectType) {
+        expect(map.additionalProperties?.index).toBe(mapRef.index);
+      }
+
+      // 3: Mixed public GET + client-scoped PUT/POST keeps the resource read-only and omits the client-scoped action.
+      const mixed = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/mixedResources@2024-01-01");
+      expect(mixed?.type).toBe(TypeBaseKind.ResourceType);
+      if (!mixed || mixed.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/mixedResources");
+      expect(mixed.readableScopes).toBe(ScopeType.ResourceGroup);
+      expect(mixed.writableScopes).toBe(ScopeType.None);
+      const clientOnlyAction = types.find((type) => type.type === TypeBaseKind.ResourceFunctionType && type.name === "runClientOnly");
+      expect(clientOnlyAction).toBeUndefined();
+
+      // 4: Multi-scope PUT-only resource preserves both Tenant and Subscription writable scopes.
+      const accessPolicies = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/accessPolicies@2024-01-01");
+      expect(accessPolicies?.type).toBe(TypeBaseKind.ResourceType);
+      if (!accessPolicies || accessPolicies.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/accessPolicies");
+      expect(accessPolicies.readableScopes).toBe(ScopeType.None);
+      expect(accessPolicies.writableScopes).toBe(ScopeType.Tenant | ScopeType.Subscription);
+
+      // 5: Read-only discriminated resource marks variant properties ReadOnly.
+      const poly = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Regressions/polymorphics@2024-01-01");
+      expect(poly?.type).toBe(TypeBaseKind.ResourceType);
+      if (!poly || poly.type !== TypeBaseKind.ResourceType) throw new Error("Missing Test.Regressions/polymorphics");
+      expect(poly.writableScopes).toBe(ScopeType.None);
+      const polyBody = types[poly.body.index];
+      expect(polyBody.type).toBe(TypeBaseKind.DiscriminatedObjectType);
+      if (polyBody.type !== TypeBaseKind.DiscriminatedObjectType) throw new Error("Expected DiscriminatedObjectType");
+      expect(polyBody.baseProperties.properties.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+      const alpha = types[polyBody.elements.Alpha.index];
+      expect(alpha.type).toBe(TypeBaseKind.ObjectType);
+      if (alpha.type !== TypeBaseKind.ObjectType) throw new Error("Expected Alpha variant object");
+      expect(alpha.properties.alphaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
+      const beta = types[polyBody.elements.Beta.index];
+      expect(beta.type).toBe(TypeBaseKind.ObjectType);
+      if (beta.type !== TypeBaseKind.ObjectType) throw new Error("Expected Beta variant object");
+      expect(beta.properties.betaSetting.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
     } finally {
       await rm(outputDir, { recursive: true, force: true });
     }

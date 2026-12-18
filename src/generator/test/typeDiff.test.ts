@@ -160,4 +160,32 @@ describe('semantic type diff', () => {
       { path: 'root.size', severity: 'review', kind: 'fieldChanged', field: 'minValue', before: 1, after: 2 },
     ]);
   });
+
+  it('does not let a clean discriminated element match hide a breaking inherited-property change under another parent', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+    const oldStr = before.addStringType();
+    const newStr = after.addStringType();
+    const oldA = before.addStringLiteralType('a');
+    const newA = after.addStringLiteralType('a');
+
+    // Same element object reused under two discriminated parents.
+    const oldElem = before.addObjectType('Shared', { kind: property(oldA, Flags.Required), x: property(oldStr) });
+    const newElem = after.addObjectType('Shared', { kind: property(newA, Flags.Required) });
+
+    // Parent 1: both bases have optional x -> effective x is optional in both (no diff).
+    const oldP1 = before.addDiscriminatedObjectType('P1', 'kind', { x: property(oldStr) }, { a: oldElem });
+    const newP1 = after.addDiscriminatedObjectType('P1', 'kind', { x: property(newStr) }, { a: newElem });
+
+    // Parent 2: both bases have required x, while oldElem overrode x to optional -> effective x becomes required (breaking).
+    const oldP2 = before.addDiscriminatedObjectType('P2', 'kind', { x: property(oldStr, Flags.Required) }, { a: oldElem });
+    const newP2 = after.addDiscriminatedObjectType('P2', 'kind', { x: property(newStr, Flags.Required) }, { a: newElem });
+
+    const oldRoot = before.addObjectType('Root', { first: property(oldP1), second: property(oldP2) });
+    const newRoot = after.addObjectType('Root', { first: property(newP1), second: property(newP2) });
+
+    expect(compareTypes(before.types, oldRoot, after.types, newRoot, 'root')).toEqual([
+      { path: 'root.second[kind=a].x', kind: 'flagsChanged', field: 'flags', before: Flags.None, after: Flags.Required, severity: 'breaking' },
+    ]);
+  });
 });
