@@ -1,0 +1,3356 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ServiceLinker/dryruns"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-07-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ServiceLinker/dryruns",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The properties of the dryrun job."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DryrunProperties",
+    "properties": {
+      "parameters": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The parameters of the dryrun"
+      },
+      "prerequisiteResults": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 2,
+        "description": "the result of the dryrun"
+      },
+      "operationPreviews": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 2,
+        "description": "the preview of the operations for creation"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning state."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "DryrunParameters",
+    "discriminator": "actionName",
+    "baseProperties": {},
+    "elements": {
+      "createOrUpdate": {
+        "$ref": "#/17"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CreateOrUpdateDryrunParameters",
+    "properties": {
+      "targetService": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "The target service properties"
+      },
+      "authInfo": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The authentication type."
+      },
+      "clientType": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "The application client type"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning state."
+      },
+      "vNetSolution": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 0,
+        "description": "The VNet solution."
+      },
+      "secretStore": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "An option to store secret value in secure place"
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/150"
+        },
+        "flags": 0,
+        "description": "connection scope in source service."
+      },
+      "publicNetworkSolution": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 0,
+        "description": "The network solution."
+      },
+      "configurationInfo": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 0,
+        "description": "The connection information consumed by applications, including secrets, connection strings."
+      },
+      "actionName": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 1,
+        "description": "The name of action for you dryrun job."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "TargetServiceBase",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "AzureResource": {
+        "$ref": "#/19"
+      },
+      "ConfluentBootstrapServer": {
+        "$ref": "#/34"
+      },
+      "FabricPlatform": {
+        "$ref": "#/37"
+      },
+      "SelfHostedServer": {
+        "$ref": "#/40"
+      },
+      "ConfluentSchemaRegistry": {
+        "$ref": "#/43"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Id of azure resource."
+      },
+      "resourceProperties": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "The azure resource connection related properties."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 1,
+        "description": "The target service type."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AzureResourcePropertiesBase",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "KeyVault": {
+        "$ref": "#/21"
+      },
+      "AppConfig": {
+        "$ref": "#/27"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureKeyVaultProperties",
+    "properties": {
+      "connectAsKubernetesCsiDriver": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "True if connect via Kubernetes CSI Driver."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 1,
+        "description": "The azure resource type."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KeyVault"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KeyVault"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureAppConfigProperties",
+    "properties": {
+      "connectWithKubernetesExtension": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "True if connection enables app configuration kubernetes extension."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 1,
+        "description": "The azure resource type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppConfig"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppConfig"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureResource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureResource"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfluentBootstrapServer",
+    "properties": {
+      "endpoint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endpoint of service."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 1,
+        "description": "The target service type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfluentBootstrapServer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfluentBootstrapServer"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FabricPlatform",
+    "properties": {
+      "endpoint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endpoint of service."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 1,
+        "description": "The target service type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FabricPlatform"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FabricPlatform"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SelfHostedServer",
+    "properties": {
+      "endpoint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endpoint of service."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The target service type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfHostedServer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfHostedServer"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfluentSchemaRegistry",
+    "properties": {
+      "endpoint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endpoint of service."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 1,
+        "description": "The target service type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfluentSchemaRegistry"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfluentSchemaRegistry"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AuthInfoBase",
+    "discriminator": "authType",
+    "baseProperties": {
+      "authMode": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Optional. Indicates how to configure authentication. If optInAllAuth, service linker configures authentication such as enabling identity on source resource and granting RBAC roles. If optOutAllAuth, opt out authentication setup. Default is optInAllAuth."
+      }
+    },
+    "elements": {
+      "accessKey": {
+        "$ref": "#/50"
+      },
+      "secret": {
+        "$ref": "#/60"
+      },
+      "userAssignedIdentity": {
+        "$ref": "#/78"
+      },
+      "systemAssignedIdentity": {
+        "$ref": "#/86"
+      },
+      "servicePrincipalSecret": {
+        "$ref": "#/94"
+      },
+      "servicePrincipalCertificate": {
+        "$ref": "#/102"
+      },
+      "userAccount": {
+        "$ref": "#/109"
+      },
+      "easyAuthMicrosoftEntraID": {
+        "$ref": "#/117"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "optInAllAuth"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "optOutAllAuth"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessKeyInfoBase",
+    "properties": {
+      "permissions": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "Permissions of the accessKey. `Read` and `Write` are for Azure Cosmos DB and Azure App Configuration, `Listen`, `Send` and `Manage` are for Azure Event Hub and Azure Service Bus."
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Read"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Write"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Listen"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Send"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Manage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/56"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "accessKey"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "accessKey"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SecretAuthInfo",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Username or account name for secret auth."
+      },
+      "secretInfo": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "Password or key vault secret for secret auth."
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "SecretInfoBase",
+    "discriminator": "secretType",
+    "baseProperties": {},
+    "elements": {
+      "rawValue": {
+        "$ref": "#/63"
+      },
+      "keyVaultSecretReference": {
+        "$ref": "#/68"
+      },
+      "keyVaultSecretUri": {
+        "$ref": "#/72"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValueSecretInfo",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "The actual value of the secret."
+      },
+      "secretType": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "The secret type."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "rawValue"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "rawValue"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KeyVaultSecretReferenceSecretInfo",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the Key Vault secret."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 0,
+        "description": "Version of the Key Vault secret."
+      },
+      "secretType": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 1,
+        "description": "The secret type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "keyVaultSecretReference"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "keyVaultSecretReference"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KeyVaultSecretUriSecretInfo",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "URI to the keyvault secret"
+      },
+      "secretType": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 1,
+        "description": "The secret type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "keyVaultSecretUri"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "keyVaultSecretUri"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "secret"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "secret"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentityAuthInfo",
+    "properties": {
+      "userName": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "Username created in the database which is mapped to a user in AAD."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Client Id for userAssignedIdentity."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Subscription id for userAssignedIdentity."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "roles": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "Optional, this value specifies the Azure role to be assigned"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/80"
+      },
+      {
+        "$ref": "#/81"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAssignedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAssignedIdentity"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemAssignedIdentityAuthInfo",
+    "properties": {
+      "userName": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Username created in the database which is mapped to a user in AAD."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "roles": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Optional, this value specifies the Azure role to be assigned"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/88"
+      },
+      {
+        "$ref": "#/89"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "systemAssignedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "systemAssignedIdentity"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServicePrincipalSecretAuthInfo",
+    "properties": {
+      "userName": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0,
+        "description": "Username created in the database which is mapped to a user in AAD."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "ServicePrincipal application clientId for servicePrincipal auth."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Principal Id for servicePrincipal auth."
+      },
+      "secret": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 1,
+        "description": "Secret for servicePrincipal auth."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "roles": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "Optional, this value specifies the Azure roles to be assigned. Automatically"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/96"
+      },
+      {
+        "$ref": "#/97"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalSecret"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalSecret"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServicePrincipalCertificateAuthInfo",
+    "properties": {
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Application clientId for servicePrincipal auth."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Principal Id for servicePrincipal auth."
+      },
+      "certificate": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 1,
+        "description": "ServicePrincipal certificate for servicePrincipal auth."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "roles": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 0,
+        "description": "Optional, this value specifies the Azure roles to be assigned. Automatically"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalCertificate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalCertificate"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAccountAuthInfo",
+    "properties": {
+      "userName": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 0,
+        "description": "Username created in the database which is mapped to a user in AAD."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Principal Id for user account."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "roles": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 0,
+        "description": "Optional, this value specifies the Azure roles to be assigned. Automatically"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAccount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAccount"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EasyAuthMicrosoftEntraIDAuthInfo",
+    "properties": {
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Application clientId for EasyAuth Microsoft Entra ID."
+      },
+      "secret": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 0,
+        "description": "Application Secret for EasyAuth Microsoft Entra ID."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 1,
+        "description": "The authentication type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/118"
+      },
+      {
+        "$ref": "#/119"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "easyAuthMicrosoftEntraID"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "easyAuthMicrosoftEntraID"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "none"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "dotnet"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "java"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "python"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "go"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "php"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ruby"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "django"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "nodejs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "kafka-springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "jms-springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "dapr"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      },
+      {
+        "$ref": "#/132"
+      },
+      {
+        "$ref": "#/133"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VNetSolution",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "Type of VNet solution."
+      },
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "serviceEndpoint"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "privateLink"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/140"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SecretStore",
+    "properties": {
+      "keyVaultId": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "The key vault id to store secret"
+      },
+      "keyVaultSecretName": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 0,
+        "description": "The key vault secret name to store secret, only valid when storing one secret"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/146"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PublicNetworkSolution",
+    "properties": {
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation(such as firewall rules) when Linker is updating or deleting"
+      },
+      "action": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "Indicates how to apply the connector operations, such as opt out network configuration, opt in configuration."
+      },
+      "firewallRules": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 0,
+        "description": "Describe firewall rules of target service to make sure source application could connect to the target."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/153"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "enable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "optOut"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FirewallRules",
+    "properties": {
+      "ipRanges": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 0,
+        "description": "This value specifies the set of IP addresses or IP address ranges in CIDR form to be included as the allowed list of client IPs for a given database account."
+      },
+      "azureServices": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "Allow Azure services to access the target service if true."
+      },
+      "callerClientIP": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 0,
+        "description": "Allow caller client IP to access the target service if true. the property is used when connecting local application to target service."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "true"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "false"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "true"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "false"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/163"
+      },
+      {
+        "$ref": "#/164"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationInfo",
+    "properties": {
+      "deleteOrUpdateBehavior": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 0,
+        "description": "Indicates whether to clean up previous operation when Linker is updating or deleting"
+      },
+      "action": {
+        "type": {
+          "$ref": "#/173"
+        },
+        "flags": 0,
+        "description": "Indicates how to apply the connector operations, such as opt out network configuration, opt in configuration."
+      },
+      "customizedKeys": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "Optional. A dictionary of default key name and customized key name mapping. If not specified, default key name will be used for generate configurations"
+      },
+      "daprProperties": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 0,
+        "description": "Indicates some additional properties for dapr client type"
+      },
+      "additionalConfigurations": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "A dictionary of additional configurations to be added. Service will auto generate a set of basic configurations and this property is to full fill more customized configurations"
+      },
+      "additionalConnectionStringProperties": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "A dictionary of additional properties to be added in the end of connection string."
+      },
+      "configurationStore": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 0,
+        "description": "An option to store configuration into different place"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForcedCleanup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/169"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "enable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "optOut"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/171"
+      },
+      {
+        "$ref": "#/172"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DaprProperties",
+    "properties": {
+      "version": {
+        "type": {
+          "$ref": "#/176"
+        },
+        "flags": 0,
+        "description": "The dapr component version"
+      },
+      "componentType": {
+        "type": {
+          "$ref": "#/177"
+        },
+        "flags": 0,
+        "description": "The dapr component type"
+      },
+      "secretStoreComponent": {
+        "type": {
+          "$ref": "#/178"
+        },
+        "flags": 0,
+        "description": "The name of a secret store dapr to retrieve secret"
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "Additional dapr metadata"
+      },
+      "scopes": {
+        "type": {
+          "$ref": "#/184"
+        },
+        "flags": 0,
+        "description": "The dapr component scopes"
+      },
+      "runtimeVersion": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 2,
+        "description": "The runtime version supported by the properties"
+      },
+      "bindingComponentDirection": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 2,
+        "description": "The direction supported by the dapr binding component"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DaprMetadata",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Metadata property name."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Metadata property value."
+      },
+      "secretRef": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The secret name where dapr could get value"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the metadata, returned from configuration api"
+      },
+      "required": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 0,
+        "description": "The value indicating whether the metadata is required or not"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "true"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "false"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/179"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "input"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "output"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/186"
+      },
+      {
+        "$ref": "#/187"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/188"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationStore",
+    "properties": {
+      "appConfigurationId": {
+        "type": {
+          "$ref": "#/191"
+        },
+        "flags": 0,
+        "description": "The app configuration id to store configuration"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "createOrUpdate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "createOrUpdate"
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "DryrunPrerequisiteResult",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "basicError": {
+        "$ref": "#/197"
+      },
+      "permissionsMissing": {
+        "$ref": "#/200"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BasicErrorDryrunPrerequisiteResult",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The error code."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The error message."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/199"
+        },
+        "flags": 1,
+        "description": "The type of dryrun result."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "basicError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "basicError"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PermissionsMissingDryrunPrerequisiteResult",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The permission scope"
+      },
+      "permissions": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 0,
+        "description": "The permission list"
+      },
+      "recommendedRole": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The recommended role to resolve permissions missing"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/203"
+        },
+        "flags": 1,
+        "description": "The type of dryrun result."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "permissionsMissing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "permissionsMissing"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/196"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DryrunOperationPreview",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The operation name"
+      },
+      "operationType": {
+        "type": {
+          "$ref": "#/209"
+        },
+        "flags": 0,
+        "description": "The operation type"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the operation"
+      },
+      "action": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The action defined by RBAC, refer https://docs.microsoft.com/azure/role-based-access-control/role-definitions#actions-format"
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The scope of the operation, refer https://docs.microsoft.com/azure/role-based-access-control/scope-overview"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "configConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "configNetwork"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "configAuth"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/206"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/205"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ServiceLinker/dryruns@2024-07-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ServiceLinker/locations/dryruns"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-07-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ServiceLinker/locations/dryruns",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/212"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The properties of the dryrun job."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ServiceLinker/locations/dryruns@2024-07-01-preview",
+    "body": {
+      "$ref": "#/214"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ServiceLinker/linkers"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-07-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ServiceLinker/linkers",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/216"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 1,
+        "description": "The properties of the Linker."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LinkerProperties",
+    "properties": {
+      "targetService": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "The target service properties"
+      },
+      "authInfo": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The authentication type."
+      },
+      "clientType": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 0,
+        "description": "The application client type"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning state."
+      },
+      "vNetSolution": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 0,
+        "description": "The VNet solution."
+      },
+      "secretStore": {
+        "type": {
+          "$ref": "#/235"
+        },
+        "flags": 0,
+        "description": "An option to store secret value in secure place"
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/236"
+        },
+        "flags": 0,
+        "description": "connection scope in source service."
+      },
+      "publicNetworkSolution": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 0,
+        "description": "The network solution."
+      },
+      "configurationInfo": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 0,
+        "description": "The connection information consumed by applications, including secrets, connection strings."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "none"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "dotnet"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "java"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "python"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "go"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "php"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ruby"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "django"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "nodejs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "kafka-springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "jms-springBoot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "dapr"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/220"
+      },
+      {
+        "$ref": "#/221"
+      },
+      {
+        "$ref": "#/222"
+      },
+      {
+        "$ref": "#/223"
+      },
+      {
+        "$ref": "#/224"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/226"
+      },
+      {
+        "$ref": "#/227"
+      },
+      {
+        "$ref": "#/228"
+      },
+      {
+        "$ref": "#/229"
+      },
+      {
+        "$ref": "#/230"
+      },
+      {
+        "$ref": "#/231"
+      },
+      {
+        "$ref": "#/232"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/146"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ServiceLinker/linkers@2024-07-01-preview",
+    "body": {
+      "$ref": "#/218"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ServiceLinker/locations/connectors"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-07-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ServiceLinker/locations/connectors",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/241"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 1,
+        "description": "The properties of the Linker."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ServiceLinker/locations/connectors@2024-07-01-preview",
+    "body": {
+      "$ref": "#/242"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValidateOperationResult",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/272"
+        },
+        "flags": 0,
+        "description": "The validation result detail."
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/273"
+        },
+        "flags": 0,
+        "description": "Validated Linker id."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/274"
+        },
+        "flags": 0,
+        "description": "Validation operation status."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValidateResult",
+    "properties": {
+      "linkerName": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 0,
+        "description": "The linker name."
+      },
+      "isConnectionAvailable": {
+        "type": {
+          "$ref": "#/247"
+        },
+        "flags": 0,
+        "description": "A boolean value indicating whether the connection is available or not"
+      },
+      "reportStartTimeUtc": {
+        "type": {
+          "$ref": "#/248"
+        },
+        "flags": 0,
+        "description": "The start time of the validation report."
+      },
+      "reportEndTimeUtc": {
+        "type": {
+          "$ref": "#/249"
+        },
+        "flags": 0,
+        "description": "The end time of the validation report."
+      },
+      "sourceId": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 0,
+        "description": "The resource id of the Linker source application."
+      },
+      "targetId": {
+        "type": {
+          "$ref": "#/251"
+        },
+        "flags": 0,
+        "description": "The resource Id of target service."
+      },
+      "authType": {
+        "type": {
+          "$ref": "#/261"
+        },
+        "flags": 0,
+        "description": "The authentication type."
+      },
+      "validationDetail": {
+        "type": {
+          "$ref": "#/271"
+        },
+        "flags": 0,
+        "description": "The detail of validation result"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "systemAssignedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAssignedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalSecret"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipalCertificate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "secret"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "accessKey"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userAccount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "easyAuthMicrosoftEntraID"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/252"
+      },
+      {
+        "$ref": "#/253"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      },
+      {
+        "$ref": "#/259"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValidationResultItem",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The validation item name."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/263"
+        },
+        "flags": 0,
+        "description": "The display name of validation item"
+      },
+      "result": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 0,
+        "description": "The result of validation"
+      },
+      "errorMessage": {
+        "type": {
+          "$ref": "#/269"
+        },
+        "flags": 0,
+        "description": "The error message of validation result"
+      },
+      "errorCode": {
+        "type": {
+          "$ref": "#/270"
+        },
+        "flags": 0,
+        "description": "The error code of validation result"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "success"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "failure"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "warning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/264"
+      },
+      {
+        "$ref": "#/265"
+      },
+      {
+        "$ref": "#/266"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/267"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/262"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/245"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validateLinker",
+    "resourceType": "Microsoft.ServiceLinker/linkers",
+    "apiVersion": "2024-07-01-preview",
+    "output": {
+      "$ref": "#/244"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationResult",
+    "properties": {
+      "configurations": {
+        "type": {
+          "$ref": "#/284"
+        },
+        "flags": 0,
+        "description": "The configuration properties for source resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SourceConfiguration",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of setting."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/278"
+        },
+        "flags": 0,
+        "description": "The value of setting"
+      },
+      "configType": {
+        "type": {
+          "$ref": "#/281"
+        },
+        "flags": 2,
+        "description": "The type of setting"
+      },
+      "keyVaultReferenceIdentity": {
+        "type": {
+          "$ref": "#/282"
+        },
+        "flags": 0,
+        "description": "The identity for key vault reference, system or user-assigned managed identity ID"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/283"
+        },
+        "flags": 0,
+        "description": "Descriptive information for the configuration"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KeyVaultSecret"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/279"
+      },
+      {
+        "$ref": "#/280"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/277"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listConfigurations",
+    "resourceType": "Microsoft.ServiceLinker/linkers",
+    "apiVersion": "2024-07-01-preview",
+    "output": {
+      "$ref": "#/276"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateConfigurations",
+    "resourceType": "Microsoft.ServiceLinker/linkers",
+    "apiVersion": "2024-07-01-preview",
+    "output": {
+      "$ref": "#/276"
+    },
+    "input": {
+      "$ref": "#/167"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validate",
+    "resourceType": "Microsoft.ServiceLinker/locations/connectors",
+    "apiVersion": "2024-07-01-preview",
+    "output": {
+      "$ref": "#/244"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateConfigurations",
+    "resourceType": "Microsoft.ServiceLinker/locations/connectors",
+    "apiVersion": "2024-07-01-preview",
+    "output": {
+      "$ref": "#/276"
+    },
+    "input": {
+      "$ref": "#/167"
+    }
+  }
+]
