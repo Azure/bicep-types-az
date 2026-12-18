@@ -13,6 +13,24 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    azurefleet: true,
+    azurelargeinstance: true,
+    azureresiliencemanagement: true,
+    azurestackhci: true,
+    batch: true,
+    billing: true,
+    billingbenefits: true,
+    billingtrust: true,
+    botservice: true,
+    carbon: true,
+    certificateregistration: true,
+    chaos: true,
+    cloudhealth: true,
+    codesigning: true,
+    cognitiveservices: true,
+    communication: true,
+    communitytraining: true,
+    compute: true,
   }
 }
 
