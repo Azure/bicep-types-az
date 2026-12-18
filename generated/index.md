@@ -9538,79 +9538,79 @@
 
 ## microsoft.computelimit
 ### microsoft.computelimit/locations/features
-* **Link**: [2026-03-20](computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationsfeatures2026-03-20)
-* **Link**: [2026-04-30](computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsfeatures2026-04-30)
-* **Link**: [2026-06-01](computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsfeatures2026-06-01)
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsfeatures2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsfeatures2026-07-31)
+* **Link**: [2026-03-20](_tsp/computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationsfeatures2026-03-20)
+* **Link**: [2026-04-30](_tsp/computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsfeatures2026-04-30)
+* **Link**: [2026-06-01](_tsp/computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsfeatures2026-06-01)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsfeatures2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsfeatures2026-07-31)
 
 ### microsoft.computelimit/locations/guestsubscriptions
-* **Link**: [2025-08-15](computelimit/microsoft.computelimit/2025-08-15/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2025-08-15)
-* **Link**: [2026-03-20](computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-03-20)
-* **Link**: [2026-04-30](computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-04-30)
-* **Link**: [2026-06-01](computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-06-01)
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-07-31)
+* **Link**: [2025-08-15](_tsp/computelimit/microsoft.computelimit/2025-08-15/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2025-08-15)
+* **Link**: [2026-03-20](_tsp/computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-03-20)
+* **Link**: [2026-04-30](_tsp/computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-04-30)
+* **Link**: [2026-06-01](_tsp/computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-06-01)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsguestsubscriptions2026-07-31)
 
 ### microsoft.computelimit/locations/sharedlimitcaps
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimitcaps2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimitcaps2026-07-31)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimitcaps2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimitcaps2026-07-31)
 
 ### microsoft.computelimit/locations/sharedlimitcaps/membercapoverrides
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimitcapsmembercapoverrides2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimitcapsmembercapoverrides2026-07-31)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimitcapsmembercapoverrides2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimitcapsmembercapoverrides2026-07-31)
 
 ### microsoft.computelimit/locations/sharedlimits
-* **Link**: [2025-08-15](computelimit/microsoft.computelimit/2025-08-15/types.md#resource-microsoftcomputelimitlocationssharedlimits2025-08-15)
-* **Link**: [2026-03-20](computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-03-20)
-* **Link**: [2026-04-30](computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-04-30)
-* **Link**: [2026-06-01](computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-06-01)
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-07-31)
+* **Link**: [2025-08-15](_tsp/computelimit/microsoft.computelimit/2025-08-15/types.md#resource-microsoftcomputelimitlocationssharedlimits2025-08-15)
+* **Link**: [2026-03-20](_tsp/computelimit/microsoft.computelimit/2026-03-20/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-03-20)
+* **Link**: [2026-04-30](_tsp/computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-04-30)
+* **Link**: [2026-06-01](_tsp/computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-06-01)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationssharedlimits2026-07-31)
 
 ### microsoft.computelimit/locations/trustedhostsubscriptions
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationstrustedhostsubscriptions2026-07-31)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationstrustedhostsubscriptions2026-07-31)
 
 ### microsoft.computelimit/locations/vmfamilies
-* **Link**: [2026-04-30](computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-04-30)
-* **Link**: [2026-06-01](computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-06-01)
-* **Link**: [2026-07-01](computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-07-01)
-* **Link**: [2026-07-31](computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-07-31)
+* **Link**: [2026-04-30](_tsp/computelimit/microsoft.computelimit/2026-04-30/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-04-30)
+* **Link**: [2026-06-01](_tsp/computelimit/microsoft.computelimit/2026-06-01/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-06-01)
+* **Link**: [2026-07-01](_tsp/computelimit/microsoft.computelimit/2026-07-01/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-07-01)
+* **Link**: [2026-07-31](_tsp/computelimit/microsoft.computelimit/2026-07-31/types.md#resource-microsoftcomputelimitlocationsvmfamilies2026-07-31)
 
 ## microsoft.computeschedule
 ### microsoft.computeschedule/scheduledactions
-* **Link**: [2025-04-15-preview](computeschedule_0/microsoft.computeschedule/2025-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactions2025-04-15-preview)
-* **Link**: [2026-01-01-preview](computeschedule_0/microsoft.computeschedule/2026-01-01-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-01-01-preview)
-* **Link**: [2026-03-01-preview](computeschedule_0/microsoft.computeschedule/2026-03-01-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-03-01-preview)
-* **Link**: [2026-04-15-preview](computeschedule_0/microsoft.computeschedule/2026-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-04-15-preview)
+* **Link**: [2025-04-15-preview](_tsp/computeschedule/microsoft.computeschedule/2025-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactions2025-04-15-preview)
+* **Link**: [2026-01-01-preview](_tsp/computeschedule/microsoft.computeschedule/2026-01-01-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-01-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/computeschedule/microsoft.computeschedule/2026-03-01-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-03-01-preview)
+* **Link**: [2026-04-15-preview](_tsp/computeschedule/microsoft.computeschedule/2026-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactions2026-04-15-preview)
 
 ### microsoft.computeschedule/scheduledactions/occurrences
-* **Link**: [2025-04-15-preview](computeschedule_0/microsoft.computeschedule/2025-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2025-04-15-preview)
-* **Link**: [2026-01-01-preview](computeschedule_0/microsoft.computeschedule/2026-01-01-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-01-01-preview)
-* **Link**: [2026-03-01-preview](computeschedule_0/microsoft.computeschedule/2026-03-01-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-03-01-preview)
-* **Link**: [2026-04-15-preview](computeschedule_0/microsoft.computeschedule/2026-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-04-15-preview)
+* **Link**: [2025-04-15-preview](_tsp/computeschedule/microsoft.computeschedule/2025-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2025-04-15-preview)
+* **Link**: [2026-01-01-preview](_tsp/computeschedule/microsoft.computeschedule/2026-01-01-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-01-01-preview)
+* **Link**: [2026-03-01-preview](_tsp/computeschedule/microsoft.computeschedule/2026-03-01-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-03-01-preview)
+* **Link**: [2026-04-15-preview](_tsp/computeschedule/microsoft.computeschedule/2026-04-15-preview/types.md#resource-microsoftcomputeschedulescheduledactionsoccurrences2026-04-15-preview)
 
 ## microsoft.confidentialledger
 ### microsoft.confidentialledger/ledgers
-* **Link**: [2020-12-01-preview](confidentialledger_0/microsoft.confidentialledger/2020-12-01-preview/types.md#resource-microsoftconfidentialledgerledgers2020-12-01-preview)
-* **Link**: [2021-05-13-preview](confidentialledger_0/microsoft.confidentialledger/2021-05-13-preview/types.md#resource-microsoftconfidentialledgerledgers2021-05-13-preview)
-* **Link**: [2022-05-13](confidentialledger_0/microsoft.confidentialledger/2022-05-13/types.md#resource-microsoftconfidentialledgerledgers2022-05-13)
-* **Link**: [2022-09-08-preview](confidentialledger_0/microsoft.confidentialledger/2022-09-08-preview/types.md#resource-microsoftconfidentialledgerledgers2022-09-08-preview)
-* **Link**: [2023-01-26-preview](confidentialledger_0/microsoft.confidentialledger/2023-01-26-preview/types.md#resource-microsoftconfidentialledgerledgers2023-01-26-preview)
-* **Link**: [2023-06-28-preview](confidentialledger_0/microsoft.confidentialledger/2023-06-28-preview/types.md#resource-microsoftconfidentialledgerledgers2023-06-28-preview)
-* **Link**: [2024-07-09-preview](confidentialledger_0/microsoft.confidentialledger/2024-07-09-preview/types.md#resource-microsoftconfidentialledgerledgers2024-07-09-preview)
-* **Link**: [2024-09-19-preview](confidentialledger_0/microsoft.confidentialledger/2024-09-19-preview/types.md#resource-microsoftconfidentialledgerledgers2024-09-19-preview)
-* **Link**: [2025-06-10-preview](confidentialledger_0/microsoft.confidentialledger/2025-06-10-preview/types.md#resource-microsoftconfidentialledgerledgers2025-06-10-preview)
-* **Link**: [2026-02-23](confidentialledger_0/microsoft.confidentialledger/2026-02-23/types.md#resource-microsoftconfidentialledgerledgers2026-02-23)
-* **Link**: [2026-05-22-preview](confidentialledger_0/microsoft.confidentialledger/2026-05-22-preview/types.md#resource-microsoftconfidentialledgerledgers2026-05-22-preview)
+* **Link**: [2020-12-01-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2020-12-01-preview/types.md#resource-microsoftconfidentialledgerledgers2020-12-01-preview)
+* **Link**: [2021-05-13-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2021-05-13-preview/types.md#resource-microsoftconfidentialledgerledgers2021-05-13-preview)
+* **Link**: [2022-05-13](_legacy/confidentialledger_0/microsoft.confidentialledger/2022-05-13/types.md#resource-microsoftconfidentialledgerledgers2022-05-13)
+* **Link**: [2022-09-08-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2022-09-08-preview/types.md#resource-microsoftconfidentialledgerledgers2022-09-08-preview)
+* **Link**: [2023-01-26-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2023-01-26-preview/types.md#resource-microsoftconfidentialledgerledgers2023-01-26-preview)
+* **Link**: [2023-06-28-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2023-06-28-preview/types.md#resource-microsoftconfidentialledgerledgers2023-06-28-preview)
+* **Link**: [2024-07-09-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2024-07-09-preview/types.md#resource-microsoftconfidentialledgerledgers2024-07-09-preview)
+* **Link**: [2024-09-19-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2024-09-19-preview/types.md#resource-microsoftconfidentialledgerledgers2024-09-19-preview)
+* **Link**: [2025-06-10-preview](_tsp/confidentialledger/microsoft.confidentialledger/2025-06-10-preview/types.md#resource-microsoftconfidentialledgerledgers2025-06-10-preview)
+* **Link**: [2026-02-23](_tsp/confidentialledger/microsoft.confidentialledger/2026-02-23/types.md#resource-microsoftconfidentialledgerledgers2026-02-23)
+* **Link**: [2026-05-22-preview](_tsp/confidentialledger/microsoft.confidentialledger/2026-05-22-preview/types.md#resource-microsoftconfidentialledgerledgers2026-05-22-preview)
 
 ### microsoft.confidentialledger/managedccfs
-* **Link**: [2022-09-08-preview](confidentialledger_0/microsoft.confidentialledger/2022-09-08-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2022-09-08-preview)
-* **Link**: [2023-01-26-preview](confidentialledger_0/microsoft.confidentialledger/2023-01-26-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2023-01-26-preview)
-* **Link**: [2023-06-28-preview](confidentialledger_0/microsoft.confidentialledger/2023-06-28-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2023-06-28-preview)
-* **Link**: [2024-07-09-preview](confidentialledger_0/microsoft.confidentialledger/2024-07-09-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2024-07-09-preview)
-* **Link**: [2024-09-19-preview](confidentialledger_0/microsoft.confidentialledger/2024-09-19-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2024-09-19-preview)
-* **Link**: [2025-06-10-preview](confidentialledger_0/microsoft.confidentialledger/2025-06-10-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2025-06-10-preview)
+* **Link**: [2022-09-08-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2022-09-08-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2022-09-08-preview)
+* **Link**: [2023-01-26-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2023-01-26-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2023-01-26-preview)
+* **Link**: [2023-06-28-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2023-06-28-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2023-06-28-preview)
+* **Link**: [2024-07-09-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2024-07-09-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2024-07-09-preview)
+* **Link**: [2024-09-19-preview](_legacy/confidentialledger_0/microsoft.confidentialledger/2024-09-19-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2024-09-19-preview)
+* **Link**: [2025-06-10-preview](_tsp/confidentialledger/microsoft.confidentialledger/2025-06-10-preview/types.md#resource-microsoftconfidentialledgermanagedccfs2025-06-10-preview)
 
 ## microsoft.confluent
 ### microsoft.confluent/agreements
@@ -9693,30 +9693,30 @@
 
 ## microsoft.connectedcache
 ### microsoft.connectedcache/cachenodes
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcachecachenodes2023-05-01-preview)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcachecachenodes2023-05-01-preview)
 
 ### microsoft.connectedcache/enterprisecustomers
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisecustomers2023-05-01-preview)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisecustomers2023-05-01-preview)
 
 ### microsoft.connectedcache/enterprisemcccustomers
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2023-05-01-preview)
-* **Link**: [2024-11-30-preview](connectedcache_0/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2024-11-30-preview)
-* **Link**: [2026-06-01](connectedcache_0/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2026-06-01)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2023-05-01-preview)
+* **Link**: [2024-11-30-preview](_tsp/connectedcache/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2024-11-30-preview)
+* **Link**: [2026-06-01](_tsp/connectedcache/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheenterprisemcccustomers2026-06-01)
 
 ### microsoft.connectedcache/enterprisemcccustomers/enterprisemcccachenodes
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2023-05-01-preview)
-* **Link**: [2024-11-30-preview](connectedcache_0/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2024-11-30-preview)
-* **Link**: [2026-06-01](connectedcache_0/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2026-06-01)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2023-05-01-preview)
+* **Link**: [2024-11-30-preview](_tsp/connectedcache/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2024-11-30-preview)
+* **Link**: [2026-06-01](_tsp/connectedcache/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheenterprisemcccustomersenterprisemcccachenodes2026-06-01)
 
 ### microsoft.connectedcache/ispcustomers
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheispcustomers2023-05-01-preview)
-* **Link**: [2024-11-30-preview](connectedcache_0/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheispcustomers2024-11-30-preview)
-* **Link**: [2026-06-01](connectedcache_0/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheispcustomers2026-06-01)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheispcustomers2023-05-01-preview)
+* **Link**: [2024-11-30-preview](_tsp/connectedcache/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheispcustomers2024-11-30-preview)
+* **Link**: [2026-06-01](_tsp/connectedcache/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheispcustomers2026-06-01)
 
 ### microsoft.connectedcache/ispcustomers/ispcachenodes
-* **Link**: [2023-05-01-preview](connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2023-05-01-preview)
-* **Link**: [2024-11-30-preview](connectedcache_0/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2024-11-30-preview)
-* **Link**: [2026-06-01](connectedcache_0/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2026-06-01)
+* **Link**: [2023-05-01-preview](_tsp/connectedcache/microsoft.connectedcache/2023-05-01-preview/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2023-05-01-preview)
+* **Link**: [2024-11-30-preview](_tsp/connectedcache/microsoft.connectedcache/2024-11-30-preview/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2024-11-30-preview)
+* **Link**: [2026-06-01](_tsp/connectedcache/microsoft.connectedcache/2026-06-01/types.md#resource-microsoftconnectedcacheispcustomersispcachenodes2026-06-01)
 
 ## microsoft.connectedvmwarevsphere
 ### microsoft.connectedvmwarevsphere/clusters
@@ -11828,78 +11828,78 @@
 
 ## microsoft.dashboard
 ### microsoft.dashboard/dashboards
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboarddashboards2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboarddashboards2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboarddashboards2025-09-01-preview)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboarddashboards2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboarddashboards2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboarddashboards2025-09-01-preview)
 
 ### microsoft.dashboard/dashboards/dashboarddefinitions
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboarddashboardsdashboarddefinitions2025-09-01-preview)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboarddashboardsdashboarddefinitions2025-09-01-preview)
 
 ### microsoft.dashboard/grafana
-* **Link**: [2021-09-01-preview](dashboard_0/microsoft.dashboard/2021-09-01-preview/types.md#resource-microsoftdashboardgrafana2021-09-01-preview)
-* **Link**: [2022-05-01-preview](dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafana2022-05-01-preview)
-* **Link**: [2022-08-01](dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafana2022-08-01)
-* **Link**: [2022-10-01-preview](dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafana2022-10-01-preview)
-* **Link**: [2023-09-01](dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafana2023-09-01)
-* **Link**: [2023-10-01-preview](dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafana2023-10-01-preview)
-* **Link**: [2024-10-01](dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafana2024-10-01)
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafana2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafana2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafana2025-09-01-preview)
+* **Link**: [2021-09-01-preview](_legacy/dashboard_0/microsoft.dashboard/2021-09-01-preview/types.md#resource-microsoftdashboardgrafana2021-09-01-preview)
+* **Link**: [2022-05-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafana2022-05-01-preview)
+* **Link**: [2022-08-01](_legacy/dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafana2022-08-01)
+* **Link**: [2022-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafana2022-10-01-preview)
+* **Link**: [2023-09-01](_legacy/dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafana2023-09-01)
+* **Link**: [2023-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafana2023-10-01-preview)
+* **Link**: [2024-10-01](_legacy/dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafana2024-10-01)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafana2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafana2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafana2025-09-01-preview)
 
 ### microsoft.dashboard/grafana/integrationfabrics
-* **Link**: [2023-10-01-preview](dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2023-10-01-preview)
-* **Link**: [2024-10-01](dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2024-10-01)
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2025-09-01-preview)
+* **Link**: [2023-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2023-10-01-preview)
+* **Link**: [2024-10-01](_legacy/dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2024-10-01)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaintegrationfabrics2025-09-01-preview)
 
 ### microsoft.dashboard/grafana/managedprivateendpoints
-* **Link**: [2022-10-01-preview](dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2022-10-01-preview)
-* **Link**: [2023-09-01](dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2023-09-01)
-* **Link**: [2023-10-01-preview](dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2023-10-01-preview)
-* **Link**: [2024-10-01](dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2024-10-01)
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2025-09-01-preview)
+* **Link**: [2022-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2022-10-01-preview)
+* **Link**: [2023-09-01](_legacy/dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2023-09-01)
+* **Link**: [2023-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2023-10-01-preview)
+* **Link**: [2024-10-01](_legacy/dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2024-10-01)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanamanagedprivateendpoints2025-09-01-preview)
 
 ### microsoft.dashboard/grafana/privateendpointconnections
-* **Link**: [2022-05-01-preview](dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-05-01-preview)
-* **Link**: [2022-08-01](dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-08-01)
-* **Link**: [2022-10-01-preview](dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-10-01-preview)
-* **Link**: [2023-09-01](dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2023-09-01)
-* **Link**: [2023-10-01-preview](dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2023-10-01-preview)
-* **Link**: [2024-10-01](dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2024-10-01)
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2025-09-01-preview)
+* **Link**: [2022-05-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-05-01-preview)
+* **Link**: [2022-08-01](_legacy/dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-08-01)
+* **Link**: [2022-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2022-10-01-preview)
+* **Link**: [2023-09-01](_legacy/dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2023-09-01)
+* **Link**: [2023-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2023-10-01-preview)
+* **Link**: [2024-10-01](_legacy/dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2024-10-01)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaprivateendpointconnections2025-09-01-preview)
 
 ### microsoft.dashboard/grafana/privatelinkresources
-* **Link**: [2022-05-01-preview](dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-05-01-preview)
-* **Link**: [2022-08-01](dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-08-01)
-* **Link**: [2022-10-01-preview](dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-10-01-preview)
-* **Link**: [2023-09-01](dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2023-09-01)
-* **Link**: [2023-10-01-preview](dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2023-10-01-preview)
-* **Link**: [2024-10-01](dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2024-10-01)
-* **Link**: [2024-11-01-preview](dashboard_0/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2024-11-01-preview)
-* **Link**: [2025-08-01](dashboard_0/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2025-08-01)
-* **Link**: [2025-09-01-preview](dashboard_0/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2025-09-01-preview)
+* **Link**: [2022-05-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-05-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-05-01-preview)
+* **Link**: [2022-08-01](_legacy/dashboard_0/microsoft.dashboard/2022-08-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-08-01)
+* **Link**: [2022-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2022-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2022-10-01-preview)
+* **Link**: [2023-09-01](_legacy/dashboard_0/microsoft.dashboard/2023-09-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2023-09-01)
+* **Link**: [2023-10-01-preview](_legacy/dashboard_0/microsoft.dashboard/2023-10-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2023-10-01-preview)
+* **Link**: [2024-10-01](_legacy/dashboard_0/microsoft.dashboard/2024-10-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2024-10-01)
+* **Link**: [2024-11-01-preview](_tsp/dashboard/microsoft.dashboard/2024-11-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2024-11-01-preview)
+* **Link**: [2025-08-01](_tsp/dashboard/microsoft.dashboard/2025-08-01/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2025-08-01)
+* **Link**: [2025-09-01-preview](_tsp/dashboard/microsoft.dashboard/2025-09-01-preview/types.md#resource-microsoftdashboardgrafanaprivatelinkresources2025-09-01-preview)
 
 ## microsoft.databasefleetmanager
 ### microsoft.databasefleetmanager/fleets
-* **Link**: [2025-02-01-preview](databasefleetmanager_0/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleets2025-02-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleets2025-02-01-preview)
 
 ### microsoft.databasefleetmanager/fleets/fleetspaces
-* **Link**: [2025-02-01-preview](databasefleetmanager_0/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspaces2025-02-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspaces2025-02-01-preview)
 
 ### microsoft.databasefleetmanager/fleets/fleetspaces/databases
-* **Link**: [2025-02-01-preview](databasefleetmanager_0/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspacesdatabases2025-02-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspacesdatabases2025-02-01-preview)
 
 ### microsoft.databasefleetmanager/fleets/fleetspaces/firewallrules
-* **Link**: [2025-02-01-preview](databasefleetmanager_0/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspacesfirewallrules2025-02-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetsfleetspacesfirewallrules2025-02-01-preview)
 
 ### microsoft.databasefleetmanager/fleets/tiers
-* **Link**: [2025-02-01-preview](databasefleetmanager_0/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetstiers2025-02-01-preview)
+* **Link**: [2025-02-01-preview](_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.md#resource-microsoftdatabasefleetmanagerfleetstiers2025-02-01-preview)
 
 ## microsoft.databasewatcher
 ### microsoft.databasewatcher/watchers
@@ -12266,65 +12266,65 @@
 
 ## microsoft.databricks
 ### microsoft.databricks/accessconnectors
-* **Link**: [2022-04-01-preview](databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2022-04-01-preview)
-* **Link**: [2022-10-01-preview](databricks/microsoft.databricks/2022-10-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2022-10-01-preview)
-* **Link**: [2023-05-01](databricks/microsoft.databricks/2023-05-01/types.md#resource-microsoftdatabricksaccessconnectors2023-05-01)
-* **Link**: [2024-05-01](databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksaccessconnectors2024-05-01)
-* **Link**: [2024-09-01-preview](databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2024-09-01-preview)
-* **Link**: [2025-03-01-preview](databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-03-01-preview)
-* **Link**: [2025-08-01-preview](databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-08-01-preview)
-* **Link**: [2025-10-01-preview](databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-10-01-preview)
-* **Link**: [2026-01-01](databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksaccessconnectors2026-01-01)
+* **Link**: [2022-04-01-preview](_legacy/databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2022-04-01-preview)
+* **Link**: [2022-10-01-preview](_legacy/databricks/microsoft.databricks/2022-10-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2022-10-01-preview)
+* **Link**: [2023-05-01](_legacy/databricks/microsoft.databricks/2023-05-01/types.md#resource-microsoftdatabricksaccessconnectors2023-05-01)
+* **Link**: [2024-05-01](_legacy/databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksaccessconnectors2024-05-01)
+* **Link**: [2024-09-01-preview](_legacy/databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2024-09-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-03-01-preview)
+* **Link**: [2025-08-01-preview](_legacy/databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-08-01-preview)
+* **Link**: [2025-10-01-preview](_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksaccessconnectors2025-10-01-preview)
+* **Link**: [2026-01-01](_tsp/databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksaccessconnectors2026-01-01)
 
 ### microsoft.databricks/workspaces
-* **Link**: [2018-04-01](databricks/microsoft.databricks/2018-04-01/types.md#resource-microsoftdatabricksworkspaces2018-04-01)
-* **Link**: [2021-04-01-preview](databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspaces2021-04-01-preview)
-* **Link**: [2022-04-01-preview](databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspaces2022-04-01-preview)
-* **Link**: [2023-02-01](databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspaces2023-02-01)
-* **Link**: [2023-09-15-preview](databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspaces2023-09-15-preview)
-* **Link**: [2024-05-01](databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspaces2024-05-01)
-* **Link**: [2024-09-01-preview](databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspaces2024-09-01-preview)
-* **Link**: [2025-03-01-preview](databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-03-01-preview)
-* **Link**: [2025-08-01-preview](databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-08-01-preview)
-* **Link**: [2025-10-01-preview](databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-10-01-preview)
-* **Link**: [2026-01-01](databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspaces2026-01-01)
+* **Link**: [2018-04-01](_legacy/databricks/microsoft.databricks/2018-04-01/types.md#resource-microsoftdatabricksworkspaces2018-04-01)
+* **Link**: [2021-04-01-preview](_legacy/databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspaces2021-04-01-preview)
+* **Link**: [2022-04-01-preview](_legacy/databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspaces2022-04-01-preview)
+* **Link**: [2023-02-01](_legacy/databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspaces2023-02-01)
+* **Link**: [2023-09-15-preview](_legacy/databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspaces2023-09-15-preview)
+* **Link**: [2024-05-01](_legacy/databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspaces2024-05-01)
+* **Link**: [2024-09-01-preview](_legacy/databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspaces2024-09-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-03-01-preview)
+* **Link**: [2025-08-01-preview](_legacy/databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-08-01-preview)
+* **Link**: [2025-10-01-preview](_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspaces2025-10-01-preview)
+* **Link**: [2026-01-01](_tsp/databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspaces2026-01-01)
 
 ### microsoft.databricks/workspaces/privateendpointconnections
-* **Link**: [2021-04-01-preview](databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2021-04-01-preview)
-* **Link**: [2022-04-01-preview](databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2022-04-01-preview)
-* **Link**: [2023-02-01](databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2023-02-01)
-* **Link**: [2023-09-15-preview](databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2023-09-15-preview)
-* **Link**: [2024-05-01](databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2024-05-01)
-* **Link**: [2024-09-01-preview](databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2024-09-01-preview)
-* **Link**: [2025-03-01-preview](databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-03-01-preview)
-* **Link**: [2025-08-01-preview](databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-08-01-preview)
-* **Link**: [2025-10-01-preview](databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-10-01-preview)
-* **Link**: [2026-01-01](databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2026-01-01)
+* **Link**: [2021-04-01-preview](_legacy/databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2021-04-01-preview)
+* **Link**: [2022-04-01-preview](_legacy/databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2022-04-01-preview)
+* **Link**: [2023-02-01](_legacy/databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2023-02-01)
+* **Link**: [2023-09-15-preview](_legacy/databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2023-09-15-preview)
+* **Link**: [2024-05-01](_legacy/databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2024-05-01)
+* **Link**: [2024-09-01-preview](_legacy/databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2024-09-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-03-01-preview)
+* **Link**: [2025-08-01-preview](_legacy/databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-08-01-preview)
+* **Link**: [2025-10-01-preview](_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2025-10-01-preview)
+* **Link**: [2026-01-01](_tsp/databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesprivateendpointconnections2026-01-01)
 
 ### microsoft.databricks/workspaces/privatelinkresources
-* **Link**: [2021-04-01-preview](databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2021-04-01-preview)
-* **Link**: [2022-04-01-preview](databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2022-04-01-preview)
-* **Link**: [2023-02-01](databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2023-02-01)
-* **Link**: [2023-09-15-preview](databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2023-09-15-preview)
-* **Link**: [2024-05-01](databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2024-05-01)
-* **Link**: [2024-09-01-preview](databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2024-09-01-preview)
-* **Link**: [2025-03-01-preview](databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-03-01-preview)
-* **Link**: [2025-08-01-preview](databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-08-01-preview)
-* **Link**: [2025-10-01-preview](databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-10-01-preview)
-* **Link**: [2026-01-01](databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2026-01-01)
+* **Link**: [2021-04-01-preview](_legacy/databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2021-04-01-preview)
+* **Link**: [2022-04-01-preview](_legacy/databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2022-04-01-preview)
+* **Link**: [2023-02-01](_legacy/databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2023-02-01)
+* **Link**: [2023-09-15-preview](_legacy/databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2023-09-15-preview)
+* **Link**: [2024-05-01](_legacy/databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2024-05-01)
+* **Link**: [2024-09-01-preview](_legacy/databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2024-09-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-03-01-preview)
+* **Link**: [2025-08-01-preview](_legacy/databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-08-01-preview)
+* **Link**: [2025-10-01-preview](_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2025-10-01-preview)
+* **Link**: [2026-01-01](_tsp/databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesprivatelinkresources2026-01-01)
 
 ### microsoft.databricks/workspaces/virtualnetworkpeerings
-* **Link**: [2018-04-01](databricks/microsoft.databricks/2018-04-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2018-04-01)
-* **Link**: [2021-04-01-preview](databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2021-04-01-preview)
-* **Link**: [2022-04-01-preview](databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2022-04-01-preview)
-* **Link**: [2023-02-01](databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2023-02-01)
-* **Link**: [2023-09-15-preview](databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2023-09-15-preview)
-* **Link**: [2024-05-01](databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2024-05-01)
-* **Link**: [2024-09-01-preview](databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2024-09-01-preview)
-* **Link**: [2025-03-01-preview](databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-03-01-preview)
-* **Link**: [2025-08-01-preview](databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-08-01-preview)
-* **Link**: [2025-10-01-preview](databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-10-01-preview)
-* **Link**: [2026-01-01](databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2026-01-01)
+* **Link**: [2018-04-01](_legacy/databricks/microsoft.databricks/2018-04-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2018-04-01)
+* **Link**: [2021-04-01-preview](_legacy/databricks/microsoft.databricks/2021-04-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2021-04-01-preview)
+* **Link**: [2022-04-01-preview](_legacy/databricks/microsoft.databricks/2022-04-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2022-04-01-preview)
+* **Link**: [2023-02-01](_legacy/databricks/microsoft.databricks/2023-02-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2023-02-01)
+* **Link**: [2023-09-15-preview](_legacy/databricks/microsoft.databricks/2023-09-15-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2023-09-15-preview)
+* **Link**: [2024-05-01](_legacy/databricks/microsoft.databricks/2024-05-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2024-05-01)
+* **Link**: [2024-09-01-preview](_legacy/databricks/microsoft.databricks/2024-09-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2024-09-01-preview)
+* **Link**: [2025-03-01-preview](_legacy/databricks/microsoft.databricks/2025-03-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-03-01-preview)
+* **Link**: [2025-08-01-preview](_legacy/databricks/microsoft.databricks/2025-08-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-08-01-preview)
+* **Link**: [2025-10-01-preview](_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2025-10-01-preview)
+* **Link**: [2026-01-01](_tsp/databricks/microsoft.databricks/2026-01-01/types.md#resource-microsoftdatabricksworkspacesvirtualnetworkpeerings2026-01-01)
 
 ## microsoft.datacatalog
 ### microsoft.datacatalog/catalogs

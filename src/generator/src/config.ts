@@ -13,6 +13,13 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    computelimit: true,
+    computeschedule: true,
+    confidentialledger: true,
+    connectedcache: true,
+    dashboard: true,
+    databasefleetmanager: true,
+    databricks: true,
   }
 }
 
