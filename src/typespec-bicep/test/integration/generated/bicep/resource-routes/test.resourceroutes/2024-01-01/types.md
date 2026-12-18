@@ -56,6 +56,30 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.ResourceRoutes/locations/versions' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.ResourceRoutes/policyOwners@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **location**: string (Required): The geo-location where the resource lives
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ActionPayload](#actionpayload): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
+* **type**: 'Test.ResourceRoutes/policyOwners' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Test.ResourceRoutes/policyOwners/policies@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ActionPayload](#actionpayload): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/policyOwners/policies' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Function exportData (Test.ResourceRoutes/hubs@2024-01-01)
 * **Resource**: Test.ResourceRoutes/hubs
 * **ApiVersion**: 2024-01-01
