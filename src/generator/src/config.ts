@@ -13,6 +13,20 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    advisor: true,
+    aiinfraoptimization: true,
+    alertsmanagement: true,
+    anyscale: true,
+    apicenter: true,
+    appcomplianceautomation: true,
+    appconfiguration: true,
+    attestation: true,
+    awsconnector: true,
+    'azure-kusto': true,
+    'azure-native-integrations': true,
+    azurearcdata: true,
+    azuredatatransfer: true,
+    azuredependencymap: true,
   }
 }
 

@@ -39,6 +39,7 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 | PATCH-only resources were marked writable; POST `createOrUpdate` operations were misclassified as writes | Require `verb === "put"` for write operations (`isWriteOperation`), making PATCH-only resources read-only and POST `createOrUpdate` an action | Fixed in #2942 |
 | Constant-name child resources, multi-parent / alternate collection paths, singleton lifecycle routes, and `@parentResource` chains were missed or leaked across sibling types | Updated `resolvedRepresentsModel` and per-type `buildResourcePaths`, processing resources with resolved matches before fallbacks | Fixed in #2942 |
 | PUT-only alias sub-resources, `@customAzureResource` models, ARM envelope GET-only routes, and non-ARM-resource PUT routes (e.g. Key Vault `accessPolicies`) were dropped | Added explicit discovery passes for each pattern | Fixed in #2942 |
+| Non-ARM-resource PUT routes for the same type at several scopes (e.g. `Microsoft.Advisor/configurations` at subscription and resource group) emitted only the first route's writable scope | Use the scopes aggregated across all routes for the type | Fixed in #2942 |
 | Data-plane services (without `@armProviderNamespace`) emitted `Azure.Core` actions as ARM functions | Skip action discovery when `serviceProviderNamespace` is absent | Fixed in #2942 |
 | Actions were emitted under TypeSpec operation names instead of route action names, or missed when namespace-level, nested, bare-routed, duplicated, or on non-deployable resources | Use route action names and provider namespaces; emit namespace-level, nested, non-deployable, and remaining unresolved POST actions while skipping collection actions, parameterized segments, and `microsoft.thiswillbereplaced` | Fixed in #2942 |
 
@@ -87,14 +88,14 @@ These were skipped in batches that did not have another batch's emitter fix. Re-
 
 | Base path | Batch PR | Original reason | Related #2942 fix | Status |
 | --- | --- | --- | --- | --- |
-| `advisor` | #2936 | Missing `configurations` resource and `generateRecommendations`/`predict` provider functions | Action discovery & resource discovery | Needs re-test after #2942 |
-| `apimanagement` | #2936 | `aigateways`, `privateEndpointConnections`/`privateLinkResources` skipped (name type); 17 resources missing | Library-namespace discovery & multi-project merge | Needs re-test after #2942 |
-| `app` | #2936 | Missing `detectorProperties`, containerApps `start`/`stop`, provider functions, `privateLinkResources@2026-07-01` | Library-namespace discovery, actions & multi-project merge | Needs re-test after #2942 |
-| `appcomplianceautomation` | #2936 | 6 provider-level functions missing | Provider action discovery | Needs re-test after #2942 |
-| `appconfiguration` | #2936 | Missing `snapshots`, `locations` `checkNameAvailability`, NSP `reconcile` | Location-scoped & resource action discovery | Needs re-test after #2942 |
-| `attestation` | #2936 | Missing `privateEndpointConnections@2021-06-01` (name type) | Library-namespace resource discovery | Needs re-test after #2942 |
-| `authorization` | #2936 | Missing accessReview actions and `roleDefinitions@2022-04-01` | Action discovery, unified scopes & multi-project merge | Needs re-test after #2942 |
-| `azure-native-integrations` | #2936 | Missing `activateSaaS` provider function | Provider action discovery | Needs re-test after #2942 |
+| `advisor` | #2936 | Missing `configurations` resource and `generateRecommendations`/`predict` provider functions | Action discovery & resource discovery | Migrated in #2936 |
+| `apimanagement` | #2936 | `aigateways`, `privateEndpointConnections`/`privateLinkResources` skipped (name type); 17 resources missing | Library-namespace discovery & multi-project merge | Re-tested in #2936: still missing `service/notifications/recipientEmails` and `recipientUsers` at `2025-09-01-preview` |
+| `app` | #2936 | Missing `detectorProperties`, containerApps `start`/`stop`, provider functions, `privateLinkResources@2026-07-01` | Library-namespace discovery, actions & multi-project merge | Re-tested in #2936: still missing `containerApps/detectorProperties`, `containerApps/detectorProperties/revisions`, and `managedEnvironments/detectorProperties` at `2025-10-02-preview`, `2026-01-01`, `2026-03-02-preview`, and `2026-07-01` |
+| `appcomplianceautomation` | #2936 | 6 provider-level functions missing | Provider action discovery | Migrated in #2936 |
+| `appconfiguration` | #2936 | Missing `snapshots`, `locations` `checkNameAvailability`, NSP `reconcile` | Location-scoped & resource action discovery | Migrated in #2936 |
+| `attestation` | #2936 | Missing `privateEndpointConnections@2021-06-01` (name type) | Library-namespace resource discovery | Migrated in #2936 |
+| `authorization` | #2936 | Missing accessReview actions and `roleDefinitions@2022-04-01` | Action discovery, unified scopes & multi-project merge | Re-tested in #2936: still missing `roleDefinitions` and `roleAssignments` at `2015-07-01`, and `roleDefinitions` at `2022-04-01` |
+| `azure-native-integrations` | #2936 | Missing `activateSaaS` provider function | Provider action discovery | Migrated in #2936 |
 | `confluent` | #2931 | Agreements and 74 organization access/validation functions missing | Action & resource discovery | Needs re-test after #2942 |
 | `consumption` | #2931 | Budget, Credits, and Price Sheet scopes narrowed | Unified `getScopeFromPath` (`{scope}` → `All`) | Needs re-test after #2942 |
 | `datadog` | #2931 | Agreements and `activateSaaS` provider function missing | Provider action discovery | Needs re-test after #2942 |
@@ -123,9 +124,9 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 
 | Base path | Batch PR | Issue | Category | Status |
 | --- | --- | --- | --- | --- |
-| `applicationinsights` | #2936 | Missing `workbooks/revisions@2023-06-01` | Resource discovery / spec coverage | Open |
-| `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23` | Resource discovery / spec coverage | Open |
-| `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Open |
+| `applicationinsights` | #2936 | Missing `workbooks/revisions@2023-06-01`; after #2942, `2015-05-01` is still missing `components`, `webtests`, `workbooks`, `myworkbooks`, `analyticsItems`, and `myAnalyticsItems` | Resource discovery / spec coverage | Open |
+| `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23`; after #2942, only `runbooks/draft` is still missing | Resource discovery / spec coverage | Open |
+| `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Migrated in #2936 (fixed by #2942) |
 | `computebulkactions` | #2931 | Cannot determine name type for `launchBulkInstancesOperations`; no ARM resource indexed | Name-type resolution | Open |
 | `containerinstance` | #2931 | Container groups, profile revisions, and container actions disappear (35 removed entries) | Resource/action discovery | Open |
 | `databox` | #2931 | Missing `availableSkus`, newly required job properties, narrower `validateAddress` enum | Spec diff / action discovery | Open |
