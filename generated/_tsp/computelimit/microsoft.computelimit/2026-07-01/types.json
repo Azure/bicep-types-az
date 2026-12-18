@@ -439,7 +439,7 @@
         "type": {
           "$ref": "#/37"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -575,7 +575,7 @@
         "type": {
           "$ref": "#/49"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -920,7 +920,7 @@
       },
       "percentComplete": {
         "type": {
-          "$ref": "#/28"
+          "$ref": "#/77"
         },
         "flags": 0,
         "description": "Percent of the operation that is complete."
@@ -941,14 +941,14 @@
       },
       "operations": {
         "type": {
-          "$ref": "#/77"
+          "$ref": "#/78"
         },
         "flags": 0,
         "description": "The operations list."
       },
       "error": {
         "type": {
-          "$ref": "#/78"
+          "$ref": "#/79"
         },
         "flags": 0,
         "description": "If present, details of the operation error."
@@ -961,6 +961,11 @@
         "description": "Fully qualified ID of the resource against which the original async operation was started."
       }
     }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
   },
   {
     "$type": "ArrayType",
@@ -995,14 +1000,14 @@
       },
       "details": {
         "type": {
-          "$ref": "#/79"
+          "$ref": "#/80"
         },
         "flags": 2,
         "description": "The error details."
       },
       "additionalInfo": {
         "type": {
-          "$ref": "#/82"
+          "$ref": "#/83"
         },
         "flags": 2,
         "description": "The error additional info."
@@ -1012,7 +1017,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/78"
+      "$ref": "#/79"
     }
   },
   {
@@ -1028,7 +1033,7 @@
       },
       "info": {
         "type": {
-          "$ref": "#/81"
+          "$ref": "#/82"
         },
         "flags": 2,
         "description": "The additional info."
@@ -1041,7 +1046,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/80"
+      "$ref": "#/81"
     }
   },
   {
@@ -1071,7 +1076,7 @@
     "properties": {
       "memberCapOverrides": {
         "type": {
-          "$ref": "#/87"
+          "$ref": "#/88"
         },
         "flags": 1,
         "description": "The full set of per-member cap overrides to persist for this resource.\nThis call replaces the existing set entirely; supply an empty array\n(`[]`) to clear all overrides."
@@ -1101,7 +1106,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/86"
+      "$ref": "#/87"
     }
   },
   {
@@ -1110,7 +1115,7 @@
     "properties": {
       "memberCapOverrides": {
         "type": {
-          "$ref": "#/89"
+          "$ref": "#/90"
         },
         "flags": 1,
         "description": "The per-member cap overrides as persisted after the action completed."
@@ -1120,7 +1125,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/86"
+      "$ref": "#/87"
     }
   },
   {
@@ -1129,10 +1134,10 @@
     "resourceType": "Microsoft.ComputeLimit/locations/sharedLimitCaps",
     "apiVersion": "2026-07-01",
     "output": {
-      "$ref": "#/88"
+      "$ref": "#/89"
     },
     "input": {
-      "$ref": "#/85"
+      "$ref": "#/86"
     }
   }
 ]

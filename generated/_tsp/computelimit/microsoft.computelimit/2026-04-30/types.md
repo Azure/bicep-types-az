@@ -7,7 +7,7 @@
 * **apiVersion**: '2026-04-30' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[a-zA-Z0-9-]{3,24}$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [FeatureProperties](#featureproperties): The resource-specific properties for this resource.
+* **properties**: [FeatureProperties](#featureproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.ComputeLimit/locations/features' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -40,7 +40,7 @@
 * **apiVersion**: '2026-04-30' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[a-zA-Z0-9-]{3,24}$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [VmFamilyProperties](#vmfamilyproperties): The resource-specific properties for this resource.
+* **properties**: [VmFamilyProperties](#vmfamilyproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.ComputeLimit/locations/vmFamilies' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -88,7 +88,7 @@
 * **id**: string: Fully qualified ID for the async operation.
 * **name**: string: Name of the async operation.
 * **operations**: [OperationStatusResult](#operationstatusresult)[]: The operations list.
-* **percentComplete**: int: Percent of the operation that is complete.
+* **percentComplete**: int {minValue: 0, maxValue: 100}: Percent of the operation that is complete.
 * **resourceId**: string (ReadOnly): Fully qualified ID of the resource against which the original async operation was started.
 * **startTime**: string: The start time of the operation.
 * **status**: string (Required): Operation status.

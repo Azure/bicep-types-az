@@ -439,7 +439,7 @@
         "type": {
           "$ref": "#/37"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -551,7 +551,7 @@
       },
       "percentComplete": {
         "type": {
-          "$ref": "#/28"
+          "$ref": "#/47"
         },
         "flags": 0,
         "description": "Percent of the operation that is complete."
@@ -572,14 +572,14 @@
       },
       "operations": {
         "type": {
-          "$ref": "#/47"
+          "$ref": "#/48"
         },
         "flags": 0,
         "description": "The operations list."
       },
       "error": {
         "type": {
-          "$ref": "#/48"
+          "$ref": "#/49"
         },
         "flags": 0,
         "description": "If present, details of the operation error."
@@ -592,6 +592,11 @@
         "description": "Fully qualified ID of the resource against which the original async operation was started."
       }
     }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
   },
   {
     "$type": "ArrayType",
@@ -626,14 +631,14 @@
       },
       "details": {
         "type": {
-          "$ref": "#/49"
+          "$ref": "#/50"
         },
         "flags": 2,
         "description": "The error details."
       },
       "additionalInfo": {
         "type": {
-          "$ref": "#/52"
+          "$ref": "#/53"
         },
         "flags": 2,
         "description": "The error additional info."
@@ -643,7 +648,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/48"
+      "$ref": "#/49"
     }
   },
   {
@@ -659,7 +664,7 @@
       },
       "info": {
         "type": {
-          "$ref": "#/51"
+          "$ref": "#/52"
         },
         "flags": 2,
         "description": "The additional info."
@@ -672,7 +677,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/50"
+      "$ref": "#/51"
     }
   },
   {

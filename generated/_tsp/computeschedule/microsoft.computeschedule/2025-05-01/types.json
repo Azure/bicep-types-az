@@ -851,7 +851,7 @@
     "properties": {
       "baseProfile": {
         "type": {
-          "$ref": "#/58"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "Virtual machine profile object that contains VM properties that are common across all VMs in this batch  (if you want to create 100 VMs in this request, and they all have same vmSize, then include vmSize in baseProfile)"
@@ -880,20 +880,20 @@
     }
   },
   {
-    "$type": "AnyType"
-  },
-  {
     "$type": "ObjectType",
     "name": "Record",
     "properties": {},
     "additionalProperties": {
-      "$ref": "#/57"
+      "$ref": "#/58"
     }
+  },
+  {
+    "$type": "AnyType"
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/58"
+      "$ref": "#/57"
     }
   },
   {

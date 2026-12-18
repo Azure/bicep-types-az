@@ -279,18 +279,8 @@
         },
         "flags": 2,
         "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/25"
-        },
-        "flags": 0,
-        "description": "The resource-specific properties for this resource."
       }
     }
-  },
-  {
-    "$type": "AnyType"
   },
   {
     "$type": "ResourceType",
@@ -326,21 +316,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/27"
+          "$ref": "#/26"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/28"
+          "$ref": "#/27"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/29"
+          "$ref": "#/28"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -354,7 +344,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/31"
+          "$ref": "#/30"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -367,14 +357,14 @@
     "properties": {
       "resourceName": {
         "type": {
-          "$ref": "#/32"
+          "$ref": "#/31"
         },
         "flags": 2,
         "description": "The limit name properties."
       },
       "limit": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/32"
         },
         "flags": 2,
         "description": "The maximum permitted usage of the resource."
@@ -388,7 +378,7 @@
       },
       "provisioningState": {
         "type": {
-          "$ref": "#/37"
+          "$ref": "#/36"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -434,13 +424,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/33"
+      },
+      {
         "$ref": "#/34"
       },
       {
         "$ref": "#/35"
-      },
-      {
-        "$ref": "#/36"
       },
       {
         "$ref": "#/2"
@@ -451,7 +441,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.ComputeLimit/locations/sharedLimits@2026-07-31",
     "body": {
-      "$ref": "#/30"
+      "$ref": "#/29"
     },
     "readableScopes": 4,
     "writableScopes": 4
@@ -477,21 +467,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/27"
+          "$ref": "#/26"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/39"
+          "$ref": "#/38"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/40"
+          "$ref": "#/39"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -505,9 +495,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/42"
+          "$ref": "#/41"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -518,14 +508,14 @@
     "properties": {
       "state": {
         "type": {
-          "$ref": "#/45"
+          "$ref": "#/44"
         },
         "flags": 0,
         "description": "The current state of the feature (for example, Enabled, Disabled)."
       },
       "provisioningState": {
         "type": {
-          "$ref": "#/49"
+          "$ref": "#/48"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -544,10 +534,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/43"
+        "$ref": "#/42"
       },
       {
-        "$ref": "#/44"
+        "$ref": "#/43"
       },
       {
         "$ref": "#/2"
@@ -570,13 +560,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/45"
+      },
+      {
         "$ref": "#/46"
       },
       {
         "$ref": "#/47"
-      },
-      {
-        "$ref": "#/48"
       },
       {
         "$ref": "#/2"
@@ -587,7 +577,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.ComputeLimit/locations/features@2026-07-31",
     "body": {
-      "$ref": "#/41"
+      "$ref": "#/40"
     },
     "readableScopes": 4,
     "writableScopes": 0
@@ -613,21 +603,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/27"
+          "$ref": "#/26"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/51"
+          "$ref": "#/50"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/52"
+          "$ref": "#/51"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -641,9 +631,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/54"
+          "$ref": "#/53"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -661,7 +651,7 @@
       },
       "provisioningState": {
         "type": {
-          "$ref": "#/58"
+          "$ref": "#/57"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -684,13 +674,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/54"
+      },
+      {
         "$ref": "#/55"
       },
       {
         "$ref": "#/56"
-      },
-      {
-        "$ref": "#/57"
       },
       {
         "$ref": "#/2"
@@ -701,7 +691,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.ComputeLimit/locations/vmFamilies@2026-07-31",
     "body": {
-      "$ref": "#/53"
+      "$ref": "#/52"
     },
     "readableScopes": 4,
     "writableScopes": 0
@@ -727,21 +717,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/27"
+          "$ref": "#/26"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/59"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/61"
+          "$ref": "#/60"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -755,7 +745,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/63"
+          "$ref": "#/62"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -768,21 +758,21 @@
     "properties": {
       "defaultMemberCap": {
         "type": {
-          "$ref": "#/64"
+          "$ref": "#/63"
         },
         "flags": 0,
         "description": "The default member cap value (in count units).\nSet to a non-negative integer to apply a cap to all member subscriptions\nthat do not have a per-member override. Omit the property to leave no\ndefault cap in effect."
       },
       "isBoundedCap": {
         "type": {
-          "$ref": "#/65"
+          "$ref": "#/64"
         },
         "flags": 1,
         "description": "Controls whether the service validates the aggregate cap against the\ngroup limit for the VM family.\n\nSUM(caps) is the sum of all per-member overrides' cap values plus\n`defaultMemberCap` multiplied by the number of member subscriptions without an override.\n\nWhen true, the service rejects any configuration where SUM(caps)\nexceeds the group limit. When false, SUM(caps) is permitted to exceed\nthe group limit.\n\nEnabling this flag is rejected if the current configuration already breaches the group limit;\nreduce caps first, then enable."
       },
       "provisioningState": {
         "type": {
-          "$ref": "#/69"
+          "$ref": "#/68"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -812,13 +802,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/65"
+      },
+      {
         "$ref": "#/66"
       },
       {
         "$ref": "#/67"
-      },
-      {
-        "$ref": "#/68"
       },
       {
         "$ref": "#/2"
@@ -829,7 +819,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.ComputeLimit/locations/sharedLimitCaps@2026-07-31",
     "body": {
-      "$ref": "#/62"
+      "$ref": "#/61"
     },
     "readableScopes": 4,
     "writableScopes": 4
@@ -862,14 +852,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/71"
+          "$ref": "#/70"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/72"
+          "$ref": "#/71"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -883,7 +873,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/74"
+          "$ref": "#/73"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -896,14 +886,14 @@
     "properties": {
       "cap": {
         "type": {
-          "$ref": "#/64"
+          "$ref": "#/63"
         },
         "flags": 1,
         "description": "The cap value in count units for this member subscription."
       },
       "provisioningState": {
         "type": {
-          "$ref": "#/78"
+          "$ref": "#/77"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -926,13 +916,13 @@
     "$type": "UnionType",
     "elements": [
       {
+        "$ref": "#/74"
+      },
+      {
         "$ref": "#/75"
       },
       {
         "$ref": "#/76"
-      },
-      {
-        "$ref": "#/77"
       },
       {
         "$ref": "#/2"
@@ -943,7 +933,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.ComputeLimit/locations/sharedLimitCaps/memberCapOverrides@2026-07-31",
     "body": {
-      "$ref": "#/73"
+      "$ref": "#/72"
     },
     "readableScopes": 4,
     "writableScopes": 4
@@ -988,7 +978,7 @@
       },
       "percentComplete": {
         "type": {
-          "$ref": "#/33"
+          "$ref": "#/81"
         },
         "flags": 0,
         "description": "Percent of the operation that is complete."
@@ -1031,9 +1021,14 @@
     }
   },
   {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
+  },
+  {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/81"
+      "$ref": "#/80"
     }
   },
   {
@@ -1070,7 +1065,7 @@
       },
       "additionalInfo": {
         "type": {
-          "$ref": "#/86"
+          "$ref": "#/87"
         },
         "flags": 2,
         "description": "The error additional info."
@@ -1096,12 +1091,15 @@
       },
       "info": {
         "type": {
-          "$ref": "#/25"
+          "$ref": "#/86"
         },
         "flags": 2,
         "description": "The additional info."
       }
     }
+  },
+  {
+    "$type": "AnyType"
   },
   {
     "$type": "ArrayType",
@@ -1115,10 +1113,10 @@
     "resourceType": "Microsoft.ComputeLimit/locations/features",
     "apiVersion": "2026-07-31",
     "output": {
-      "$ref": "#/81"
+      "$ref": "#/80"
     },
     "input": {
-      "$ref": "#/80"
+      "$ref": "#/79"
     }
   },
   {
@@ -1127,7 +1125,7 @@
     "resourceType": "Microsoft.ComputeLimit/locations/features",
     "apiVersion": "2026-07-31",
     "output": {
-      "$ref": "#/81"
+      "$ref": "#/80"
     }
   },
   {
@@ -1136,7 +1134,7 @@
     "properties": {
       "memberCapOverrides": {
         "type": {
-          "$ref": "#/91"
+          "$ref": "#/92"
         },
         "flags": 1,
         "description": "The full set of per-member cap overrides to persist for this resource.\nThis call replaces the existing set entirely; supply an empty array\n(`[]`) to clear all overrides."
@@ -1156,7 +1154,7 @@
       },
       "cap": {
         "type": {
-          "$ref": "#/64"
+          "$ref": "#/63"
         },
         "flags": 1,
         "description": "The cap value in count units for this member subscription."
@@ -1166,7 +1164,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/90"
+      "$ref": "#/91"
     }
   },
   {
@@ -1175,7 +1173,7 @@
     "properties": {
       "memberCapOverrides": {
         "type": {
-          "$ref": "#/93"
+          "$ref": "#/94"
         },
         "flags": 1,
         "description": "The per-member cap overrides as persisted after the action completed."
@@ -1185,7 +1183,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/90"
+      "$ref": "#/91"
     }
   },
   {
@@ -1194,10 +1192,10 @@
     "resourceType": "Microsoft.ComputeLimit/locations/sharedLimitCaps",
     "apiVersion": "2026-07-31",
     "output": {
-      "$ref": "#/92"
+      "$ref": "#/93"
     },
     "input": {
-      "$ref": "#/89"
+      "$ref": "#/90"
     }
   }
 ]

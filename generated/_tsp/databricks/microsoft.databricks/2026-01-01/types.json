@@ -1818,7 +1818,7 @@
         "type": {
           "$ref": "#/138"
         },
-        "flags": 1,
+        "flags": 2,
         "description": "The group id properties."
       }
     }
@@ -2337,7 +2337,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/186"
+          "$ref": "#/183"
         },
         "flags": 0,
         "description": "The identities assigned to this resource by the user."
@@ -2382,6 +2382,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/186"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "UserAssignedIdentity",
     "properties": {
       "principalId": {
@@ -2407,20 +2415,12 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/183"
+        "$ref": "#/184"
       },
       {
-        "$ref": "#/184"
+        "$ref": "#/185"
       }
     ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/185"
-    }
   },
   {
     "$type": "ResourceType",

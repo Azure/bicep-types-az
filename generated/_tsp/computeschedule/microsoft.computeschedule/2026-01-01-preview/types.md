@@ -20,7 +20,7 @@
 * **apiVersion**: '2026-01-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}"} (Required, DeployTimeConstant): The resource name
-* **properties**: [OccurrenceProperties](#occurrenceproperties): The resource-specific properties for this resource.
+* **properties**: [OccurrenceProperties](#occurrenceproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.ComputeSchedule/scheduledActions/occurrences' (ReadOnly, DeployTimeConstant): The resource type
 

@@ -439,7 +439,7 @@
         "type": {
           "$ref": "#/37"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -575,7 +575,7 @@
         "type": {
           "$ref": "#/49"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -665,7 +665,7 @@
       },
       "percentComplete": {
         "type": {
-          "$ref": "#/28"
+          "$ref": "#/56"
         },
         "flags": 0,
         "description": "Percent of the operation that is complete."
@@ -686,14 +686,14 @@
       },
       "operations": {
         "type": {
-          "$ref": "#/56"
+          "$ref": "#/57"
         },
         "flags": 0,
         "description": "The operations list."
       },
       "error": {
         "type": {
-          "$ref": "#/57"
+          "$ref": "#/58"
         },
         "flags": 0,
         "description": "If present, details of the operation error."
@@ -706,6 +706,11 @@
         "description": "Fully qualified ID of the resource against which the original async operation was started."
       }
     }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
   },
   {
     "$type": "ArrayType",
@@ -740,14 +745,14 @@
       },
       "details": {
         "type": {
-          "$ref": "#/58"
+          "$ref": "#/59"
         },
         "flags": 2,
         "description": "The error details."
       },
       "additionalInfo": {
         "type": {
-          "$ref": "#/61"
+          "$ref": "#/62"
         },
         "flags": 2,
         "description": "The error additional info."
@@ -757,7 +762,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/57"
+      "$ref": "#/58"
     }
   },
   {
@@ -773,7 +778,7 @@
       },
       "info": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/61"
         },
         "flags": 2,
         "description": "The additional info."
@@ -786,7 +791,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/59"
+      "$ref": "#/60"
     }
   },
   {
