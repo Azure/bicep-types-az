@@ -526,6 +526,7 @@ describe("output structure tests", () => {
     expect(typesMd).toContain("## Shared");
     expect(typesMd).toContain("## Test.EdgeCases.SecondModels.Shared");
     expect(typesMd).toContain("**numericKind**: int");
+    expect(typesMd).toContain("## NamespaceEndpoint\n### Properties\n* **hostName**: string: The endpoint host name.\n* **name**: string: Settable name.\n");
     expect(typesMd).toContain('A description containing an escaped "quoted value".');
     expect(typesMd).not.toContain('\\"quoted value\\"');
   });
