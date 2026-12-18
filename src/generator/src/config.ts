@@ -13,6 +13,25 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    programmableconnectivity: true,
+    providerhub: true,
+    purestorage: true,
+    purview: true,
+    quantum: true,
+    quota: true,
+    recoveryservices: true,
+    recoveryservicesbackup: true,
+    recoveryservicesdatareplication: true,
+    recoveryservicessiterecovery: true,
+    redhatopenshift: true,
+    redis: true,
+    redisenterprise: true,
+    relationships: true,
+    relay: true,
+    reservations: true,
+    resourcegraph: true,
+    resourcehealth: true,
+    resources: true,
   }
 }
 
