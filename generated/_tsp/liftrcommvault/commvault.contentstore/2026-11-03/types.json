@@ -1,0 +1,3332 @@
+[
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 50,
+    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_\\-.: ]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CloudAccountProperties",
+    "properties": {
+      "marketplace": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 1,
+        "description": "Marketplace details of the resource."
+      },
+      "user": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 1,
+        "description": "Details of the user."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "ssoUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "SSO URL for the Commvault Cloud Account"
+      },
+      "company": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Optional company details for the cloud account"
+      },
+      "roleAssignmentsOnCcaCreate": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 4,
+        "description": "Role assignments to provision during CCA creation. Each entry maps a Commvault role to its assigned Entra principals."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MarketplaceDetails",
+    "properties": {
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Azure subscription id for the the marketplace offer is purchased from"
+      },
+      "subscriptionStatus": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 2,
+        "description": "Marketplace subscription status"
+      },
+      "saasResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Marketplace SaaS Resource Id"
+      },
+      "offerDetails": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 1,
+        "description": "Offer details for the marketplace that is selected by the user"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingFulfillmentStart"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscribed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Suspended"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unsubscribed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OfferDetails",
+    "properties": {
+      "publisherId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Publisher Id for the marketplace offer"
+      },
+      "offerId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Offer Id for the marketplace offer"
+      },
+      "planId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan Id for the marketplace offer"
+      },
+      "planName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan Name for the marketplace offer"
+      },
+      "termUnit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan Display Name for the marketplace offer"
+      },
+      "termId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan Display Name for the marketplace offer"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserDetails",
+    "properties": {
+      "firstName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "First name of the user"
+      },
+      "lastName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Last name of the user"
+      },
+      "emailAddress": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "Email address of the user"
+      },
+      "upn": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "User's principal name"
+      },
+      "phoneNumber": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "User's phone number"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9-]+\\.)+[A-Za-z]{2,}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CompanyProfile",
+    "properties": {
+      "jobTitle": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Job title"
+      },
+      "companyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Company name"
+      },
+      "website": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Company website"
+      },
+      "street": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Street address"
+      },
+      "city": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "City of the company address."
+      },
+      "country": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Country of the company address."
+      },
+      "postalCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Postal code"
+      },
+      "state": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "State or province of the company address."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignment",
+    "properties": {
+      "roleName": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 1,
+        "description": "The name of the Commvault role"
+      },
+      "entities": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 1,
+        "description": "The Entra entities (users or groups) assigned to this role"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BackupAdmin"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BackupOperator"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BackupUser"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SecurityAdmin"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MultiPersonAuthorization"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      },
+      {
+        "$ref": "#/36"
+      },
+      {
+        "$ref": "#/37"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityInfo",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The unique identifier (UUID) of the Entra entity"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The display name of the Entra entity"
+      },
+      "entityType": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "The type of entity - user or group"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/39"
+    },
+    "minLength": 1
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/32"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts@2026-11-03",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts/storages"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts/storages",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StorageProperties",
+    "properties": {
+      "location": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 1,
+        "description": "Location of the Commvault Storage"
+      },
+      "storageType": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 1,
+        "description": "The type of Commvault Storage"
+      },
+      "vendor": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 1,
+        "description": "The vendor of Commvault Storage"
+      },
+      "class": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 1,
+        "description": "The class of Commvault Storage"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "complianceLockStatus": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 2,
+        "description": "The compliance lock status of the storage."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 50
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Air_Gap_Protect"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Azure_Blob_Storage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "COLD"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "COOL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HOT"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DisablementPending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts/storages@2026-11-03",
+    "body": {
+      "$ref": "#/59"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts/plans"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts/plans",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlanProperties",
+    "properties": {
+      "location": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 1,
+        "description": "Location of the Commvault Plan"
+      },
+      "storagePlans": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 1,
+        "description": "The storage plans associated with the Commvault Plan"
+      },
+      "schedules": {
+        "type": {
+          "$ref": "#/164"
+        },
+        "flags": 0,
+        "description": "The Commvault Plan Schedule"
+      },
+      "retention": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 0,
+        "description": "The Commvault Plan Retention"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/169"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StoragePlan",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the Storage resource"
+      },
+      "storagePoolId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Id of the Storage Pool"
+      },
+      "copyName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Copy Name from Commvault"
+      },
+      "copyPrecedence": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Precedence of the Storage Plan, 1 is the highest precedence, 2 is the next highest, and so on"
+      },
+      "retentionPeriod": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Indicates the retention period valid only if the type of retention chosen in CUSTOM"
+      },
+      "retentionTime": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Indicates the retention timeframe valid only if the type of retention chosen in CUSTOM"
+      },
+      "backupRuleType": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 0,
+        "description": "Backup Rule Type"
+      },
+      "extendedRetention": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 0,
+        "description": "Extended Retention Policy"
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "monthly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "yearly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ALL_JOBS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ALL_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HOURLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DAILY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEEKLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MONTHLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "YEARLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "QUARTERLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HALF_YEARLY_FULLS"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/88"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      },
+      {
+        "$ref": "#/92"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      },
+      {
+        "$ref": "#/96"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExtendedRetentionTime",
+    "properties": {
+      "retentionTime": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Retention time for Extended Retention"
+      },
+      "retentionPeriod": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Retention period for Extended Retention"
+      },
+      "backupRuleType": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "Backup Rule Type for Extended Retention"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "monthly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "yearly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ALL_JOBS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ALL_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HOURLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DAILY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEEKLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MONTHLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "YEARLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "QUARTERLY_FULLS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HALF_YEARLY_FULLS"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/98"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/83"
+    },
+    "minLength": 1,
+    "maxLength": 11
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Schedule",
+    "properties": {
+      "backupType": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 1,
+        "description": "Type of Backup"
+      },
+      "frequency": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 0,
+        "description": "Frequency of Retention"
+      },
+      "runsEvery": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Interval of Retention"
+      },
+      "weekOfMonth": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 0,
+        "description": "Week of the month"
+      },
+      "dayOfWeek": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "Day of the week"
+      },
+      "monthOfYear": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "Month of the year"
+      },
+      "dayOfMonth": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Day of the month"
+      },
+      "weeklyDays": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "Weekly Days List"
+      },
+      "time": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Time of Retention"
+      },
+      "timeZone": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Time Zone"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "INCREMENTAL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FULL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BOTH"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "daily"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "weekly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "monthly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "yearly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "minutes"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FIRST"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SECOND"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "THIRD"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FOURTH"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LAST"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/125"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SUNDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MONDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TUESDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEDNESDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "THURSDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FRIDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SATURDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEEKDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEEKEND_DAYS"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/131"
+      },
+      {
+        "$ref": "#/132"
+      },
+      {
+        "$ref": "#/133"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      },
+      {
+        "$ref": "#/140"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "JANUARY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FEBRUARY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MARCH"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "APRIL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "JUNE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "JULY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AUGUST"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SEPTEMBER"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OCTOBER"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NOVEMBER"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DECEMBER"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      },
+      {
+        "$ref": "#/145"
+      },
+      {
+        "$ref": "#/146"
+      },
+      {
+        "$ref": "#/147"
+      },
+      {
+        "$ref": "#/148"
+      },
+      {
+        "$ref": "#/149"
+      },
+      {
+        "$ref": "#/150"
+      },
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/153"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SUNDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MONDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TUESDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WEDNESDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "THURSDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FRIDAY"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SATURDAY"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/157"
+      },
+      {
+        "$ref": "#/158"
+      },
+      {
+        "$ref": "#/159"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/162"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/114"
+    },
+    "minLength": 1,
+    "maxLength": 11
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Retention",
+    "properties": {
+      "numberOfSnapshots": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Number of Snapshots"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/166"
+      },
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts/plans@2026-11-03",
+    "body": {
+      "$ref": "#/81"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts/protectionGroups"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts/protectionGroups",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/172"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProtectionGroupProperties",
+    "properties": {
+      "dataSourceType": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 1,
+        "description": "The datasource type of Commvault Protection Group"
+      },
+      "plan": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The Commvault Plan to be associated with the Protection Group"
+      },
+      "resources": {
+        "type": {
+          "$ref": "#/176"
+        },
+        "flags": 1,
+        "description": "The resources to be protected under Protection Group"
+      },
+      "protectionStatus": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 3,
+        "description": "The protection group schedule"
+      },
+      "numberOfProtectedItems": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 3,
+        "description": "The number of ProtectedItems under the Protection Group"
+      },
+      "lastBackUpTime": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 3,
+        "description": "The Commvault Protection Group backup time"
+      },
+      "backupActivityStatus": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The backup activity status indicating if backup is enabled or not on the protection group"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/208"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureVM"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProtectionGroupResources",
+    "properties": {
+      "manual": {
+        "type": {
+          "$ref": "#/177"
+        },
+        "flags": 0,
+        "description": "The items to be protected under Protection Group"
+      },
+      "matchRules": {
+        "type": {
+          "$ref": "#/178"
+        },
+        "flags": 0,
+        "description": "Rules to match resources"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AnonymousModel1",
+    "properties": {
+      "rules": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 1,
+        "description": "rules to match"
+      },
+      "matchType": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 1,
+        "description": "match Type all or any"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Rule",
+    "properties": {
+      "property": {
+        "type": {
+          "$ref": "#/186"
+        },
+        "flags": 1,
+        "description": "property of the rule"
+      },
+      "operator": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 1,
+        "description": "property of the rule"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "property of the rule"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "resourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "name"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "tagName"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "tagValue"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "region"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "status"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      },
+      {
+        "$ref": "#/182"
+      },
+      {
+        "$ref": "#/183"
+      },
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "contains"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "doesNotContains"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "doesNotEqual"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "startsWith"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "endsWith"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "equals"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/187"
+      },
+      {
+        "$ref": "#/188"
+      },
+      {
+        "$ref": "#/189"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/179"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "all"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "any"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/195"
+      },
+      {
+        "$ref": "#/196"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "all"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "protected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "not_protected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "backed_up_with_error"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "discovered"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/205"
+      },
+      {
+        "$ref": "#/206"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts/protectionGroups@2026-11-03",
+    "body": {
+      "$ref": "#/173"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9\\-_]{1,127}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts/protectionGroups/protectedItems"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts/protectionGroups/protectedItems",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/211"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/212"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/214"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProtectedItemProperties",
+    "properties": {
+      "resourceName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "The Name of the commvault protected item"
+      },
+      "lastBackUpTime": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 3,
+        "description": "The Commvault Protected Item backup time"
+      },
+      "resourceGroup": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "The resource group of the protected item"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "The location of the protected item"
+      },
+      "vmGuid": {
+        "type": {
+          "$ref": "#/215"
+        },
+        "flags": 3,
+        "description": "The GUID of VM"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[4][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts/protectionGroups/protectedItems@2026-11-03",
+    "body": {
+      "$ref": "#/213"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Commvault.ContentStore/cloudAccounts/roleMappings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-11-03"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commvault.ContentStore/cloudAccounts/roleMappings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/218"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleMappingProperties",
+    "properties": {
+      "roles": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 0,
+        "description": "The list of role assignments mapping roles to Entra entities (users and groups)"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/32"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/223"
+      },
+      {
+        "$ref": "#/224"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Commvault.ContentStore/cloudAccounts/roleMappings@2026-11-03",
+    "body": {
+      "$ref": "#/220"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SaaSData",
+    "properties": {
+      "saaSResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "SaaS resource id"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CloudAccount",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "linkSaaS",
+    "resourceType": "Commvault.ContentStore/cloudAccounts",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/229"
+    },
+    "input": {
+      "$ref": "#/228"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LatestLinkedSaaSResponse",
+    "properties": {
+      "saaSResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "SaaS resource id"
+      },
+      "isHiddenSaaS": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 0,
+        "description": "Flag indicating if the SaaS resource is hidden"
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "latestLinkedSaaS",
+    "resourceType": "Commvault.ContentStore/cloudAccounts",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/231"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Storage",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "enableComplianceLock",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/storages",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/234"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "disableComplianceLock",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/storages",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/234"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "refresh",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/storages",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/234"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StopBackupProtectionGroupRequest",
+    "properties": {
+      "reason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The reason for stopping the backup"
+      },
+      "comment": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Any further comments"
+      }
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stopBackup",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/239"
+    },
+    "input": {
+      "$ref": "#/238"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RestoreProtectionItemRequest",
+    "properties": {
+      "inPlaceRestore": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 1,
+        "description": "Check whether inplace or out of place restore."
+      },
+      "restoreType": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 0,
+        "description": "Type of Restore"
+      },
+      "toTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Time to restore"
+      },
+      "vmDestinationInfo": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 1,
+        "description": "The vm destination details of the VM."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NONE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VIRTUAL_MACHINE"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DISK_ATTACH"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/242"
+      },
+      {
+        "$ref": "#/243"
+      },
+      {
+        "$ref": "#/244"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VmDestinationInfo",
+    "properties": {
+      "vmInfoList": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 1,
+        "description": "List of information on VMs"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VmInfo",
+    "properties": {
+      "sourceVmGuid": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The GUID of VM to be restored."
+      },
+      "storageAccountId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The storage account to be used for restore."
+      },
+      "powerOnVmAfterRestore": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 0,
+        "description": "The identifier to check if VM needs to be powered on."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The name of the VM."
+      },
+      "resourceGroup": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The resource group of the VM."
+      },
+      "region": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The region of the VM."
+      },
+      "networkId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The network Id of the VM."
+      },
+      "subnetId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The subnet Id of the VM."
+      },
+      "attachAndSwapOsDisk": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 0,
+        "description": "The identifier to check if to attach and swap disk of the VM."
+      },
+      "targetVmGuid": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The GUID of target VM used in DISK ATTACH."
+      },
+      "vmtags": {
+        "type": {
+          "$ref": "#/249"
+        },
+        "flags": 0,
+        "description": "The vmTag of the VM."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VmTag",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of VM tag."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The value of VM tag."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/248"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/247"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RestoreProtectionItemResponse",
+    "properties": {
+      "taskId": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 3,
+        "description": "The Commvault response for taskId"
+      },
+      "jobIds": {
+        "type": {
+          "$ref": "#/252"
+        },
+        "flags": 3,
+        "description": "The jobIds returned from Commvault."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restore",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/251"
+    },
+    "input": {
+      "$ref": "#/241"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resumeBackup",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/239"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupProtectionGroupRequest",
+    "properties": {
+      "vmList": {
+        "type": {
+          "$ref": "#/257"
+        },
+        "flags": 1,
+        "description": "The vm list details."
+      },
+      "backupOptions": {
+        "type": {
+          "$ref": "#/258"
+        },
+        "flags": 1,
+        "description": "The backup options for the VM backup"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VmListItem",
+    "properties": {
+      "vmGuid": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The GUID of the VM to backup"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/256"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupOptions",
+    "properties": {
+      "backupLevel": {
+        "type": {
+          "$ref": "#/263"
+        },
+        "flags": 0,
+        "description": "Indicates whether to stop backup or not for the VM"
+      },
+      "jobDescription": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The name of the backup job to be shown in Commvault"
+      },
+      "backupCopyImmediately": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 1,
+        "description": "Indicates whether to run backup immediately or not for the VM"
+      },
+      "runSnapShotBackup": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 1,
+        "description": "Indicates whether to run snapshot backup or not for the VM, if false, it will run regular backup"
+      },
+      "notifyUserOnJobCompletion": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 1,
+        "description": "Indicates whether to notify the user on job completion"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FULL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "INCREMENTAL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DIFFERENTIAL"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SYNTHETIC_FULL"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/261"
+      },
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupProtectionGroupResponse",
+    "properties": {
+      "taskId": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 3,
+        "description": "The Commvault response for taskId"
+      },
+      "jobIds": {
+        "type": {
+          "$ref": "#/265"
+        },
+        "flags": 3,
+        "description": "The jobIds returned from Commvault."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "backup",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/264"
+    },
+    "input": {
+      "$ref": "#/255"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RestorePoints",
+    "properties": {
+      "restoreTimes": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 3,
+        "description": "The Commvault Protected Item Restore points"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/84"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getRestorePoints",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups/protectedItems",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/267"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restore",
+    "resourceType": "Commvault.ContentStore/cloudAccounts/protectionGroups/protectedItems",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/251"
+    },
+    "input": {
+      "$ref": "#/241"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ActivateSaaSParameterRequest",
+    "properties": {
+      "saasGuid": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "SaaS guid for Activate and Validate SaaS Resource"
+      },
+      "publisherId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Optional publisher identifier"
+      },
+      "activateSaaSRequestParam": {
+        "type": {
+          "$ref": "#/272"
+        },
+        "flags": 0,
+        "description": "Optional activation request parameters containing user and company details"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ActivateSaaSRequestParam",
+    "properties": {
+      "saasResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Optional Marketplace SaaS resource identifier"
+      },
+      "user": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "Optional user details"
+      },
+      "company": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Optional company details"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SaaSResourceDetailsResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "saaSResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Id of the Marketplace SaaS Resource"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "activateSaaS",
+    "resourceType": "Commvault.ContentStore",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/273"
+    },
+    "input": {
+      "$ref": "#/271"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CountProtectedItemsRequest",
+    "properties": {
+      "resourceIds": {
+        "type": {
+          "$ref": "#/276"
+        },
+        "flags": 1,
+        "description": "The list of CCA resource IDs."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    },
+    "minLength": 1
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CountProtectedItemsResponse",
+    "properties": {
+      "count": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The count of protected items."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "protectedItemCount",
+    "resourceType": "Commvault.ContentStore",
+    "apiVersion": "2026-11-03",
+    "output": {
+      "$ref": "#/277"
+    },
+    "input": {
+      "$ref": "#/275"
+    }
+  }
+]
