@@ -33,27 +33,34 @@ export async function copyRecursive(sourceBasePath: string, destinationBasePath:
 }
 
 export async function findRecursive(basePath: string, filter: (name: string) => boolean): Promise<string[]> {
-  let results: string[] = [];
+  const entries = await readdir(basePath, { withFileTypes: true });
+  const nestedResults = await Promise.all(entries.map(async entry => {
+    const subPath = path.resolve(basePath, entry.name);
 
-  for (const subPathName of await readdir(basePath)) {
-    const subPath = path.resolve(`${basePath}/${subPathName}`);
-
-    const fileStat = await stat(subPath);
-    if (fileStat.isDirectory()) {
-      const pathResults = await findRecursive(subPath, filter);
-      results = results.concat(pathResults);
-      continue;
+    let isDirectory = entry.isDirectory();
+    let isFile = entry.isFile();
+    if (entry.isSymbolicLink()) {
+      const fileStat = await stat(subPath);
+      isDirectory = fileStat.isDirectory();
+      isFile = fileStat.isFile();
     }
 
-    if (!fileStat.isFile()) {
-      continue;
+    if (isDirectory) {
+      return await findRecursive(subPath, filter);
     }
 
-    if (!filter(subPath)) {
-      continue;
+    if (!isFile || !filter(subPath)) {
+      return [];
     }
 
-    results.push(subPath);
+    return [subPath];
+  }));
+
+  const results: string[] = [];
+  for (const chunk of nestedResults) {
+    for (const item of chunk) {
+      results.push(item);
+    }
   }
 
   return results;
