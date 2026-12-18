@@ -18,10 +18,27 @@ enum Versions {
   `2024-01-01`,
 }
 
-// 1. Recursive inherited dictionary (`extends Record<T>` and `is Record<T>`).
+// 1. Recursive inherited dictionary (`extends Record<T>` and `is Record<T>`) and recursive named arrays.
 model RecursiveTree extends Record<RecursiveTree> {}
 
 model RecursiveMap is Record<RecursiveMap>;
+
+model RecursiveList is RecursiveList[];
+
+model MutualA is MutualB[];
+
+model MutualB is MutualA[];
+
+// 7. Derived model matching multiple discriminator values.
+@discriminator("kind")
+model MultiBase {
+  kind: string;
+}
+
+model MultiDerived extends MultiBase {
+  kind: "One" | "Two";
+  shared: string;
+}
 
 model Job is ProxyResource<JobProperties> {
   ...ResourceNameParameter<Job, KeyName = "jobName", SegmentName = "jobs">;
@@ -30,6 +47,41 @@ model Job is ProxyResource<JobProperties> {
 model JobProperties {
   tree?: RecursiveTree;
   map?: RecursiveMap;
+  list?: RecursiveList;
+  mutual?: MutualA;
+  multi?: MultiBase;
+}
+
+// 8. Nullable property with distinct PUT and GET models.
+model NullableIn {
+  shared: string;
+}
+
+model NullableOut {
+  shared: string;
+  serverOnly: string;
+}
+
+model SeparateNullablePut {
+  item?: NullableIn | null;
+}
+
+model SeparateNullableGet is ProxyResource<SeparateNullableGetProps> {
+  ...ResourceNameParameter<SeparateNullableGet, KeyName = "nullableName", SegmentName = "nullables">;
+}
+
+model SeparateNullableGetProps {
+  item?: NullableOut | null;
+}
+
+// 9. Non-ARM HTTP PUT paired with a distinct non-ARM GET response model.
+model FallbackPutBody {
+  clientValue: string;
+}
+
+model FallbackGetBody {
+  clientValue: string;
+  serverOnlyValue: string;
 }
 
 // 2. Mixed public GET + client-scoped PUT/POST action on the same resource.
@@ -141,4 +193,36 @@ interface CustomHttpRoutes {
     @path policyName: string,
     @body body: AccessPolicyBody,
   ): AccessPolicyBody;
+
+  // Non-ARM PUT paired with a distinct non-ARM GET response model.
+  @put
+  @route("/providers/Test.Regressions/fallbackPairs/{pairName}")
+  putFallbackPair(
+    @query("api-version") apiVersion: string,
+    @path pairName: string,
+    @body body: FallbackPutBody,
+  ): FallbackGetBody;
+
+  @get
+  @route("/providers/Test.Regressions/fallbackPairs/{pairName}")
+  getFallbackPair(
+    @query("api-version") apiVersion: string,
+    @path pairName: string,
+  ): FallbackGetBody;
+
+  // Separate PUT and GET models with a nullable property whose inner model differs.
+  @put
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.Regressions/nullables/{nullableName}")
+  putNullable(
+    ...Azure.ResourceManager.Foundations.BaseParameters<Job>,
+    @path nullableName: string,
+    @body body: { properties?: SeparateNullablePut },
+  ): SeparateNullableGet;
+
+  @get
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.Regressions/nullables/{nullableName}")
+  getNullable(
+    ...Azure.ResourceManager.Foundations.BaseParameters<Job>,
+    @path nullableName: string,
+  ): SeparateNullableGet;
 }

@@ -114,10 +114,11 @@ class TypeComparer {
   }
 
   // Bicep merges base properties into every element, so compare each element's effective properties.
-  // Properties defined only in both bases are already covered by the base comparison.
+  // Properties defined only in bases (never on any shared variant) are already covered by the base comparison.
   private compareElement(
     leftParent: TypeReference, leftBase: Record<string, ObjectTypeProperty>, left: TypeReference | undefined,
     rightParent: TypeReference, rightBase: Record<string, ObjectTypeProperty>, right: TypeReference | undefined,
+    variantOwnedKeys: Set<string>,
     path: string, usage: Usage,
   ) {
     const a = left && resolve(this.before, left);
@@ -132,9 +133,8 @@ class TypeComparer {
     }
     this.seen.add(pair);
     const count = this.changes.length;
-    const owned = new Set([...Object.keys(a.properties), ...Object.keys(b.properties)]);
     const pick = (base: Record<string, ObjectTypeProperty>, props: Record<string, ObjectTypeProperty>) =>
-      Object.fromEntries(Object.entries({ ...base, ...props }).filter(([key]) => owned.has(key)));
+      Object.fromEntries(Object.entries({ ...base, ...props }).filter(([key]) => variantOwnedKeys.has(key)));
     this.field(path, 'sensitive', !!a.sensitive, !!b.sensitive);
     this.compareProperties(pick(leftBase, a.properties), pick(rightBase, b.properties), path, usage);
     this.visit(a.additionalProperties, b.additionalProperties, `${path}[*]`, usage);
@@ -220,11 +220,29 @@ class TypeComparer {
       this.visit(a.additionalProperties, b.additionalProperties, `${path}[*]`, usage);
     } else if (a.type === Kind.DiscriminatedObjectType && b.type === a.type) {
       this.field(path, 'discriminator', a.discriminator, b.discriminator);
-      this.compareProperties(a.baseProperties, b.baseProperties, path, usage);
-      for (const key of keys(a.elements, b.elements)) {
+      const elementKeys = keys(a.elements, b.elements);
+      const variantOwnedKeys = new Set<string>();
+      for (const key of elementKeys) {
+        const leftRef = own(a.elements, key);
+        const rightRef = own(b.elements, key);
+        if (!leftRef || !rightRef) {
+          continue;
+        }
+        const leftEl = resolve(this.before, leftRef);
+        const rightEl = resolve(this.after, rightRef);
+        if (leftEl.type === Kind.ObjectType && rightEl.type === Kind.ObjectType) {
+          for (const propKey of Object.keys(leftEl.properties)) variantOwnedKeys.add(propKey);
+          for (const propKey of Object.keys(rightEl.properties)) variantOwnedKeys.add(propKey);
+        }
+      }
+      const filterBase = (props: Record<string, ObjectTypeProperty>) =>
+        Object.fromEntries(Object.entries(props).filter(([key]) => !variantOwnedKeys.has(key)));
+      this.compareProperties(filterBase(a.baseProperties), filterBase(b.baseProperties), path, usage);
+      for (const key of elementKeys) {
         this.compareElement(
           left, a.baseProperties, own(a.elements, key),
           right, b.baseProperties, own(b.elements, key),
+          variantOwnedKeys,
           `${path}[${a.discriminator}=${key}]`, usage,
         );
       }

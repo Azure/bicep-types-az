@@ -188,4 +188,49 @@ describe('semantic type diff', () => {
       { path: 'root.second[kind=a].x', kind: 'flagsChanged', field: 'flags', before: Flags.None, after: Flags.Required, severity: 'breaking' },
     ]);
   });
+
+  it('treats moving a property between baseProperties and all discriminated variants as equivalent', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+
+    const oldA = before.addObjectType('A', { kind: property(before.addStringLiteralType('a'), Flags.Required) });
+    const oldB = before.addObjectType('B', { kind: property(before.addStringLiteralType('b'), Flags.Required) });
+    const oldDisc = before.addDiscriminatedObjectType('D', 'kind', { x: property(before.addStringType()) }, { a: oldA, b: oldB });
+
+    const newA = after.addObjectType('A', {
+      kind: property(after.addStringLiteralType('a'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newB = after.addObjectType('B', {
+      kind: property(after.addStringLiteralType('b'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newDisc = after.addDiscriminatedObjectType('D', 'kind', {}, { a: newA, b: newB });
+
+    // Moving from baseProperties to every variant and vice versa are both equivalent.
+    expect(compareTypes(before.types, oldDisc, after.types, newDisc, 'r')).toEqual([]);
+    expect(compareTypes(after.types, newDisc, before.types, oldDisc, 'r')).toEqual([]);
+  });
+
+  it('reports breaking removal when a base property is moved to only one of multiple variants', () => {
+    const before = new TypeFactory();
+    const after = new TypeFactory();
+
+    const oldA = before.addObjectType('A', { kind: property(before.addStringLiteralType('a'), Flags.Required) });
+    const oldB = before.addObjectType('B', { kind: property(before.addStringLiteralType('b'), Flags.Required) });
+    const oldDisc = before.addDiscriminatedObjectType('D', 'kind', { x: property(before.addStringType()) }, { a: oldA, b: oldB });
+
+    const newA = after.addObjectType('A', {
+      kind: property(after.addStringLiteralType('a'), Flags.Required),
+      x: property(after.addStringType()),
+    });
+    const newB = after.addObjectType('B', {
+      kind: property(after.addStringLiteralType('b'), Flags.Required),
+    });
+    const newDisc = after.addDiscriminatedObjectType('D', 'kind', {}, { a: newA, b: newB });
+
+    expect(compareTypes(before.types, oldDisc, after.types, newDisc, 'r')).toEqual([
+      { path: 'r[kind=b].x', kind: 'propertyRemoved', severity: 'breaking' },
+    ]);
+  });
 });

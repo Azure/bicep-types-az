@@ -454,7 +454,7 @@ function registerHttpPutFallbackRoutes(registry: ProviderRegistry, httpIndex: Ht
         writableScopes: httpEntry?.writableScopes ?? route.writableScopes,
       },
       putModel: route.requestModel,
-      getModel: route.requestModel,
+      getModel: httpEntry?.getModel ?? route.requestModel,
       nameProperty: route.nameProperty,
     }];
   }

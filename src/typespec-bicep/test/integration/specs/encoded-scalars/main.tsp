@@ -21,6 +21,9 @@ model Job is ProxyResource<JobProperties> {
   ...ResourceNameParameter<Job, KeyName = "jobName", SegmentName = "jobs">;
 }
 
+@encode(string)
+scalar StringEncodedInt extends int64;
+
 model JobProperties {
   @encode("seconds", int32)
   timeoutSeconds?: duration;
@@ -29,6 +32,14 @@ model JobProperties {
   delaySeconds?: duration;
 
   interval?: duration;
+
+  @encode(string)
+  stringEncodedId?: int64;
+
+  @encode(string)
+  stringEncodedFlag?: boolean;
+
+  scalarEncodedInt?: StringEncodedInt;
 }
 
 interface Operations extends Azure.ResourceManager.Operations {}

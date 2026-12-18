@@ -98,14 +98,24 @@ export function addNumericType(factory: TypeFactory, minValue?: number, maxValue
   );
 }
 
-/** Values such as `@encode("unixTimestamp", int32) utcDateTime` are sent as their non-string wire type. */
+/**
+ * Return the wire type for `@encode(...)` when it changes the Bicep representation
+ * (e.g. `@encode("unixTimestamp", int32) utcDateTime` -> int, or `@encode(string) int64` -> string).
+ * String-to-string encodings (e.g. `@encode("rfc3339", string) utcDateTime`) return `undefined`
+ * so the caller preserves string constraints from the source scalar/property.
+ */
 export function parseEncodedWireType(
   program: Program,
   factory: TypeFactory,
+  sourceType: Type,
   wireType: Scalar | undefined,
   logWarning: (message: string) => void,
 ): TypeReference | undefined {
-  if (!wireType || getScalarBaseKind(wireType) === "string") {
+  if (!wireType) {
+    return undefined;
+  }
+  const sourceIsString = sourceType.kind === "Scalar" && getScalarBaseKind(sourceType) === "string";
+  if (sourceIsString && getScalarBaseKind(wireType) === "string") {
     return undefined;
   }
   return parseScalarType(program, factory, wireType, logWarning);
@@ -117,9 +127,22 @@ export function parseScalarType(
   scalar: Scalar,
   logWarning: (message: string) => void,
 ): TypeReference {
-  const encodedType = parseEncodedWireType(program, factory, getEncode(program, scalar)?.type, logWarning);
-  if (encodedType) {
-    return encodedType;
+  const encodedWireType = getEncode(program, scalar)?.type;
+  if (encodedWireType) {
+    if (getScalarBaseKind(encodedWireType) === "string" && getScalarBaseKind(scalar) !== "string") {
+      const scalarConstraints = resolveScalarConstraints(program, scalar);
+      const wireConstraints = resolveScalarConstraints(program, encodedWireType);
+      return factory.addStringType(
+        scalarConstraints.sensitive ?? wireConstraints.sensitive,
+        scalarConstraints.minLen ?? wireConstraints.minLen,
+        scalarConstraints.maxLen ?? wireConstraints.maxLen,
+        scalarConstraints.pattern ?? wireConstraints.pattern,
+      );
+    }
+    const encodedType = parseEncodedWireType(program, factory, scalar, encodedWireType, logWarning);
+    if (encodedType) {
+      return encodedType;
+    }
   }
 
   const { sensitive, minLen, maxLen, pattern, minValue, maxValue } = resolveScalarConstraints(program, scalar);

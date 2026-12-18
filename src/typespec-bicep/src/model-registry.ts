@@ -4,29 +4,27 @@
 import { getNamespaceFullName, Model } from "@typespec/compiler";
 import { TypeReference } from "@azure/bicep-types";
 
-export type ModelCacheSlot = "normal" | "variant" | "readOnlyVariant";
-
 /**
- * Tracks emitted Bicep model definitions (for normal, variant, and read-only variant slots)
+ * Tracks emitted Bicep model definitions (for normal and per-discriminator variant slots)
  * and allocates unique names for merged and anonymous models.
  */
 export class ModelRegistry {
-  private readonly caches: Record<ModelCacheSlot, Map<Model, Map<Model, TypeReference>>> = {
-    normal: new Map(),
-    variant: new Map(),
-    readOnlyVariant: new Map(),
-  };
+  private readonly caches = new Map<string, Map<Model, Map<Model, TypeReference>>>();
   private readonly mergedModelNames = new Map<Model, Map<Model, string>>();
   private readonly modelNames = new Map<Model, string>();
   private readonly usedModelNames = new Set<string>();
   private anonymousModelCount = 0;
 
-  lookup(model: Model, getModel: Model, slot: ModelCacheSlot = "normal"): TypeReference | undefined {
-    return this.caches[slot].get(model)?.get(getModel);
+  lookup(model: Model, getModel: Model, slot = "normal"): TypeReference | undefined {
+    return this.caches.get(slot)?.get(model)?.get(getModel);
   }
 
-  register(model: Model, getModel: Model, definition: TypeReference, slot: ModelCacheSlot = "normal"): void {
-    const cache = this.caches[slot];
+  register(model: Model, getModel: Model, definition: TypeReference, slot = "normal"): void {
+    let cache = this.caches.get(slot);
+    if (!cache) {
+      cache = new Map();
+      this.caches.set(slot, cache);
+    }
     let definitions = cache.get(model);
     if (!definitions) {
       definitions = new Map();

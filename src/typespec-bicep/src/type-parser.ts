@@ -5,7 +5,7 @@ import { Enum, getDiscriminatedUnionFromInheritance, getDiscriminator, getDoc, g
   IntrinsicType, isNeverType, isSecret, Model, ModelProperty, Program, Type, Union } from "@typespec/compiler";
 import { DiscriminatedObjectType, ObjectType, ObjectTypeProperty, ObjectTypePropertyFlags, TypeBaseKind, TypeFactory, TypeReference } from "@azure/bicep-types";
 import { createObjectTypeProperty, getDiscriminatorProperty, getInheritedIndexer, getModelAncestry, getObjectProperties, isArrayModel, isRecordModel } from "./model-helpers.js";
-import { ModelCacheSlot, ModelRegistry } from "./model-registry.js";
+import { ModelRegistry } from "./model-registry.js";
 import { addNumericType, getScalarBaseKind, parseEncodedWireType, parseScalarType, resolvePropertyNumericConstraints, resolvePropertyStringConstraints } from "./scalar-types.js";
 
 /**
@@ -13,6 +13,7 @@ import { addNumericType, getScalarBaseKind, parseEncodedWireType, parseScalarTyp
  */
 export class TypeParser {
   private readonly registry = new ModelRegistry();
+  private readonly activeArrays = new Set<Model>();
 
   constructor(
     private readonly program: Program,
@@ -23,14 +24,17 @@ export class TypeParser {
   /** Parse a property's type, applying property-level constraints. */
   parsePropertyType(prop: ModelProperty, getProp: ModelProperty = prop): TypeReference {
     const nullableInnerType = getNullableInnerType(prop.type);
-    if (nullableInnerType && getNullableInnerType(getProp.type) === nullableInnerType) {
-      // Apply property-level constraints (e.g. @secret, @pattern) to the non-null member of `T | null`.
+    const getNullableInner = getNullableInnerType(getProp.type);
+    if (nullableInnerType) {
+      // Apply property-level constraints (e.g. @secret, @pattern) to the non-null member of `T | null`,
+      // and unwrap the GET property's type independently so separate PUT/GET models still merge.
+      const getInnerType = getNullableInner ?? getProp.type;
       const memberTypes = [...(prop.type as Union).variants.values()].map((variant) =>
-        variant.type === nullableInnerType ? this.parseConstrainedPropertyType(prop, nullableInnerType, nullableInnerType) : this.factory.addNullType());
+        variant.type === nullableInnerType ? this.parseConstrainedPropertyType(prop, nullableInnerType, getInnerType) : this.factory.addNullType());
       return this.factory.addUnionType(memberTypes);
     }
 
-    return this.parseConstrainedPropertyType(prop, prop.type, getProp.type);
+    return this.parseConstrainedPropertyType(prop, prop.type, getNullableInner ?? getProp.type);
   }
 
   parseObjectProperty(putProp: ModelProperty | undefined, getProp: ModelProperty | undefined): ObjectTypeProperty | undefined {
@@ -95,7 +99,7 @@ export class TypeParser {
     // Like autorest.bicep, variants only declare the properties not already defined by the base type.
     const excludedAncestors = new Set([...getModelAncestry(model), ...getModelAncestry(getModel)]);
     for (const [discriminatorValue, derived] of variants) {
-      const objectTypeRef = this.parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived, excludedAncestors, readOnly);
+      const objectTypeRef = this.parseModelType(derived, getDiscriminatedUnion.variants.get(discriminatorValue) ?? derived, excludedAncestors, readOnly, discriminatorValue);
       const objectType = this.factory.lookupType(objectTypeRef);
       if (objectType.type !== TypeBaseKind.ObjectType) {
         this.logWarning(`Found unexpected element of discriminated type '${discriminatedObjectType.name}'`);
@@ -118,9 +122,17 @@ export class TypeParser {
       return this.parseArray(baseType, getModel, prop);
     }
 
-    const encodedType = parseEncodedWireType(this.program, this.factory, getEncode(this.program, prop)?.type, this.logWarning);
-    if (encodedType) {
-      return encodedType;
+    const encodedWireType = getEncode(this.program, prop)?.type;
+    if (encodedWireType) {
+      const sourceIsString = baseType.kind === "Scalar" && getScalarBaseKind(baseType) === "string";
+      if (!sourceIsString && getScalarBaseKind(encodedWireType) === "string") {
+        const { sensitive, minLen, maxLen, pattern } = resolvePropertyStringConstraints(this.program, prop, encodedWireType);
+        return this.factory.addStringType(sensitive, minLen, maxLen, pattern);
+      }
+      const encodedType = parseEncodedWireType(this.program, this.factory, baseType, encodedWireType, this.logWarning);
+      if (encodedType) {
+        return encodedType;
+      }
     }
 
     const scalarKind = baseType.kind === "Scalar" ? getScalarBaseKind(baseType) : undefined;
@@ -143,13 +155,25 @@ export class TypeParser {
 
   private parseArray(model: Model, getModel: Model, prop?: ModelProperty): TypeReference {
     const elementType = model.indexer?.value;
-    const itemType = elementType ? this.parseType(elementType, getModel.indexer?.value) : this.factory.addAnyType();
     const minLength = (prop ? getMinItems(this.program, prop) : undefined) ?? getMinItems(this.program, model);
     const maxLength = (prop ? getMaxItems(this.program, prop) : undefined) ?? getMaxItems(this.program, model);
-    return this.factory.addArrayType(itemType, minLength, maxLength);
+
+    // Direct or mutual array-only cycles (e.g. `model Tree is Tree[]`) cannot be represented
+    // as cyclic ArrayTypes in Bicep (writeMarkdown recursively formats `T[]`), so break the cycle with `any`.
+    if (this.activeArrays.has(model)) {
+      return this.factory.addAnyType();
+    }
+
+    this.activeArrays.add(model);
+    try {
+      const itemType = elementType ? this.parseType(elementType, getModel.indexer?.value) : this.factory.addAnyType();
+      return this.factory.addArrayType(itemType, minLength, maxLength);
+    } finally {
+      this.activeArrays.delete(model);
+    }
   }
 
-  private parseModelType(model: Model, getModel: Model = model, excludedAncestors?: Set<Model>, readOnly = false): TypeReference {
+  private parseModelType(model: Model, getModel: Model = model, excludedAncestors?: Set<Model>, readOnly = false, discriminatorValue?: string): TypeReference {
     if (isArrayModel(model)) {
       return this.parseArray(model, getModel);
     }
@@ -171,7 +195,9 @@ export class TypeParser {
     }
 
     const modelName = this.registry.getMergedModelName(model, getModel);
-    const slot: ModelCacheSlot = excludedAncestors ? (readOnly ? "readOnlyVariant" : "variant") : "normal";
+    const slot = excludedAncestors
+      ? `${readOnly ? "readOnlyVariant" : "variant"}:${discriminatorValue ?? ""}`
+      : "normal";
     const existing = this.registry.lookup(model, getModel, slot);
     if (existing) {
       return existing;

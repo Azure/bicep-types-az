@@ -15,6 +15,7 @@ export interface ResourceScopes {
 
 export interface HttpResourceEntry extends ResourceScopes {
   putModel?: Model;
+  getModel?: Model;
 }
 
 export interface ResourceRoute extends ResourceScopes {
@@ -73,6 +74,7 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
       entry.readableScopes |= scope;
 
       for (const responseModel of getResponseBodyModels(operation)) {
+        entry.getModel ??= responseModel;
         const existing = customResourceRoutes.get(responseModel) ?? [];
         if (!existing.some((route) => resourceTypeKey(route.providerNamespace, route.typeSegments) === key)) {
           existing.push({
