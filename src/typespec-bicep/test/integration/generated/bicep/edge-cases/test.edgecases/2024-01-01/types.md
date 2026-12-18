@@ -152,8 +152,14 @@
 * **keys**: [KeyInfo](#keyinfo)[]: The list of keys.
 * **nextLink**: string: The next link.
 
+## NamespaceEndpoint
+### Properties
+* **hostName**: string: The endpoint host name.
+* **name**: string: Settable name.
+
 ## NamespaceProperties
 ### Properties
+* **endpoints**: [NamespaceEndpoint](#namespaceendpoint)[]: Endpoints declared inline in the namespace body.
 * **status**: string (ReadOnly): The namespace status
 
 ## PolymorphicBase

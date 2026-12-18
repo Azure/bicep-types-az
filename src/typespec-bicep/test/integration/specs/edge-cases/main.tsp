@@ -165,6 +165,28 @@ model NamespaceProperties {
   @doc("The namespace status")
   @visibility(Lifecycle.Read)
   status?: string;
+
+  @doc("Endpoints declared inline in the namespace body.")
+  endpoints?: NamespaceEndpoint[];
+}
+
+@doc("A base model with a settable name.")
+model SettableNameBase {
+  @doc("Settable name.")
+  name?: string;
+}
+
+// The `@path` key is not part of the payload, so the inherited settable name defines the wire shape.
+@doc("An inline endpoint whose path key overrides an inherited settable name.")
+model NamespaceEndpoint extends SettableNameBase {
+  @doc("The endpoint name.")
+  @visibility(Lifecycle.Read)
+  @key("endpointName")
+  @path
+  name: string;
+
+  @doc("The endpoint host name.")
+  hostName?: string;
 }
 
 @doc("An authorization rule (child resource with different-cased segment).")
