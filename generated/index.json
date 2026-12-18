@@ -4878,6 +4878,36 @@
     "Microsoft.Network/dnsZones@2018-05-01": {
       "$ref": "_legacy/dns/microsoft.network/2018-05-01/types.json#/75"
     },
+    "Microsoft.Fabric/capacities@2026-08-01-preview": {
+      "$ref": "_legacy/fabric/microsoft.fabric/2026-08-01-preview/types.json#/48"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors@2021-09-01-preview": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2021-09-01-preview/types.json#/57"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2021-09-01-preview": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2021-09-01-preview/types.json#/61"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-05-01": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2022-05-01/types.json#/57"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-05-01": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2022-05-01/types.json#/61"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-08-01": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2022-08-01/types.json#/47"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-08-01": {
+      "$ref": "_legacy/networkfunction/microsoft.networkfunction/2022-08-01/types.json#/52"
+    },
+    "Microsoft.PowerBIDedicated/capacities@2017-10-01": {
+      "$ref": "_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/39"
+    },
+    "Microsoft.ResourceConnector/appliances@2021-10-31-preview": {
+      "$ref": "_legacy/resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.json#/34"
+    },
+    "Microsoft.ResourceConnector/appliances@2022-04-15-preview": {
+      "$ref": "_legacy/resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/50"
+    },
     "Microsoft.StorageCache/caches@2019-08-01-preview": {
       "$ref": "_legacy/storagecache/microsoft.storagecache/2019-08-01-preview/types.json#/32"
     },
@@ -5543,6 +5573,36 @@
     },
     "Microsoft.SignalRService/webPubSub/sharedPrivateLinkResources@2024-10-01-preview": {
       "$ref": "_legacy/webpubsub/microsoft.signalrservice/2024-10-01-preview/types.json#/233"
+    },
+    "Microsoft.AgriculturePlatform/agriServices@2024-06-01-preview": {
+      "$ref": "_tsp/agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.json#/59"
+    },
+    "Microsoft.AppLink/appLinks@2025-08-01-preview": {
+      "$ref": "_tsp/applink/microsoft.applink/2025-08-01-preview/types.json#/38"
+    },
+    "Microsoft.AppLink/appLinks/appLinkMembers@2025-08-01-preview": {
+      "$ref": "_tsp/applink/microsoft.applink/2025-08-01-preview/types.json#/72"
+    },
+    "Microsoft.AppLink/appLinks@2026-08-01-preview": {
+      "$ref": "_tsp/applink/microsoft.applink/2026-08-01-preview/types.json#/38"
+    },
+    "Microsoft.AppLink/appLinks/appLinkMembers@2026-08-01-preview": {
+      "$ref": "_tsp/applink/microsoft.applink/2026-08-01-preview/types.json#/72"
+    },
+    "Microsoft.AppLink/appLinks@2026-11-01": {
+      "$ref": "_tsp/applink/microsoft.applink/2026-11-01/types.json#/38"
+    },
+    "Microsoft.AppLink/appLinks/appLinkMembers@2026-11-01": {
+      "$ref": "_tsp/applink/microsoft.applink/2026-11-01/types.json#/72"
+    },
+    "Microsoft.ContainerStorage/pools@2023-07-01-preview": {
+      "$ref": "_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/80"
+    },
+    "Microsoft.ContainerStorage/pools/volumes@2023-07-01-preview": {
+      "$ref": "_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/98"
+    },
+    "Microsoft.ContainerStorage/pools/snapshots@2023-07-01-preview": {
+      "$ref": "_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/112"
     },
     "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-03-15": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/29"
@@ -6225,6 +6285,51 @@
     "Microsoft.Network/dnsZones/dnssecConfigs@2023-07-01-preview": {
       "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/115"
     },
+    "Microsoft.Fabric/capacities@2023-11-01": {
+      "$ref": "_tsp/fabric/microsoft.fabric/2023-11-01/types.json#/44"
+    },
+    "Microsoft.Fabric/capacities@2025-01-15-preview": {
+      "$ref": "_tsp/fabric/microsoft.fabric/2025-01-15-preview/types.json#/44"
+    },
+    "Microsoft.Fabric/capacities@2026-09-01-preview": {
+      "$ref": "_tsp/fabric/microsoft.fabric/2026-09-01-preview/types.json#/49"
+    },
+    "Microsoft.ManagedOps/managedOps@2025-07-28-preview": {
+      "$ref": "_tsp/managedoperations/microsoft.managedops/2025-07-28-preview/types.json#/72"
+    },
+    "Microsoft.ManagedOps/managedOps@2026-01-06-preview": {
+      "$ref": "_tsp/managedoperations/microsoft.managedops/2026-01-06-preview/types.json#/78"
+    },
+    "Microsoft.ManufacturingPlatform/manufacturingDataServices@2025-03-01": {
+      "$ref": "_tsp/manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.json#/71"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-11-01": {
+      "$ref": "_tsp/networkfunction/microsoft.networkfunction/2022-11-01/types.json#/24"
+    },
+    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-11-01": {
+      "$ref": "_tsp/networkfunction/microsoft.networkfunction/2022-11-01/types.json#/49"
+    },
+    "Microsoft.Orbital/geoCatalogs@2024-01-31-preview": {
+      "$ref": "_tsp/orbitalplanetarycomputer/microsoft.orbital/2024-01-31-preview/types.json#/40"
+    },
+    "Microsoft.Orbital/geoCatalogs@2025-02-11-preview": {
+      "$ref": "_tsp/orbitalplanetarycomputer/microsoft.orbital/2025-02-11-preview/types.json#/45"
+    },
+    "Microsoft.Orbital/geoCatalogs@2026-04-15": {
+      "$ref": "_tsp/orbitalplanetarycomputer/microsoft.orbital/2026-04-15/types.json#/45"
+    },
+    "Microsoft.PowerBIDedicated/capacities@2021-01-01": {
+      "$ref": "_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/55"
+    },
+    "Microsoft.PowerBIDedicated/autoScaleVCores@2021-01-01": {
+      "$ref": "_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/66"
+    },
+    "Microsoft.ResourceConnector/appliances@2022-10-27": {
+      "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/62"
+    },
+    "Microsoft.ResourceConnector/appliances@2025-03-01-preview": {
+      "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/80"
+    },
     "Microsoft.StorageCache/amlFilesystems/importJobs@2026-01-01": {
       "$ref": "_tsp/storagecache/microsoft.storagecache/2026-01-01/types.json#/43"
     },
@@ -6701,9 +6806,6 @@
     },
     "Microsoft.Advisor/resiliencyReviews@2026-10-01": {
       "$ref": "advisor/microsoft.advisor/2026-10-01/types.json#/143"
-    },
-    "Microsoft.AgriculturePlatform/agriServices@2024-06-01-preview": {
-      "$ref": "agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.json#/57"
     },
     "Microsoft.AgFoodPlatform/farmBeats/extensions@2020-05-12-preview": {
       "$ref": "agrifood/microsoft.agfoodplatform/2020-05-12-preview/types.json#/18"
@@ -13985,18 +14087,6 @@
     },
     "Microsoft.Insights/workbooks/revisions@2023-06-01": {
       "$ref": "applicationinsights/microsoft.insights/2023-06-01/types.json#/36"
-    },
-    "Microsoft.AppLink/appLinks@2025-08-01-preview": {
-      "$ref": "applink/microsoft.applink/2025-08-01-preview/types.json#/35"
-    },
-    "Microsoft.AppLink/appLinks/appLinkMembers@2025-08-01-preview": {
-      "$ref": "applink/microsoft.applink/2025-08-01-preview/types.json#/69"
-    },
-    "Microsoft.AppLink/appLinks@2026-08-01-preview": {
-      "$ref": "applink/microsoft.applink/2026-08-01-preview/types.json#/35"
-    },
-    "Microsoft.AppLink/appLinks/appLinkMembers@2026-08-01-preview": {
-      "$ref": "applink/microsoft.applink/2026-08-01-preview/types.json#/69"
     },
     "Microsoft.AppPlatform/Spring@2020-07-01": {
       "$ref": "appplatform/microsoft.appplatform/2020-07-01/types.json#/28"
@@ -32823,15 +32913,6 @@
     "Microsoft.ContainerService/preparedImageSpecifications/versions@2026-05-02-preview": {
       "$ref": "containerservice_5/microsoft.containerservice/2026-05-02-preview/types.json#/47"
     },
-    "Microsoft.ContainerStorage/pools@2023-07-01-preview": {
-      "$ref": "containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/79"
-    },
-    "Microsoft.ContainerStorage/pools/snapshots@2023-07-01-preview": {
-      "$ref": "containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/92"
-    },
-    "Microsoft.ContainerStorage/pools/volumes@2023-07-01-preview": {
-      "$ref": "containerstorage/microsoft.containerstorage/2023-07-01-preview/types.json#/110"
-    },
     "Microsoft.Contoso/employees@2021-10-01-preview": {
       "$ref": "contosowidgetmanager/microsoft.contoso/2021-10-01-preview/types.json#/27"
     },
@@ -42999,18 +43080,6 @@
     "Microsoft.ExtendedLocation/customLocations/resourceSyncRules@2024-09-15-preview": {
       "$ref": "extendedlocation/microsoft.extendedlocation/2024-09-15-preview/types.json#/39"
     },
-    "Microsoft.Fabric/capacities@2023-11-01": {
-      "$ref": "fabric/microsoft.fabric/2023-11-01/types.json#/43"
-    },
-    "Microsoft.Fabric/capacities@2025-01-15-preview": {
-      "$ref": "fabric/microsoft.fabric/2025-01-15-preview/types.json#/43"
-    },
-    "Microsoft.Fabric/capacities@2026-08-01-preview": {
-      "$ref": "fabric/microsoft.fabric/2026-08-01-preview/types.json#/48"
-    },
-    "Microsoft.Fabric/capacities@2026-09-01-preview": {
-      "$ref": "fabric/microsoft.fabric/2026-09-01-preview/types.json#/48"
-    },
     "Microsoft.FileShares/fileShares@2025-06-01-preview": {
       "$ref": "fileshares/microsoft.fileshares/2025-06-01-preview/types.json#/66"
     },
@@ -53124,12 +53193,6 @@
     "Microsoft.ManagedNetworkFabric/networkFabricSkus@2026-01-15-preview": {
       "$ref": "managednetworkfabric_0/microsoft.managednetworkfabric/2026-01-15-preview/types.json#/1526"
     },
-    "Microsoft.ManagedOps/managedOps@2025-07-28-preview": {
-      "$ref": "managedoperations/microsoft.managedops/2025-07-28-preview/types.json#/71"
-    },
-    "Microsoft.ManagedOps/managedOps@2026-01-06-preview": {
-      "$ref": "managedoperations/microsoft.managedops/2026-01-06-preview/types.json#/77"
-    },
     "Microsoft.ManagedServices/registrationDefinitions@2018-06-01-preview": {
       "$ref": "managedservices/microsoft.managedservices/2018-06-01-preview/types.json#/23"
     },
@@ -53270,9 +53333,6 @@
     },
     "Microsoft.ManagementPartner/partners@2018-02-01": {
       "$ref": "managementpartner/microsoft.managementpartner/2018-02-01/types.json#/9"
-    },
-    "Microsoft.ManufacturingPlatform/manufacturingDataServices@2025-03-01": {
-      "$ref": "manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.json#/69"
     },
     "Microsoft.Maps/accounts@2017-01-01-preview": {
       "$ref": "maps/microsoft.maps/2017-01-01-preview/types.json#/7"
@@ -75987,30 +76047,6 @@
     "Microsoft.NetworkCloud/rackSkus@2026-08-01-preview": {
       "$ref": "networkcloud_0/microsoft.networkcloud/2026-08-01-preview/types.json#/909"
     },
-    "Microsoft.NetworkFunction/azureTrafficCollectors@2021-09-01-preview": {
-      "$ref": "networkfunction/microsoft.networkfunction/2021-09-01-preview/types.json#/57"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2021-09-01-preview": {
-      "$ref": "networkfunction/microsoft.networkfunction/2021-09-01-preview/types.json#/61"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-05-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-05-01/types.json#/57"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-05-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-05-01/types.json#/61"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-08-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-08-01/types.json#/47"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-08-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-08-01/types.json#/52"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors@2022-11-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-11-01/types.json#/24"
-    },
-    "Microsoft.NetworkFunction/azureTrafficCollectors/collectorPolicies@2022-11-01": {
-      "$ref": "networkfunction/microsoft.networkfunction/2022-11-01/types.json#/50"
-    },
     "Microsoft.NetworkSecurity/agentFabrics@2026-04-16-preview": {
       "$ref": "networksecurity_0/microsoft.networksecurity/2026-04-16-preview/types.json#/27"
     },
@@ -78366,15 +78402,6 @@
     "Microsoft.Orbital/contactProfiles@2022-11-01": {
       "$ref": "orbital_1/microsoft.orbital/2022-11-01/types.json#/94"
     },
-    "Microsoft.Orbital/geoCatalogs@2024-01-31-preview": {
-      "$ref": "orbitalplanetarycomputer/microsoft.orbital/2024-01-31-preview/types.json#/37"
-    },
-    "Microsoft.Orbital/geoCatalogs@2025-02-11-preview": {
-      "$ref": "orbitalplanetarycomputer/microsoft.orbital/2025-02-11-preview/types.json#/42"
-    },
-    "Microsoft.Orbital/geoCatalogs@2026-04-15": {
-      "$ref": "orbitalplanetarycomputer/microsoft.orbital/2026-04-15/types.json#/42"
-    },
     "PaloAltoNetworks.Cloudngfw/globalRulestacks@2022-08-29-preview": {
       "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29-preview/types.json#/43"
     },
@@ -80120,15 +80147,6 @@
     },
     "Microsoft.DBforPostgreSQL/serverGroupsv2/servers@2023-03-02-preview": {
       "$ref": "postgresqlhsc/microsoft.dbforpostgresql/2023-03-02-preview/types.json#/156"
-    },
-    "Microsoft.PowerBIDedicated/capacities@2017-10-01": {
-      "$ref": "powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/39"
-    },
-    "Microsoft.PowerBIDedicated/autoScaleVCores@2021-01-01": {
-      "$ref": "powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/24"
-    },
-    "Microsoft.PowerBIDedicated/capacities@2021-01-01": {
-      "$ref": "powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/67"
     },
     "Microsoft.PowerBI/workspaceCollections@2016-01-29": {
       "$ref": "powerbiembedded/microsoft.powerbi/2016-01-29/types.json#/11"
@@ -87845,18 +87863,6 @@
     },
     "Microsoft.Capacity/reservationOrders/reservations@2022-11-01": {
       "$ref": "reservations/microsoft.capacity/2022-11-01/types.json#/215"
-    },
-    "Microsoft.ResourceConnector/appliances@2021-10-31-preview": {
-      "$ref": "resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.json#/34"
-    },
-    "Microsoft.ResourceConnector/appliances@2022-04-15-preview": {
-      "$ref": "resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/50"
-    },
-    "Microsoft.ResourceConnector/appliances@2022-10-27": {
-      "$ref": "resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/62"
-    },
-    "Microsoft.ResourceConnector/appliances@2025-03-01-preview": {
-      "$ref": "resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/80"
     },
     "Microsoft.ResourceGraph/queries@2018-09-01-preview": {
       "$ref": "resourcegraph/microsoft.resourcegraph/2018-09-01-preview/types.json#/8"
@@ -120172,6 +120178,123 @@
         }
       ]
     },
+    "microsoft.fabric/locations": {
+      "2026-08-01-preview": [
+        {
+          "$ref": "_legacy/fabric/microsoft.fabric/2026-08-01-preview/types.json#/55"
+        }
+      ],
+      "2023-11-01": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2023-11-01/types.json#/54"
+        }
+      ],
+      "2025-01-15-preview": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2025-01-15-preview/types.json#/54"
+        }
+      ],
+      "2026-09-01-preview": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2026-09-01-preview/types.json#/59"
+        }
+      ]
+    },
+    "microsoft.fabric/capacities": {
+      "2026-08-01-preview": [
+        {
+          "$ref": "_legacy/fabric/microsoft.fabric/2026-08-01-preview/types.json#/57"
+        },
+        {
+          "$ref": "_legacy/fabric/microsoft.fabric/2026-08-01-preview/types.json#/58"
+        }
+      ],
+      "2023-11-01": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2023-11-01/types.json#/46"
+        },
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2023-11-01/types.json#/47"
+        }
+      ],
+      "2025-01-15-preview": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2025-01-15-preview/types.json#/46"
+        },
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2025-01-15-preview/types.json#/47"
+        }
+      ],
+      "2026-09-01-preview": [
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2026-09-01-preview/types.json#/51"
+        },
+        {
+          "$ref": "_tsp/fabric/microsoft.fabric/2026-09-01-preview/types.json#/52"
+        }
+      ]
+    },
+    "microsoft.powerbidedicated/capacities": {
+      "2017-10-01": [
+        {
+          "$ref": "_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/41"
+        },
+        {
+          "$ref": "_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/42"
+        }
+      ],
+      "2021-01-01": [
+        {
+          "$ref": "_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/68"
+        },
+        {
+          "$ref": "_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/69"
+        }
+      ]
+    },
+    "microsoft.powerbidedicated/locations": {
+      "2017-10-01": [
+        {
+          "$ref": "_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/46"
+        }
+      ],
+      "2021-01-01": [
+        {
+          "$ref": "_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/73"
+        }
+      ]
+    },
+    "microsoft.resourceconnector/appliances": {
+      "2021-10-31-preview": [
+        {
+          "$ref": "_legacy/resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.json#/42"
+        }
+      ],
+      "2022-04-15-preview": [
+        {
+          "$ref": "_legacy/resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/59"
+        },
+        {
+          "$ref": "_legacy/resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/64"
+        }
+      ],
+      "2022-10-27": [
+        {
+          "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/71"
+        },
+        {
+          "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/78"
+        }
+      ],
+      "2025-03-01-preview": [
+        {
+          "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/89"
+        },
+        {
+          "$ref": "_tsp/resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/96"
+        }
+      ]
+    },
     "microsoft.storagecache/caches": {
       "2019-08-01-preview": [
         {
@@ -122099,6 +122222,20 @@
         }
       ]
     },
+    "microsoft.agricultureplatform/agriservices": {
+      "2024-06-01-preview": [
+        {
+          "$ref": "_tsp/agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.json#/66"
+        }
+      ]
+    },
+    "microsoft.manufacturingplatform/manufacturingdataservices": {
+      "2025-03-01": [
+        {
+          "$ref": "_tsp/manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.json#/75"
+        }
+      ]
+    },
     "microsoft.storagediscovery/storagediscoveryworkspaces": {
       "2025-06-01-preview": [
         {
@@ -122320,13 +122457,6 @@
         },
         {
           "$ref": "advisor/microsoft.advisor/2026-02-01-preview/types.json#/196"
-        }
-      ]
-    },
-    "microsoft.agricultureplatform/agriservices": {
-      "2024-06-01-preview": [
-        {
-          "$ref": "agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.json#/64"
         }
       ]
     },
@@ -169491,62 +169621,6 @@
         }
       ]
     },
-    "microsoft.fabric/locations": {
-      "2023-11-01": [
-        {
-          "$ref": "fabric/microsoft.fabric/2023-11-01/types.json#/50"
-        }
-      ],
-      "2025-01-15-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2025-01-15-preview/types.json#/50"
-        }
-      ],
-      "2026-08-01-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2026-08-01-preview/types.json#/55"
-        }
-      ],
-      "2026-09-01-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2026-09-01-preview/types.json#/55"
-        }
-      ]
-    },
-    "microsoft.fabric/capacities": {
-      "2023-11-01": [
-        {
-          "$ref": "fabric/microsoft.fabric/2023-11-01/types.json#/52"
-        },
-        {
-          "$ref": "fabric/microsoft.fabric/2023-11-01/types.json#/53"
-        }
-      ],
-      "2025-01-15-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2025-01-15-preview/types.json#/52"
-        },
-        {
-          "$ref": "fabric/microsoft.fabric/2025-01-15-preview/types.json#/53"
-        }
-      ],
-      "2026-08-01-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2026-08-01-preview/types.json#/57"
-        },
-        {
-          "$ref": "fabric/microsoft.fabric/2026-08-01-preview/types.json#/58"
-        }
-      ],
-      "2026-09-01-preview": [
-        {
-          "$ref": "fabric/microsoft.fabric/2026-09-01-preview/types.json#/57"
-        },
-        {
-          "$ref": "fabric/microsoft.fabric/2026-09-01-preview/types.json#/58"
-        }
-      ]
-    },
     "microsoft.fileshares/locations": {
       "2025-06-01-preview": [
         {
@@ -181438,13 +181512,6 @@
       "2024-02-01-preview": [
         {
           "$ref": "management_1/microsoft.management/2024-02-01-preview/types.json#/30"
-        }
-      ]
-    },
-    "microsoft.manufacturingplatform/manufacturingdataservices": {
-      "2025-03-01": [
-        {
-          "$ref": "manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.json#/73"
         }
       ]
     },
@@ -211908,36 +211975,6 @@
         }
       ]
     },
-    "microsoft.powerbidedicated/capacities": {
-      "2017-10-01": [
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/41"
-        },
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/42"
-        }
-      ],
-      "2021-01-01": [
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/73"
-        },
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/74"
-        }
-      ]
-    },
-    "microsoft.powerbidedicated/locations": {
-      "2017-10-01": [
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/46"
-        }
-      ],
-      "2021-01-01": [
-        {
-          "$ref": "powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.json#/71"
-        }
-      ]
-    },
     "microsoft.powerbi/locations": {
       "2016-01-29": [
         {
@@ -224984,37 +225021,6 @@
         },
         {
           "$ref": "reservations/microsoft.capacity/2022-11-01/types.json#/292"
-        }
-      ]
-    },
-    "microsoft.resourceconnector/appliances": {
-      "2021-10-31-preview": [
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.json#/42"
-        }
-      ],
-      "2022-04-15-preview": [
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/59"
-        },
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.json#/64"
-        }
-      ],
-      "2022-10-27": [
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/71"
-        },
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2022-10-27/types.json#/78"
-        }
-      ],
-      "2025-03-01-preview": [
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/89"
-        },
-        {
-          "$ref": "resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.json#/96"
         }
       ]
     },

@@ -354,7 +354,7 @@
 
 ## microsoft.agricultureplatform
 ### microsoft.agricultureplatform/agriservices
-* **Link**: [2024-06-01-preview](agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.md#resource-microsoftagricultureplatformagriservices2024-06-01-preview)
+* **Link**: [2024-06-01-preview](_tsp/agricultureplatform/microsoft.agricultureplatform/2024-06-01-preview/types.md#resource-microsoftagricultureplatformagriservices2024-06-01-preview)
 
 ## microsoft.alertsmanagement
 ### microsoft.alertsmanagement/actionrules
@@ -3139,12 +3139,14 @@
 
 ## microsoft.applink
 ### microsoft.applink/applinks
-* **Link**: [2025-08-01-preview](applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinks2025-08-01-preview)
-* **Link**: [2026-08-01-preview](applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinks2026-08-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinks2025-08-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinks2026-08-01-preview)
+* **Link**: [2026-11-01](_tsp/applink/microsoft.applink/2026-11-01/types.md#resource-microsoftapplinkapplinks2026-11-01)
 
 ### microsoft.applink/applinks/applinkmembers
-* **Link**: [2025-08-01-preview](applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2025-08-01-preview)
-* **Link**: [2026-08-01-preview](applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2026-08-01-preview)
+* **Link**: [2025-08-01-preview](_tsp/applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2025-08-01-preview)
+* **Link**: [2026-08-01-preview](_tsp/applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2026-08-01-preview)
+* **Link**: [2026-11-01](_tsp/applink/microsoft.applink/2026-11-01/types.md#resource-microsoftapplinkapplinksapplinkmembers2026-11-01)
 
 ## microsoft.appplatform
 ### microsoft.appplatform/spring
@@ -11608,13 +11610,13 @@
 
 ## microsoft.containerstorage
 ### microsoft.containerstorage/pools
-* **Link**: [2023-07-01-preview](containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepools2023-07-01-preview)
+* **Link**: [2023-07-01-preview](_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepools2023-07-01-preview)
 
 ### microsoft.containerstorage/pools/snapshots
-* **Link**: [2023-07-01-preview](containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepoolssnapshots2023-07-01-preview)
+* **Link**: [2023-07-01-preview](_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepoolssnapshots2023-07-01-preview)
 
 ### microsoft.containerstorage/pools/volumes
-* **Link**: [2023-07-01-preview](containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepoolsvolumes2023-07-01-preview)
+* **Link**: [2023-07-01-preview](_tsp/containerstorage/microsoft.containerstorage/2023-07-01-preview/types.md#resource-microsoftcontainerstoragepoolsvolumes2023-07-01-preview)
 
 ## microsoft.contoso
 ### microsoft.contoso/employees
@@ -18580,10 +18582,10 @@
 
 ## microsoft.fabric
 ### microsoft.fabric/capacities
-* **Link**: [2023-11-01](fabric/microsoft.fabric/2023-11-01/types.md#resource-microsoftfabriccapacities2023-11-01)
-* **Link**: [2025-01-15-preview](fabric/microsoft.fabric/2025-01-15-preview/types.md#resource-microsoftfabriccapacities2025-01-15-preview)
-* **Link**: [2026-08-01-preview](fabric/microsoft.fabric/2026-08-01-preview/types.md#resource-microsoftfabriccapacities2026-08-01-preview)
-* **Link**: [2026-09-01-preview](fabric/microsoft.fabric/2026-09-01-preview/types.md#resource-microsoftfabriccapacities2026-09-01-preview)
+* **Link**: [2023-11-01](_tsp/fabric/microsoft.fabric/2023-11-01/types.md#resource-microsoftfabriccapacities2023-11-01)
+* **Link**: [2025-01-15-preview](_tsp/fabric/microsoft.fabric/2025-01-15-preview/types.md#resource-microsoftfabriccapacities2025-01-15-preview)
+* **Link**: [2026-08-01-preview](_legacy/fabric/microsoft.fabric/2026-08-01-preview/types.md#resource-microsoftfabriccapacities2026-08-01-preview)
+* **Link**: [2026-09-01-preview](_tsp/fabric/microsoft.fabric/2026-09-01-preview/types.md#resource-microsoftfabriccapacities2026-09-01-preview)
 
 ## microsoft.fabric.admin
 ### microsoft.fabric.admin/fabriclocations
@@ -22970,8 +22972,8 @@
 
 ## microsoft.managedops
 ### microsoft.managedops/managedops
-* **Link**: [2025-07-28-preview](managedoperations/microsoft.managedops/2025-07-28-preview/types.md#resource-microsoftmanagedopsmanagedops2025-07-28-preview)
-* **Link**: [2026-01-06-preview](managedoperations/microsoft.managedops/2026-01-06-preview/types.md#resource-microsoftmanagedopsmanagedops2026-01-06-preview)
+* **Link**: [2025-07-28-preview](_tsp/managedoperations/microsoft.managedops/2025-07-28-preview/types.md#resource-microsoftmanagedopsmanagedops2025-07-28-preview)
+* **Link**: [2026-01-06-preview](_tsp/managedoperations/microsoft.managedops/2026-01-06-preview/types.md#resource-microsoftmanagedopsmanagedops2026-01-06-preview)
 
 ## microsoft.managedservices
 ### microsoft.managedservices/marketplaceregistrationdefinitions
@@ -23041,7 +23043,7 @@
 
 ## microsoft.manufacturingplatform
 ### microsoft.manufacturingplatform/manufacturingdataservices
-* **Link**: [2025-03-01](manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.md#resource-microsoftmanufacturingplatformmanufacturingdataservices2025-03-01)
+* **Link**: [2025-03-01](_tsp/manufacturingplatform/microsoft.manufacturingplatform/2025-03-01/types.md#resource-microsoftmanufacturingplatformmanufacturingdataservices2025-03-01)
 
 ## microsoft.maps
 ### microsoft.maps/accounts
@@ -30908,16 +30910,16 @@
 
 ## microsoft.networkfunction
 ### microsoft.networkfunction/azuretrafficcollectors
-* **Link**: [2021-09-01-preview](networkfunction/microsoft.networkfunction/2021-09-01-preview/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2021-09-01-preview)
-* **Link**: [2022-05-01](networkfunction/microsoft.networkfunction/2022-05-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-05-01)
-* **Link**: [2022-08-01](networkfunction/microsoft.networkfunction/2022-08-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-08-01)
-* **Link**: [2022-11-01](networkfunction/microsoft.networkfunction/2022-11-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-11-01)
+* **Link**: [2021-09-01-preview](_legacy/networkfunction/microsoft.networkfunction/2021-09-01-preview/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2021-09-01-preview)
+* **Link**: [2022-05-01](_legacy/networkfunction/microsoft.networkfunction/2022-05-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-05-01)
+* **Link**: [2022-08-01](_legacy/networkfunction/microsoft.networkfunction/2022-08-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-08-01)
+* **Link**: [2022-11-01](_tsp/networkfunction/microsoft.networkfunction/2022-11-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectors2022-11-01)
 
 ### microsoft.networkfunction/azuretrafficcollectors/collectorpolicies
-* **Link**: [2021-09-01-preview](networkfunction/microsoft.networkfunction/2021-09-01-preview/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2021-09-01-preview)
-* **Link**: [2022-05-01](networkfunction/microsoft.networkfunction/2022-05-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-05-01)
-* **Link**: [2022-08-01](networkfunction/microsoft.networkfunction/2022-08-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-08-01)
-* **Link**: [2022-11-01](networkfunction/microsoft.networkfunction/2022-11-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-11-01)
+* **Link**: [2021-09-01-preview](_legacy/networkfunction/microsoft.networkfunction/2021-09-01-preview/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2021-09-01-preview)
+* **Link**: [2022-05-01](_legacy/networkfunction/microsoft.networkfunction/2022-05-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-05-01)
+* **Link**: [2022-08-01](_legacy/networkfunction/microsoft.networkfunction/2022-08-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-08-01)
+* **Link**: [2022-11-01](_tsp/networkfunction/microsoft.networkfunction/2022-11-01/types.md#resource-microsoftnetworkfunctionazuretrafficcollectorscollectorpolicies2022-11-01)
 
 ## microsoft.networksecurity
 ### microsoft.networksecurity/agentfabrics
@@ -31518,9 +31520,9 @@
 * **Link**: [2024-03-01-preview](orbital_0/microsoft.orbital/2024-03-01-preview/types.md#resource-microsoftorbitaledgesites2024-03-01-preview)
 
 ### microsoft.orbital/geocatalogs
-* **Link**: [2024-01-31-preview](orbitalplanetarycomputer/microsoft.orbital/2024-01-31-preview/types.md#resource-microsoftorbitalgeocatalogs2024-01-31-preview)
-* **Link**: [2025-02-11-preview](orbitalplanetarycomputer/microsoft.orbital/2025-02-11-preview/types.md#resource-microsoftorbitalgeocatalogs2025-02-11-preview)
-* **Link**: [2026-04-15](orbitalplanetarycomputer/microsoft.orbital/2026-04-15/types.md#resource-microsoftorbitalgeocatalogs2026-04-15)
+* **Link**: [2024-01-31-preview](_tsp/orbitalplanetarycomputer/microsoft.orbital/2024-01-31-preview/types.md#resource-microsoftorbitalgeocatalogs2024-01-31-preview)
+* **Link**: [2025-02-11-preview](_tsp/orbitalplanetarycomputer/microsoft.orbital/2025-02-11-preview/types.md#resource-microsoftorbitalgeocatalogs2025-02-11-preview)
+* **Link**: [2026-04-15](_tsp/orbitalplanetarycomputer/microsoft.orbital/2026-04-15/types.md#resource-microsoftorbitalgeocatalogs2026-04-15)
 
 ### microsoft.orbital/groundstations
 * **Link**: [2024-03-01](orbital_0/microsoft.orbital/2024-03-01/types.md#resource-microsoftorbitalgroundstations2024-03-01)
@@ -31701,11 +31703,11 @@
 
 ## microsoft.powerbidedicated
 ### microsoft.powerbidedicated/autoscalevcores
-* **Link**: [2021-01-01](powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.md#resource-microsoftpowerbidedicatedautoscalevcores2021-01-01)
+* **Link**: [2021-01-01](_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.md#resource-microsoftpowerbidedicatedautoscalevcores2021-01-01)
 
 ### microsoft.powerbidedicated/capacities
-* **Link**: [2017-10-01](powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.md#resource-microsoftpowerbidedicatedcapacities2017-10-01)
-* **Link**: [2021-01-01](powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.md#resource-microsoftpowerbidedicatedcapacities2021-01-01)
+* **Link**: [2017-10-01](_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.md#resource-microsoftpowerbidedicatedcapacities2017-10-01)
+* **Link**: [2021-01-01](_tsp/powerbidedicated/microsoft.powerbidedicated/2021-01-01/types.md#resource-microsoftpowerbidedicatedcapacities2021-01-01)
 
 ## microsoft.powerplatform
 ### microsoft.powerplatform/accounts
@@ -34210,10 +34212,10 @@
 
 ## microsoft.resourceconnector
 ### microsoft.resourceconnector/appliances
-* **Link**: [2021-10-31-preview](resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.md#resource-microsoftresourceconnectorappliances2021-10-31-preview)
-* **Link**: [2022-04-15-preview](resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.md#resource-microsoftresourceconnectorappliances2022-04-15-preview)
-* **Link**: [2022-10-27](resourceconnector/microsoft.resourceconnector/2022-10-27/types.md#resource-microsoftresourceconnectorappliances2022-10-27)
-* **Link**: [2025-03-01-preview](resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.md#resource-microsoftresourceconnectorappliances2025-03-01-preview)
+* **Link**: [2021-10-31-preview](_legacy/resourceconnector/microsoft.resourceconnector/2021-10-31-preview/types.md#resource-microsoftresourceconnectorappliances2021-10-31-preview)
+* **Link**: [2022-04-15-preview](_legacy/resourceconnector/microsoft.resourceconnector/2022-04-15-preview/types.md#resource-microsoftresourceconnectorappliances2022-04-15-preview)
+* **Link**: [2022-10-27](_tsp/resourceconnector/microsoft.resourceconnector/2022-10-27/types.md#resource-microsoftresourceconnectorappliances2022-10-27)
+* **Link**: [2025-03-01-preview](_tsp/resourceconnector/microsoft.resourceconnector/2025-03-01-preview/types.md#resource-microsoftresourceconnectorappliances2025-03-01-preview)
 
 ## microsoft.resourcegraph
 ### microsoft.resourcegraph/offerings
