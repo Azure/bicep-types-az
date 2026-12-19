@@ -13,7 +13,8 @@ import { TypeParser } from "./type-parser.js";
  * Merge definitions that share a type and constant name (e.g. the same type
  * exposed at tenant and subscription scope by different models), combining
  * their scopes. Mirrors AutoRest's handling; the first definition's body wins
- * unless a later one's `properties` model extends it.
+ * unless a later one has lifecycle operations at this path and the first only
+ * exposes actions there, or its `properties` model extends the first's.
  */
 export function collapseDefinitionScopes(definitions: ResourceDefinition[]): ResourceDefinition[] {
   const definitionsByName = new Map<string, ResourceDefinition>();
@@ -25,8 +26,14 @@ export function collapseDefinitionScopes(definitions: ResourceDefinition[]): Res
       continue;
     }
 
+    const existingIsActionOnly = existing.hasPathLifecycle === false;
+    const definitionIsActionOnly = definition.hasPathLifecycle === false;
+    const preferDefinition = existingIsActionOnly !== definitionIsActionOnly
+      ? existingIsActionOnly
+      : isMoreDerivedResource(definition, existing);
+
     definitionsByName.set(name, {
-      ...(isMoreDerivedResource(definition, existing) ? definition : existing),
+      ...(preferDefinition ? definition : existing),
       descriptor: {
         ...existing.descriptor,
         readableScopes: existing.descriptor.readableScopes | definition.descriptor.readableScopes,
@@ -143,7 +150,7 @@ function processResourceBody(
     ? parser.factory.addDiscriminatedObjectType(getFullyQualifiedType(descriptor), discriminatorProp, resourceProperties, {})
     : parser.factory.addObjectType(getFullyQualifiedType(descriptor), resourceProperties);
 
-  const isReadOnlyResource = descriptor.writableScopes === ScopeType.None;
+  const isReadOnlyResource = descriptor.writableScopes === ScopeType.None || !putModel;
   for (const { propName, putProp, getProp } of getObjectProperties(program, bodyModel, getModel ?? bodyModel)) {
     if (resourceProperties[propName] || propName === discriminatorProp) {
       continue; // Skip standard properties (id, name, type, apiVersion) and the discriminator, which variants declare
@@ -153,7 +160,7 @@ function processResourceBody(
       continue; // Path keys are not part of the resource body
     }
 
-    // Resources that cannot be deployed are read-only, so none of their top-level properties are settable.
+    // Resources that cannot be deployed, or whose PUT has no body, are read-only, so none of their top-level properties are settable.
     const property = parser.parseObjectProperty(isReadOnlyResource ? undefined : putProp, getProp);
     if (property) {
       resourceProperties[propName] = property;

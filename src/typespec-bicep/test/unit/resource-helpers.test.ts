@@ -16,6 +16,7 @@ import {
   getResolvedTypeSegments,
   getScopeFromPath,
   getTypeSegmentsFromPath,
+  isConstantNameInstancePath,
   isProviderOrResourceActionPath,
   isResourceGroupPath,
   isResourceInstancePath,
@@ -172,6 +173,15 @@ describe("resource path helpers", () => {
     ["/subscriptions/{subscriptionId}/providers/Microsoft.Network/virtualNetworks/{virtualNetworkName}/subnets/{subnetName}", true],
   ])("identifies resource instance paths: %s", (path, expected) => {
     expect(isResourceInstancePath(path)).toBe(expected);
+  });
+
+  it.each([
+    ["/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/customers/{customerName}/policies/default", true],
+    ["/providers/Microsoft.Billing/billingAccounts/{billingAccountName}/customers/{customerName}/policies/{policyName}", false],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Foo/bars/{barName}/restart", false],
+    ["/subscriptions/{subscriptionId}/providers/Microsoft.Foo/{barType}/default", false],
+  ])("identifies constant-name instance paths: %s", (path, expected) => {
+    expect(isConstantNameInstancePath(path)).toBe(expected);
   });
 
   it.each([

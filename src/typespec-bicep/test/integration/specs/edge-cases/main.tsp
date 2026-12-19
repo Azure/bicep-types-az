@@ -165,6 +165,28 @@ model NamespaceProperties {
   @doc("The namespace status")
   @visibility(Lifecycle.Read)
   status?: string;
+
+  @doc("Endpoints declared inline in the namespace body.")
+  endpoints?: NamespaceEndpoint[];
+}
+
+@doc("A base model with a settable name.")
+model SettableNameBase {
+  @doc("Settable name.")
+  name?: string;
+}
+
+// The `@path` key is not part of the payload, so the inherited settable name defines the wire shape.
+@doc("An inline endpoint whose path key overrides an inherited settable name.")
+model NamespaceEndpoint extends SettableNameBase {
+  @doc("The endpoint name.")
+  @visibility(Lifecycle.Read)
+  @key("endpointName")
+  @path
+  name: string;
+
+  @doc("The endpoint host name.")
+  hostName?: string;
 }
 
 @doc("An authorization rule (child resource with different-cased segment).")
@@ -181,6 +203,44 @@ model AuthorizationRule is ProxyResource<AuthorizationRuleProperties> {
 model AuthorizationRuleProperties {
   @doc("The rights associated with the rule.")
   rights?: string[];
+}
+
+@doc("A child resource created with a bodyless PUT.")
+@parentResource(NamespaceResource)
+model SnapshotResource is ProxyResource<SnapshotProperties> {
+  @doc("The snapshot name.")
+  @key("snapshotName")
+  @segment("snapshots")
+  @path
+  name: string;
+}
+
+@doc("Snapshot properties")
+model SnapshotProperties {
+  @doc("The snapshot label.")
+  label?: string;
+}
+
+@doc("A child resource that can only be read and updated through an action.")
+@parentResource(NamespaceResource)
+model LimitResource is ProxyResource<LimitProperties> {
+  @doc("The limit name.")
+  @key("limitName")
+  @segment("limits")
+  @path
+  name: "maxHours";
+}
+
+@doc("Limit properties")
+model LimitProperties {
+  @doc("The limit value.")
+  value?: int32;
+}
+
+@doc("Limit request")
+model LimitRequest {
+  @doc("The new limit value.")
+  value: int32;
 }
 
 // ============================================================
@@ -349,4 +409,16 @@ interface AuthorizationRuleOperations {
 @armResourceOperations
 interface PrivateLinkResourceOperations {
   get is ArmResourceRead<PrivateLinkResource>;
+}
+
+@armResourceOperations
+interface SnapshotResourceOperations {
+  get is ArmResourceRead<SnapshotResource>;
+  create is Azure.ResourceManager.Legacy.CreateOrUpdateAsync<SnapshotResource, void, Response = ArmResourceUpdatedResponse<SnapshotResource>>;
+}
+
+@armResourceOperations
+interface LimitResourceOperations {
+  get is ArmResourceRead<LimitResource>;
+  set is ArmResourceActionSync<LimitResource, LimitRequest, LimitResource>;
 }

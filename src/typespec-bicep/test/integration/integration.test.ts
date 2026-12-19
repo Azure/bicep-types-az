@@ -95,6 +95,20 @@ describe("encoded scalars", () => {
   });
 });
 
+describe("tenant singleton resources", () => {
+  it("uses the tenant scope from operations that override their base parameters", async () => {
+    const outputDir = await mkdtemp(path.join(tmpdir(), "typespec-bicep-tenant-singleton-"));
+    try {
+      await runTypeSpecEmitter(defaultLogger, path.join(__dirname, "specs/tenant-singleton/main.tsp"), outputDir);
+      const types = readTypesJson(await readFile(path.join(outputDir, "test.tenantsingleton/2024-01-01/types.json"), "utf8"));
+      const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.TenantSingleton/settings@2024-01-01");
+      expect(resource).toMatchObject({ readableScopes: ScopeType.Tenant, writableScopes: ScopeType.Tenant });
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  });
+});
+
 describe("regression fixes", () => {
   let outputDir: string;
   let types: BicepType[];
@@ -367,6 +381,20 @@ describe("separate request and response models", () => {
 });
 
 describe("scope validation tests", () => {
+  it("emits singletons sharing a resource type as a discriminated union on name", async () => {
+    const types = readTypesJson(await readFile(path.join(outputBaseDir, "bicep/discovery/test.discovery/2024-01-01/types.json"), "utf8"));
+    const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.Discovery/vaults/credentials@2024-01-01");
+    if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+      throw new Error("Expected a credentials resource");
+    }
+    const body = types[resource.body.index];
+    if (body.type !== TypeBaseKind.DiscriminatedObjectType) {
+      throw new Error("Expected a discriminated object");
+    }
+    expect(body.discriminator).toBe("name");
+    expect(Object.keys(body.elements).sort()).toEqual(["key", "password"]);
+  });
+
   it("should generate modern scope properties (readableScopes/writableScopes)", async () => {
     // Find the generated types.json for Test.Rp1
     const typesJsonPath = path.join(outputBaseDir, "bicep/basic/test.rp1/2021-10-31/types.json");
@@ -526,7 +554,26 @@ describe("output structure tests", () => {
     expect(typesMd).toContain("## Shared");
     expect(typesMd).toContain("## Test.EdgeCases.SecondModels.Shared");
     expect(typesMd).toContain("**numericKind**: int");
+    expect(typesMd).toContain("## NamespaceEndpoint\n### Properties\n* **hostName**: string: The endpoint host name.\n* **name**: string: Settable name.\n");
     expect(typesMd).toContain('A description containing an escaped "quoted value".');
     expect(typesMd).not.toContain('\\"quoted value\\"');
+  });
+
+  it("should treat properties of resources created with a bodyless PUT as read-only", async () => {
+    const typesMdPath = path.join(outputBaseDir, "bicep/edge-cases/test.edgecases/2024-01-01/types.md");
+    const typesMd = await readFile(typesMdPath, "utf-8");
+
+    const snapshotsSection = typesMd.split("## Resource Test.EdgeCases/Namespaces/snapshots@2024-01-01")[1]?.split("\n## ")[0];
+    expect(snapshotsSection).toContain("* **Writable Scope(s)**: ResourceGroup");
+    expect(snapshotsSection).toContain("* **properties**: [SnapshotProperties](#snapshotproperties) (ReadOnly)");
+  });
+
+  it("should not apply a parent's PUT scopes to a constant-name child without a PUT", async () => {
+    const typesMdPath = path.join(outputBaseDir, "bicep/edge-cases/test.edgecases/2024-01-01/types.md");
+    const typesMd = await readFile(typesMdPath, "utf-8");
+
+    const limitsSection = typesMd.split("## Resource Test.EdgeCases/Namespaces/limits@2024-01-01")[1]?.split("\n## ")[0];
+    expect(limitsSection).toContain("* **Writable Scope(s)**: None");
+    expect(limitsSection).toContain("* **properties**: [LimitProperties](#limitproperties) (ReadOnly)");
   });
 });

@@ -89,6 +89,18 @@ export function hasParameterizedProviderNamespace(path: string): boolean {
   return !!parseArmPath(path).providerToken?.startsWith("{");
 }
 
+/**
+ * Whether the path addresses a resource instance with a fixed name
+ * (e.g. ".../customers/{customerName}/policies/default").
+ */
+export function isConstantNameInstancePath(path: string): boolean {
+  const { tail: resourcePath } = parseArmPath(path);
+  return resourcePath.length > 0
+    && resourcePath.length % 2 === 0
+    && resourcePath.every((segment, index) => index % 2 === 1 || !segment.startsWith("{"))
+    && !resourcePath[resourcePath.length - 1].startsWith("{");
+}
+
 export function getTypeSegmentsFromPath(path: string): string[] | undefined {
   const { tail } = parseArmPath(path);
   if (tail.length === 0) {

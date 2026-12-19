@@ -54,6 +54,39 @@ interface VaultSettingsOperations {
   createOrUpdate is ArmResourceCreateOrReplaceSync<VaultSettings>;
 }
 
+// Two singletons with distinct fixed names sharing a resource type.
+model KeyCredentialProperties {
+  keyValue?: string;
+}
+
+@singleton("key")
+@parentResource(Vault)
+model KeyCredential is ProxyResource<KeyCredentialProperties> {
+  ...ResourceNameParameter<KeyCredential, KeyName = "credentialName", SegmentName = "credentials">;
+}
+
+@armResourceOperations
+interface KeyCredentials {
+  get is ArmResourceRead<KeyCredential>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<KeyCredential>;
+}
+
+model PasswordCredentialProperties {
+  password?: string;
+}
+
+@singleton("password")
+@parentResource(Vault)
+model PasswordCredential is ProxyResource<PasswordCredentialProperties> {
+  ...ResourceNameParameter<PasswordCredential, KeyName = "credentialName", SegmentName = "credentials">;
+}
+
+@armResourceOperations
+interface PasswordCredentials {
+  get is ArmResourceRead<PasswordCredential>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<PasswordCredential>;
+}
+
 // The name property is inherited from a template base model.
 @parentResource(Vault)
 model PrivateEndpointConnection is PrivateEndpointConnectionResource;
