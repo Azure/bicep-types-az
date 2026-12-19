@@ -13,6 +13,24 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    liftrqumulo: true,
+    liftrweightsandbiases: true,
+    loadtestservice: true,
+    logic: true,
+    maintenance: true,
+    managednetworkfabric: true,
+    management: true,
+    maps: true,
+    marketplace: true,
+    marketplacecatalog: true,
+    migrate: true,
+    mission: true,
+    mongocluster: true,
+    monitor: true,
+    msi: true,
+    mysql: true,
+    napster: true,
+    netapp: true,
   }
 }
 

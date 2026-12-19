@@ -1,0 +1,564 @@
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\DataCollectionRuleConfigurationMetadata\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\DataCollectionRuleConfigurationMetadata'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 620ms <temp>/monitor_0/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActionGroupsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActionGroupsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 461ms <temp>/monitor_1/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActivityLogAlertsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActivityLogAlertsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 562ms <temp>/monitor_2/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActivityLogsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ActivityLogsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+⚠ @azure-tools/typespec-bicep 404ms <temp>/monitor_3/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+<unknown location>:1:1 - warning @azure-tools/typespec-bicep/no-arm-resources: No ARM resource types were found in the TypeSpec program. Ensure you are using @azure-tools/typespec-azure-resource-manager decorators.
+
+Found 7 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\AlertRulesIncidentsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\AlertRulesIncidentsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+⚠ @azure-tools/typespec-bicep 370ms <temp>/monitor_4/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+<unknown location>:1:1 - warning @azure-tools/typespec-bicep/no-arm-resources: No ARM resource types were found in the TypeSpec program. Ensure you are using @azure-tools/typespec-azure-resource-manager decorators.
+
+Found 7 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\AutoScaleApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\AutoScaleApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 923ms <temp>/monitor_5/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\DataCollectionApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\DataCollectionApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 701ms <temp>/monitor_6/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\DiagnosticsSettings\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\DiagnosticsSettings'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 448ms <temp>/monitor_7/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\LogProfilesApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\LogProfilesApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 502ms <temp>/monitor_8/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricAlertApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricAlertApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 793ms <temp>/monitor_9/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricBaselinesApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricBaselinesApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+⚠ @azure-tools/typespec-bicep 368ms <temp>/monitor_10/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+<unknown location>:1:1 - warning @azure-tools/typespec-bicep/no-arm-resources: No ARM resource types were found in the TypeSpec program. Ensure you are using @azure-tools/typespec-azure-resource-manager decorators.
+
+Found 7 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\MetricsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 381ms <temp>/monitor_11/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\NetworkSecurityPerimeterApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\NetworkSecurityPerimeterApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+⚠ @azure-tools/typespec-bicep 419ms <temp>/monitor_12/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+NetworkSecurityPerimeterConfiguration.tsp:16:7 - warning @azure-tools/typespec-bicep/no-resource-scopes: Skipping ARM resource 'NetworkSecurityPerimeterConfiguration': could not determine any readable or writable scopes from its operations or routes.
+> 16 | model NetworkSecurityPerimeterConfiguration
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Found 7 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\PrivateLinkScopesApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\PrivateLinkScopesApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 375ms <temp>/monitor_13/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ScheduledQueryRuleApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ScheduledQueryRuleApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 324ms <temp>/monitor_14/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ServiceDiagnosticsSettingsApi\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\ServiceDiagnosticsSettingsApi'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 381ms <temp>/monitor_15/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\TenantActionGroups\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\TenantActionGroups'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 386ms <temp>/monitor_16/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+
+Generating types for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\VmInsightsOnboarding\tspconfig.yaml'
+Running TypeSpec emitter for 'specification\monitor\resource-manager\Microsoft.Insights\Insights\VmInsightsOnboarding'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+⚠ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 383ms <temp>/monitor_17/
+Diagnostics were reported during compilation:
+
+warning incompatible-library: Multiple versions of "@typespec/versioning" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+versioning@0.89.0_5520abc9703459239432db9a25bf74bb/node_modules/@typespec/versioning"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/versioning"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-resource-manager" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_1e07c7484acb13749a8182d9b15ad092/node_modules/@azure-tools/typespec-azure-resource-manager"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-resource-manager"
+warning incompatible-library: Multiple versions of "@typespec/http" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+http@1.19.0_@type_6b7e523f19fca079d4b5cc8fe9178885/node_modules/@typespec/http"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/http"
+warning incompatible-library: Multiple versions of "@typespec/rest" library were loaded:
+  - Version: "0.89.0" installed at "node_modules/.pnpm/@typespec+rest@0.89.0_@type_aff9b39c5dcda6374e4a0a6bde1583aa/node_modules/@typespec/rest"
+  - Version: "0.85.0" installed at "src/typespec-bicep/node_modules/@typespec/rest"
+warning incompatible-library: Multiple versions of "@azure-tools/typespec-azure-core" library were loaded:
+  - Version: "0.75.0" installed at "node_modules/.pnpm/@azure-tools+typespec-azure_0a48d07db54044b90abff12998cb1d40/node_modules/@azure-tools/typespec-azure-core"
+  - Version: "0.71.0" installed at "src/typespec-bicep/node_modules/@azure-tools/typespec-azure-core"
+warning incompatible-library: Multiple versions of "@typespec/openapi" library were loaded:
+  - Version: "1.19.0" installed at "node_modules/.pnpm/@typespec+openapi@1.19.0_@t_9547b917c5871bcf5979ced6641e8902/node_modules/@typespec/openapi"
+  - Version: "1.15.0" installed at "src/typespec-bicep/node_modules/@typespec/openapi"
+
+Found 6 warnings.
+

@@ -529,4 +529,22 @@ describe("output structure tests", () => {
     expect(typesMd).toContain('A description containing an escaped "quoted value".');
     expect(typesMd).not.toContain('\\"quoted value\\"');
   });
+
+  it("should treat properties of resources created with a bodyless PUT as read-only", async () => {
+    const typesMdPath = path.join(outputBaseDir, "bicep/edge-cases/test.edgecases/2024-01-01/types.md");
+    const typesMd = await readFile(typesMdPath, "utf-8");
+
+    const snapshotsSection = typesMd.split("## Resource Test.EdgeCases/Namespaces/snapshots@2024-01-01")[1]?.split("\n## ")[0];
+    expect(snapshotsSection).toContain("* **Writable Scope(s)**: ResourceGroup");
+    expect(snapshotsSection).toContain("* **properties**: [SnapshotProperties](#snapshotproperties) (ReadOnly)");
+  });
+
+  it("should not apply a parent's PUT scopes to a constant-name child without a PUT", async () => {
+    const typesMdPath = path.join(outputBaseDir, "bicep/edge-cases/test.edgecases/2024-01-01/types.md");
+    const typesMd = await readFile(typesMdPath, "utf-8");
+
+    const limitsSection = typesMd.split("## Resource Test.EdgeCases/Namespaces/limits@2024-01-01")[1]?.split("\n## ")[0];
+    expect(limitsSection).toContain("* **Writable Scope(s)**: None");
+    expect(limitsSection).toContain("* **properties**: [LimitProperties](#limitproperties) (ReadOnly)");
+  });
 });
