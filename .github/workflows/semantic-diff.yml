@@ -28,7 +28,6 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
-          sparse-checkout: src/generator
 
       - name: Find changed generated files
         id: revisions
@@ -38,11 +37,6 @@ jobs:
           base=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BASE_SHA...$HEAD_SHA" --jq .merge_base_commit.sha)
           git fetch --no-tags --depth=1 origin "$base" "$HEAD_SHA"
           if ! git diff --quiet "$base" "$HEAD_SHA" -- 'generated/*.json'; then
-            # actions/checkout with sparse-checkout configures a blob:none partial clone.
-            # Refetch both commits in a single packfile so diff does not trigger hundreds of
-            # per-blob promisor fetches that can time out against github.com.
-            git config --unset-all remote.origin.partialclonefilter || true
-            git fetch --no-tags --depth=1 --refetch origin "$base" "$HEAD_SHA"
             echo "base=$base" >> "$GITHUB_OUTPUT"
           fi
           : > "$RUNNER_TEMP/comment.md"

@@ -2,7 +2,7 @@
 // Licensed under the MIT License.
 import path from 'path';
 import { createWriteStream } from 'fs';
-import { readdir, stat, mkdir, rm, copyFile } from 'fs/promises';
+import { readdir, mkdir, rm, copyFile } from 'fs/promises';
 import { series } from 'async';
 import { spawn } from 'child_process';
 import colors from 'colors';
@@ -33,37 +33,11 @@ export async function copyRecursive(sourceBasePath: string, destinationBasePath:
 }
 
 export async function findRecursive(basePath: string, filter: (name: string) => boolean): Promise<string[]> {
-  const entries = await readdir(basePath, { withFileTypes: true });
-  const nestedResults = await Promise.all(entries.map(async entry => {
-    const subPath = path.resolve(basePath, entry.name);
-
-    let isDirectory = entry.isDirectory();
-    let isFile = entry.isFile();
-    if (entry.isSymbolicLink()) {
-      const fileStat = await stat(subPath);
-      isDirectory = fileStat.isDirectory();
-      isFile = fileStat.isFile();
-    }
-
-    if (isDirectory) {
-      return await findRecursive(subPath, filter);
-    }
-
-    if (!isFile || !filter(subPath)) {
-      return [];
-    }
-
-    return [subPath];
-  }));
-
-  const results: string[] = [];
-  for (const chunk of nestedResults) {
-    for (const item of chunk) {
-      results.push(item);
-    }
-  }
-
-  return results;
+  const entries = await readdir(basePath, { recursive: true, withFileTypes: true });
+  return entries
+    .filter(entry => entry.isFile())
+    .map(entry => path.resolve(entry.parentPath, entry.name))
+    .filter(filter);
 }
 
 export function executeCmd(logger: ILogger, verbose: boolean, cwd: string, cmd: string, args: string[]) : Promise<void> {

@@ -4,6 +4,7 @@ import os from 'os';
 import path from 'path';
 import { existsSync } from 'fs';
 import { mkdir, rm, writeFile, readFile } from 'fs/promises';
+import { mapLimit } from 'async';
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers'
 import * as markdown from '@ts-common/commonmark-to-markdown'
@@ -270,21 +271,14 @@ async function buildTypeIndex(logger: ILogger, baseDir: string) {
     return path.basename(filePath) === 'types.json';
   });
 
-  const typeFiles = new Array<TypeFile>(typesPaths.length);
-  const concurrency = 64;
-  let nextIndex = 0;
-  async function readWorker() {
-    while (nextIndex < typesPaths.length) {
-      const i = nextIndex++;
-      const typePath = typesPaths[i];
-      const content = await readFile(typePath, { encoding: 'utf8' });
-      typeFiles[i] = {
-        relativePath: path.relative(baseDir, typePath).replace(/\\/g, '/'),
-        types: readTypesJsonForIndex(content),
-      };
-    }
-  }
-  await Promise.all(Array.from({ length: Math.min(concurrency, typesPaths.length) }, readWorker));
+  // Cap concurrent reads to avoid EMFILE file-descriptor limits and spiking memory with all raw JSON files at once.
+  const typeFiles = await mapLimit<string, TypeFile>(typesPaths, 64, async (typePath: string) => {
+    const content = await readFile(typePath, { encoding: 'utf8' });
+    return {
+      relativePath: path.relative(baseDir, typePath).replace(/\\/g, '/'),
+      types: readTypesJsonForIndex(content),
+    };
+  });
 
   const preliminaryIndex = await buildIndex(typeFiles, () => undefined);
   const { configurationType, typeFile } = await addAzExtensionConfigurationType(baseDir, preliminaryIndex.resources);
