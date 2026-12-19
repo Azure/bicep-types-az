@@ -1,0 +1,5059 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.BotService/botServices/privateEndpointConnections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-09-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.BotService/botServices/privateEndpointConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnectionProperties",
+    "properties": {
+      "privateEndpoint": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The resource of private end point."
+      },
+      "privateLinkServiceConnectionState": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "A collection of information about the state of the connection between service consumer and provider."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the private endpoint connection resource."
+      },
+      "groupIds": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Group ids"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpoint",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The ARM identifier for Private Endpoint"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkServiceConnectionState",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 0,
+        "description": "Indicates whether the connection has been Approved/Rejected/Removed by the owner of the service."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The reason for approval/rejection of the connection."
+      },
+      "actionsRequired": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "A message indicating if changes on the service provider require any updates on the consumer."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      },
+      {
+        "$ref": "#/25"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.BotService/botServices/privateEndpointConnections@2023-09-15-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 2,
+    "maxLength": 64,
+    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.BotService/botServices"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-09-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.BotService/botServices",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BotProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The Name of the bot"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the bot"
+      },
+      "iconUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Icon Url of the bot"
+      },
+      "endpoint": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 1,
+        "description": "The bot's endpoint"
+      },
+      "endpointVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The bot's endpoint version"
+      },
+      "allSettings": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource all settings defined as key/value pairs."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource parameters defined as key/value pairs."
+      },
+      "manifestUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The bot's manifest url"
+      },
+      "msaAppType": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 0,
+        "description": "Microsoft App Type for the bot"
+      },
+      "msaAppId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Microsoft App Id for the bot"
+      },
+      "msaAppTenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Microsoft App Tenant Id for the bot"
+      },
+      "msaAppMSIResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Microsoft App Managed Identity Resource Id for the bot"
+      },
+      "configuredChannels": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 2,
+        "description": "Collection of channels for which the bot is configured"
+      },
+      "enabledChannels": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 2,
+        "description": "Collection of channels for which the bot is enabled"
+      },
+      "developerAppInsightKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Application Insights key"
+      },
+      "developerAppInsightsApiKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Application Insights Api Key"
+      },
+      "developerAppInsightsApplicationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Application Insights App Id"
+      },
+      "luisAppIds": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 0,
+        "description": "Collection of LUIS App Ids"
+      },
+      "luisKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The LUIS Key"
+      },
+      "isCmekEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether Cmek is enabled"
+      },
+      "cmekKeyVaultUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The CMK Url"
+      },
+      "cmekEncryptionStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The CMK encryption status"
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Tenant Id for the bot"
+      },
+      "publicNetworkAccess": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "Whether the bot is in an isolated network"
+      },
+      "isStreamingSupported": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether the bot is streaming supported"
+      },
+      "isDeveloperAppInsightsApiKeySet": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether the bot is developerAppInsightsApiKey set"
+      },
+      "migrationToken": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Token used to migrate non Azure bot to azure subscription"
+      },
+      "disableLocalAuth": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Opt-out of local authentication and ensure only MSI and AAD can be used exclusively for authentication."
+      },
+      "schemaTransformationVersion": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The channel schema transformation version for the bot"
+      },
+      "storageResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The storage resourceId for the bot"
+      },
+      "privateEndpointConnections": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 2,
+        "description": "List of Private Endpoint Connections configured for the bot"
+      },
+      "networkSecurityPerimeterConfigurations": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 2,
+        "description": "List of Network Security Perimeter configurations for the bot"
+      },
+      "openWithHint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The hint to browser (e.g. protocol handler) on how to open the bot for authoring"
+      },
+      "appPasswordHint": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The hint (e.g. keyVault secret resourceId) on how to fetch the app secret"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource"
+      },
+      "publishingCredentials": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Publishing credentials of the resource"
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssignedMSI"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SingleTenant"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MultiTenant"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/37"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SecuredByPerimeter"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnection",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 3,
+        "description": "The name of the private endpoint connection associated with the Azure resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/50"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkSecurityPerimeterConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 3,
+        "description": "The resource association Name. Composed of parameter guid and association name."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "Properties of the Network Security Perimeter configuration"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "pattern": ".*"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkSecurityPerimeterConfigurationProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0
+      },
+      "provisioningIssues": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "List of Provisioning Issues if any"
+      },
+      "networkSecurityPerimeter": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 2,
+        "description": "Information about Network Security Perimeter"
+      },
+      "resourceAssociation": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 2,
+        "description": "Information about resource association"
+      },
+      "profile": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 2,
+        "description": "Information about profile"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProvisioningIssue",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the issue"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 2,
+        "description": "Properties of Provisioning Issue"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProvisioningIssueProperties",
+    "properties": {
+      "issueType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of Issue"
+      },
+      "severity": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "Provisioning state of Network Security Perimeter configuration propagation"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Description of the issue"
+      },
+      "suggestedResourceIds": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 2,
+        "description": "ARM IDs of resources that can be associated to the same perimeter to remediate the issue."
+      },
+      "suggestedAccessRules": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "Access rules that can be added to the same profile to remediate the issue."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Warning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Error"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NspAccessRule",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the access rule"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 2,
+        "description": "Properties of Access Rule"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NspAccessRuleProperties",
+    "properties": {
+      "direction": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 0,
+        "description": "Direction of Access Rule"
+      },
+      "addressPrefixes": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 0,
+        "description": "Address prefixes in the CIDR format for inbound rules"
+      },
+      "subscriptions": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "Subscriptions for inbound rules"
+      },
+      "networkSecurityPerimeters": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 2,
+        "description": "NetworkSecurityPerimeters for inbound rules"
+      },
+      "fullyQualifiedDomainNames": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 2,
+        "description": "FQDN for outbound rules"
+      },
+      "emailAddresses": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 2,
+        "description": "Email addresses for outbound rules"
+      },
+      "phoneNumbers": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "Phone numbers for outbound rules"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inbound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Outbound"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NspAccessRulePropertiesSubscriptionsItem",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified identifier of subscription"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/74"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkSecurityPerimeter",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. E.g. \"/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}\""
+      },
+      "perimeterGuid": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Guid of the Network Security Perimeter"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Location of the Network Security Perimeter"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/76"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/68"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/62"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceAssociation",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the resource association"
+      },
+      "accessMode": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Access Mode of the resource association"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enforced"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Learning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Audit"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/84"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Profile",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the profile"
+      },
+      "accessRulesVersion": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Current access rules version"
+      },
+      "accessRules": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "List of Access Rules"
+      },
+      "diagnosticSettingsVersion": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Current diagnostic settings version"
+      },
+      "enabledLogCategories": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "List of log categories"
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/68"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/52"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Sku",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 1,
+        "description": "The sku name"
+      },
+      "tier": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 2,
+        "description": "Gets the sku tier. This is based on the SKU name."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "F0"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "S1"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Free"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/97"
+      },
+      {
+        "$ref": "#/98"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.BotService/botServices@2023-09-15-preview",
+    "body": {
+      "$ref": "#/32"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.BotService/botServices/networkSecurityPerimeterConfigurations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-09-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.BotService/botServices/networkSecurityPerimeterConfigurations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 2,
+        "description": "Properties of the Network Security Perimeter configuration"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.BotService/botServices/networkSecurityPerimeterConfigurations@2023-09-15-preview",
+    "body": {
+      "$ref": "#/110"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.BotService/botServices/channels"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-09-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.BotService/botServices/channels",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/231"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "Channel",
+    "discriminator": "channelName",
+    "baseProperties": {
+      "etag": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 0,
+        "description": "Entity Tag of the resource"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      }
+    },
+    "elements": {
+      "AlexaChannel": {
+        "$ref": "#/117"
+      },
+      "FacebookChannel": {
+        "$ref": "#/121"
+      },
+      "EmailChannel": {
+        "$ref": "#/128"
+      },
+      "OutlookChannel": {
+        "$ref": "#/132"
+      },
+      "MsTeamsChannel": {
+        "$ref": "#/135"
+      },
+      "SkypeChannel": {
+        "$ref": "#/140"
+      },
+      "KikChannel": {
+        "$ref": "#/144"
+      },
+      "WebChatChannel": {
+        "$ref": "#/148"
+      },
+      "DirectLineChannel": {
+        "$ref": "#/156"
+      },
+      "TelegramChannel": {
+        "$ref": "#/164"
+      },
+      "SmsChannel": {
+        "$ref": "#/168"
+      },
+      "SlackChannel": {
+        "$ref": "#/172"
+      },
+      "LineChannel": {
+        "$ref": "#/176"
+      },
+      "DirectLineSpeechChannel": {
+        "$ref": "#/182"
+      },
+      "Omnichannel": {
+        "$ref": "#/188"
+      },
+      "TelephonyChannel": {
+        "$ref": "#/191"
+      },
+      "AcsChatChannel": {
+        "$ref": "#/216"
+      },
+      "SearchAssistant": {
+        "$ref": "#/219"
+      },
+      "M365Extensions": {
+        "$ref": "#/222"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlexaChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Alexa channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlexaChannelProperties",
+    "properties": {
+      "alexaSkillId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The Alexa skill Id"
+      },
+      "urlFragment": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Url fragment used in part of the Uri configured in Alexa"
+      },
+      "serviceEndpointUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Full Uri used to configured the skill in Alexa"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AlexaChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AlexaChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacebookChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot facebook channel"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacebookChannelProperties",
+    "properties": {
+      "verifyToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 2,
+        "description": "Verify token. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "pages": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 0,
+        "description": "The list of Facebook pages"
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Facebook application id"
+      },
+      "appSecret": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Facebook application secret. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "callbackUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Callback Url"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FacebookPage",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Page id"
+      },
+      "accessToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Facebook application access token. Value only returned through POST to the action Channel List API, otherwise empty."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/124"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacebookChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FacebookChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EmailChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to email channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EmailChannelProperties",
+    "properties": {
+      "emailAddress": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The email address"
+      },
+      "authMethod": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Email channel auth method. 0 Password (Default); 1 Graph."
+      },
+      "password": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The password for the email address. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "magicCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The magic code for setting up the modern authentication."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EmailChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EmailChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OutlookChannel",
+    "properties": {
+      "channelName": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OutlookChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OutlookChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MsTeamsChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Microsoft Teams channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MsTeamsChannelProperties",
+    "properties": {
+      "enableCalling": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable calling for Microsoft Teams channel"
+      },
+      "callingWebhook": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Webhook for Microsoft Teams channel calls"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      },
+      "incomingCallRoute": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Webhook for Microsoft Teams channel calls"
+      },
+      "deploymentEnvironment": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Deployment environment for Microsoft Teams channel calls"
+      },
+      "acceptedTerms": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "Whether this channel accepted terms"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MsTeamsChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MsTeamsChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkypeChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Skype channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkypeChannelProperties",
+    "properties": {
+      "enableMessaging": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable messaging for Skype channel"
+      },
+      "enableMediaCards": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable media cards for Skype channel"
+      },
+      "enableVideo": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable video for Skype channel"
+      },
+      "enableCalling": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable calling for Skype channel"
+      },
+      "enableScreenSharing": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable screen sharing for Skype channel"
+      },
+      "enableGroups": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Enable groups for Skype channel"
+      },
+      "groupsMode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Group mode for Skype channel"
+      },
+      "callingWebHook": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Calling web hook for Skype channel"
+      },
+      "incomingCallRoute": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Incoming call route for Skype channel"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SkypeChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SkypeChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KikChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Kik channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KikChannelProperties",
+    "properties": {
+      "userName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The Kik user name"
+      },
+      "apiKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Kik API key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isValidated": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this channel is validated for the bot"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KikChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "KikChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WebChatChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Web Chat channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WebChatChannelProperties",
+    "properties": {
+      "webChatEmbedCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Web chat control embed code"
+      },
+      "sites": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 0,
+        "description": "The list of Web Chat sites"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WebChatSite",
+    "properties": {
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant Id"
+      },
+      "siteId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Site Id"
+      },
+      "siteName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Site name"
+      },
+      "key": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Primary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "key2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Secondary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this site is enabled for DirectLine channel"
+      },
+      "isTokenEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether this site is token enabled for channel"
+      },
+      "isEndpointParametersEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is EndpointParameters enabled for channel"
+      },
+      "isDetailedLoggingEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is disabled detailed logging for"
+      },
+      "isBlockUserUploadEnabled": {
+        "type": {
+          "$ref": "#/151"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for block user upload."
+      },
+      "isNoStorageEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this no-storage site is disabled detailed logging for"
+      },
+      "eTag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag"
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DirectLine application id"
+      },
+      "isV1Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V1 protocol."
+      },
+      "isV3Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V3 protocol."
+      },
+      "isSecureSiteEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for authentication with Bot Framework."
+      },
+      "trustedOrigins": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 0,
+        "description": "List of Trusted Origin URLs for this site. This field is applicable only if isSecureSiteEnabled is True."
+      },
+      "isWebChatSpeechEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Webchat Speech"
+      },
+      "isWebchatPreviewEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for preview versions of Webchat"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/150"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WebChatChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WebChatChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DirectLineChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Direct Line channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DirectLineChannelProperties",
+    "properties": {
+      "sites": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "The list of Direct Line sites"
+      },
+      "extensionKey1": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The extensionKey1"
+      },
+      "extensionKey2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The extensionKey2"
+      },
+      "DirectLineEmbedCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Direct Line embed code of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DirectLineSite",
+    "properties": {
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant Id"
+      },
+      "siteId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Site Id"
+      },
+      "siteName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Site name"
+      },
+      "key": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Primary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "key2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Secondary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this site is enabled for DirectLine channel"
+      },
+      "isTokenEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether this site is token enabled for channel"
+      },
+      "isEndpointParametersEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is EndpointParameters enabled for channel"
+      },
+      "isDetailedLoggingEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is disabled detailed logging for"
+      },
+      "isBlockUserUploadEnabled": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for block user upload."
+      },
+      "isNoStorageEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this no-storage site is disabled detailed logging for"
+      },
+      "eTag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag"
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DirectLine application id"
+      },
+      "isV1Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V1 protocol."
+      },
+      "isV3Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V3 protocol."
+      },
+      "isSecureSiteEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for authentication with Bot Framework."
+      },
+      "trustedOrigins": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "List of Trusted Origin URLs for this site. This field is applicable only if isSecureSiteEnabled is True."
+      },
+      "isWebChatSpeechEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Webchat Speech"
+      },
+      "isWebchatPreviewEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for preview versions of Webchat"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/158"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DirectLineChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DirectLineChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelegramChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Telegram channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelegramChannelProperties",
+    "properties": {
+      "accessToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "The Telegram access token. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isValidated": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this channel is validated for the bot"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TelegramChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TelegramChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SmsChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/169"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Sms channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SmsChannelProperties",
+    "properties": {
+      "phone": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The Sms phone"
+      },
+      "accountSID": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The Sms account SID. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "authToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "The Sms auth token. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isValidated": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this channel is validated for the bot"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SmsChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SmsChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SlackChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/173"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Slack channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SlackChannelProperties",
+    "properties": {
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Slack client id"
+      },
+      "clientSecret": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "The Slack client secret. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "verificationToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "The Slack verification token. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "scopes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Slack permission scopes."
+      },
+      "landingPageUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Slack landing page Url"
+      },
+      "redirectAction": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The Slack redirect action"
+      },
+      "lastSubmissionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The Sms auth token"
+      },
+      "registerBeforeOAuthFlow": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether to register the settings before OAuth validation is performed. Recommended to True."
+      },
+      "IsValidated": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether this channel is validated for the bot"
+      },
+      "signingSecret": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "The Slack signing secret."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this channel is enabled for the bot"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SlackChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SlackChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LineChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/177"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to line channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/181"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LineChannelProperties",
+    "properties": {
+      "lineRegistrations": {
+        "type": {
+          "$ref": "#/179"
+        },
+        "flags": 1,
+        "description": "The list of line channel registrations"
+      },
+      "callbackUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Callback Url to enter in line registration."
+      },
+      "isValidated": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether this channel is validated for the bot"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LineRegistration",
+    "properties": {
+      "generatedId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Id generated for the line channel registration"
+      },
+      "channelSecret": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Secret for the line channel registration"
+      },
+      "channelAccessToken": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Access token for the line channel registration"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/178"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LineChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LineChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DirectLineSpeechChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to DirectLine Speech channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DirectLineSpeechChannelProperties",
+    "properties": {
+      "cognitiveServiceResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The cognitive service id with this channel registration."
+      },
+      "cognitiveServiceRegion": {
+        "type": {
+          "$ref": "#/184"
+        },
+        "flags": 0,
+        "description": "The cognitive service region with this channel registration."
+      },
+      "cognitiveServiceSubscriptionKey": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 0,
+        "description": "The cognitive service subscription key to use with this channel registration."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this channel is enabled or not."
+      },
+      "customVoiceDeploymentId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Custom speech model id (optional)."
+      },
+      "customSpeechModelId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Custom voice deployment id (optional)."
+      },
+      "isDefaultBotForCogSvcAccount": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Make this a default bot for chosen cognitive service account."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DirectLineSpeechChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DirectLineSpeechChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Omnichannel",
+    "properties": {
+      "channelName": {
+        "type": {
+          "$ref": "#/190"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Omnichannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Omnichannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelephonyChannel",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to Telephony channel resource"
+      },
+      "channelName": {
+        "type": {
+          "$ref": "#/215"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelephonyChannelProperties",
+    "properties": {
+      "phoneNumbers": {
+        "type": {
+          "$ref": "#/202"
+        },
+        "flags": 0,
+        "description": "The list of Telephony phone numbers"
+      },
+      "apiConfigurations": {
+        "type": {
+          "$ref": "#/209"
+        },
+        "flags": 0,
+        "description": "The list of Telephony api configuration"
+      },
+      "cognitiveServiceSubscriptionKey": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 0,
+        "description": "The extensionKey1"
+      },
+      "cognitiveServiceRegion": {
+        "type": {
+          "$ref": "#/211"
+        },
+        "flags": 0,
+        "description": "The extensionKey2"
+      },
+      "defaultLocale": {
+        "type": {
+          "$ref": "#/212"
+        },
+        "flags": 0,
+        "description": "The default locale of the channel"
+      },
+      "premiumSKU": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "The premium SKU applied to the channel"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether the channel is enabled"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelephonyPhoneNumbers",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The element id."
+      },
+      "phoneNumber": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The phone number."
+      },
+      "acsEndpoint": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 0,
+        "description": "The endpoint of ACS."
+      },
+      "acsSecret": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "The secret of ACS."
+      },
+      "acsResourceId": {
+        "type": {
+          "$ref": "#/196"
+        },
+        "flags": 0,
+        "description": "The resource id of ACS."
+      },
+      "cognitiveServiceSubscriptionKey": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 0,
+        "description": "The subscription key of cognitive service."
+      },
+      "cognitiveServiceRegion": {
+        "type": {
+          "$ref": "#/198"
+        },
+        "flags": 0,
+        "description": "The service region of cognitive service."
+      },
+      "cognitiveServiceResourceId": {
+        "type": {
+          "$ref": "#/199"
+        },
+        "flags": 0,
+        "description": "The resource id of cognitive service."
+      },
+      "defaultLocale": {
+        "type": {
+          "$ref": "#/200"
+        },
+        "flags": 0,
+        "description": "The default locale of the phone number."
+      },
+      "offerType": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 0,
+        "description": "Optional Property that will determine the offering type of the phone."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/193"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TelephonyChannelResourceApiConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of config."
+      },
+      "providerName": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "The provider name."
+      },
+      "cognitiveServiceSubscriptionKey": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 0,
+        "description": "The cognitive service subscription key."
+      },
+      "cognitiveServiceRegion": {
+        "type": {
+          "$ref": "#/206"
+        },
+        "flags": 0,
+        "description": "The cognitive service region."
+      },
+      "cognitiveServiceResourceId": {
+        "type": {
+          "$ref": "#/207"
+        },
+        "flags": 0,
+        "description": "The cognitive service resourceId."
+      },
+      "defaultLocale": {
+        "type": {
+          "$ref": "#/208"
+        },
+        "flags": 0,
+        "description": "The default locale."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/203"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TelephonyChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TelephonyChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AcsChatChannel",
+    "properties": {
+      "channelName": {
+        "type": {
+          "$ref": "#/218"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AcsChatChannel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AcsChatChannel"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SearchAssistant",
+    "properties": {
+      "channelName": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SearchAssistant"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SearchAssistant"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "M365Extensions",
+    "properties": {
+      "channelName": {
+        "type": {
+          "$ref": "#/224"
+        },
+        "flags": 1,
+        "description": "The channel name"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "M365Extensions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "M365Extensions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/226"
+      },
+      {
+        "$ref": "#/227"
+      },
+      {
+        "$ref": "#/228"
+      },
+      {
+        "$ref": "#/229"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.BotService/botServices/channels@2023-09-15-preview",
+    "body": {
+      "$ref": "#/114"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 2,
+    "maxLength": 64,
+    "pattern": "^[a-zA-Z0-9][\\sa-zA-Z0-9_.-]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.BotService/botServices/connections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2023-09-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.BotService/botServices/connections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/235"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/247"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConnectionSettingProperties",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the Connection Setting."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the Connection Setting."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Client Id associated with the Connection Setting."
+      },
+      "settingId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Setting Id set by the service for the Connection Setting."
+      },
+      "clientSecret": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Client Secret associated with the Connection Setting"
+      },
+      "scopes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Scopes associated with the Connection Setting"
+      },
+      "serviceProviderId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Service Provider Id associated with the Connection Setting"
+      },
+      "serviceProviderDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Service Provider Display Name associated with the Connection Setting"
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 0,
+        "description": "Service Provider Parameters associated with the Connection Setting"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Provisioning state of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConnectionSettingParameter",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Key for the Connection Setting Parameter."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "Value associated with the Connection Setting Parameter."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/238"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/241"
+      },
+      {
+        "$ref": "#/242"
+      },
+      {
+        "$ref": "#/243"
+      },
+      {
+        "$ref": "#/244"
+      },
+      {
+        "$ref": "#/245"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.BotService/botServices/connections@2023-09-15-preview",
+    "body": {
+      "$ref": "#/236"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CreateEmailSignInUrlResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Specifies the resource ID."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to sign in url"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CreateEmailSignInUrlResponseProperties",
+    "properties": {
+      "url": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Sign in url."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "createEmailSignInUrl",
+    "resourceType": "Microsoft.BotService/botServices",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/249"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "reconcile",
+    "resourceType": "Microsoft.BotService/botServices/networkSecurityPerimeterConfigurations",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/52"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ListChannelWithKeysResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 3,
+        "description": "The name of the Bot resource."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/259"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/260"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      },
+      "resource": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "setting": {
+        "type": {
+          "$ref": "#/261"
+        },
+        "flags": 0,
+        "description": "Channel settings"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Provisioning state of the resource"
+      },
+      "entityTag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity tag of the resource"
+      },
+      "changedTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Changed time of the resource"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChannelSettings",
+    "properties": {
+      "extensionKey1": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The extensionKey1"
+      },
+      "extensionKey2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The extensionKey2"
+      },
+      "sites": {
+        "type": {
+          "$ref": "#/265"
+        },
+        "flags": 0,
+        "description": "The list of sites"
+      },
+      "channelId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The channel id"
+      },
+      "channelDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The channel display name"
+      },
+      "botId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The bot id"
+      },
+      "botIconUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The bot icon url"
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this channel is enabled for the bot"
+      },
+      "disableLocalAuth": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Opt-out of local authentication and ensure only MSI and AAD can be used exclusively for authentication."
+      },
+      "requireTermsAgreement": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether customer needs to agree to new terms."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Site",
+    "properties": {
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant Id"
+      },
+      "siteId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Site Id"
+      },
+      "siteName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Site name"
+      },
+      "key": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Primary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "key2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Secondary key. Value only returned through POST to the action Channel List API, otherwise empty."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 1,
+        "description": "Whether this site is enabled for DirectLine channel"
+      },
+      "isTokenEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Whether this site is token enabled for channel"
+      },
+      "isEndpointParametersEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is EndpointParameters enabled for channel"
+      },
+      "isDetailedLoggingEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is disabled detailed logging for"
+      },
+      "isBlockUserUploadEnabled": {
+        "type": {
+          "$ref": "#/263"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for block user upload."
+      },
+      "isNoStorageEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this no-storage site is disabled detailed logging for"
+      },
+      "eTag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag"
+      },
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DirectLine application id"
+      },
+      "isV1Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V1 protocol."
+      },
+      "isV3Enabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Bot Framework V3 protocol."
+      },
+      "isSecureSiteEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for authentication with Bot Framework."
+      },
+      "trustedOrigins": {
+        "type": {
+          "$ref": "#/264"
+        },
+        "flags": 0,
+        "description": "List of Trusted Origin URLs for this site. This field is applicable only if isSecureSiteEnabled is True."
+      },
+      "isWebChatSpeechEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for Webchat Speech"
+      },
+      "isWebchatPreviewEnabled": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether this site is enabled for preview versions of Webchat"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/262"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listChannelWithKeys",
+    "resourceType": "Microsoft.BotService/botServices/channels",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/253"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SiteInfo",
+    "properties": {
+      "siteName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The site name"
+      },
+      "key": {
+        "type": {
+          "$ref": "#/270"
+        },
+        "flags": 1,
+        "description": "Determines which key is to be regenerated"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "key1"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "key2"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/268"
+      },
+      {
+        "$ref": "#/269"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BotChannel",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 3,
+        "description": "The name of the Bot resource."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/277"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/278"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/272"
+      },
+      {
+        "$ref": "#/273"
+      },
+      {
+        "$ref": "#/274"
+      },
+      {
+        "$ref": "#/275"
+      },
+      {
+        "$ref": "#/276"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "regeneratekeys",
+    "resourceType": "Microsoft.BotService/botServices/channels",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/271"
+    },
+    "input": {
+      "$ref": "#/267"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConnectionSetting",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 3,
+        "description": "The name of the Bot Service Connection Setting resource."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 0,
+        "description": "The set of properties specific to bot channel resource"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Specifies the location of the resource."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Contains resource tags defined as key/value pairs."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "Gets or sets the SKU of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/286"
+        },
+        "flags": 0,
+        "description": "Required. Gets or sets the Kind of the resource."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Entity Tag."
+      },
+      "zones": {
+        "type": {
+          "$ref": "#/287"
+        },
+        "flags": 2,
+        "description": "Entity zones"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "sdk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "designer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "bot"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "function"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azurebot"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/281"
+      },
+      {
+        "$ref": "#/282"
+      },
+      {
+        "$ref": "#/283"
+      },
+      {
+        "$ref": "#/284"
+      },
+      {
+        "$ref": "#/285"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listWithSecrets",
+    "resourceType": "Microsoft.BotService/botServices/connections",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/280"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckNameAvailabilityRequestBody",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "the name of the bot for which availability needs to be checked."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "the type of the bot for which availability needs to be checked"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CheckNameAvailabilityResponseBody",
+    "properties": {
+      "valid": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "indicates if the bot name is valid."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "additional message from the bot management api showing why a bot name is not available"
+      },
+      "absCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "response code from ABS"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNameAvailability",
+    "resourceType": "Microsoft.BotService",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/290"
+    },
+    "input": {
+      "$ref": "#/289"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProviderResponseList",
+    "properties": {
+      "nextLink": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The link used to get the next page of bot service providers."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/299"
+        },
+        "flags": 2,
+        "description": "Gets the list of bot service providers and their properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProvider",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/294"
+        },
+        "flags": 0,
+        "description": "The Properties of a Service Provider Object"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProviderProperties",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Id for Service Provider"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Display Name of the Service Provider"
+      },
+      "serviceProviderName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Name of the Service Provider"
+      },
+      "devPortalUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "URL of Dev Portal"
+      },
+      "iconUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The URL of icon"
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/298"
+        },
+        "flags": 0,
+        "description": "The list of parameters for the Service Provider"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProviderParameter",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Name of the Service Provider"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Type of the Service Provider"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Display Name of the Service Provider"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Description of the Service Provider"
+      },
+      "helpUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Help Url for the  Service Provider"
+      },
+      "default": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Default Name for the Service Provider"
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/296"
+        },
+        "flags": 2,
+        "description": "Meta data for the Service Provider"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProviderParameterMetadata",
+    "properties": {
+      "constraints": {
+        "type": {
+          "$ref": "#/297"
+        },
+        "flags": 0,
+        "description": "the constraints of the bot meta data."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProviderParameterMetadataConstraints",
+    "properties": {
+      "required": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Whether required the constraints of the bot meta data."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/295"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/293"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listAuthServiceProviders",
+    "resourceType": "Microsoft.BotService",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/292"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "QnAMakerEndpointKeysRequestBody",
+    "properties": {
+      "hostname": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "the host name of the QnA Maker endpoint"
+      },
+      "authkey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Subscription key which provides access to this API."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "QnAMakerEndpointKeysResponse",
+    "properties": {
+      "primaryEndpointKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Primary Access Key."
+      },
+      "secondaryEndpointKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Secondary Access Key."
+      },
+      "installedVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Current version of runtime."
+      },
+      "lastStableVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Latest version of runtime."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listQnAMakerEndpointKeys",
+    "resourceType": "Microsoft.BotService",
+    "apiVersion": "2023-09-15-preview",
+    "output": {
+      "$ref": "#/302"
+    },
+    "input": {
+      "$ref": "#/301"
+    }
+  }
+]

@@ -6,7 +6,8 @@ import { ScopeType } from "@azure/bicep-types";
 import { getArmResource, getArmResourceOperationData, isCustomAzureResource, ResolvedResource } from "@azure-tools/typespec-azure-resource-manager";
 import { HttpOperation } from "@typespec/http";
 import { getInstanceNameParameter, getOperationRequestModel, getResponseBodyModels } from "./operation-helpers.js";
-import { getProviderNamespaceFromPath, getScopeFromPath, getTypeSegmentsFromPath, hasUnresolvedSegments, isResourceInstancePath, resourceTypeKey } from "./resource-helpers.js";
+import { getProviderNamespaceFromPath, getScopeFromPath, getTypeSegmentsFromPath, hasUnresolvedSegments, isConstantNameInstancePath,
+  isResourceInstancePath, resourceTypeKey } from "./resource-helpers.js";
 
 export interface ResourceScopes {
   readableScopes: ScopeType;
@@ -53,7 +54,9 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
   const httpPutRoutes: HttpPutRoute[] = [];
 
   for (const operation of operations) {
-    if (!isResourceInstancePath(operation.path)) {
+    // AutoRest treats a PUT to a fixed instance name (e.g. "policies/default") as writing that resource type.
+    const isConstantNamePut = operation.verb === "put" && isConstantNameInstancePath(operation.path);
+    if (!isResourceInstancePath(operation.path) && !isConstantNamePut) {
       continue;
     }
 
@@ -92,7 +95,7 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
       const requestModel = getOperationRequestModel(operation);
       if (requestModel) {
         entry.putModel = requestModel;
-        if (providerNamespace && !getArmResource(program, requestModel) && !isCustomAzureResource(program, requestModel)) {
+        if (providerNamespace && !isConstantNamePut && !getArmResource(program, requestModel) && !isCustomAzureResource(program, requestModel)) {
           httpPutRoutes.push({
             namespace: providerNamespace,
             typeSegments,

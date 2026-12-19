@@ -1,0 +1,1761 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9\\-\\.]+-\\d\\.\\d$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/targets/capabilities"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/targets/capabilities",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The properties of a capability resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CapabilityProperties",
+    "properties": {
+      "publisher": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the Publisher that this Capability extends."
+      },
+      "targetType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the Target Type that this Capability extends."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Localized string of the description."
+      },
+      "parametersSchema": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "URL to retrieve JSON schema of the Capability parameters."
+      },
+      "urn": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "String of the URN for this Capability Type."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 2048
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/targets/capabilities@2025-01-01",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 16,
+    "writableScopes": 16
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9_\\-\\.]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/targets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/targets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 1,
+        "description": "The properties of the target resource."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Azure resource location."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/24"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/targets@2025-01-01",
+    "body": {
+      "$ref": "#/22"
+    },
+    "readableScopes": 16,
+    "writableScopes": 16
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/locations/targetTypes/capabilityTypes"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/locations/targetTypes/capabilityTypes",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 2,
+        "description": "The properties of the capability type resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CapabilityTypeProperties",
+    "properties": {
+      "publisher": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the Publisher that this Capability Type extends."
+      },
+      "targetType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the Target Type that this Capability Type extends."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Localized string of the display name."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Localized string of the description."
+      },
+      "parametersSchema": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "URL to retrieve JSON schema of the Capability Type parameters."
+      },
+      "urn": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "String of the URN for this Capability Type."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the kind of this Capability Type."
+      },
+      "azureRbacActions": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "Control plane actions necessary to execute capability type."
+      },
+      "azureRbacDataActions": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 2,
+        "description": "Data plane actions necessary to execute capability type."
+      },
+      "requiredAzureRoleDefinitionIds": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 2,
+        "description": "Required Azure Role Definition Ids to execute capability type."
+      },
+      "runtimeProperties": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 2,
+        "description": "Runtime properties of this Capability Type."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CapabilityTypePropertiesRuntimeProperties",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the kind of the resource's action type (continuous or discrete)."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/locations/targetTypes/capabilityTypes@2025-01-01",
+    "body": {
+      "$ref": "#/28"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/locations/targetTypes"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/locations/targetTypes",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 2,
+        "description": "The properties of the target type resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TargetTypeProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Localized string of the display name."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Localized string of the description."
+      },
+      "propertiesSchema": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 2,
+        "description": "URL to retrieve JSON schema of the Target Type properties."
+      },
+      "resourceTypes": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 2,
+        "description": "List of resource types this Target Type can extend."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/locations/targetTypes@2025-01-01",
+    "body": {
+      "$ref": "#/37"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "pattern": "^[^<>%&:?#/\\\\]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/experiments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/experiments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 1,
+        "description": "The properties of the experiment resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/56"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 2,
+        "description": "Most recent provisioning state for the given experiment resource."
+      },
+      "steps": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 1,
+        "description": "List of steps."
+      },
+      "selectors": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 1,
+        "description": "List of selectors."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosExperimentStep",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "String of the step name."
+      },
+      "branches": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 1,
+        "description": "List of branches."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosExperimentBranch",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "String of the branch name."
+      },
+      "actions": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 1,
+        "description": "List of actions."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ChaosExperimentAction",
+    "discriminator": "type",
+    "baseProperties": {
+      "name": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "String that represents a Capability URN."
+      }
+    },
+    "elements": {
+      "continuous": {
+        "$ref": "#/70"
+      },
+      "delay": {
+        "$ref": "#/75"
+      },
+      "discrete": {
+        "$ref": "#/78"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ContinuousAction",
+    "properties": {
+      "duration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "ISO8601 formatted string that represents a duration."
+      },
+      "parameters": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 1,
+        "description": "List of key value pairs."
+      },
+      "selectorId": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "String that represents a selector."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 1,
+        "description": "Enum that discriminates between action models."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "KeyValuePair",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "The name of the setting for the action."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "The value of the setting for the action."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "continuous"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "continuous"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DelayAction",
+    "properties": {
+      "duration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "ISO8601 formatted string that represents a duration."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 1,
+        "description": "Enum that discriminates between action models."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "delay"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "delay"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiscreteAction",
+    "properties": {
+      "parameters": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 1,
+        "description": "List of key value pairs."
+      },
+      "selectorId": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "String that represents a selector."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 1,
+        "description": "Enum that discriminates between action models."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "discrete"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "discrete"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/69"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/68"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ChaosTargetSelector",
+    "discriminator": "type",
+    "baseProperties": {
+      "id": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 1,
+        "description": "String of the selector ID."
+      },
+      "filter": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Model that represents available filter types that can be applied to a targets list."
+      }
+    },
+    "elements": {
+      "List": {
+        "$ref": "#/92"
+      },
+      "Query": {
+        "$ref": "#/99"
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ChaosTargetFilter",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "Simple": {
+        "$ref": "#/87"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosTargetSimpleFilter",
+    "properties": {
+      "parameters": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Model that represents the Simple filter parameters."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 1,
+        "description": "Enum that discriminates between filter types. Currently only `Simple` type is supported."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosTargetSimpleFilterParameters",
+    "properties": {
+      "zones": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "List of Azure availability zones to filter targets by."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Simple"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Simple"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosTargetListSelector",
+    "properties": {
+      "targets": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 1,
+        "description": "List of Target references."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 1,
+        "description": "Enum of the selector type."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TargetReference",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 1,
+        "description": "Enum of the Target reference type."
+      },
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "String of the resource ID of a Target resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ChaosTarget"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/94"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/93"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "List"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "List"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChaosTargetQuerySelector",
+    "properties": {
+      "queryString": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Azure Resource Graph (ARG) Query Language query for target resources."
+      },
+      "subscriptionIds": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 1,
+        "description": "Subscription id list to scope resource query."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 1,
+        "description": "Enum of the selector type."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Query"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Query"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/85"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/experiments@2025-01-01",
+    "body": {
+      "$ref": "#/44"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Chaos/experiments/executions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Chaos/experiments/executions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 2,
+        "description": "The properties of experiment execution status."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The status of the execution."
+      },
+      "startedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the start date time."
+      },
+      "stoppedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the stop date time."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Chaos/experiments/executions@2025-01-01",
+    "body": {
+      "$ref": "#/108"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "cancel",
+    "resourceType": "Microsoft.Chaos/experiments",
+    "apiVersion": "2025-01-01",
+    "output": {
+      "$ref": "#/24"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "start",
+    "resourceType": "Microsoft.Chaos/experiments",
+    "apiVersion": "2025-01-01",
+    "output": {
+      "$ref": "#/24"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionDetails",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the resource type."
+      },
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the fully qualified resource ID."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String of the resource name."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 2,
+        "description": "The properties of the experiment execution details."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionDetailsProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The status of the execution."
+      },
+      "startedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the start date time."
+      },
+      "stoppedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the stop date time."
+      },
+      "failureReason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The reason why the execution failed."
+      },
+      "lastActionAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the last action date time."
+      },
+      "runInformation": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 2,
+        "description": "The information of the experiment run."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionDetailsPropertiesRunInformation",
+    "properties": {
+      "steps": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 2,
+        "description": "The steps of the experiment run."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StepStatus",
+    "properties": {
+      "stepName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the step."
+      },
+      "stepId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The id of the step."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The value of the status of the step."
+      },
+      "branches": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 2,
+        "description": "The array of branches."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BranchStatus",
+    "properties": {
+      "branchName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the branch status."
+      },
+      "branchId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The id of the branch status."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The status of the branch."
+      },
+      "actions": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 2,
+        "description": "The array of actions."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ActionStatus",
+    "properties": {
+      "actionName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the action status."
+      },
+      "actionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The id of the action status."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The status of the action."
+      },
+      "startTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the start time of the action."
+      },
+      "endTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the end time of the action."
+      },
+      "targets": {
+        "type": {
+          "$ref": "#/121"
+        },
+        "flags": 2,
+        "description": "The array of targets."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionActionTargetDetailsProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The status of the execution."
+      },
+      "target": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The target for the action."
+      },
+      "targetFailedTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the failed date time."
+      },
+      "targetCompletedTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "String that represents the completed date time."
+      },
+      "error": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 2,
+        "description": "The error of the action."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExperimentExecutionActionTargetDetailsError",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error code."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error message"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/119"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/118"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/117"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/116"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getExecutionDetails",
+    "resourceType": "Microsoft.Chaos/experiments/executions",
+    "apiVersion": "2025-01-01",
+    "output": {
+      "$ref": "#/113"
+    }
+  }
+]
