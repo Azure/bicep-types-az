@@ -13,6 +13,16 @@ const config: GeneratorConfig = {
   useTypeSpec: {
     dns: true,
     'cosmos-db': true,
+    storagecache: true,
+    storagediscovery: true,
+    storagesync: true,
+    subscription: true,
+    support: true,
+    terraform: true,
+    verifiedid: true,
+    webpubsub: true,
+    widget: true,
+    windows365: true,
   }
 }
 

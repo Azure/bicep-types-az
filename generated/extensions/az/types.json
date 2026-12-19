@@ -1093,6 +1093,10 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Microsoft.Windows365"
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "Microsoft.WindowsESU"
   },
   {
@@ -2024,13 +2028,16 @@
       },
       {
         "$ref": "#/288"
+      },
+      {
+        "$ref": "#/289"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/289"
+      "$ref": "#/290"
     }
   },
   {
@@ -2039,7 +2046,7 @@
     "properties": {
       "providers": {
         "type": {
-          "$ref": "#/290"
+          "$ref": "#/291"
         },
         "flags": 0,
         "description": "The Azure provider namespaces to register for the az extension."
