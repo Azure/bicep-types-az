@@ -93,6 +93,16 @@ describe('getPathData', () => {
       .rejects.toBe(`Unable to find specs in folder ${inputBaseDir}`);
   });
 
+  it('accepts comma-separated path prefixes', async () => {
+    await createTypeSpecProject('dns/resource-manager/Microsoft.Network/Dns');
+    await createFile('contoso/resource-manager/readme.md');
+    await createFile('other/resource-manager/readme.md');
+
+    const result = await getPathData(specsPath, ' contoso , DNS ', inputBaseDir, tmpOutputPath, outputBaseDir);
+
+    expect(result.map(entry => entry.kind)).toEqual(['autorest', 'typespec']);
+  });
+
   async function createTypeSpecProject(relativeDir: string, config = ''): Promise<string> {
     const configPath = await createFile(`${relativeDir}/tspconfig.yaml`, config);
     await createFile(`${relativeDir}/main.tsp`);

@@ -4,13 +4,15 @@ import os from 'os';
 import path from 'path';
 import { existsSync } from 'fs';
 import { mkdir, rm, writeFile, readFile } from 'fs/promises';
+import { mapLimit } from 'async';
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers'
 import * as markdown from '@ts-common/commonmark-to-markdown'
 import * as yaml from 'js-yaml'
-import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown, readTypesJson } from '@azure/bicep-types';
+import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown } from '@azure/bicep-types';
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
+import { readTypesJsonForIndex } from '../index/readTypesForIndex';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
 import { TypeSpecOutputStaging } from '../typeSpecOutput';
 
@@ -27,7 +29,7 @@ const argsConfig = yargs(hideBin(process.argv))
   .strict()
   .option('specs-dir', { type: 'string', demandOption: true, desc: 'Path to the specs dir' })
   .option('out-dir', { type: 'string', default: defaultOutDir, desc: 'Output path for generated files' })
-  .option('path-prefix', { type: 'string', default: undefined, desc: 'Only regenerate under a specific top-level path - e.g. "dns"' })
+  .option('path-prefix', { type: 'string', default: undefined, desc: 'Only regenerate under specific top-level path(s), comma-separated - e.g. "dns" or "dns,fabric"' })
   .option('logging-level', { type: 'string', default: 'warning', choices: ['debug', 'verbose', 'information', 'warning', 'error', 'fatal'] })
   .option('wait-for-debugger', { type: 'boolean', default: false, desc: 'Wait for a C# debugger to be attached before running the Autorest extension' });
 
@@ -269,16 +271,16 @@ async function buildTypeIndex(logger: ILogger, baseDir: string) {
     return path.basename(filePath) === 'types.json';
   });
 
-  const typeFiles: TypeFile[] = [];
-  for (const typePath of typesPaths) {
+  // Cap concurrent reads to avoid EMFILE file-descriptor limits and spiking memory with all raw JSON files at once.
+  const typeFiles = await mapLimit<string, TypeFile>(typesPaths, 64, async (typePath: string) => {
     const content = await readFile(typePath, { encoding: 'utf8' });
-    typeFiles.push({
+    return {
       relativePath: path.relative(baseDir, typePath).replace(/\\/g, '/'),
-      types: readTypesJson(content),
-    });
-  }
+      types: readTypesJsonForIndex(content),
+    };
+  });
 
-  const preliminaryIndex = await buildIndex(typeFiles, (log: string) => logOut(logger, log));
+  const preliminaryIndex = await buildIndex(typeFiles, () => undefined);
   const { configurationType, typeFile } = await addAzExtensionConfigurationType(baseDir, preliminaryIndex.resources);
   const indexTypeFiles = [...typeFiles, typeFile];
   const settings: TypeSettings = {
