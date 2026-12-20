@@ -481,3 +481,4 @@ When it's false, the data plane of the resource is started.
 ## WebPubSubTlsSettings
 ### Properties
 * **clientCertEnabled**: bool: Request client certificate during TLS handshake if enabled. Not supported for free tier. Any input will be ignored for free tier.
+

@@ -1,31 +1,26 @@
 # Microsoft.EdgeOperator @ 2026-06-01-preview
 
-## Resource Microsoft.EdgeOperator/systemConfiguration@2026-06-01-preview
+## Resource Microsoft.EdgeOperator/observabilityConfiguration@2026-06-01-preview
 * **Readable Scope(s)**: Subscription
-* **Writable Scope(s)**: Subscription
+* **Writable Scope(s)**: None
 ### Properties
 * **apiVersion**: '2026-06-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: 'default' (Required, DeployTimeConstant): The resource name
-* **properties**: [SystemConfigurationProperties](#systemconfigurationproperties): The resource-specific properties for this resource.
+* **properties**: [ObservabilityConfigurationProperties](#observabilityconfigurationproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
-* **type**: 'Microsoft.EdgeOperator/systemConfiguration' (ReadOnly, DeployTimeConstant): The resource type
+* **type**: 'Microsoft.EdgeOperator/observabilityConfiguration' (ReadOnly, DeployTimeConstant): The resource type
 
-## SystemConfigurationProperties
+## ObservabilityConfigurationProperties
 ### Properties
-* **automaticUpdatePreparationStatus**: 'Disabled' | 'Enabled' | string (ReadOnly): Indicates whether the system is prepared for an automatic update.
-* **connectionIntent**: 'Connected' | 'Disconnected' | string: The connection intent for the system. Not yet set until configured.
-* **deviceResourceId**: string: The resource ID of the device associated with this system configuration. Not yet set until configured.
-* **dnsForwarderIpAddress**: string: The IP address of the DNS forwarder used by the system. Not yet set until configured.
-* **externalDomainSuffix**: string (ReadOnly): The external domain suffix configured for the system.
-* **externalTimeServers**: string[] (ReadOnly): The external time servers configured for the system.
-* **imageVersion**: string (ReadOnly): The image version currently deployed on the system.
-* **ingressNicDefaultGateway**: string (ReadOnly): The default gateway of the ingress network interface controller (NIC).
-* **ingressNicIpAddress**: string (ReadOnly): The IP address of the ingress network interface controller (NIC).
-* **ingressNicPrefixLength**: int (ReadOnly): The prefix length of the ingress network interface controller (NIC).
-* **provisioningState**: 'Canceled' | 'Failed' | 'Succeeded' | string (ReadOnly): The provisioning state of the system configuration resource.
-* **stampId**: string {pattern: "^[{]?[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}[}]?$"}: The identifier of the stamp hosting the system. Must be a valid GUID. Not yet set until configured.
-* **telemetryOptOutStatus**: 'Disabled' | 'Enabled' | string (ReadOnly): Indicates whether the system has opted out of telemetry.
+* **cloud**: string (ReadOnly): The cloud environment name. Defaults to `AzureCloud` when omitted by the service.
+* **location**: string (ReadOnly): The Azure region where the observability configuration applies.
+* **originalLocation**: string (ReadOnly): The original Azure region when the service remapped the requested location.
+* **provisioningState**: 'Canceled' | 'Failed' | 'Succeeded' | string (ReadOnly): The provisioning state of the resource.
+* **resourceGroup**: string (ReadOnly): The resource group that owns the observability configuration.
+* **servicePrincipalId**: string (ReadOnly): The Microsoft Entra application ID used for observability authentication.
+* **subscriptionId**: string (ReadOnly): The customer Azure subscription ID associated with observability onboarding. This is distinct from the operator subscription ID in the request URI path.
+* **tenantId**: string (ReadOnly): The Microsoft Entra tenant ID associated with the observability configuration.
 
 ## SystemData
 ### Properties

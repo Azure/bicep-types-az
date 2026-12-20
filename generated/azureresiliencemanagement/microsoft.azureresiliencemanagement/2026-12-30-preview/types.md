@@ -741,7 +741,7 @@ Omitted when no applicable mode is available.
 
 ## RecoveryPointPolicy
 ### Properties
-* **backupType**: ('Log' | 'Snapshot' | 'Streaming' | string)[] {minLength: 1} (Required): The explicit, non-empty list of unique backup mechanisms to consider. Random selection cannot include Log, even when other mechanisms are also selected.
+* **backupType**: ('Log' | 'Snapshot' | 'Streaming' | string)[] {minLength: 1} (Required): The explicit, non-empty list of unique backup mechanisms to consider. Random selection cannot include a backup type that contains log backups, even when other mechanisms are also selected.
 * **endTime**: string: The inclusive upper time bound. Required with startTime for Random selection when lookbackDuration is omitted; optional for Latest selection. Mutually exclusive with lookbackDuration.
 * **lookbackDuration**: string: A positive, fixed ISO 8601 duration for relative Random selection, such as P10D or PT12H. Only days, hours, minutes, and seconds are supported; calendar-dependent months and years are not supported. Mutually exclusive with startTime and endTime. The service resolves the duration to absolute bounds at execution time without modifying the saved profile.
 * **recoveryPointHealthStatus**: 'All' | 'HealthyAndUnknown' | 'HealthyOnly' | string: The health filter for discrete recovery points. Omission means All. Log and point-in-time recovery candidates are not health-filtered.

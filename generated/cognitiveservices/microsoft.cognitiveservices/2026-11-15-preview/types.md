@@ -112,7 +112,7 @@
 * **apiVersion**: '2026-11-15-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **etag**: string (ReadOnly): The opaque entity tag used for optimistic concurrency.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **name**: string {minLength: 1, maxLength: 64, pattern: "^(?:[a-zA-Z0-9][a-zA-Z0-9_.-]{0,63}|[_-][a-zA-Z0-9_-]{0,62})$"} (Required, DeployTimeConstant): The resource name
+* **name**: string {minLength: 1, maxLength: 63, pattern: "^[a-zA-Z0-9_-]{1,63}$"} (Required, DeployTimeConstant): The resource name
 * **properties**: [CostControlProperties](#costcontrolproperties): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.CognitiveServices/accounts/costControls' (ReadOnly, DeployTimeConstant): The resource type
@@ -282,7 +282,7 @@
 * **apiVersion**: '2026-11-15-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **etag**: string (ReadOnly): The opaque entity tag used for optimistic concurrency.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **name**: string {minLength: 1, maxLength: 64, pattern: "^(?:[a-zA-Z0-9][a-zA-Z0-9_.-]{0,63}|[_-][a-zA-Z0-9_-]{0,62})$"} (Required, DeployTimeConstant): The resource name
+* **name**: string {minLength: 1, maxLength: 63, pattern: "^[a-zA-Z0-9_-]{1,63}$"} (Required, DeployTimeConstant): The resource name
 * **properties**: [CostControlProperties](#costcontrolproperties): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.CognitiveServices/accounts/projects/costControls' (ReadOnly, DeployTimeConstant): The resource type

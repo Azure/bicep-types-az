@@ -75,3 +75,4 @@
 * **properties**: [ExportResult](#exportresult) (ReadOnly): RP-specific properties for the operationStatus resource, only appears when operation ended with Succeeded status
 * **startTime**: string (ReadOnly): Operation start time
 * **status**: 'Canceled' | 'Failed' | 'Succeeded' | string (Required): The operation status
+

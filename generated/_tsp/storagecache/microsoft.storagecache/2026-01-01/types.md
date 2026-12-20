@@ -645,3 +645,4 @@
 ### Properties
 * **clientId**: string (ReadOnly): The client ID of the user-assigned identity.
 * **principalId**: string (ReadOnly): The principal ID of the user-assigned identity.
+

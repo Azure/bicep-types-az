@@ -1179,7 +1179,7 @@
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/101"
+          "$ref": "#/100"
         },
         "flags": 0,
         "description": "The list of user identities associated with resource. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}'."
@@ -1221,6 +1221,14 @@
   },
   {
     "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/101"
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "ManagedServiceIdentityUserAssignedIdentities",
     "properties": {
       "principalId": {
@@ -1237,14 +1245,6 @@
         "flags": 2,
         "description": "The client id of user assigned identity."
       }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TypeSpec.Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/100"
     }
   },
   {
@@ -2134,32 +2134,21 @@
     "$type": "ObjectType",
     "name": "PeriodicModeBackupPolicy",
     "properties": {
+      "periodicModeProperties": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "Configuration values for periodic mode backup"
+      },
       "type": {
         "type": {
           "$ref": "#/166"
         },
         "flags": 1,
         "description": "Describes the mode of backups."
-      },
-      "migrationState": {
-        "type": {
-          "$ref": "#/150"
-        },
-        "flags": 0,
-        "description": "The object representing the state of the migration between the backup policies."
-      },
-      "periodicModeProperties": {
-        "type": {
-          "$ref": "#/161"
-        },
-        "flags": 0,
-        "description": "Configuration values for periodic mode backup"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Periodic"
   },
   {
     "$type": "ObjectType",
@@ -2181,7 +2170,7 @@
       },
       "backupStorageRedundancy": {
         "type": {
-          "$ref": "#/165"
+          "$ref": "#/164"
         },
         "flags": 0,
         "description": "Enum to indicate type of backup residency"
@@ -2207,15 +2196,19 @@
         "$ref": "#/2"
       },
       {
+        "$ref": "#/161"
+      },
+      {
         "$ref": "#/162"
       },
       {
         "$ref": "#/163"
-      },
-      {
-        "$ref": "#/164"
       }
     ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Periodic"
   },
   {
     "$type": "StringLiteralType",
@@ -2225,32 +2218,21 @@
     "$type": "ObjectType",
     "name": "ContinuousModeBackupPolicy",
     "properties": {
+      "continuousModeProperties": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 0,
+        "description": "Configuration values for continuous mode backup"
+      },
       "type": {
         "type": {
           "$ref": "#/174"
         },
         "flags": 1,
         "description": "Describes the mode of backups."
-      },
-      "migrationState": {
-        "type": {
-          "$ref": "#/150"
-        },
-        "flags": 0,
-        "description": "The object representing the state of the migration between the backup policies."
-      },
-      "continuousModeProperties": {
-        "type": {
-          "$ref": "#/169"
-        },
-        "flags": 0,
-        "description": "Configuration values for continuous mode backup"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Continuous"
   },
   {
     "$type": "ObjectType",
@@ -2258,7 +2240,7 @@
     "properties": {
       "tier": {
         "type": {
-          "$ref": "#/173"
+          "$ref": "#/172"
         },
         "flags": 0,
         "description": "Enum to indicate type of Continuos backup mode"
@@ -2284,15 +2266,19 @@
         "$ref": "#/2"
       },
       {
+        "$ref": "#/169"
+      },
+      {
         "$ref": "#/170"
       },
       {
         "$ref": "#/171"
-      },
-      {
-        "$ref": "#/172"
       }
     ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Continuous"
   },
   {
     "$type": "StringLiteralType",
@@ -4620,39 +4606,35 @@
     "$type": "ObjectType",
     "name": "CassandraRUToCassandraRUCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/355"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Source Cassandra DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Destination Cassandra DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/354"
+          "$ref": "#/353"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/355"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "CassandraRUToCassandraRU"
   },
   {
     "$type": "ObjectType",
@@ -4687,14 +4669,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/353"
+          "$ref": "#/352"
         },
         "flags": 1,
         "description": "Source Cassandra table"
       },
       "destination": {
         "type": {
-          "$ref": "#/353"
+          "$ref": "#/352"
         },
         "flags": 1,
         "description": "Destination Cassandra table"
@@ -4724,8 +4706,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/352"
+      "$ref": "#/351"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CassandraRUToCassandraRU"
   },
   {
     "$type": "StringLiteralType",
@@ -4735,39 +4721,35 @@
     "$type": "ObjectType",
     "name": "BlobToCassandraRUCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/363"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/358"
+          "$ref": "#/357"
         },
         "flags": 1,
         "description": "Azure Storage container DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Destination Cassandra DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/362"
+          "$ref": "#/361"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/363"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "AzureBlobStorageToCassandraRU"
   },
   {
     "$type": "ObjectType",
@@ -4775,7 +4757,7 @@
     "properties": {
       "endpointUrl": {
         "type": {
-          "$ref": "#/359"
+          "$ref": "#/358"
         },
         "flags": 1,
         "description": "Azure Blob container endpoint."
@@ -4806,14 +4788,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/361"
+          "$ref": "#/360"
         },
         "flags": 1,
         "description": "Source Azure Blob container"
       },
       "destination": {
         "type": {
-          "$ref": "#/353"
+          "$ref": "#/352"
         },
         "flags": 1,
         "description": "Destination Cassandra table"
@@ -4836,8 +4818,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/360"
+      "$ref": "#/359"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureBlobStorageToCassandraRU"
   },
   {
     "$type": "StringLiteralType",
@@ -4847,39 +4833,35 @@
     "$type": "ObjectType",
     "name": "CassandraRUToBlobCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/368"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Source Cassandra DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/358"
+          "$ref": "#/357"
         },
         "flags": 1,
         "description": "Destination Cassandra DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/367"
+          "$ref": "#/366"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/368"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "CassandraRUToAzureBlobStorage"
   },
   {
     "$type": "ObjectType",
@@ -4901,14 +4883,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/353"
+          "$ref": "#/352"
         },
         "flags": 1,
         "description": "Source Cassandra table"
       },
       "destination": {
         "type": {
-          "$ref": "#/361"
+          "$ref": "#/360"
         },
         "flags": 1,
         "description": "Destination Azure Blob container"
@@ -4918,8 +4900,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/366"
+      "$ref": "#/365"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CassandraRUToAzureBlobStorage"
   },
   {
     "$type": "StringLiteralType",
@@ -4929,39 +4915,35 @@
     "$type": "ObjectType",
     "name": "MongoRUToMongoRUCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/374"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Source Mongo DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Destination Mongo DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/373"
+          "$ref": "#/372"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/374"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "MongoRUToMongoRU"
   },
   {
     "$type": "ObjectType",
@@ -4983,14 +4965,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/372"
+          "$ref": "#/371"
         },
         "flags": 1,
         "description": "Source Mongo (RU) collection"
       },
       "destination": {
         "type": {
-          "$ref": "#/372"
+          "$ref": "#/371"
         },
         "flags": 1,
         "description": "Destination Mongo (RU) collection"
@@ -5020,8 +5002,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/371"
+      "$ref": "#/370"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MongoRUToMongoRU"
   },
   {
     "$type": "StringLiteralType",
@@ -5031,39 +5017,35 @@
     "$type": "ObjectType",
     "name": "MongoRUToMongoVCoreCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/381"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Source Mongo (RU) DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/377"
+          "$ref": "#/376"
         },
         "flags": 1,
         "description": "Destination Mongo (vCore) DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/380"
+          "$ref": "#/379"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/381"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "MongoRUToMongoVCore"
   },
   {
     "$type": "ObjectType",
@@ -5077,7 +5059,7 @@
       },
       "connectionStringKeyVaultUri": {
         "type": {
-          "$ref": "#/359"
+          "$ref": "#/358"
         },
         "flags": 0,
         "description": "URI of Azure KeyVault secret containing connection string."
@@ -5104,14 +5086,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/372"
+          "$ref": "#/371"
         },
         "flags": 1,
         "description": "Source Mongo (RU) collection"
       },
       "destination": {
         "type": {
-          "$ref": "#/379"
+          "$ref": "#/378"
         },
         "flags": 1,
         "description": "Destination Mongo (vCore) collection"
@@ -5141,8 +5123,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/378"
+      "$ref": "#/377"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MongoRUToMongoVCore"
   },
   {
     "$type": "StringLiteralType",
@@ -5152,39 +5138,35 @@
     "$type": "ObjectType",
     "name": "NoSqlRUToNoSqlRUCopyJobProperties",
     "properties": {
-      "jobType": {
-        "type": {
-          "$ref": "#/387"
-        },
-        "flags": 1,
-        "description": "Copy Job Type"
-      },
       "sourceDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Source SQL DataStore details"
       },
       "destinationDetails": {
         "type": {
-          "$ref": "#/351"
+          "$ref": "#/350"
         },
         "flags": 0,
         "description": "Destination SQL DataStore details"
       },
       "tasks": {
         "type": {
-          "$ref": "#/386"
+          "$ref": "#/385"
         },
         "flags": 1,
         "description": "Copy Job tasks."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/387"
+        },
+        "flags": 1,
+        "description": "Copy Job Type"
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "NoSqlRUToNoSqlRU"
   },
   {
     "$type": "ObjectType",
@@ -5206,14 +5188,14 @@
       },
       "source": {
         "type": {
-          "$ref": "#/385"
+          "$ref": "#/384"
         },
         "flags": 1,
         "description": "Source SQL container"
       },
       "destination": {
         "type": {
-          "$ref": "#/385"
+          "$ref": "#/384"
         },
         "flags": 1,
         "description": "Destination SQL container"
@@ -5243,8 +5225,12 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/384"
+      "$ref": "#/383"
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoSqlRUToNoSqlRU"
   },
   {
     "$type": "StringLiteralType",
@@ -9465,7 +9451,7 @@
         "type": {
           "$ref": "#/640"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Cosmos DB location metadata"
       }
     }
@@ -9925,7 +9911,7 @@
       },
       "error": {
         "type": {
-          "$ref": "#/682"
+          "$ref": "#/688"
         },
         "flags": 2,
         "description": "Error response for Faulted job"
@@ -9939,7 +9925,7 @@
       },
       "mode": {
         "type": {
-          "$ref": "#/685"
+          "$ref": "#/691"
         },
         "flags": 0,
         "description": "Mode of job execution"
@@ -9956,19 +9942,19 @@
         "$ref": "#/670"
       },
       "CosmosDBCassandra": {
-        "$ref": "#/672"
+        "$ref": "#/673"
       },
       "CosmosDBMongo": {
-        "$ref": "#/674"
-      },
-      "CosmosDBMongoVCore": {
         "$ref": "#/676"
       },
+      "CosmosDBMongoVCore": {
+        "$ref": "#/679"
+      },
       "CosmosDBSql": {
-        "$ref": "#/678"
+        "$ref": "#/682"
       },
       "AzureBlobStorage": {
-        "$ref": "#/680"
+        "$ref": "#/685"
       }
     }
   },
@@ -9976,19 +9962,23 @@
     "$type": "ObjectType",
     "name": "BaseCosmosDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/671"
-        },
-        "flags": 1
-      },
       "remoteAccountName": {
         "type": {
           "$ref": "#/2"
         },
         "flags": 0
+      },
+      "component": {
+        "type": {
+          "$ref": "#/672"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BaseCosmosDataTransferDataSourceSink"
   },
   {
     "$type": "StringLiteralType",
@@ -9998,12 +9988,6 @@
     "$type": "ObjectType",
     "name": "CosmosCassandraDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/673"
-        },
-        "flags": 1
-      },
       "remoteAccountName": {
         "type": {
           "$ref": "#/2"
@@ -10021,8 +10005,18 @@
           "$ref": "#/2"
         },
         "flags": 1
+      },
+      "component": {
+        "type": {
+          "$ref": "#/675"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDBCassandra"
   },
   {
     "$type": "StringLiteralType",
@@ -10032,12 +10026,6 @@
     "$type": "ObjectType",
     "name": "CosmosMongoDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/675"
-        },
-        "flags": 1
-      },
       "remoteAccountName": {
         "type": {
           "$ref": "#/2"
@@ -10055,8 +10043,18 @@
           "$ref": "#/2"
         },
         "flags": 1
+      },
+      "component": {
+        "type": {
+          "$ref": "#/678"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDBMongo"
   },
   {
     "$type": "StringLiteralType",
@@ -10066,12 +10064,6 @@
     "$type": "ObjectType",
     "name": "CosmosMongoVCoreDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/677"
-        },
-        "flags": 1
-      },
       "databaseName": {
         "type": {
           "$ref": "#/2"
@@ -10095,8 +10087,18 @@
           "$ref": "#/2"
         },
         "flags": 0
+      },
+      "component": {
+        "type": {
+          "$ref": "#/681"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDBMongoVCore"
   },
   {
     "$type": "StringLiteralType",
@@ -10106,12 +10108,6 @@
     "$type": "ObjectType",
     "name": "CosmosSqlDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/679"
-        },
-        "flags": 1
-      },
       "remoteAccountName": {
         "type": {
           "$ref": "#/2"
@@ -10129,8 +10125,18 @@
           "$ref": "#/2"
         },
         "flags": 1
+      },
+      "component": {
+        "type": {
+          "$ref": "#/684"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDBSql"
   },
   {
     "$type": "StringLiteralType",
@@ -10140,12 +10146,6 @@
     "$type": "ObjectType",
     "name": "AzureBlobDataTransferDataSourceSink",
     "properties": {
-      "component": {
-        "type": {
-          "$ref": "#/681"
-        },
-        "flags": 1
-      },
       "containerName": {
         "type": {
           "$ref": "#/2"
@@ -10157,8 +10157,18 @@
           "$ref": "#/2"
         },
         "flags": 0
+      },
+      "component": {
+        "type": {
+          "$ref": "#/687"
+        },
+        "flags": 1
       }
     }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureBlobStorage"
   },
   {
     "$type": "StringLiteralType",
@@ -10199,10 +10209,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/683"
+        "$ref": "#/689"
       },
       {
-        "$ref": "#/684"
+        "$ref": "#/690"
       }
     ]
   },
@@ -10242,21 +10252,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/687"
+          "$ref": "#/693"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/688"
+          "$ref": "#/694"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/689"
+          "$ref": "#/695"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -10270,7 +10280,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/691"
+          "$ref": "#/697"
         },
         "flags": 0,
         "description": "Properties of a managed Cassandra cluster."
@@ -10291,7 +10301,7 @@
       },
       "identity": {
         "type": {
-          "$ref": "#/730"
+          "$ref": "#/736"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -10304,7 +10314,7 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/698"
+          "$ref": "#/704"
         },
         "flags": 0,
         "description": "The status of the resource at the time the operation was called."
@@ -10339,21 +10349,21 @@
       },
       "authenticationMethod": {
         "type": {
-          "$ref": "#/702"
+          "$ref": "#/708"
         },
         "flags": 0,
         "description": "Which authentication method Cassandra should use to authenticate clients. 'None' turns off authentication, so should not be used except in emergencies. 'Cassandra' is the default password based authentication. The default is 'Cassandra'."
       },
       "initialCassandraAdminPassword": {
         "type": {
-          "$ref": "#/703"
+          "$ref": "#/709"
         },
         "flags": 4,
         "description": "Initial password for clients connecting as admin to the cluster. Should be changed after cluster creation. Returns null on GET. This field only applies when the authenticationMethod field is 'Cassandra'."
       },
       "prometheusEndpoint": {
         "type": {
-          "$ref": "#/704"
+          "$ref": "#/710"
         },
         "flags": 0,
         "description": "Hostname or IP address where the Prometheus endpoint containing data about the managed Cassandra nodes can be reached."
@@ -10367,49 +10377,49 @@
       },
       "autoReplicate": {
         "type": {
-          "$ref": "#/708"
+          "$ref": "#/714"
         },
         "flags": 0,
         "description": "The form of AutoReplicate that is being used by this cluster."
       },
       "clientCertificates": {
         "type": {
-          "$ref": "#/710"
+          "$ref": "#/716"
         },
         "flags": 0,
         "description": "List of TLS certificates used to authorize clients connecting to the cluster. All connections are TLS encrypted whether clientCertificates is set or not, but if clientCertificates is set, the managed Cassandra cluster will reject all connections not bearing a TLS client certificate that can be validated from one or more of the public certificates in this property."
       },
       "externalGossipCertificates": {
         "type": {
-          "$ref": "#/711"
+          "$ref": "#/717"
         },
         "flags": 0,
         "description": "List of TLS certificates used to authorize gossip from unmanaged data centers. The TLS certificates of all nodes in unmanaged data centers must be verifiable using one of the certificates provided in this property."
       },
       "gossipCertificates": {
         "type": {
-          "$ref": "#/712"
+          "$ref": "#/718"
         },
         "flags": 2,
         "description": "List of TLS certificates that unmanaged nodes must trust for gossip with managed nodes. All managed nodes will present TLS client certificates that are verifiable using one of the certificates provided in this property."
       },
       "externalSeedNodes": {
         "type": {
-          "$ref": "#/713"
+          "$ref": "#/719"
         },
         "flags": 0,
         "description": "List of IP addresses of seed nodes in unmanaged data centers. These will be added to the seed node lists of all managed nodes."
       },
       "seedNodes": {
         "type": {
-          "$ref": "#/714"
+          "$ref": "#/720"
         },
         "flags": 2,
         "description": "List of IP addresses of seed nodes in the managed data centers. These should be added to the seed node lists of all unmanaged nodes."
       },
       "externalDataCenters": {
         "type": {
-          "$ref": "#/715"
+          "$ref": "#/721"
         },
         "flags": 0,
         "description": "List of the data center names for unmanaged data centers in this cluster to be included in auto-replication."
@@ -10437,42 +10447,42 @@
       },
       "clusterType": {
         "type": {
-          "$ref": "#/718"
+          "$ref": "#/724"
         },
         "flags": 0,
         "description": "Type of the cluster. If set to Production, some operations might not be permitted on cluster."
       },
       "provisionError": {
         "type": {
-          "$ref": "#/719"
+          "$ref": "#/725"
         },
         "flags": 0,
         "description": "Error related to resource provisioning."
       },
       "extensions": {
         "type": {
-          "$ref": "#/720"
+          "$ref": "#/726"
         },
         "flags": 0,
         "description": "Extensions to be added or updated on cluster."
       },
       "backupSchedules": {
         "type": {
-          "$ref": "#/722"
+          "$ref": "#/728"
         },
         "flags": 0,
         "description": "List of backup schedules that define when you want to back up your data."
       },
       "scheduledEventStrategy": {
         "type": {
-          "$ref": "#/726"
+          "$ref": "#/732"
         },
         "flags": 0,
         "description": "How the nodes in the cluster react to scheduled events"
       },
       "azureConnectionMethod": {
         "type": {
-          "$ref": "#/729"
+          "$ref": "#/735"
         },
         "flags": 0,
         "description": "How to connect to the azure services needed for running the cluster"
@@ -10517,22 +10527,22 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/692"
+        "$ref": "#/698"
       },
       {
-        "$ref": "#/693"
+        "$ref": "#/699"
       },
       {
-        "$ref": "#/694"
+        "$ref": "#/700"
       },
       {
-        "$ref": "#/695"
+        "$ref": "#/701"
       },
       {
-        "$ref": "#/696"
+        "$ref": "#/702"
       },
       {
-        "$ref": "#/697"
+        "$ref": "#/703"
       }
     ]
   },
@@ -10555,13 +10565,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/699"
+        "$ref": "#/705"
       },
       {
-        "$ref": "#/700"
+        "$ref": "#/706"
       },
       {
-        "$ref": "#/701"
+        "$ref": "#/707"
       }
     ]
   },
@@ -10601,13 +10611,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/705"
+        "$ref": "#/711"
       },
       {
-        "$ref": "#/706"
+        "$ref": "#/712"
       },
       {
-        "$ref": "#/707"
+        "$ref": "#/713"
       }
     ]
   },
@@ -10627,31 +10637,31 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/709"
+      "$ref": "#/715"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/709"
+      "$ref": "#/715"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/709"
+      "$ref": "#/715"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/704"
+      "$ref": "#/710"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/704"
+      "$ref": "#/710"
     }
   },
   {
@@ -10675,10 +10685,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/716"
+        "$ref": "#/722"
       },
       {
-        "$ref": "#/717"
+        "$ref": "#/723"
       }
     ]
   },
@@ -10752,7 +10762,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/721"
+      "$ref": "#/727"
     }
   },
   {
@@ -10774,13 +10784,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/723"
+        "$ref": "#/729"
       },
       {
-        "$ref": "#/724"
+        "$ref": "#/730"
       },
       {
-        "$ref": "#/725"
+        "$ref": "#/731"
       }
     ]
   },
@@ -10799,10 +10809,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/727"
+        "$ref": "#/733"
       },
       {
-        "$ref": "#/728"
+        "$ref": "#/734"
       }
     ]
   },
@@ -10826,7 +10836,7 @@
       },
       "type": {
         "type": {
-          "$ref": "#/733"
+          "$ref": "#/739"
         },
         "flags": 0,
         "description": "The type of the resource."
@@ -10848,10 +10858,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/731"
+        "$ref": "#/737"
       },
       {
-        "$ref": "#/732"
+        "$ref": "#/738"
       }
     ]
   },
@@ -10859,7 +10869,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/cassandraClusters@2026-04-01-preview",
     "body": {
-      "$ref": "#/690"
+      "$ref": "#/696"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -10885,21 +10895,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/687"
+          "$ref": "#/693"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/735"
+          "$ref": "#/741"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/736"
+          "$ref": "#/742"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -10927,14 +10937,14 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/738"
+          "$ref": "#/744"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
       },
       "identity": {
         "type": {
-          "$ref": "#/730"
+          "$ref": "#/736"
         },
         "flags": 0,
         "description": "Identity for the resource."
@@ -10947,7 +10957,7 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/745"
+          "$ref": "#/751"
         },
         "flags": 2,
         "description": "The provisioning state of the resource."
@@ -10961,7 +10971,7 @@
       },
       "endPoints": {
         "type": {
-          "$ref": "#/747"
+          "$ref": "#/753"
         },
         "flags": 2,
         "description": "Endpoints for clients to connect to the cluster."
@@ -10996,7 +11006,7 @@
       },
       "authenticationMethod": {
         "type": {
-          "$ref": "#/749"
+          "$ref": "#/755"
         },
         "flags": 0,
         "description": "The authentication method used for the Garnet cluster."
@@ -11010,14 +11020,14 @@
       },
       "allocationState": {
         "type": {
-          "$ref": "#/752"
+          "$ref": "#/758"
         },
         "flags": 0,
         "description": "Allocation state of the cluster and data center resources. Active implies the virtual machines of the cluster are allocated, deallocated implies virtual machines and resources are deallocated."
       },
       "clusterType": {
         "type": {
-          "$ref": "#/755"
+          "$ref": "#/761"
         },
         "flags": 0,
         "description": "Type of the cluster. If set to Production, some operations might not be permitted on cluster."
@@ -11031,7 +11041,7 @@
       },
       "extensions": {
         "type": {
-          "$ref": "#/756"
+          "$ref": "#/762"
         },
         "flags": 0,
         "description": "Extensions to be added or updated on cluster."
@@ -11069,22 +11079,22 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/739"
+        "$ref": "#/745"
       },
       {
-        "$ref": "#/740"
+        "$ref": "#/746"
       },
       {
-        "$ref": "#/741"
+        "$ref": "#/747"
       },
       {
-        "$ref": "#/742"
+        "$ref": "#/748"
       },
       {
-        "$ref": "#/743"
+        "$ref": "#/749"
       },
       {
-        "$ref": "#/744"
+        "$ref": "#/750"
       }
     ]
   },
@@ -11111,7 +11121,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/746"
+      "$ref": "#/752"
     }
   },
   {
@@ -11125,7 +11135,7 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/748"
+        "$ref": "#/754"
       }
     ]
   },
@@ -11144,10 +11154,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/750"
+        "$ref": "#/756"
       },
       {
-        "$ref": "#/751"
+        "$ref": "#/757"
       }
     ]
   },
@@ -11166,10 +11176,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/753"
+        "$ref": "#/759"
       },
       {
-        "$ref": "#/754"
+        "$ref": "#/760"
       }
     ]
   },
@@ -11183,7 +11193,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/garnetClusters@2026-04-01-preview",
     "body": {
-      "$ref": "#/737"
+      "$ref": "#/743"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -11209,21 +11219,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/687"
+          "$ref": "#/693"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/758"
+          "$ref": "#/764"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/759"
+          "$ref": "#/765"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -11237,7 +11247,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/761"
+          "$ref": "#/767"
         },
         "flags": 0,
         "description": "Properties of a managed Cassandra data center."
@@ -11250,7 +11260,7 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/768"
+          "$ref": "#/774"
         },
         "flags": 0,
         "description": "The status of the resource at the time the operation was called."
@@ -11278,7 +11288,7 @@
       },
       "seedNodes": {
         "type": {
-          "$ref": "#/769"
+          "$ref": "#/775"
         },
         "flags": 2,
         "description": "IP addresses for seed nodes in this data center. This is for reference. Generally you will want to use the seedNodes property on the cluster, which aggregates the seed nodes from all data centers in the cluster."
@@ -11334,7 +11344,7 @@
       },
       "authenticationMethodLdapProperties": {
         "type": {
-          "$ref": "#/770"
+          "$ref": "#/776"
         },
         "flags": 0,
         "description": "Ldap authentication method properties. This feature is in preview."
@@ -11348,7 +11358,7 @@
       },
       "provisionError": {
         "type": {
-          "$ref": "#/719"
+          "$ref": "#/725"
         },
         "flags": 0,
         "description": "Error related to resource provisioning."
@@ -11393,29 +11403,29 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/762"
+        "$ref": "#/768"
       },
       {
-        "$ref": "#/763"
+        "$ref": "#/769"
       },
       {
-        "$ref": "#/764"
+        "$ref": "#/770"
       },
       {
-        "$ref": "#/765"
+        "$ref": "#/771"
       },
       {
-        "$ref": "#/766"
+        "$ref": "#/772"
       },
       {
-        "$ref": "#/767"
+        "$ref": "#/773"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/704"
+      "$ref": "#/710"
     }
   },
   {
@@ -11445,7 +11455,7 @@
       },
       "serviceUserPassword": {
         "type": {
-          "$ref": "#/703"
+          "$ref": "#/709"
         },
         "flags": 0,
         "description": "Password of the look up user."
@@ -11466,7 +11476,7 @@
       },
       "serverCertificates": {
         "type": {
-          "$ref": "#/771"
+          "$ref": "#/777"
         },
         "flags": 0
       },
@@ -11482,14 +11492,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/709"
+      "$ref": "#/715"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/cassandraClusters/dataCenters@2026-04-01-preview",
     "body": {
-      "$ref": "#/760"
+      "$ref": "#/766"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -11522,21 +11532,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/773"
+          "$ref": "#/779"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/774"
+          "$ref": "#/780"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/776"
+          "$ref": "#/782"
         },
         "flags": 0,
         "description": "Properties to create and update an Azure Cosmos DB Mongo Role Definition."
@@ -11563,7 +11573,7 @@
       },
       "type": {
         "type": {
-          "$ref": "#/779"
+          "$ref": "#/785"
         },
         "flags": 0,
         "description": "Indicates whether the Role Definition was built-in or user created."
@@ -11577,14 +11587,14 @@
       },
       "privileges": {
         "type": {
-          "$ref": "#/783"
+          "$ref": "#/789"
         },
         "flags": 0,
         "description": "A set of privileges contained by the Role Definition. This will allow application of this Role Definition on the entire database account or any underlying Database / Collection. Scopes higher than Database are not enforceable as privilege."
       },
       "roles": {
         "type": {
-          "$ref": "#/785"
+          "$ref": "#/791"
         },
         "flags": 0,
         "description": "The set of roles inherited by this Role Definition."
@@ -11603,10 +11613,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/777"
+        "$ref": "#/783"
       },
       {
-        "$ref": "#/778"
+        "$ref": "#/784"
       }
     ]
   },
@@ -11616,14 +11626,14 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/781"
+          "$ref": "#/787"
         },
         "flags": 0,
         "description": "An Azure Cosmos DB Mongo DB Resource."
       },
       "actions": {
         "type": {
-          "$ref": "#/782"
+          "$ref": "#/788"
         },
         "flags": 0,
         "description": "An array of actions that are allowed."
@@ -11659,7 +11669,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/780"
+      "$ref": "#/786"
     }
   },
   {
@@ -11685,14 +11695,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/784"
+      "$ref": "#/790"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/mongodbRoleDefinitions@2026-04-01-preview",
     "body": {
-      "$ref": "#/775"
+      "$ref": "#/781"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -11725,21 +11735,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/787"
+          "$ref": "#/793"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/788"
+          "$ref": "#/794"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/790"
+          "$ref": "#/796"
         },
         "flags": 0,
         "description": "Properties to create and update an Azure Cosmos DB Mongo User Definition."
@@ -11766,7 +11776,7 @@
       },
       "password": {
         "type": {
-          "$ref": "#/703"
+          "$ref": "#/709"
         },
         "flags": 0,
         "description": "The password for User Definition. Response does not contain user password."
@@ -11787,7 +11797,7 @@
       },
       "roles": {
         "type": {
-          "$ref": "#/791"
+          "$ref": "#/797"
         },
         "flags": 0,
         "description": "The set of roles inherited by the User Definition."
@@ -11804,14 +11814,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/784"
+      "$ref": "#/790"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-04-01-preview",
     "body": {
-      "$ref": "#/789"
+      "$ref": "#/795"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -11827,7 +11837,7 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/793"
+        "$ref": "#/799"
       }
     ]
   },
@@ -11852,21 +11862,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/794"
+          "$ref": "#/800"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/795"
+          "$ref": "#/801"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/796"
+          "$ref": "#/802"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -11880,7 +11890,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/798"
+          "$ref": "#/804"
         },
         "flags": 2,
         "description": "Resource properties."
@@ -11911,7 +11921,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces@2026-04-01-preview",
     "body": {
-      "$ref": "#/797"
+      "$ref": "#/803"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -11944,14 +11954,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/800"
+          "$ref": "#/806"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/801"
+          "$ref": "#/807"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -11965,9 +11975,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/803"
+          "$ref": "#/809"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Resource properties."
       }
     }
@@ -11985,14 +11995,14 @@
       },
       "requiredMembers": {
         "type": {
-          "$ref": "#/804"
+          "$ref": "#/810"
         },
         "flags": 2,
         "description": "The private link resource required member names."
       },
       "requiredZoneNames": {
         "type": {
-          "$ref": "#/805"
+          "$ref": "#/811"
         },
         "flags": 2,
         "description": "The private link resource required zone names."
@@ -12015,7 +12025,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2026-04-01-preview",
     "body": {
-      "$ref": "#/802"
+      "$ref": "#/808"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -12048,21 +12058,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/807"
+          "$ref": "#/813"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/808"
+          "$ref": "#/814"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/810"
+          "$ref": "#/816"
         },
         "flags": 0,
         "description": "Properties to create and update an Azure Cosmos DB SQL Role Definition."
@@ -12089,21 +12099,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/813"
+          "$ref": "#/819"
         },
         "flags": 0,
         "description": "Indicates whether the Role Definition was built-in or user created."
       },
       "assignableScopes": {
         "type": {
-          "$ref": "#/814"
+          "$ref": "#/820"
         },
         "flags": 0,
         "description": "A set of fully qualified Scopes at or below which Role Assignments may be created using this Role Definition. This will allow application of this Role Definition on the entire database account or any underlying Database / Collection. Must have at least one element. Scopes higher than Database account are not enforceable as assignable Scopes. Note that resources referenced in assignable Scopes need not exist."
       },
       "permissions": {
         "type": {
-          "$ref": "#/815"
+          "$ref": "#/821"
         },
         "flags": 0,
         "description": "The set of operations allowed through this Role Definition."
@@ -12122,10 +12132,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/811"
+        "$ref": "#/817"
       },
       {
-        "$ref": "#/812"
+        "$ref": "#/818"
       }
     ]
   },
@@ -12145,7 +12155,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/sqlRoleDefinitions@2026-04-01-preview",
     "body": {
-      "$ref": "#/809"
+      "$ref": "#/815"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12178,21 +12188,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/817"
+          "$ref": "#/823"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/818"
+          "$ref": "#/824"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/820"
+          "$ref": "#/826"
         },
         "flags": 0,
         "description": "Properties to create and update an Azure Cosmos DB SQL Role Assignment."
@@ -12237,7 +12247,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments@2026-04-01-preview",
     "body": {
-      "$ref": "#/819"
+      "$ref": "#/825"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12270,14 +12280,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/822"
+          "$ref": "#/828"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/823"
+          "$ref": "#/829"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12291,16 +12301,16 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/825"
+          "$ref": "#/831"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The properties of a restorable database account."
       },
       "location": {
         "type": {
           "$ref": "#/2"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The location of the resource group to which the resource belongs."
       }
     }
@@ -12339,14 +12349,14 @@
       },
       "apiType": {
         "type": {
-          "$ref": "#/832"
+          "$ref": "#/838"
         },
         "flags": 2,
         "description": "The API type of the restorable database account."
       },
       "restorableLocations": {
         "type": {
-          "$ref": "#/834"
+          "$ref": "#/840"
         },
         "flags": 2,
         "description": "List of regions where the of the database account can be restored from."
@@ -12384,22 +12394,22 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/826"
+        "$ref": "#/832"
       },
       {
-        "$ref": "#/827"
+        "$ref": "#/833"
       },
       {
-        "$ref": "#/828"
+        "$ref": "#/834"
       },
       {
-        "$ref": "#/829"
+        "$ref": "#/835"
       },
       {
-        "$ref": "#/830"
+        "$ref": "#/836"
       },
       {
-        "$ref": "#/831"
+        "$ref": "#/837"
       }
     ]
   },
@@ -12440,14 +12450,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/833"
+      "$ref": "#/839"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/locations/restorableDatabaseAccounts@2026-04-01-preview",
     "body": {
-      "$ref": "#/824"
+      "$ref": "#/830"
     },
     "readableScopes": 4,
     "writableScopes": 0
@@ -12478,28 +12488,28 @@
       },
       "name": {
         "type": {
-          "$ref": "#/836"
+          "$ref": "#/842"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/837"
+          "$ref": "#/843"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/838"
+          "$ref": "#/844"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/840"
+          "$ref": "#/846"
         },
         "flags": 0,
         "description": "Properties in ServiceResourceCreateUpdateParameters."
@@ -12520,7 +12530,7 @@
     "baseProperties": {
       "instanceSize": {
         "type": {
-          "$ref": "#/844"
+          "$ref": "#/850"
         },
         "flags": 0,
         "description": "Instance type for the service."
@@ -12541,7 +12551,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/851"
+          "$ref": "#/857"
         },
         "flags": 2,
         "description": "Describes the status of a service."
@@ -12549,16 +12559,16 @@
     },
     "elements": {
       "DataTransfer": {
-        "$ref": "#/852"
+        "$ref": "#/858"
       },
       "SqlDedicatedGateway": {
-        "$ref": "#/875"
+        "$ref": "#/870"
       },
       "GraphAPICompute": {
-        "$ref": "#/901"
+        "$ref": "#/885"
       },
       "MaterializedViewsBuilder": {
-        "$ref": "#/924"
+        "$ref": "#/897"
       }
     }
   },
@@ -12579,53 +12589,6 @@
     "elements": [
       {
         "$ref": "#/2"
-      },
-      {
-        "$ref": "#/841"
-      },
-      {
-        "$ref": "#/842"
-      },
-      {
-        "$ref": "#/843"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Creating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Running"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Updating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Deleting"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Error"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Stopped"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/845"
-      },
-      {
-        "$ref": "#/846"
       },
       {
         "$ref": "#/847"
@@ -12635,92 +12598,8 @@
       },
       {
         "$ref": "#/849"
-      },
-      {
-        "$ref": "#/850"
       }
     ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "DataTransferServiceResourceCreateUpdatePropertiesOrDataTransferServiceResourceProperties",
-    "properties": {
-      "instanceSize": {
-        "type": {
-          "$ref": "#/856"
-        },
-        "flags": 0,
-        "description": "Instance type for the service."
-      },
-      "instanceCount": {
-        "type": {
-          "$ref": "#/117"
-        },
-        "flags": 0,
-        "description": "Instance count for the service."
-      },
-      "serviceType": {
-        "type": {
-          "$ref": "#/874"
-        },
-        "flags": 1,
-        "description": "ServiceType for the service."
-      },
-      "creationTime": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 2,
-        "description": "Time of the last state change (ISO-8601 format)."
-      },
-      "status": {
-        "type": {
-          "$ref": "#/864"
-        },
-        "flags": 2,
-        "description": "Describes the status of a service."
-      },
-      "locations": {
-        "type": {
-          "$ref": "#/873"
-        },
-        "flags": 2,
-        "description": "An array that contains all of the locations for the service."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D4s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D8s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D16s"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/853"
-      },
-      {
-        "$ref": "#/854"
-      },
-      {
-        "$ref": "#/855"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "DataTransfer"
   },
   {
     "$type": "StringLiteralType",
@@ -12753,24 +12632,48 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/858"
+        "$ref": "#/851"
       },
       {
-        "$ref": "#/859"
+        "$ref": "#/852"
       },
       {
-        "$ref": "#/860"
+        "$ref": "#/853"
       },
       {
-        "$ref": "#/861"
+        "$ref": "#/854"
       },
       {
-        "$ref": "#/862"
+        "$ref": "#/855"
       },
       {
-        "$ref": "#/863"
+        "$ref": "#/856"
       }
     ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DataTransferServiceResourceCreateUpdatePropertiesOrDataTransferServiceResourceProperties",
+    "properties": {
+      "serviceType": {
+        "type": {
+          "$ref": "#/869"
+        },
+        "flags": 1,
+        "description": "ServiceType for the service."
+      },
+      "locations": {
+        "type": {
+          "$ref": "#/868"
+        },
+        "flags": 2,
+        "description": "An array that contains all of the locations for the service."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DataTransfer"
   },
   {
     "$type": "ObjectType",
@@ -12792,7 +12695,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/872"
+          "$ref": "#/867"
         },
         "flags": 2,
         "description": "Describes the status of a service."
@@ -12830,29 +12733,29 @@
         "$ref": "#/2"
       },
       {
+        "$ref": "#/861"
+      },
+      {
+        "$ref": "#/862"
+      },
+      {
+        "$ref": "#/863"
+      },
+      {
+        "$ref": "#/864"
+      },
+      {
+        "$ref": "#/865"
+      },
+      {
         "$ref": "#/866"
-      },
-      {
-        "$ref": "#/867"
-      },
-      {
-        "$ref": "#/868"
-      },
-      {
-        "$ref": "#/869"
-      },
-      {
-        "$ref": "#/870"
-      },
-      {
-        "$ref": "#/871"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/865"
+      "$ref": "#/860"
     }
   },
   {
@@ -12863,47 +12766,19 @@
     "$type": "ObjectType",
     "name": "SqlDedicatedGatewayServiceResourceCreateUpdatePropertiesOrSqlDedicatedGatewayServiceResourceProperties",
     "properties": {
-      "instanceSize": {
-        "type": {
-          "$ref": "#/879"
-        },
-        "flags": 0,
-        "description": "Instance type for the service."
-      },
-      "instanceCount": {
-        "type": {
-          "$ref": "#/117"
-        },
-        "flags": 0,
-        "description": "Instance count for the service."
-      },
-      "serviceType": {
-        "type": {
-          "$ref": "#/900"
-        },
-        "flags": 1,
-        "description": "ServiceType for the service."
-      },
       "dedicatedGatewayType": {
         "type": {
-          "$ref": "#/883"
+          "$ref": "#/873"
         },
         "flags": 0,
         "description": "DedicatedGatewayType for the service."
       },
-      "creationTime": {
+      "serviceType": {
         "type": {
-          "$ref": "#/2"
+          "$ref": "#/884"
         },
-        "flags": 2,
-        "description": "Time of the last state change (ISO-8601 format)."
-      },
-      "status": {
-        "type": {
-          "$ref": "#/890"
-        },
-        "flags": 2,
-        "description": "Describes the status of a service."
+        "flags": 1,
+        "description": "ServiceType for the service."
       },
       "sqlDedicatedGatewayEndpoint": {
         "type": {
@@ -12914,45 +12789,12 @@
       },
       "locations": {
         "type": {
-          "$ref": "#/899"
+          "$ref": "#/883"
         },
         "flags": 2,
         "description": "An array that contains all of the locations for the service."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D4s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D8s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D16s"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/876"
-      },
-      {
-        "$ref": "#/877"
-      },
-      {
-        "$ref": "#/878"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "SqlDedicatedGateway"
   },
   {
     "$type": "StringLiteralType",
@@ -12969,62 +12811,16 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/881"
+        "$ref": "#/871"
       },
       {
-        "$ref": "#/882"
+        "$ref": "#/872"
       }
     ]
   },
   {
     "$type": "StringLiteralType",
-    "value": "Creating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Running"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Updating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Deleting"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Error"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Stopped"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/884"
-      },
-      {
-        "$ref": "#/885"
-      },
-      {
-        "$ref": "#/886"
-      },
-      {
-        "$ref": "#/887"
-      },
-      {
-        "$ref": "#/888"
-      },
-      {
-        "$ref": "#/889"
-      }
-    ]
+    "value": "SqlDedicatedGateway"
   },
   {
     "$type": "ObjectType",
@@ -13046,7 +12842,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/898"
+          "$ref": "#/882"
         },
         "flags": 2,
         "description": "Describes the status of a service."
@@ -13091,29 +12887,29 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/892"
+        "$ref": "#/876"
       },
       {
-        "$ref": "#/893"
+        "$ref": "#/877"
       },
       {
-        "$ref": "#/894"
+        "$ref": "#/878"
       },
       {
-        "$ref": "#/895"
+        "$ref": "#/879"
       },
       {
-        "$ref": "#/896"
+        "$ref": "#/880"
       },
       {
-        "$ref": "#/897"
+        "$ref": "#/881"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/891"
+      "$ref": "#/875"
     }
   },
   {
@@ -13124,40 +12920,12 @@
     "$type": "ObjectType",
     "name": "GraphAPIComputeServiceResourceCreateUpdatePropertiesOrGraphAPIComputeServiceResourceProperties",
     "properties": {
-      "instanceSize": {
-        "type": {
-          "$ref": "#/905"
-        },
-        "flags": 0,
-        "description": "Instance type for the service."
-      },
-      "instanceCount": {
-        "type": {
-          "$ref": "#/117"
-        },
-        "flags": 0,
-        "description": "Instance count for the service."
-      },
       "serviceType": {
         "type": {
-          "$ref": "#/923"
+          "$ref": "#/896"
         },
         "flags": 1,
         "description": "ServiceType for the service."
-      },
-      "creationTime": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 2,
-        "description": "Time of the last state change (ISO-8601 format)."
-      },
-      "status": {
-        "type": {
-          "$ref": "#/913"
-        },
-        "flags": 2,
-        "description": "Describes the status of a service."
       },
       "graphApiComputeEndpoint": {
         "type": {
@@ -13168,7 +12936,7 @@
       },
       "locations": {
         "type": {
-          "$ref": "#/922"
+          "$ref": "#/895"
         },
         "flags": 2,
         "description": "An array that contains all of the locations for the service."
@@ -13177,86 +12945,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Cosmos.D4s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D8s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D16s"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/902"
-      },
-      {
-        "$ref": "#/903"
-      },
-      {
-        "$ref": "#/904"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
     "value": "GraphAPICompute"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Creating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Running"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Updating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Deleting"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Error"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Stopped"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/907"
-      },
-      {
-        "$ref": "#/908"
-      },
-      {
-        "$ref": "#/909"
-      },
-      {
-        "$ref": "#/910"
-      },
-      {
-        "$ref": "#/911"
-      },
-      {
-        "$ref": "#/912"
-      }
-    ]
   },
   {
     "$type": "ObjectType",
@@ -13278,7 +12967,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/921"
+          "$ref": "#/894"
         },
         "flags": 2,
         "description": "Describes the status of a service."
@@ -13323,29 +13012,29 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/915"
+        "$ref": "#/888"
       },
       {
-        "$ref": "#/916"
+        "$ref": "#/889"
       },
       {
-        "$ref": "#/917"
+        "$ref": "#/890"
       },
       {
-        "$ref": "#/918"
+        "$ref": "#/891"
       },
       {
-        "$ref": "#/919"
+        "$ref": "#/892"
       },
       {
-        "$ref": "#/920"
+        "$ref": "#/893"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/914"
+      "$ref": "#/887"
     }
   },
   {
@@ -13356,44 +13045,16 @@
     "$type": "ObjectType",
     "name": "MaterializedViewsBuilderServiceResourceCreateUpdatePropertiesOrMaterializedViewsBuilderServiceResourceProperties",
     "properties": {
-      "instanceSize": {
-        "type": {
-          "$ref": "#/928"
-        },
-        "flags": 0,
-        "description": "Instance type for the service."
-      },
-      "instanceCount": {
-        "type": {
-          "$ref": "#/117"
-        },
-        "flags": 0,
-        "description": "Instance count for the service."
-      },
       "serviceType": {
         "type": {
-          "$ref": "#/946"
+          "$ref": "#/908"
         },
         "flags": 1,
         "description": "ServiceType for the service."
       },
-      "creationTime": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 2,
-        "description": "Time of the last state change (ISO-8601 format)."
-      },
-      "status": {
-        "type": {
-          "$ref": "#/936"
-        },
-        "flags": 2,
-        "description": "Describes the status of a service."
-      },
       "locations": {
         "type": {
-          "$ref": "#/945"
+          "$ref": "#/907"
         },
         "flags": 2,
         "description": "An array that contains all of the locations for the service."
@@ -13402,86 +13063,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Cosmos.D4s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D8s"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Cosmos.D16s"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/925"
-      },
-      {
-        "$ref": "#/926"
-      },
-      {
-        "$ref": "#/927"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
     "value": "MaterializedViewsBuilder"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Creating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Running"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Updating"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Deleting"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Error"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Stopped"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/2"
-      },
-      {
-        "$ref": "#/930"
-      },
-      {
-        "$ref": "#/931"
-      },
-      {
-        "$ref": "#/932"
-      },
-      {
-        "$ref": "#/933"
-      },
-      {
-        "$ref": "#/934"
-      },
-      {
-        "$ref": "#/935"
-      }
-    ]
   },
   {
     "$type": "ObjectType",
@@ -13503,7 +13085,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/944"
+          "$ref": "#/906"
         },
         "flags": 2,
         "description": "Describes the status of a service."
@@ -13541,29 +13123,29 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/938"
+        "$ref": "#/900"
       },
       {
-        "$ref": "#/939"
+        "$ref": "#/901"
       },
       {
-        "$ref": "#/940"
+        "$ref": "#/902"
       },
       {
-        "$ref": "#/941"
+        "$ref": "#/903"
       },
       {
-        "$ref": "#/942"
+        "$ref": "#/904"
       },
       {
-        "$ref": "#/943"
+        "$ref": "#/905"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/937"
+      "$ref": "#/899"
     }
   },
   {
@@ -13574,7 +13156,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/services@2026-04-01-preview",
     "body": {
-      "$ref": "#/839"
+      "$ref": "#/845"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -13604,21 +13186,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/948"
+          "$ref": "#/910"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/949"
+          "$ref": "#/911"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/950"
+          "$ref": "#/912"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13646,7 +13228,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -13666,7 +13248,7 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/953"
+          "$ref": "#/915"
         },
         "flags": 1,
         "description": "The standard JSON format of a resource throughput"
@@ -13686,7 +13268,7 @@
       },
       "autoscaleSettings": {
         "type": {
-          "$ref": "#/954"
+          "$ref": "#/916"
         },
         "flags": 0,
         "description": "Cosmos DB resource for autoscale settings. Either throughput is required or autoscaleSettings is required, but not both."
@@ -13721,7 +13303,7 @@
       },
       "throughputBuckets": {
         "type": {
-          "$ref": "#/958"
+          "$ref": "#/920"
         },
         "flags": 0,
         "description": "Array of throughput bucket limits to be applied to the Cosmos DB container"
@@ -13762,7 +13344,7 @@
       },
       "autoUpgradePolicy": {
         "type": {
-          "$ref": "#/955"
+          "$ref": "#/917"
         },
         "flags": 0,
         "description": "Cosmos DB resource auto-upgrade policy"
@@ -13782,7 +13364,7 @@
     "properties": {
       "throughputPolicy": {
         "type": {
-          "$ref": "#/956"
+          "$ref": "#/918"
         },
         "flags": 0,
         "description": "Represents throughput policy which service must adhere to for auto-upgrade"
@@ -13839,14 +13421,14 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/957"
+      "$ref": "#/919"
     }
   },
   {
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/951"
+      "$ref": "#/913"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -13876,21 +13458,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/960"
+          "$ref": "#/922"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/961"
+          "$ref": "#/923"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/962"
+          "$ref": "#/924"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13918,7 +13500,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -13936,7 +13518,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/963"
+      "$ref": "#/925"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -13966,21 +13548,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/965"
+          "$ref": "#/927"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/966"
+          "$ref": "#/928"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/967"
+          "$ref": "#/929"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14008,7 +13590,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14026,7 +13608,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/968"
+      "$ref": "#/930"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14056,21 +13638,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/970"
+          "$ref": "#/932"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/971"
+          "$ref": "#/933"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/972"
+          "$ref": "#/934"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14098,7 +13680,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14116,7 +13698,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/973"
+      "$ref": "#/935"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14146,21 +13728,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/975"
+          "$ref": "#/937"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/976"
+          "$ref": "#/938"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/977"
+          "$ref": "#/939"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14188,7 +13770,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14206,7 +13788,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/978"
+      "$ref": "#/940"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14236,21 +13818,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/980"
+          "$ref": "#/942"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/981"
+          "$ref": "#/943"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/982"
+          "$ref": "#/944"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14278,7 +13860,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14296,7 +13878,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/983"
+      "$ref": "#/945"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14326,21 +13908,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/985"
+          "$ref": "#/947"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/986"
+          "$ref": "#/948"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/987"
+          "$ref": "#/949"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14368,7 +13950,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14386,7 +13968,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/views/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/988"
+      "$ref": "#/950"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14416,21 +13998,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/990"
+          "$ref": "#/952"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/991"
+          "$ref": "#/953"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/992"
+          "$ref": "#/954"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14458,7 +14040,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14476,7 +14058,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/993"
+      "$ref": "#/955"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14506,21 +14088,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/995"
+          "$ref": "#/957"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/996"
+          "$ref": "#/958"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/997"
+          "$ref": "#/959"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14548,7 +14130,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14566,7 +14148,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/998"
+      "$ref": "#/960"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14596,21 +14178,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/1000"
+          "$ref": "#/962"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/1001"
+          "$ref": "#/963"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1002"
+          "$ref": "#/964"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14638,7 +14220,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/914"
         },
         "flags": 1,
         "description": "Properties to update Azure Cosmos DB resource throughput."
@@ -14656,7 +14238,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-04-01-preview",
     "body": {
-      "$ref": "#/1003"
+      "$ref": "#/965"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -14686,21 +14268,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/1005"
+          "$ref": "#/967"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/1006"
+          "$ref": "#/968"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1007"
+          "$ref": "#/969"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -14714,9 +14296,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1009"
+          "$ref": "#/971"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Network security configuration properties."
       }
     }
@@ -14727,35 +14309,35 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/1017"
+          "$ref": "#/979"
         },
         "flags": 2,
         "description": "Provisioning state of the network security perimeter configuration"
       },
       "provisioningIssues": {
         "type": {
-          "$ref": "#/1044"
+          "$ref": "#/1006"
         },
         "flags": 2,
         "description": "List of provisioning issues, if any"
       },
       "networkSecurityPerimeter": {
         "type": {
-          "$ref": "#/1037"
+          "$ref": "#/999"
         },
         "flags": 0,
         "description": "Information about the network security perimeter (NSP)"
       },
       "resourceAssociation": {
         "type": {
-          "$ref": "#/1045"
+          "$ref": "#/1007"
         },
         "flags": 0,
         "description": "Information about the resource association"
       },
       "profile": {
         "type": {
-          "$ref": "#/1050"
+          "$ref": "#/1012"
         },
         "flags": 0,
         "description": "Network security perimeter configuration profile"
@@ -14797,25 +14379,25 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1010"
+        "$ref": "#/972"
       },
       {
-        "$ref": "#/1011"
+        "$ref": "#/973"
       },
       {
-        "$ref": "#/1012"
+        "$ref": "#/974"
       },
       {
-        "$ref": "#/1013"
+        "$ref": "#/975"
       },
       {
-        "$ref": "#/1014"
+        "$ref": "#/976"
       },
       {
-        "$ref": "#/1015"
+        "$ref": "#/977"
       },
       {
-        "$ref": "#/1016"
+        "$ref": "#/978"
       }
     ]
   },
@@ -14832,7 +14414,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1019"
+          "$ref": "#/981"
         },
         "flags": 2,
         "description": "Details of the provisioning issue"
@@ -14845,14 +14427,14 @@
     "properties": {
       "issueType": {
         "type": {
-          "$ref": "#/1024"
+          "$ref": "#/986"
         },
         "flags": 2,
         "description": "Type of issue"
       },
       "severity": {
         "type": {
-          "$ref": "#/1027"
+          "$ref": "#/989"
         },
         "flags": 2,
         "description": "Severity of the issue."
@@ -14866,14 +14448,14 @@
       },
       "suggestedResourceIds": {
         "type": {
-          "$ref": "#/1028"
+          "$ref": "#/990"
         },
         "flags": 2,
         "description": "Fully qualified resource IDs of suggested resources that can be associated to the network security perimeter (NSP) to remediate the issue."
       },
       "suggestedAccessRules": {
         "type": {
-          "$ref": "#/1043"
+          "$ref": "#/1005"
         },
         "flags": 2,
         "description": "Access rules that can be added to the network security profile (NSP) to remediate the issue."
@@ -14903,16 +14485,16 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1020"
+        "$ref": "#/982"
       },
       {
-        "$ref": "#/1021"
+        "$ref": "#/983"
       },
       {
-        "$ref": "#/1022"
+        "$ref": "#/984"
       },
       {
-        "$ref": "#/1023"
+        "$ref": "#/985"
       }
     ]
   },
@@ -14931,10 +14513,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1025"
+        "$ref": "#/987"
       },
       {
-        "$ref": "#/1026"
+        "$ref": "#/988"
       }
     ]
   },
@@ -14957,7 +14539,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1030"
+          "$ref": "#/992"
         },
         "flags": 0,
         "description": "Properties of the access rule"
@@ -14970,49 +14552,49 @@
     "properties": {
       "direction": {
         "type": {
-          "$ref": "#/1033"
+          "$ref": "#/995"
         },
         "flags": 0,
         "description": "Direction of the access rule"
       },
       "addressPrefixes": {
         "type": {
-          "$ref": "#/1034"
+          "$ref": "#/996"
         },
         "flags": 0,
         "description": "Address prefixes in the CIDR format for inbound rules"
       },
       "subscriptions": {
         "type": {
-          "$ref": "#/1036"
+          "$ref": "#/998"
         },
         "flags": 0,
         "description": "Subscriptions for inbound rules"
       },
       "networkSecurityPerimeters": {
         "type": {
-          "$ref": "#/1039"
+          "$ref": "#/1001"
         },
         "flags": 0,
         "description": "Network security perimeters for inbound rules"
       },
       "fullyQualifiedDomainNames": {
         "type": {
-          "$ref": "#/1040"
+          "$ref": "#/1002"
         },
         "flags": 0,
         "description": "Fully qualified domain names (FQDN) for outbound rules"
       },
       "emailAddresses": {
         "type": {
-          "$ref": "#/1041"
+          "$ref": "#/1003"
         },
         "flags": 0,
         "description": "Email addresses for outbound rules"
       },
       "phoneNumbers": {
         "type": {
-          "$ref": "#/1042"
+          "$ref": "#/1004"
         },
         "flags": 0,
         "description": "Phone numbers for outbound rules"
@@ -15034,10 +14616,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1031"
+        "$ref": "#/993"
       },
       {
-        "$ref": "#/1032"
+        "$ref": "#/994"
       }
     ]
   },
@@ -15063,7 +14645,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1035"
+      "$ref": "#/997"
     }
   },
   {
@@ -15079,7 +14661,7 @@
       },
       "perimeterGuid": {
         "type": {
-          "$ref": "#/1038"
+          "$ref": "#/1000"
         },
         "flags": 0,
         "description": "Universal unique ID (UUID) of the network security perimeter"
@@ -15102,7 +14684,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1037"
+      "$ref": "#/999"
     }
   },
   {
@@ -15126,13 +14708,13 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1029"
+      "$ref": "#/991"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1018"
+      "$ref": "#/980"
     }
   },
   {
@@ -15148,7 +14730,7 @@
       },
       "accessMode": {
         "type": {
-          "$ref": "#/1049"
+          "$ref": "#/1011"
         },
         "flags": 0,
         "description": "Access mode of the resource association"
@@ -15174,13 +14756,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1046"
+        "$ref": "#/1008"
       },
       {
-        "$ref": "#/1047"
+        "$ref": "#/1009"
       },
       {
-        "$ref": "#/1048"
+        "$ref": "#/1010"
       }
     ]
   },
@@ -15204,7 +14786,7 @@
       },
       "accessRules": {
         "type": {
-          "$ref": "#/1051"
+          "$ref": "#/1013"
         },
         "flags": 0,
         "description": "List of Access Rules"
@@ -15218,7 +14800,7 @@
       },
       "enabledLogCategories": {
         "type": {
-          "$ref": "#/1052"
+          "$ref": "#/1014"
         },
         "flags": 0,
         "description": "List of log categories that are enabled"
@@ -15228,7 +14810,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1029"
+      "$ref": "#/991"
     }
   },
   {
@@ -15241,7 +14823,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/databaseAccounts/networkSecurityPerimeterConfigurations@2026-04-01-preview",
     "body": {
-      "$ref": "#/1008"
+      "$ref": "#/970"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -15271,21 +14853,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/1054"
+          "$ref": "#/1016"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/1055"
+          "$ref": "#/1017"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1056"
+          "$ref": "#/1018"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -15299,9 +14881,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1058"
+          "$ref": "#/1020"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -15319,7 +14901,7 @@
       },
       "softDeletionMetadata": {
         "type": {
-          "$ref": "#/1059"
+          "$ref": "#/1021"
         },
         "flags": 0,
         "description": "Metadata related to the soft deletion of the database account."
@@ -15333,7 +14915,7 @@
       },
       "resource": {
         "type": {
-          "$ref": "#/1060"
+          "$ref": "#/1022"
         },
         "flags": 0,
         "description": "A subset of properties of the underlying database account resource."
@@ -15373,21 +14955,21 @@
     "properties": {
       "locations": {
         "type": {
-          "$ref": "#/1061"
+          "$ref": "#/1023"
         },
         "flags": 0,
         "description": "An array that contains all of the locations enabled for the Cosmos DB account."
       },
       "writeLocations": {
         "type": {
-          "$ref": "#/1062"
+          "$ref": "#/1024"
         },
         "flags": 0,
         "description": "An array that contains the write location(s) for the Cosmos DB account."
       },
       "readLocations": {
         "type": {
-          "$ref": "#/1063"
+          "$ref": "#/1025"
         },
         "flags": 0,
         "description": "An array that contains the read locations enabled for the Cosmos DB account."
@@ -15416,7 +14998,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts@2026-04-01-preview",
     "body": {
-      "$ref": "#/1057"
+      "$ref": "#/1019"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -15446,21 +15028,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/1065"
+          "$ref": "#/1027"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/1066"
+          "$ref": "#/1028"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1067"
+          "$ref": "#/1029"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -15474,9 +15056,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1069"
+          "$ref": "#/1031"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -15487,14 +15069,14 @@
     "properties": {
       "softDeletionMetadata": {
         "type": {
-          "$ref": "#/1059"
+          "$ref": "#/1021"
         },
         "flags": 0,
         "description": "Metadata related to the soft deletion of the SQL database."
       },
       "resource": {
         "type": {
-          "$ref": "#/1070"
+          "$ref": "#/1032"
         },
         "flags": 0,
         "description": "The resource information for the soft-deleted SQL database."
@@ -15525,7 +15107,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases@2026-04-01-preview",
     "body": {
-      "$ref": "#/1068"
+      "$ref": "#/1030"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -15551,21 +15133,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/1065"
+          "$ref": "#/1027"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/1072"
+          "$ref": "#/1034"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1073"
+          "$ref": "#/1035"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -15579,9 +15161,9 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1075"
+          "$ref": "#/1037"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "The resource-specific properties for this resource."
       }
     }
@@ -15592,14 +15174,14 @@
     "properties": {
       "softDeletionMetadata": {
         "type": {
-          "$ref": "#/1059"
+          "$ref": "#/1021"
         },
         "flags": 0,
         "description": "Metadata related to the soft deletion of the SQL container."
       },
       "resource": {
         "type": {
-          "$ref": "#/1076"
+          "$ref": "#/1038"
         },
         "flags": 0,
         "description": "The resource information for the soft-deleted SQL container."
@@ -15644,7 +15226,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases/softDeletedSqlContainers@2026-04-01-preview",
     "body": {
-      "$ref": "#/1074"
+      "$ref": "#/1036"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -15655,7 +15237,7 @@
     "properties": {
       "failoverPolicies": {
         "type": {
-          "$ref": "#/1079"
+          "$ref": "#/1041"
         },
         "flags": 1,
         "description": "List of failover policies."
@@ -15677,7 +15259,7 @@
       "$ref": "#/400"
     },
     "input": {
-      "$ref": "#/1078"
+      "$ref": "#/1040"
     }
   },
   {
@@ -15720,7 +15302,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1081"
+      "$ref": "#/1043"
     }
   },
   {
@@ -15729,7 +15311,7 @@
     "properties": {
       "connectionStrings": {
         "type": {
-          "$ref": "#/1100"
+          "$ref": "#/1062"
         },
         "flags": 0,
         "description": "An array that contains the connection strings for the Cosmos DB account."
@@ -15756,14 +15338,14 @@
       },
       "keyKind": {
         "type": {
-          "$ref": "#/1089"
+          "$ref": "#/1051"
         },
         "flags": 2,
         "description": "Kind of the connection string key"
       },
       "type": {
         "type": {
-          "$ref": "#/1099"
+          "$ref": "#/1061"
         },
         "flags": 2,
         "description": "Type of the connection string"
@@ -15793,16 +15375,16 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1085"
+        "$ref": "#/1047"
       },
       {
-        "$ref": "#/1086"
+        "$ref": "#/1048"
       },
       {
-        "$ref": "#/1087"
+        "$ref": "#/1049"
       },
       {
-        "$ref": "#/1088"
+        "$ref": "#/1050"
       }
     ]
   },
@@ -15849,38 +15431,38 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1090"
+        "$ref": "#/1052"
       },
       {
-        "$ref": "#/1091"
+        "$ref": "#/1053"
       },
       {
-        "$ref": "#/1092"
+        "$ref": "#/1054"
       },
       {
-        "$ref": "#/1093"
+        "$ref": "#/1055"
       },
       {
-        "$ref": "#/1094"
+        "$ref": "#/1056"
       },
       {
-        "$ref": "#/1095"
+        "$ref": "#/1057"
       },
       {
-        "$ref": "#/1096"
+        "$ref": "#/1058"
       },
       {
-        "$ref": "#/1097"
+        "$ref": "#/1059"
       },
       {
-        "$ref": "#/1098"
+        "$ref": "#/1060"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1084"
+      "$ref": "#/1046"
     }
   },
   {
@@ -15889,7 +15471,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1083"
+      "$ref": "#/1045"
     }
   },
   {
@@ -15914,7 +15496,7 @@
       "$ref": "#/400"
     },
     "input": {
-      "$ref": "#/1102"
+      "$ref": "#/1064"
     }
   },
   {
@@ -15926,7 +15508,7 @@
       "$ref": "#/400"
     },
     "input": {
-      "$ref": "#/1102"
+      "$ref": "#/1064"
     }
   },
   {
@@ -15955,7 +15537,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1105"
+      "$ref": "#/1067"
     }
   },
   {
@@ -15964,7 +15546,7 @@
     "properties": {
       "keyKind": {
         "type": {
-          "$ref": "#/1112"
+          "$ref": "#/1074"
         },
         "flags": 1,
         "description": "The access key to regenerate."
@@ -16001,16 +15583,16 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1108"
+        "$ref": "#/1070"
       },
       {
-        "$ref": "#/1109"
+        "$ref": "#/1071"
       },
       {
-        "$ref": "#/1110"
+        "$ref": "#/1072"
       },
       {
-        "$ref": "#/1111"
+        "$ref": "#/1073"
       }
     ]
   },
@@ -16023,7 +15605,7 @@
       "$ref": "#/400"
     },
     "input": {
-      "$ref": "#/1107"
+      "$ref": "#/1069"
     }
   },
   {
@@ -16073,7 +15655,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/copyJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1114"
+      "$ref": "#/1076"
     }
   },
   {
@@ -16082,7 +15664,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/copyJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1114"
+      "$ref": "#/1076"
     }
   },
   {
@@ -16091,7 +15673,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/copyJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1114"
+      "$ref": "#/1076"
     }
   },
   {
@@ -16100,7 +15682,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/copyJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1114"
+      "$ref": "#/1076"
     }
   },
   {
@@ -16122,7 +15704,7 @@
     "properties": {
       "physicalPartitionStorageInfoCollection": {
         "type": {
-          "$ref": "#/1122"
+          "$ref": "#/1084"
         },
         "flags": 2,
         "description": "List of physical partitions and their properties."
@@ -16152,7 +15734,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1121"
+      "$ref": "#/1083"
     }
   },
   {
@@ -16161,10 +15743,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1120"
+      "$ref": "#/1082"
     },
     "input": {
-      "$ref": "#/1119"
+      "$ref": "#/1081"
     }
   },
   {
@@ -16173,10 +15755,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1120"
+      "$ref": "#/1082"
     },
     "input": {
-      "$ref": "#/1119"
+      "$ref": "#/1081"
     }
   },
   {
@@ -16198,7 +15780,7 @@
     "properties": {
       "continuousBackupInformation": {
         "type": {
-          "$ref": "#/1127"
+          "$ref": "#/1089"
         },
         "flags": 0,
         "description": "Information about the status of continuous backups."
@@ -16224,10 +15806,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1126"
+      "$ref": "#/1088"
     },
     "input": {
-      "$ref": "#/1125"
+      "$ref": "#/1087"
     }
   },
   {
@@ -16236,10 +15818,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1120"
+      "$ref": "#/1082"
     },
     "input": {
-      "$ref": "#/1119"
+      "$ref": "#/1081"
     }
   },
   {
@@ -16248,10 +15830,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1120"
+      "$ref": "#/1082"
     },
     "input": {
-      "$ref": "#/1119"
+      "$ref": "#/1081"
     }
   },
   {
@@ -16260,10 +15842,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1126"
+      "$ref": "#/1088"
     },
     "input": {
-      "$ref": "#/1125"
+      "$ref": "#/1087"
     }
   },
   {
@@ -16272,10 +15854,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/tables",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1126"
+      "$ref": "#/1088"
     },
     "input": {
-      "$ref": "#/1125"
+      "$ref": "#/1087"
     }
   },
   {
@@ -16284,10 +15866,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1126"
+      "$ref": "#/1088"
     },
     "input": {
-      "$ref": "#/1125"
+      "$ref": "#/1087"
     }
   },
   {
@@ -16337,7 +15919,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1134"
+      "$ref": "#/1096"
     }
   },
   {
@@ -16346,7 +15928,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1134"
+      "$ref": "#/1096"
     }
   },
   {
@@ -16355,7 +15937,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1134"
+      "$ref": "#/1096"
     }
   },
   {
@@ -16364,7 +15946,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1134"
+      "$ref": "#/1096"
     }
   },
   {
@@ -16427,10 +16009,10 @@
     "resourceType": "Microsoft.DocumentDB/cassandraClusters",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1140"
+      "$ref": "#/1102"
     },
     "input": {
-      "$ref": "#/1139"
+      "$ref": "#/1101"
     }
   },
   {
@@ -16536,7 +16118,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/1150"
+          "$ref": "#/1112"
         },
         "flags": 0,
         "description": "Status of the command."
@@ -16581,22 +16163,22 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1144"
+        "$ref": "#/1106"
       },
       {
-        "$ref": "#/1145"
+        "$ref": "#/1107"
       },
       {
-        "$ref": "#/1146"
+        "$ref": "#/1108"
       },
       {
-        "$ref": "#/1147"
+        "$ref": "#/1109"
       },
       {
-        "$ref": "#/1148"
+        "$ref": "#/1110"
       },
       {
-        "$ref": "#/1149"
+        "$ref": "#/1111"
       }
     ]
   },
@@ -16606,10 +16188,10 @@
     "resourceType": "Microsoft.DocumentDB/cassandraClusters",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1143"
+      "$ref": "#/1105"
     },
     "input": {
-      "$ref": "#/1142"
+      "$ref": "#/1104"
     }
   },
   {
@@ -16636,7 +16218,7 @@
     "properties": {
       "authToken": {
         "type": {
-          "$ref": "#/703"
+          "$ref": "#/709"
         },
         "flags": 2,
         "description": "Specifies auth token used for connecting to Notebook server (uses token-based auth)."
@@ -16656,7 +16238,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1154"
+      "$ref": "#/1116"
     }
   },
   {
@@ -16710,7 +16292,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1159"
+          "$ref": "#/1121"
         },
         "flags": 0,
         "description": "The properties of an Azure Cosmos DB resource throughput"
@@ -16744,7 +16326,7 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/1160"
+          "$ref": "#/1122"
         },
         "flags": 0
       }
@@ -16763,7 +16345,7 @@
       },
       "autoscaleSettings": {
         "type": {
-          "$ref": "#/954"
+          "$ref": "#/916"
         },
         "flags": 0,
         "description": "Cosmos DB resource for autoscale settings. Either throughput is required or autoscaleSettings is required, but not both."
@@ -16798,7 +16380,7 @@
       },
       "throughputBuckets": {
         "type": {
-          "$ref": "#/1161"
+          "$ref": "#/1123"
         },
         "flags": 0,
         "description": "Array of throughput bucket limits to be applied to the Cosmos DB container"
@@ -16829,7 +16411,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/957"
+      "$ref": "#/919"
     }
   },
   {
@@ -16838,7 +16420,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16847,7 +16429,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16856,7 +16438,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16865,7 +16447,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16874,7 +16456,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16883,7 +16465,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -16934,7 +16516,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1169"
+          "$ref": "#/1131"
         },
         "flags": 1,
         "description": "Properties to retrieve throughput parameters object"
@@ -16947,7 +16529,7 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/1170"
+          "$ref": "#/1132"
         },
         "flags": 1,
         "description": "The standard JSON format of a resource throughput"
@@ -16960,7 +16542,7 @@
     "properties": {
       "physicalPartitionIds": {
         "type": {
-          "$ref": "#/1172"
+          "$ref": "#/1134"
         },
         "flags": 1,
         "description": "Array of PhysicalPartitionId objects."
@@ -16983,7 +16565,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1171"
+      "$ref": "#/1133"
     }
   },
   {
@@ -17034,7 +16616,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1174"
+          "$ref": "#/1136"
         },
         "flags": 0,
         "description": "The properties of an Azure Cosmos DB PhysicalPartitionThroughputInfoResult object"
@@ -17047,7 +16629,7 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/1175"
+          "$ref": "#/1137"
         },
         "flags": 0,
         "description": "properties of physical partition throughput info"
@@ -17060,7 +16642,7 @@
     "properties": {
       "physicalPartitionThroughputInfo": {
         "type": {
-          "$ref": "#/1177"
+          "$ref": "#/1139"
         },
         "flags": 0,
         "description": "Array of physical partition throughput info objects"
@@ -17097,7 +16679,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1176"
+      "$ref": "#/1138"
     }
   },
   {
@@ -17106,10 +16688,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1168"
+      "$ref": "#/1130"
     }
   },
   {
@@ -17160,7 +16742,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1180"
+          "$ref": "#/1142"
         },
         "flags": 1,
         "description": "Properties to redistribute throughput parameters object"
@@ -17173,7 +16755,7 @@
     "properties": {
       "resource": {
         "type": {
-          "$ref": "#/1181"
+          "$ref": "#/1143"
         },
         "flags": 1,
         "description": "The standard JSON format of a resource throughput"
@@ -17186,21 +16768,21 @@
     "properties": {
       "throughputPolicy": {
         "type": {
-          "$ref": "#/1185"
+          "$ref": "#/1147"
         },
         "flags": 1,
         "description": "ThroughputPolicy to apply for throughput redistribution"
       },
       "targetPhysicalPartitionThroughputInfo": {
         "type": {
-          "$ref": "#/1186"
+          "$ref": "#/1148"
         },
         "flags": 1,
         "description": "Array of PhysicalPartitionThroughputInfoResource objects."
       },
       "sourcePhysicalPartitionThroughputInfo": {
         "type": {
-          "$ref": "#/1187"
+          "$ref": "#/1149"
         },
         "flags": 1,
         "description": "Array of PhysicalPartitionThroughputInfoResource objects."
@@ -17226,26 +16808,26 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1182"
+        "$ref": "#/1144"
       },
       {
-        "$ref": "#/1183"
+        "$ref": "#/1145"
       },
       {
-        "$ref": "#/1184"
+        "$ref": "#/1146"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1176"
+      "$ref": "#/1138"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1176"
+      "$ref": "#/1138"
     }
   },
   {
@@ -17254,10 +16836,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1179"
+      "$ref": "#/1141"
     }
   },
   {
@@ -17266,7 +16848,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17275,7 +16857,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17284,10 +16866,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1168"
+      "$ref": "#/1130"
     }
   },
   {
@@ -17296,10 +16878,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1179"
+      "$ref": "#/1141"
     }
   },
   {
@@ -17308,7 +16890,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17317,7 +16899,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17326,7 +16908,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17335,7 +16917,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17344,7 +16926,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/views/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17353,7 +16935,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/views/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17362,7 +16944,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17371,7 +16953,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17380,10 +16962,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1168"
+      "$ref": "#/1130"
     }
   },
   {
@@ -17392,10 +16974,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1179"
+      "$ref": "#/1141"
     }
   },
   {
@@ -17404,7 +16986,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17413,7 +16995,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17422,7 +17004,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17431,7 +17013,7 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1158"
+      "$ref": "#/1120"
     }
   },
   {
@@ -17440,10 +17022,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1168"
+      "$ref": "#/1130"
     }
   },
   {
@@ -17452,10 +17034,10 @@
     "resourceType": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings",
     "apiVersion": "2026-04-01-preview",
     "output": {
-      "$ref": "#/1173"
+      "$ref": "#/1135"
     },
     "input": {
-      "$ref": "#/1179"
+      "$ref": "#/1141"
     }
   },
   {

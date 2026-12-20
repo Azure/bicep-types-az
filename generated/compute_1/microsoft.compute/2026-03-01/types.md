@@ -1525,7 +1525,7 @@ This property is planned for deprecation and is managed by the platform. Custome
 ## SshPublicKeyGenerateKeyPairResult
 ### Properties
 * **id**: string (Required): The ARM resource id in the form of /subscriptions/{SubscriptionId}/resourceGroups/{ResourceGroupName}/providers/Microsoft.Compute/sshPublicKeys/{SshPublicKeyName}
-* **privateKey**: string (Required): Private key portion of the key pair used to authenticate to a virtual machine through ssh. The private key is returned in RFC3447 format and should be treated as a secret.
+* **privateKey**: string {sensitive} (Required): Private key portion of the key pair used to authenticate to a virtual machine through ssh. The private key is returned in RFC3447 format and should be treated as a secret.
 * **publicKey**: string (Required): Public key portion of the key pair used to authenticate to a virtual machine through ssh. The public key is in ssh-rsa format.
 
 ## SshPublicKeyResourceProperties

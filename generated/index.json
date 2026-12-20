@@ -5653,34 +5653,34 @@
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/616"
     },
     "Microsoft.DocumentDB/databaseAccounts/services@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/728"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/684"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/738"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/694"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/743"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/699"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/748"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/704"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/753"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/709"
     },
     "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/758"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/714"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/763"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/719"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/768"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/724"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/773"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/729"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-03-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/778"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/734"
     },
     "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/29"
@@ -5785,82 +5785,82 @@
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/664"
     },
     "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/686"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/692"
     },
     "Microsoft.DocumentDB/cassandraClusters@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/734"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/740"
     },
     "Microsoft.DocumentDB/garnetClusters@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/757"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/763"
     },
     "Microsoft.DocumentDB/cassandraClusters/dataCenters@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/772"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/778"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbRoleDefinitions@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/786"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-04-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/792"
     },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-04-01-preview": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/798"
+    },
     "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/799"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/805"
     },
     "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/806"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/812"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlRoleDefinitions@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/816"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/822"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/821"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/827"
     },
     "Microsoft.DocumentDB/locations/restorableDatabaseAccounts@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/835"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/841"
     },
     "Microsoft.DocumentDB/databaseAccounts/services@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/947"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/909"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/959"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/921"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/964"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/926"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/969"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/931"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/974"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/936"
     },
     "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/979"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/941"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/984"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/946"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/views/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/989"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/951"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/994"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/956"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/999"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/961"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1004"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/966"
     },
     "Microsoft.DocumentDB/databaseAccounts/networkSecurityPerimeterConfigurations@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1053"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1015"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1064"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1026"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1071"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1033"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases/softDeletedSqlContainers@2026-04-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1077"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1039"
     },
     "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-07-15": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/29"
@@ -5971,34 +5971,34 @@
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/616"
     },
     "Microsoft.DocumentDB/databaseAccounts/services@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/728"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/684"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/740"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/696"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/745"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/701"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/750"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/706"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/755"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/711"
     },
     "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/760"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/716"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/765"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/721"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/770"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/726"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/775"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/731"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-07-15": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/780"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/736"
     },
     "Microsoft.DocumentDB/fleets/fleetspaces/fleetspaceAccounts@2026-09-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/29"
@@ -6103,126 +6103,126 @@
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/700"
     },
     "Microsoft.DocumentDB/databaseAccounts/dataTransferJobs@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/722"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/728"
     },
     "Microsoft.DocumentDB/cassandraClusters@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/770"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/776"
     },
     "Microsoft.DocumentDB/garnetClusters@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/793"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/799"
     },
     "Microsoft.DocumentDB/cassandraClusters/dataCenters@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/808"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/814"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbRoleDefinitions@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/822"
-    },
-    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-09-01-preview": {
       "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/828"
     },
+    "Microsoft.DocumentDB/databaseAccounts/mongodbUserDefinitions@2026-09-01-preview": {
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/834"
+    },
     "Microsoft.DocumentDB/databaseAccounts/notebookWorkspaces@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/835"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/841"
     },
     "Microsoft.DocumentDB/databaseAccounts/privateLinkResources@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/842"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/848"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlRoleDefinitions@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/852"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/858"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/857"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/863"
     },
     "Microsoft.DocumentDB/locations/restorableDatabaseAccounts@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/871"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/877"
     },
     "Microsoft.DocumentDB/databaseAccounts/services@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/983"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/945"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/995"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/957"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1000"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/962"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1005"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/967"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1010"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/972"
     },
     "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1015"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/977"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/tables/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1020"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/982"
     },
     "Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces/views/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1025"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/987"
     },
     "Microsoft.DocumentDB/databaseAccounts/gremlinDatabases/graphs/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1030"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/992"
     },
     "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1035"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/997"
     },
     "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1040"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1002"
     },
     "Microsoft.DocumentDB/databaseAccounts/networkSecurityPerimeterConfigurations@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1089"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1051"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1100"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1062"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1107"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1069"
     },
     "Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases/softDeletedSqlContainers@2026-09-01-preview": {
-      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1113"
-    },
-    "Microsoft.Network/dnsZones/A@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/45"
-    },
-    "Microsoft.Network/dnsZones/AAAA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/49"
-    },
-    "Microsoft.Network/dnsZones/CAA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/53"
-    },
-    "Microsoft.Network/dnsZones/CNAME@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/57"
-    },
-    "Microsoft.Network/dnsZones/MX@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/61"
-    },
-    "Microsoft.Network/dnsZones/NS@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/65"
-    },
-    "Microsoft.Network/dnsZones/PTR@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/69"
-    },
-    "Microsoft.Network/dnsZones/SOA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/73"
-    },
-    "Microsoft.Network/dnsZones/SRV@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/77"
-    },
-    "Microsoft.Network/dnsZones/TXT@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/81"
-    },
-    "Microsoft.Network/dnsZones/TLSA@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/85"
-    },
-    "Microsoft.Network/dnsZones/DS@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/89"
-    },
-    "Microsoft.Network/dnsZones/NAPTR@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/93"
+      "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1075"
     },
     "Microsoft.Network/dnsZones@2023-07-01-preview": {
-      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/108"
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/29"
     },
     "Microsoft.Network/dnsZones/dnssecConfigs@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/36"
+    },
+    "Microsoft.Network/dnsZones/A@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/67"
+    },
+    "Microsoft.Network/dnsZones/AAAA@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/71"
+    },
+    "Microsoft.Network/dnsZones/CAA@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/75"
+    },
+    "Microsoft.Network/dnsZones/CNAME@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/79"
+    },
+    "Microsoft.Network/dnsZones/MX@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/83"
+    },
+    "Microsoft.Network/dnsZones/NS@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/87"
+    },
+    "Microsoft.Network/dnsZones/PTR@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/91"
+    },
+    "Microsoft.Network/dnsZones/SOA@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/95"
+    },
+    "Microsoft.Network/dnsZones/SRV@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/99"
+    },
+    "Microsoft.Network/dnsZones/TXT@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/103"
+    },
+    "Microsoft.Network/dnsZones/TLSA@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/107"
+    },
+    "Microsoft.Network/dnsZones/DS@2023-07-01-preview": {
+      "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/111"
+    },
+    "Microsoft.Network/dnsZones/NAPTR@2023-07-01-preview": {
       "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/115"
     },
     "Microsoft.StorageCache/amlFilesystems/importJobs@2026-01-01": {
@@ -13998,6 +13998,12 @@
     "Microsoft.AppLink/appLinks/appLinkMembers@2026-08-01-preview": {
       "$ref": "applink/microsoft.applink/2026-08-01-preview/types.json#/69"
     },
+    "Microsoft.AppLink/appLinks@2026-11-01": {
+      "$ref": "applink/microsoft.applink/2026-11-01/types.json#/35"
+    },
+    "Microsoft.AppLink/appLinks/appLinkMembers@2026-11-01": {
+      "$ref": "applink/microsoft.applink/2026-11-01/types.json#/69"
+    },
     "Microsoft.AppPlatform/Spring@2020-07-01": {
       "$ref": "appplatform/microsoft.appplatform/2020-07-01/types.json#/28"
     },
@@ -18290,6 +18296,48 @@
     },
     "Microsoft.AzureResilienceManagement/unifiedResilienceItems@2026-12-30-preview": {
       "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.json#/954"
+    },
+    "Microsoft.AzureResilienceManagement/drills@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/197"
+    },
+    "Microsoft.AzureResilienceManagement/goalAssignments@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/224"
+    },
+    "Microsoft.AzureResilienceManagement/recoveryPlans@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/319"
+    },
+    "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryConfigProfiles@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/408"
+    },
+    "Microsoft.AzureResilienceManagement/usagePlans@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/425"
+    },
+    "Microsoft.AzureResilienceManagement/usagePlans/enrollments@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/439"
+    },
+    "Microsoft.AzureResilienceManagement/drills/drillResources@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/534"
+    },
+    "Microsoft.AzureResilienceManagement/drills/drillRuns@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/656"
+    },
+    "Microsoft.AzureResilienceManagement/drills/drillRuns/drillRunResources@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/688"
+    },
+    "Microsoft.AzureResilienceManagement/goalAssignments/goalResources@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/726"
+    },
+    "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/761"
+    },
+    "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryJobs/recoveryJobResources@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/814"
+    },
+    "Microsoft.AzureResilienceManagement/recoveryPlans/recoveryResources@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/946"
+    },
+    "Microsoft.AzureResilienceManagement/unifiedResilienceItems@2026-12-31-preview": {
+      "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/971"
     },
     "Microsoft.AzureStack/registrations@2016-01-01": {
       "$ref": "azurestack/microsoft.azurestack/2016-01-01/types.json#/8"
@@ -27336,6 +27384,9 @@
     "Microsoft.Compute/locations/skuMixPlacementScores@2026-10-05-preview": {
       "$ref": "compute_3/microsoft.compute/2026-10-05-preview/types.json#/30"
     },
+    "Microsoft.Compute/locations/placementScores@2026-12-05": {
+      "$ref": "compute_3/microsoft.compute/2026-12-05/types.json#/23"
+    },
     "Microsoft.Compute/workloadSpaces@2026-11-01-preview": {
       "$ref": "compute_4/microsoft.compute/2026-11-01-preview/types.json#/52"
     },
@@ -27689,6 +27740,36 @@
     },
     "Microsoft.Confluent/organizations/monitors/tagRules@2026-10-21-preview": {
       "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/286"
+    },
+    "Microsoft.Confluent/organizations@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/49"
+    },
+    "Microsoft.Confluent/agreements@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/56"
+    },
+    "Microsoft.Confluent/organizations/environments@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/66"
+    },
+    "Microsoft.Confluent/organizations/environments/clusters@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/80"
+    },
+    "Microsoft.Confluent/organizations/environments/clusters/connectors@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/199"
+    },
+    "Microsoft.Confluent/organizations/environments/clusters/topics@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/208"
+    },
+    "Microsoft.Confluent/organizations/environments/networkGateways@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/225"
+    },
+    "Microsoft.Confluent/organizations/environments/networkGateways/accessPoints@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/243"
+    },
+    "Microsoft.Confluent/organizations/monitors@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/265"
+    },
+    "Microsoft.Confluent/organizations/monitors/tagRules@2026-12-10-preview": {
+      "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/287"
     },
     "Microsoft.ConnectedCache/cacheNodes@2023-05-01-preview": {
       "$ref": "connectedcache_0/microsoft.connectedcache/2023-05-01-preview/types.json#/31"
@@ -36276,6 +36357,9 @@
     "Dell.Storage/filesystems@2025-03-21": {
       "$ref": "dell_0/dell.storage/2025-03-21/types.json#/55"
     },
+    "Dell.Storage/filesystems@2026-03-01-preview": {
+      "$ref": "dell_0/dell.storage/2026-03-01-preview/types.json#/55"
+    },
     "Microsoft.DesktopVirtualization/workspaces@2019-01-23-preview": {
       "$ref": "desktopvirtualization/microsoft.desktopvirtualization/2019-01-23-preview/types.json#/8"
     },
@@ -41034,14 +41118,17 @@
     "Microsoft.EdgeMarketplace/publishers@2025-10-01-preview": {
       "$ref": "edgemarketplace_0/microsoft.edgemarketplace/2025-10-01-preview/types.json#/51"
     },
+    "Microsoft.EdgeOperator/logCollections@2026-06-01-preview": {
+      "$ref": "edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.json#/31"
+    },
     "Microsoft.EdgeOperator/observabilityConfiguration@2026-06-01-preview": {
-      "$ref": "edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.json#/21"
+      "$ref": "edgeoperator_1/microsoft.edgeoperator/2026-06-01-preview/types.json#/21"
     },
     "Microsoft.EdgeOperator/systemConfiguration@2026-06-01-preview": {
-      "$ref": "edgeoperator_1/microsoft.edgeoperator/2026-06-01-preview/types.json#/33"
+      "$ref": "edgeoperator_2/microsoft.edgeoperator/2026-06-01-preview/types.json#/33"
     },
     "Microsoft.EdgeOperator/systemReadiness@2026-06-01-preview": {
-      "$ref": "edgeoperator_2/microsoft.edgeoperator/2026-06-01-preview/types.json#/22"
+      "$ref": "edgeoperator_3/microsoft.edgeoperator/2026-06-01-preview/types.json#/22"
     },
     "Microsoft.EdgeOrder/addresses@2020-12-01-preview": {
       "$ref": "edgeorder/microsoft.edgeorder/2020-12-01-preview/types.json#/25"
@@ -47619,6 +47706,15 @@
     "Microsoft.LoadTestService/playwrightWorkspaces/quotas@2026-11-10-preview": {
       "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-11-10-preview/types.json#/100"
     },
+    "Microsoft.LoadTestService/playwrightWorkspaces@2026-12-01-preview": {
+      "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.json#/64"
+    },
+    "Microsoft.LoadTestService/locations/playwrightQuotas@2026-12-01-preview": {
+      "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.json#/83"
+    },
+    "Microsoft.LoadTestService/playwrightWorkspaces/quotas@2026-12-01-preview": {
+      "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.json#/100"
+    },
     "Microsoft.Logic/workflows@2015-02-01-preview": {
       "$ref": "logic/microsoft.logic/2015-02-01-preview/types.json#/41"
     },
@@ -53360,6 +53456,15 @@
     },
     "Microsoft.Maps/accounts/privateLinkResources@2025-10-01-preview": {
       "$ref": "maps/microsoft.maps/2025-10-01-preview/types.json#/89"
+    },
+    "Microsoft.Maps/accounts@2026-12-01": {
+      "$ref": "maps/microsoft.maps/2026-12-01/types.json#/73"
+    },
+    "Microsoft.Maps/accounts/privateEndpointConnections@2026-12-01": {
+      "$ref": "maps/microsoft.maps/2026-12-01/types.json#/77"
+    },
+    "Microsoft.Maps/accounts/privateLinkResources@2026-12-01": {
+      "$ref": "maps/microsoft.maps/2026-12-01/types.json#/85"
     },
     "Microsoft.DBforMariaDB/servers@2018-06-01-preview": {
       "$ref": "mariadb/microsoft.dbformariadb/2018-06-01-preview/types.json#/48"
@@ -59282,6 +59387,147 @@
     },
     "Microsoft.NetApp/netAppAccounts/quotaLimits@2026-09-15-preview": {
       "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1022"
+    },
+    "Microsoft.NetApp/netAppAccounts@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/78"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupPolicies@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/87"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupVaults@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/94"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupVaults/backups@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/103"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/122"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/caches@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/270"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/388"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/buckets@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/423"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/snapshots@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/428"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/volumeQuotaRules@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/449"
+    },
+    "Microsoft.NetApp/netAppAccounts/snapshotPolicies@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/459"
+    },
+    "Microsoft.NetApp/netAppAccounts/volumeGroups@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/473"
+    },
+    "Microsoft.NetApp/locations/quotaLimits@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/479"
+    },
+    "Microsoft.NetApp/locations/regionInfos@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/496"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/ransomwareReports@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/516"
+    },
+    "Microsoft.NetApp/netAppAccounts/quotaLimits@2026-10-01": {
+      "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/520"
+    },
+    "Microsoft.NetApp/activeDirectoryConfigs@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/54"
+    },
+    "Microsoft.NetApp/elasticAccounts@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/84"
+    },
+    "Microsoft.NetApp/externalCacheConnections@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/107"
+    },
+    "Microsoft.NetApp/externalClusters@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/126"
+    },
+    "Microsoft.NetApp/netAppAccounts@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/186"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticBackupPolicies@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/209"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticBackupVaults@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/225"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticBackupVaults/elasticBackups@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/250"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticCapacityPools@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/279"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticCapacityPools/elasticVolumes@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/343"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticCapacityPools/elasticVolumes/elasticSnapshots@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/358"
+    },
+    "Microsoft.NetApp/elasticAccounts/elasticSnapshotPolicies@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/394"
+    },
+    "Microsoft.NetApp/externalClusters/externalSvms@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/411"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupPolicies@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/419"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupVaults@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/425"
+    },
+    "Microsoft.NetApp/netAppAccounts/backupVaults/backups@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/434"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/452"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/caches@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/599"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/812"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/buckets@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/846"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/snapshots@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/851"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/volumeQuotaRules@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/872"
+    },
+    "Microsoft.NetApp/netAppAccounts/snapshotPolicies@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/882"
+    },
+    "Microsoft.NetApp/netAppAccounts/volumeGroups@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/897"
+    },
+    "Microsoft.NetApp/locations/quotaLimits@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/903"
+    },
+    "Microsoft.NetApp/locations/regionInfos@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/920"
+    },
+    "Microsoft.NetApp/externalClusters/clusterPeers@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/944"
+    },
+    "Microsoft.NetApp/externalClusters/clusterPeers/svmPeers@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/969"
+    },
+    "Microsoft.NetApp/externalClusters/externalSvms/externalCaches@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/998"
+    },
+    "Microsoft.NetApp/netAppAccounts/capacityPools/volumes/ransomwareReports@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1018"
+    },
+    "Microsoft.NetApp/netAppAccounts/quotaLimits@2026-10-15-preview": {
+      "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1022"
     },
     "microsoft.compute/virtualMachineScaleSets/virtualMachines/networkInterfaces@2015-05-01-preview": {
       "$ref": "network/microsoft.compute/2015-05-01-preview/types.json#/19"
@@ -79089,6 +79335,60 @@
     "PaloAltoNetworks.Cloudngfw/firewalls/statuses@2026-09-25-preview": {
       "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/359"
     },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/43"
+    },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks/certificates@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/61"
+    },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks/fqdnlists@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/77"
+    },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks/postRules@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/132"
+    },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks/preRules@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/136"
+    },
+    "PaloAltoNetworks.Cloudngfw/globalRulestacks/prefixlists@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/152"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/241"
+    },
+    "PaloAltoNetworks.Cloudngfw/localRulestacks@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/246"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls/aiGatewayLogSettings@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/255"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls/customCaptureConfigurations@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/278"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls/logIngestionSettings@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/299"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls/metrics@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/315"
+    },
+    "PaloAltoNetworks.Cloudngfw/localRulestacks/certificates@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/319"
+    },
+    "PaloAltoNetworks.Cloudngfw/localRulestacks/fqdnlists@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/323"
+    },
+    "PaloAltoNetworks.Cloudngfw/localRulestacks/localRules@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/327"
+    },
+    "PaloAltoNetworks.Cloudngfw/localRulestacks/prefixlists@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/331"
+    },
+    "PaloAltoNetworks.Cloudngfw/marketplaceOffers@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/342"
+    },
+    "PaloAltoNetworks.Cloudngfw/firewalls/statuses@2026-11-27-preview": {
+      "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/371"
+    },
     "Microsoft.Peering/peerAsns@2019-08-01-preview": {
       "$ref": "peering/microsoft.peering/2019-08-01-preview/types.json#/14"
     },
@@ -80742,6 +81042,39 @@
     "PureStorage.Block/storagePools/recoverableVolumeGroups@2026-10-01": {
       "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/172"
     },
+    "PureStorage.Block/reservations@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/35"
+    },
+    "PureStorage.Block/storagePools@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/69"
+    },
+    "PureStorage.Block/storagePools/telemetryTargets@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/87"
+    },
+    "PureStorage.Block/storagePools/volumeGroups@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/107"
+    },
+    "PureStorage.Block/storagePools/volumeGroups/snapshots@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/123"
+    },
+    "PureStorage.Block/storagePools/volumeGroups/volumes@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/143"
+    },
+    "PureStorage.Block/storagePools/avsStorageContainers@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/150"
+    },
+    "PureStorage.Block/storagePools/avsStorageContainers/volumes@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/164"
+    },
+    "PureStorage.Block/storagePools/avsVms@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/178"
+    },
+    "PureStorage.Block/storagePools/avsVms/avsVmVolumes@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/182"
+    },
+    "PureStorage.Block/storagePools/recoverableVolumeGroups@2026-11-01-preview": {
+      "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/194"
+    },
     "Microsoft.Purview/accounts@2020-12-01-preview": {
       "$ref": "purview/microsoft.purview/2020-12-01-preview/types.json#/53"
     },
@@ -81047,6 +81380,45 @@
     },
     "Microsoft.Quota/incomingQuotaTransfers@2026-09-01-preview": {
       "$ref": "quota/microsoft.quota/2026-09-01-preview/types.json#/236"
+    },
+    "Microsoft.Quota/quotas@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/26"
+    },
+    "Microsoft.Quota/groupQuotas@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/44"
+    },
+    "Microsoft.Quota/groupQuotas/resourceProviders/locationSettings@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/63"
+    },
+    "Microsoft.Quota/groupQuotas/subscriptions@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/78"
+    },
+    "Microsoft.Quota/quotaTransfers@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/101"
+    },
+    "Microsoft.Quota/quotaRequests@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/121"
+    },
+    "Microsoft.Quota/usages@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/130"
+    },
+    "Microsoft.Quota/groupQuotas/groupQuotaRequests@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/147"
+    },
+    "Microsoft.Quota/groupQuotas/resourceProviders/groupQuotaLimits@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/168"
+    },
+    "Microsoft.Quota/groupQuotas/subscriptionRequests@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/182"
+    },
+    "Microsoft.Quota/groupQuotas/resourceProviders/quotaAllocationRequests@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/199"
+    },
+    "Microsoft.Quota/groupQuotas/resourceProviders/quotaAllocations@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/217"
+    },
+    "Microsoft.Quota/incomingQuotaTransfers@2026-12-01-preview": {
+      "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/236"
     },
     "Microsoft.RecommendationsService/accounts@2022-02-01": {
       "$ref": "recommendationsservice_0/microsoft.recommendationsservice/2022-02-01/types.json#/32"
@@ -102549,6 +102921,396 @@
     "Microsoft.Sql/locations/timeZones@2026-08-01-preview": {
       "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1705"
     },
+    "Microsoft.Sql/servers/databases/backupShortTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/24"
+    },
+    "Microsoft.Sql/servers/auditingSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/37"
+    },
+    "Microsoft.Sql/servers/databases/auditingSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/48"
+    },
+    "Microsoft.Sql/servers/databases/extendedAuditingSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/59"
+    },
+    "Microsoft.Sql/servers/extendedAuditingSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/70"
+    },
+    "Microsoft.Sql/servers/databases/advancedThreatProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/81"
+    },
+    "Microsoft.Sql/servers/databases/extensions@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/95"
+    },
+    "Microsoft.Sql/servers/databases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/186"
+    },
+    "Microsoft.Sql/servers/databases/securityAlertPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/198"
+    },
+    "Microsoft.Sql/servers/databases/sqlVulnerabilityAssessments/baselines@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/208"
+    },
+    "Microsoft.Sql/servers/databases/sqlVulnerabilityAssessments/baselines/rules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/215"
+    },
+    "Microsoft.Sql/servers/databases/vulnerabilityAssessments/rules/baselines@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/226"
+    },
+    "Microsoft.Sql/servers/databases/vulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/235"
+    },
+    "Microsoft.Sql/servers/databases/dataMaskingPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/245"
+    },
+    "Microsoft.Sql/servers/databases/dataMaskingPolicies/rules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/260"
+    },
+    "Microsoft.Sql/managedInstances/distributedAvailabilityGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/293"
+    },
+    "Microsoft.Sql/servers/elasticPools@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/315"
+    },
+    "Microsoft.Sql/servers/encryptionProtector@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/325"
+    },
+    "Microsoft.Sql/servers/failoverGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/351"
+    },
+    "Microsoft.Sql/servers/firewallRules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/356"
+    },
+    "Microsoft.Sql/servers/databases/geoBackupPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/366"
+    },
+    "Microsoft.Sql/locations/instanceFailoverGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/392"
+    },
+    "Microsoft.Sql/instancePools@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/401"
+    },
+    "Microsoft.Sql/servers/ipv6FirewallRules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/406"
+    },
+    "Microsoft.Sql/servers/jobAgents@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/426"
+    },
+    "Microsoft.Sql/servers/jobAgents/credentials@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/431"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/executions@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/460"
+    },
+    "Microsoft.Sql/servers/jobAgents/privateEndpoints@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/465"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/474"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/steps@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/488"
+    },
+    "Microsoft.Sql/servers/jobAgents/targetGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/504"
+    },
+    "Microsoft.Sql/servers/databases/ledgerDigestUploads@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/514"
+    },
+    "Microsoft.Sql/servers/databases/backupLongTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/527"
+    },
+    "Microsoft.Sql/managedInstances/databases/backupShortTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/538"
+    },
+    "Microsoft.Sql/managedInstances/databases/advancedThreatProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/544"
+    },
+    "Microsoft.Sql/managedInstances/databases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/577"
+    },
+    "Microsoft.Sql/managedInstances/databases/securityAlertPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/590"
+    },
+    "Microsoft.Sql/managedInstances/databases/schemas/tables/columns/sensitivityLabels@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/609"
+    },
+    "Microsoft.Sql/managedInstances/databases/transparentDataEncryption@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/619"
+    },
+    "Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments/rules/baselines@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/626"
+    },
+    "Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/632"
+    },
+    "Microsoft.Sql/managedInstances/administrators@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/645"
+    },
+    "Microsoft.Sql/managedInstances/advancedThreatProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/651"
+    },
+    "Microsoft.Sql/managedInstances/azureADOnlyAuthentications@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/658"
+    },
+    "Microsoft.Sql/managedInstances/dtc@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/674"
+    },
+    "Microsoft.Sql/managedInstances/encryptionProtector@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/684"
+    },
+    "Microsoft.Sql/managedInstances/keys@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/692"
+    },
+    "Microsoft.Sql/managedInstances/databases/backupLongTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/708"
+    },
+    "Microsoft.Sql/managedInstances/privateEndpointConnections@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/715"
+    },
+    "Microsoft.Sql/managedInstances@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/793"
+    },
+    "Microsoft.Sql/managedInstances/serverProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/803"
+    },
+    "Microsoft.Sql/managedInstances/vulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/810"
+    },
+    "Microsoft.Sql/managedInstances/databases/ledgerDigestUploads@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/820"
+    },
+    "Microsoft.Sql/managedInstances/restorableDroppedDatabases/backupShortTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/826"
+    },
+    "Microsoft.Sql/managedInstances/dnsAliases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/831"
+    },
+    "Microsoft.Sql/managedInstances/securityAlertPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/837"
+    },
+    "Microsoft.Sql/servers/outboundFirewallRules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/842"
+    },
+    "Microsoft.Sql/servers/privateEndpointConnections@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/863"
+    },
+    "Microsoft.Sql/servers/readerEndpoints@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/878"
+    },
+    "Microsoft.Sql/servers/databases/replicationLinks@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/904"
+    },
+    "Microsoft.Sql/servers/databases/schemas/tables/columns/sensitivityLabels@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/911"
+    },
+    "Microsoft.Sql/servers/advancedThreatProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/917"
+    },
+    "Microsoft.Sql/servers/administrators@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/929"
+    },
+    "Microsoft.Sql/servers/azureADOnlyAuthentications@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/936"
+    },
+    "Microsoft.Sql/managedInstances/serverConfigurationOptions@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/949"
+    },
+    "Microsoft.Sql/servers/connectionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/960"
+    },
+    "Microsoft.Sql/servers/devOpsAuditingSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/970"
+    },
+    "Microsoft.Sql/servers/dnsAliases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/975"
+    },
+    "Microsoft.Sql/servers/keys@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/983"
+    },
+    "Microsoft.Sql/servers@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1028"
+    },
+    "Microsoft.Sql/servers/serverProtectionSettings@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1034"
+    },
+    "Microsoft.Sql/servers/securityAlertPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1040"
+    },
+    "Microsoft.Sql/managedInstances/serverTrustCertificates@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1045"
+    },
+    "Microsoft.Sql/locations/serverTrustGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1056"
+    },
+    "Microsoft.Sql/servers/vulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1063"
+    },
+    "Microsoft.Sql/managedInstances/sqlAgent@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1072"
+    },
+    "Microsoft.Sql/servers/sqlVulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1082"
+    },
+    "Microsoft.Sql/managedInstances/startStopSchedules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1107"
+    },
+    "Microsoft.Sql/servers/syncAgents@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1116"
+    },
+    "Microsoft.Sql/servers/databases/syncGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1143"
+    },
+    "Microsoft.Sql/servers/databases/syncGroups/syncMembers@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1174"
+    },
+    "Microsoft.Sql/servers/databases/transparentDataEncryption@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1191"
+    },
+    "Microsoft.Sql/virtualClusters@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1198"
+    },
+    "Microsoft.Sql/servers/virtualNetworkRules@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1210"
+    },
+    "Microsoft.Sql/servers/databases/workloadGroups/workloadClassifiers@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1215"
+    },
+    "Microsoft.Sql/servers/databases/workloadGroups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1220"
+    },
+    "Microsoft.Sql/servers/databases/advisors@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1283"
+    },
+    "Microsoft.Sql/servers/databases/automaticTuning@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1316"
+    },
+    "Microsoft.Sql/servers/databases/schemas/tables/columns@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1360"
+    },
+    "Microsoft.Sql/servers/databases/advisors/recommendedActions@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1364"
+    },
+    "Microsoft.Sql/servers/databases/schemas@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1368"
+    },
+    "Microsoft.Sql/servers/databases/sqlVulnerabilityAssessments/scans/scanResults@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1411"
+    },
+    "Microsoft.Sql/servers/databases/sqlVulnerabilityAssessments/scans@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1426"
+    },
+    "Microsoft.Sql/servers/databases/sqlVulnerabilityAssessments@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1432"
+    },
+    "Microsoft.Sql/servers/databases/schemas/tables@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1441"
+    },
+    "Microsoft.Sql/servers/databases/vulnerabilityAssessments/scans@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1456"
+    },
+    "Microsoft.Sql/servers/databases/dataWarehouseUserActivities@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1463"
+    },
+    "Microsoft.Sql/locations/deletedServers@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1468"
+    },
+    "Microsoft.Sql/managedInstances/distributedAvailabilityGroups/databaseOperations@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1487"
+    },
+    "Microsoft.Sql/managedInstances/endpointCertificates@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1494"
+    },
+    "Microsoft.Sql/instancePools/operations@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1509"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/executions/steps@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1513"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/versions/steps@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1517"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/executions/steps/targets@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1521"
+    },
+    "Microsoft.Sql/servers/jobAgents/jobs/versions@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1525"
+    },
+    "Microsoft.Sql/locations/longTermRetentionServers/longTermRetentionDatabases/longTermRetentionBackups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1552"
+    },
+    "Microsoft.Sql/locations/longTermRetentionManagedInstances/longTermRetentionDatabases/longTermRetentionManagedInstanceBackups@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1574"
+    },
+    "Microsoft.Sql/managedInstances/databases/schemas/tables/columns@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1578"
+    },
+    "Microsoft.Sql/locations/restorableDroppedManagedInstances/restorableDroppedManagedDatabases/backupShortTermRetentionPolicies@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1584"
+    },
+    "Microsoft.Sql/locations/managedDatabaseMoveOperationResults@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1599"
+    },
+    "Microsoft.Sql/managedInstances/databases/queries@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1604"
+    },
+    "Microsoft.Sql/managedInstances/databases/restoreDetails@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1617"
+    },
+    "Microsoft.Sql/managedInstances/databases/schemas@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1621"
+    },
+    "Microsoft.Sql/managedInstances/databases/schemas/tables@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1625"
+    },
+    "Microsoft.Sql/managedInstances/databases/vulnerabilityAssessments/scans@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1629"
+    },
+    "Microsoft.Sql/managedInstances/operations@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1653"
+    },
+    "Microsoft.Sql/managedInstances/privateLinkResources@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1660"
+    },
+    "Microsoft.Sql/servers/networkSecurityPerimeterConfigurations@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1682"
+    },
+    "Microsoft.Sql/servers/privateLinkResources@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1689"
+    },
+    "Microsoft.Sql/servers/recoverableDatabases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1695"
+    },
+    "Microsoft.Sql/managedInstances/recoverableDatabases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1700"
+    },
+    "Microsoft.Sql/servers/restorableDroppedDatabases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1712"
+    },
+    "Microsoft.Sql/managedInstances/restorableDroppedDatabases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1718"
+    },
+    "Microsoft.Sql/locations/restorableDroppedManagedInstances/restorableDroppedManagedDatabases@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1722"
+    },
+    "Microsoft.Sql/locations/restorableDroppedManagedInstances@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1727"
+    },
+    "Microsoft.Sql/servers/databases/restorePoints@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1735"
+    },
+    "Microsoft.Sql/servers/advisors@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1739"
+    },
+    "Microsoft.Sql/servers/automaticTuning@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1766"
+    },
+    "Microsoft.Sql/locations/usages@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1771"
+    },
+    "Microsoft.Sql/locations/timeZones@2026-11-01-preview": {
+      "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1776"
+    },
     "Microsoft.SqlVirtualMachine/sqlVirtualMachineGroups/availabilityGroupListeners@2017-03-01-preview": {
       "$ref": "sqlvirtualmachine/microsoft.sqlvirtualmachine/2017-03-01-preview/types.json#/11"
     },
@@ -113939,94 +114701,94 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/782"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/738"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/784"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/740"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/803"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/759"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/805"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/761"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/806"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/762"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/808"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/764"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/815"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/771"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1080"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1042"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1082"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1044"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1101"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1063"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1103"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1065"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1104"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1066"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1106"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1068"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1113"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1075"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/784"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/740"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/786"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/742"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/805"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/761"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/807"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/763"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/808"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/764"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/810"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/766"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/817"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/773"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1116"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1078"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1118"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1080"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1137"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1099"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1139"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1101"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1140"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1102"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1142"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1104"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1149"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1111"
         }
       ]
     },
@@ -114506,46 +115268,46 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/829"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/785"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/830"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/786"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/831"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/787"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1155"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1117"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1156"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1118"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1157"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1119"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/831"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/787"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/832"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/788"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/833"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/789"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1191"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1153"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1192"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1154"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1193"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1155"
         }
       ]
     },
@@ -114944,46 +115706,46 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/841"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/797"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/842"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/798"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1189"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1151"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1190"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1152"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1191"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1153"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1192"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1154"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/844"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/800"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/845"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/801"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1225"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1187"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1226"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1188"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1227"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1189"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1228"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1190"
         }
       ]
     },
@@ -115394,46 +116156,46 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/851"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/807"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/852"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/808"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1205"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1167"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1206"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1168"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1207"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1169"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1208"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1170"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/854"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/810"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/855"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/811"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1241"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1203"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1242"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1204"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1243"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1205"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1244"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1206"
         }
       ]
     },
@@ -115832,46 +116594,46 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/839"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/795"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/840"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/796"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1166"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1128"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1167"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1129"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1178"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1140"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1188"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1150"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/842"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/798"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/843"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/799"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1202"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1164"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1203"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1165"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1214"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1176"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1224"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1186"
         }
       ]
     },
@@ -116282,46 +117044,46 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/849"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/805"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/850"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/806"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1201"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1163"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1202"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1164"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1203"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1165"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1204"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1166"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/852"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/808"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/853"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/809"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1237"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1199"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1238"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1200"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1239"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1201"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1240"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1202"
         }
       ]
     },
@@ -116648,34 +117410,34 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/843"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/799"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/844"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/800"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1193"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1155"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1194"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1156"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/846"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/802"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/847"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/803"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1229"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1191"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1230"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1192"
         }
       ]
     },
@@ -117002,34 +117764,34 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/835"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/791"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/836"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/792"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1162"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1124"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1163"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1125"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/838"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/794"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/839"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/795"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1198"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1160"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1199"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1161"
         }
       ]
     },
@@ -117356,34 +118118,34 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/845"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/801"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/846"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/802"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1195"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1157"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1196"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1158"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/848"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/804"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/849"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/805"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1231"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1193"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1232"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1194"
         }
       ]
     },
@@ -117710,34 +118472,34 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/837"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/793"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/838"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/794"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1164"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1126"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1165"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1127"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/840"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/796"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/841"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/797"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1200"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1162"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1201"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1163"
         }
       ]
     },
@@ -118064,34 +118826,34 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/847"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/803"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/848"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/804"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1199"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1161"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1200"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1162"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/850"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/806"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/851"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/807"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1235"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1197"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1236"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1198"
         }
       ]
     },
@@ -118462,52 +119224,52 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/825"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/781"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/826"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/782"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/827"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/783"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1141"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1103"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1151"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1113"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1152"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1114"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1153"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1115"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/827"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/783"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/828"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/784"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/829"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/785"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1177"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1139"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1187"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1149"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1188"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1150"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1189"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1151"
         }
       ]
     },
@@ -118716,28 +119478,28 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/819"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/775"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1124"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1086"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1128"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1090"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/821"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/777"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1160"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1122"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1164"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1126"
         }
       ]
     },
@@ -118880,18 +119642,18 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1197"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1159"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1198"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1160"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1233"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1195"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1234"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1196"
         }
       ]
     },
@@ -119085,28 +119847,28 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/820"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/776"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1130"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1092"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1131"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1093"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/822"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/778"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1166"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1128"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1167"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1129"
         }
       ]
     },
@@ -119238,22 +120000,22 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/821"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/777"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1132"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1094"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/823"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/779"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1168"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1130"
         }
       ]
     },
@@ -119385,22 +120147,22 @@
       ],
       "2026-03-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/822"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-03-15/types.json#/778"
         }
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1133"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1095"
         }
       ],
       "2026-07-15": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/824"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-07-15/types.json#/780"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1169"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1131"
         }
       ]
     },
@@ -119579,30 +120341,30 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1135"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1097"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1136"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1098"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1137"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1099"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1138"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1100"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1171"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1133"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1172"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1134"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1173"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1135"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1174"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1136"
         }
       ]
     },
@@ -119874,12 +120636,12 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1123"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1085"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1159"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1121"
         }
       ]
     },
@@ -119931,12 +120693,12 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1129"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1091"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1165"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1127"
         }
       ]
     },
@@ -119968,12 +120730,12 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1209"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1171"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1245"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1207"
         }
       ]
     },
@@ -120008,30 +120770,30 @@
       ],
       "2026-04-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1115"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1077"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1116"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1078"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1117"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1079"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1118"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-04-01-preview/types.json#/1080"
         }
       ],
       "2026-09-01-preview": [
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1151"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1113"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1152"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1114"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1153"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1115"
         },
         {
-          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1154"
+          "$ref": "_tsp/cosmos-db/microsoft.documentdb/2026-09-01-preview/types.json#/1116"
         }
       ]
     },
@@ -132986,6 +133748,17 @@
         },
         {
           "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.json#/979"
+        }
+      ],
+      "2026-12-31-preview": [
+        {
+          "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/988"
+        },
+        {
+          "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/990"
+        },
+        {
+          "$ref": "azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.json#/996"
         }
       ]
     },
@@ -147374,6 +148147,11 @@
         {
           "$ref": "compute_3/microsoft.compute/2026-10-05-preview/types.json#/50"
         }
+      ],
+      "2026-12-05": [
+        {
+          "$ref": "compute_3/microsoft.compute/2026-12-05/types.json#/43"
+        }
       ]
     },
     "microsoft.compute/locations/vmsizerecommendations": {
@@ -148087,6 +148865,14 @@
         {
           "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/353"
         }
+      ],
+      "2026-12-10-preview": [
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/351"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/354"
+        }
       ]
     },
     "microsoft.confluent/organizations/access": {
@@ -148315,6 +149101,35 @@
         {
           "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/349"
         }
+      ],
+      "2026-12-10-preview": [
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/317"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/320"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/329"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/333"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/336"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/339"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/342"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/346"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/350"
+        }
       ]
     },
     "microsoft.confluent/organizations": {
@@ -148364,6 +149179,17 @@
         {
           "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/311"
         }
+      ],
+      "2026-12-10-preview": [
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/299"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/303"
+        },
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/312"
+        }
       ]
     },
     "microsoft.confluent/organizations/environments/clusters": {
@@ -148401,6 +149227,11 @@
         {
           "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/296"
         }
+      ],
+      "2026-12-10-preview": [
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/297"
+        }
       ]
     },
     "microsoft.confluent": {
@@ -148412,6 +149243,11 @@
       "2026-10-21-preview": [
         {
           "$ref": "confluent_0/microsoft.confluent/2026-10-21-preview/types.json#/289"
+        }
+      ],
+      "2026-12-10-preview": [
+        {
+          "$ref": "confluent_0/microsoft.confluent/2026-12-10-preview/types.json#/290"
         }
       ]
     },
@@ -162564,6 +163400,13 @@
         }
       ]
     },
+    "dell.storage/filesystems": {
+      "2026-03-01-preview": [
+        {
+          "$ref": "dell_0/dell.storage/2026-03-01-preview/types.json#/58"
+        }
+      ]
+    },
     "microsoft.desktopvirtualization/hostpools/sessionhosts/usersessions": {
       "2019-01-23-preview": [
         {
@@ -167137,6 +167980,16 @@
         },
         {
           "$ref": "edgemarketplace_0/microsoft.edgemarketplace/2025-10-01-preview/types.json#/56"
+        }
+      ]
+    },
+    "microsoft.edgeoperator": {
+      "2026-06-01-preview": [
+        {
+          "$ref": "edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.json#/35"
+        },
+        {
+          "$ref": "edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.json#/40"
         }
       ]
     },
@@ -173914,6 +174767,11 @@
       "2026-11-10-preview": [
         {
           "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-11-10-preview/types.json#/107"
+        }
+      ],
+      "2026-12-01-preview": [
+        {
+          "$ref": "loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.json#/107"
         }
       ]
     },
@@ -181565,6 +182423,17 @@
         {
           "$ref": "maps/microsoft.maps/2025-10-01-preview/types.json#/105"
         }
+      ],
+      "2026-12-01": [
+        {
+          "$ref": "maps/microsoft.maps/2026-12-01/types.json#/88"
+        },
+        {
+          "$ref": "maps/microsoft.maps/2026-12-01/types.json#/97"
+        },
+        {
+          "$ref": "maps/microsoft.maps/2026-12-01/types.json#/102"
+        }
       ]
     },
     "microsoft.dbformariadb/servers": {
@@ -185966,6 +186835,40 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1069"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/526"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/535"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/544"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/560"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/567"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1028"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1037"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1046"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1062"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1069"
+        }
       ]
     },
     "microsoft.netapp/netappaccounts/capacitypools/volumes": {
@@ -189490,6 +190393,148 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1192"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/599"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/601"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/603"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/605"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/606"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/607"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/608"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/612"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/629"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/648"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/653"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/654"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/655"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/659"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/661"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/662"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/664"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/665"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/666"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/668"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/669"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/670"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/671"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1120"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1122"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1124"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1126"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1127"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1128"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1129"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1133"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1150"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1169"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1174"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1175"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1176"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1180"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1182"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1183"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1185"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1186"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1187"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1189"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1190"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1191"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1192"
+        }
       ]
     },
     "microsoft.netapp/netappaccounts/capacitypools/volumes/snapshots": {
@@ -189741,6 +190786,16 @@
       "2026-09-15-preview": [
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1207"
+        }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/686"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1207"
         }
       ]
     },
@@ -190686,6 +191741,46 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1084"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/572"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/576"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/577"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/579"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/581"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/582"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1074"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1078"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1079"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1081"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1083"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1084"
+        }
       ]
     },
     "microsoft.netapp/netappaccounts/capacitypools/volumes/backups": {
@@ -190910,6 +192005,16 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1108"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/587"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1108"
+        }
       ]
     },
     "microsoft.netapp/netappaccounts/capacitypools/volumes/buckets": {
@@ -191130,6 +192235,28 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1198"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/674"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/676"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/677"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1195"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1197"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1198"
+        }
       ]
     },
     "microsoft.netapp/elasticaccounts/elasticcapacitypools": {
@@ -191212,6 +192339,14 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1098"
         }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1089"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1098"
+        }
       ]
     },
     "microsoft.netapp/elasticaccounts/elasticcapacitypools/elasticvolumes": {
@@ -191263,6 +192398,11 @@
       "2026-09-15-preview": [
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1103"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1103"
         }
       ]
     },
@@ -191461,6 +192601,28 @@
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1117"
         }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/590"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/595"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/596"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1111"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1116"
+        },
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1117"
+        }
       ]
     },
     "microsoft.netapp/netappaccounts/capacitypools/volumes/ransomwarereports": {
@@ -191557,6 +192719,16 @@
       "2026-09-15-preview": [
         {
           "$ref": "netapp/microsoft.netapp/2026-09-15-preview/types.json#/1204"
+        }
+      ],
+      "2026-10-01": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-01/types.json#/683"
+        }
+      ],
+      "2026-10-15-preview": [
+        {
+          "$ref": "netapp/microsoft.netapp/2026-10-15-preview/types.json#/1204"
         }
       ]
     },
@@ -209447,6 +210619,29 @@
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/379"
         }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/373"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/376"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/379"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/383"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/386"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/390"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/391"
+        }
       ]
     },
     "paloaltonetworks.cloudngfw/globalrulestacks/postrules": {
@@ -209636,6 +210831,17 @@
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/387"
         }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/396"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/397"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/399"
+        }
       ]
     },
     "paloaltonetworks.cloudngfw/globalrulestacks/prerules": {
@@ -209824,6 +211030,17 @@
         },
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/390"
+        }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/400"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/401"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/402"
         }
       ]
     },
@@ -210064,6 +211281,20 @@
         },
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/442"
+        }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/425"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/439"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/453"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/454"
         }
       ]
     },
@@ -210509,6 +211740,32 @@
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/450"
         }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/455"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/456"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/457"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/458"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/459"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/460"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/461"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/462"
+        }
       ]
     },
     "paloaltonetworks.cloudngfw/localrulestacks/localrules": {
@@ -210698,6 +211955,17 @@
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/453"
         }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/463"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/464"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/465"
+        }
       ]
     },
     "paloaltonetworks.cloudngfw": {
@@ -210861,6 +212129,23 @@
         },
         {
           "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.json#/411"
+        }
+      ],
+      "2026-11-27-preview": [
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/404"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/407"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/412"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/420"
+        },
+        {
+          "$ref": "paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.json#/423"
         }
       ]
     },
@@ -212223,6 +213508,23 @@
         {
           "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/201"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/207"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/209"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/217"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/219"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/223"
+        }
       ]
     },
     "purestorage.block/storagepools": {
@@ -212398,6 +213700,35 @@
         {
           "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/243"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/238"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/240"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/242"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/246"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/249"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/251"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/262"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/264"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/265"
+        }
       ]
     },
     "purestorage.block/storagepools/volumegroups": {
@@ -212444,6 +213775,20 @@
         {
           "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/257"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/267"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/272"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/274"
+        },
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/279"
+        }
       ]
     },
     "purestorage.block": {
@@ -212461,6 +213806,11 @@
         {
           "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/175"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/197"
+        }
       ]
     },
     "purestorage.block/storagepools/volumegroups/volumes": {
@@ -212472,6 +213822,11 @@
       "2026-10-01": [
         {
           "$ref": "purestorage_0/purestorage.block/2026-10-01/types.json#/265"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "purestorage_0/purestorage.block/2026-11-01-preview/types.json#/287"
         }
       ]
     },
@@ -212626,12 +213981,25 @@
         {
           "$ref": "quota/microsoft.quota/2026-09-01-preview/types.json#/241"
         }
+      ],
+      "2026-12-01-preview": [
+        {
+          "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/239"
+        },
+        {
+          "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/241"
+        }
       ]
     },
     "microsoft.quota/quotatransfers": {
       "2026-09-01-preview": [
         {
           "$ref": "quota/microsoft.quota/2026-09-01-preview/types.json#/244"
+        }
+      ],
+      "2026-12-01-preview": [
+        {
+          "$ref": "quota/microsoft.quota/2026-12-01-preview/types.json#/244"
         }
       ]
     },
@@ -231596,6 +232964,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1863"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1936"
+        }
       ]
     },
     "microsoft.sql/servers/databases": {
@@ -232234,6 +233607,32 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1736"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1789"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1790"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1796"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1798"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1801"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1802"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1803"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1806"
+        }
       ]
     },
     "microsoft.sql/servers": {
@@ -232458,6 +233857,17 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1873"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1942"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1945"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1946"
+        }
       ]
     },
     "microsoft.sql/servers/disasterrecoveryconfiguration": {
@@ -232609,6 +234019,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1851"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1920"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1921"
+        }
       ]
     },
     "microsoft.sql/servers/encryptionprotector": {
@@ -232725,6 +234143,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1760"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1830"
         }
       ]
     },
@@ -232945,6 +234368,17 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1765"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1833"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1834"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1835"
+        }
       ]
     },
     "microsoft.sql/servers/syncagents": {
@@ -233061,6 +234495,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1875"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1948"
         }
       ]
     },
@@ -233328,6 +234767,17 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1878"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1949"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1950"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1951"
+        }
       ]
     },
     "microsoft.sql/servers/databases/syncgroups/syncmembers": {
@@ -233450,6 +234900,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1879"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1952"
+        }
       ]
     },
     "microsoft.sql/servers/jobagents/jobs/executions": {
@@ -233566,6 +235021,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1769"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1839"
         }
       ]
     },
@@ -233684,6 +235144,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1771"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1841"
+        }
       ]
     },
     "microsoft.sql/servers/dnsaliases": {
@@ -233800,6 +235265,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1856"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1929"
         }
       ]
     },
@@ -233987,6 +235457,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1853"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1922"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1923"
+        }
       ]
     },
     "microsoft.sql/servers/databases/operations": {
@@ -234108,6 +235586,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1709"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1779"
         }
       ]
     },
@@ -234232,6 +235715,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1758"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1828"
         }
       ]
     },
@@ -234419,6 +235907,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1741"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1810"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1811"
+        }
       ]
     },
     "microsoft.sql/managedinstances/databases/vulnerabilityassessments/scans": {
@@ -234605,6 +236101,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1825"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1894"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1895"
+        }
       ]
     },
     "microsoft.sql/locations/instancefailovergroups": {
@@ -234790,6 +236294,14 @@
         },
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1768"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1837"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1838"
         }
       ]
     },
@@ -235111,6 +236623,29 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1841"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1898"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1899"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1902"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1905"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1906"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1908"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1911"
+        }
       ]
     },
     "microsoft.sql/managedinstances/encryptionprotector": {
@@ -235227,6 +236762,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1826"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1896"
         }
       ]
     },
@@ -235414,6 +236954,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1823"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1892"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1893"
+        }
       ]
     },
     "microsoft.sql/servers/elasticpools": {
@@ -235530,6 +237078,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1759"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1829"
         }
       ]
     },
@@ -235803,6 +237356,23 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1821"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1880"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1881"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1883"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1886"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1891"
+        }
       ]
     },
     "microsoft.sql/managedinstances/operations": {
@@ -235920,6 +237490,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1827"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1897"
+        }
       ]
     },
     "microsoft.sql/locations/deletedservers": {
@@ -236032,6 +237607,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1743"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1813"
+        }
       ]
     },
     "microsoft.sql/virtualclusters": {
@@ -236143,6 +237723,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1889"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1962"
         }
       ]
     },
@@ -236393,6 +237978,29 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1803"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1846"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1861"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1862"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1863"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1864"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1865"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1873"
+        }
       ]
     },
     "microsoft.sql/servers/databases/ledgerdigestuploads": {
@@ -236490,6 +238098,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1773"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1843"
+        }
       ]
     },
     "microsoft.sql/managedinstances/dnsaliases": {
@@ -236572,6 +238185,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1846"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1916"
+        }
       ]
     },
     "microsoft.sql/servers/databases/sqlvulnerabilityassessments": {
@@ -236643,6 +238261,11 @@
       "2026-08-01-preview": [
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1737"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1807"
         }
       ]
     },
@@ -236734,6 +238357,14 @@
         },
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1757"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1819"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1827"
         }
       ]
     },
@@ -236833,6 +238464,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1708"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1777"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1778"
+        }
       ]
     },
     "microsoft.sql/managedinstances/databases/ledgerdigestuploads": {
@@ -236895,6 +238534,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1843"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1913"
+        }
       ]
     },
     "microsoft.sql/servers/networksecurityperimeterconfigurations": {
@@ -236952,6 +238596,11 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1848"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1918"
+        }
       ]
     },
     "microsoft.sql/servers/databases/transparentdataencryption": {
@@ -236994,6 +238643,14 @@
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1882"
         }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1954"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1955"
+        }
       ]
     },
     "microsoft.sql/locations/longtermretentionmanagedinstances/longtermretentiondatabases/longtermretentionmanagedinstancebackups": {
@@ -237009,6 +238666,30 @@
         },
         {
           "$ref": "sql_1/microsoft.sql/2026-08-01-preview/types.json#/1808"
+        }
+      ],
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1875"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1876"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1877"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1878"
+        }
+      ]
+    },
+    "microsoft.sql/servers/administrators": {
+      "2026-11-01-preview": [
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1925"
+        },
+        {
+          "$ref": "sql_1/microsoft.sql/2026-11-01-preview/types.json#/1926"
         }
       ]
     },

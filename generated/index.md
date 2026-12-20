@@ -114,6 +114,7 @@
 ### dell.storage/filesystems
 * **Link**: [2025-03-21](dell_0/dell.storage/2025-03-21/types.md#resource-dellstoragefilesystems2025-03-21)
 * **Link**: [2025-03-21-preview](dell_0/dell.storage/2025-03-21-preview/types.md#resource-dellstoragefilesystems2025-03-21-preview)
+* **Link**: [2026-03-01-preview](dell_0/dell.storage/2026-03-01-preview/types.md#resource-dellstoragefilesystems2026-03-01-preview)
 
 ## dynatrace.observability
 ### dynatrace.observability/monitors
@@ -3141,10 +3142,12 @@
 ### microsoft.applink/applinks
 * **Link**: [2025-08-01-preview](applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinks2025-08-01-preview)
 * **Link**: [2026-08-01-preview](applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinks2026-08-01-preview)
+* **Link**: [2026-11-01](applink/microsoft.applink/2026-11-01/types.md#resource-microsoftapplinkapplinks2026-11-01)
 
 ### microsoft.applink/applinks/applinkmembers
 * **Link**: [2025-08-01-preview](applink/microsoft.applink/2025-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](applink/microsoft.applink/2026-08-01-preview/types.md#resource-microsoftapplinkapplinksapplinkmembers2026-08-01-preview)
+* **Link**: [2026-11-01](applink/microsoft.applink/2026-11-01/types.md#resource-microsoftapplinkapplinksapplinkmembers2026-11-01)
 
 ## microsoft.appplatform
 ### microsoft.appplatform/spring
@@ -5091,6 +5094,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementdrills2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementdrills2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementdrills2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementdrills2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/drills/drillresources
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillresources2025-02-01-preview)
@@ -5103,6 +5107,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillresources2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillresources2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillresources2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillresources2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/drills/drillruns
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillruns2025-02-01-preview)
@@ -5115,6 +5120,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillruns2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillruns2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillruns2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillruns2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/drills/drillruns/chaosjobs
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillrunschaosjobs2025-02-01-preview)
@@ -5143,6 +5149,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillrunsdrillrunresources2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillrunsdrillrunresources2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillrunsdrillrunresources2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementdrillsdrillrunsdrillrunresources2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/goalassignments
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignments2025-02-01-preview)
@@ -5155,6 +5162,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignments2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignments2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignments2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignments2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/goalassignments/goalresources
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignmentsgoalresources2025-02-01-preview)
@@ -5167,6 +5175,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignmentsgoalresources2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignmentsgoalresources2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignmentsgoalresources2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementgoalassignmentsgoalresources2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/goaltemplates
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementgoaltemplates2025-02-01-preview)
@@ -5186,10 +5195,12 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplans2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplans2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplans2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplans2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/recoveryplans/recoveryconfigprofiles
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryconfigprofiles2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryconfigprofiles2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryconfigprofiles2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/recoveryplans/recoveryjobs
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobs2025-02-01-preview)
@@ -5202,6 +5213,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobs2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobs2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobs2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobs2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/recoveryplans/recoveryjobs/recoverychildjobs
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobsrecoverychildjobs2025-02-01-preview)
@@ -5218,6 +5230,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobsrecoveryjobresources2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobsrecoveryjobresources2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobsrecoveryjobresources2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryjobsrecoveryjobresources2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/recoveryplans/recoveryresources
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryresources2025-02-01-preview)
@@ -5230,6 +5243,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryresources2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryresources2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryresources2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementrecoveryplansrecoveryresources2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/unifiedresilienceitems
 * **Link**: [2025-02-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2025-02-01-preview/types.md#resource-microsoftazureresiliencemanagementunifiedresilienceitems2025-02-01-preview)
@@ -5242,6 +5256,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementunifiedresilienceitems2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementunifiedresilienceitems2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementunifiedresilienceitems2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementunifiedresilienceitems2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/usageplans
 * **Link**: [2026-03-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-03-01-preview/types.md#resource-microsoftazureresiliencemanagementusageplans2026-03-01-preview)
@@ -5253,6 +5268,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementusageplans2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementusageplans2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementusageplans2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementusageplans2026-12-31-preview)
 
 ### microsoft.azureresiliencemanagement/usageplans/enrollments
 * **Link**: [2026-03-01-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-03-01-preview/types.md#resource-microsoftazureresiliencemanagementusageplansenrollments2026-03-01-preview)
@@ -5264,6 +5280,7 @@
 * **Link**: [2026-10-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-10-31-preview/types.md#resource-microsoftazureresiliencemanagementusageplansenrollments2026-10-31-preview)
 * **Link**: [2026-11-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-11-30-preview/types.md#resource-microsoftazureresiliencemanagementusageplansenrollments2026-11-30-preview)
 * **Link**: [2026-12-30-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-30-preview/types.md#resource-microsoftazureresiliencemanagementusageplansenrollments2026-12-30-preview)
+* **Link**: [2026-12-31-preview](azureresiliencemanagement/microsoft.azureresiliencemanagement/2026-12-31-preview/types.md#resource-microsoftazureresiliencemanagementusageplansenrollments2026-12-31-preview)
 
 ## microsoft.azurestack
 ### microsoft.azurestack/cloudmanifestfiles
@@ -8816,6 +8833,7 @@
 * **Link**: [2026-05-05-preview](compute_3/microsoft.compute/2026-05-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-05-05-preview)
 * **Link**: [2026-09-05-preview](compute_3/microsoft.compute/2026-09-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-09-05-preview)
 * **Link**: [2026-10-05-preview](compute_3/microsoft.compute/2026-10-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-10-05-preview)
+* **Link**: [2026-12-05](compute_3/microsoft.compute/2026-12-05/types.md#resource-microsoftcomputelocationsplacementscores2026-12-05)
 
 ### microsoft.compute/locations/publishers/artifacttypes/offers/skus/versions
 * **Link**: [2015-06-15](compute_1/microsoft.compute/2015-06-15/types.md#resource-microsoftcomputelocationspublishersartifacttypesoffersskusversions2015-06-15)
@@ -9627,6 +9645,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentagreements2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentagreements2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentagreements2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentagreements2026-12-10-preview)
 
 ### microsoft.confluent/organizations
 * **Link**: [2020-03-01](confluent_0/microsoft.confluent/2020-03-01/types.md#resource-microsoftconfluentorganizations2020-03-01)
@@ -9642,6 +9661,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizations2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizations2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizations2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizations2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironments2024-07-01)
@@ -9650,6 +9670,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2024-07-01)
@@ -9658,6 +9679,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters/connectors
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2024-07-01)
@@ -9666,6 +9688,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters/topics
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2024-07-01)
@@ -9674,22 +9697,27 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/networkgateways
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/networkgateways/accesspoints
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-12-10-preview)
 
 ### microsoft.confluent/organizations/monitors
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsmonitors2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsmonitors2026-12-10-preview)
 
 ### microsoft.confluent/organizations/monitors/tagrules
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsmonitorstagrules2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsmonitorstagrules2026-12-10-preview)
 
 ## microsoft.connectedcache
 ### microsoft.connectedcache/cachenodes
@@ -17767,14 +17795,17 @@
 * **Link**: [2025-10-01-preview](edgemarketplace_0/microsoft.edgemarketplace/2025-10-01-preview/types.md#resource-microsoftedgemarketplacepublishers2025-10-01-preview)
 
 ## microsoft.edgeoperator
+### microsoft.edgeoperator/logcollections
+* **Link**: [2026-06-01-preview](edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorlogcollections2026-06-01-preview)
+
 ### microsoft.edgeoperator/observabilityconfiguration
-* **Link**: [2026-06-01-preview](edgeoperator_0/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorobservabilityconfiguration2026-06-01-preview)
+* **Link**: [2026-06-01-preview](edgeoperator_1/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorobservabilityconfiguration2026-06-01-preview)
 
 ### microsoft.edgeoperator/systemconfiguration
-* **Link**: [2026-06-01-preview](edgeoperator_1/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorsystemconfiguration2026-06-01-preview)
+* **Link**: [2026-06-01-preview](edgeoperator_2/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorsystemconfiguration2026-06-01-preview)
 
 ### microsoft.edgeoperator/systemreadiness
-* **Link**: [2026-06-01-preview](edgeoperator_2/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorsystemreadiness2026-06-01-preview)
+* **Link**: [2026-06-01-preview](edgeoperator_3/microsoft.edgeoperator/2026-06-01-preview/types.md#resource-microsoftedgeoperatorsystemreadiness2026-06-01-preview)
 
 ## microsoft.edgeorder
 ### microsoft.edgeorder/addresses
@@ -20783,6 +20814,7 @@
 * **Link**: [2026-10-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-10-01-preview)
 * **Link**: [2026-11-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-11-01-preview)
 * **Link**: [2026-11-10-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-11-10-preview)
+* **Link**: [2026-12-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-12-01-preview)
 
 ### microsoft.loadtestservice/locations/quotas
 * **Link**: [2022-12-01](loadtestservice_0/microsoft.loadtestservice/2022-12-01/types.md#resource-microsoftloadtestservicelocationsquotas2022-12-01)
@@ -20798,6 +20830,7 @@
 * **Link**: [2026-10-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-10-01-preview)
 * **Link**: [2026-11-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-11-01-preview)
 * **Link**: [2026-11-10-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-11-10-preview)
+* **Link**: [2026-12-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-12-01-preview)
 
 ### microsoft.loadtestservice/playwrightworkspaces/quotas
 * **Link**: [2025-07-01-preview](loadtestservice_1/microsoft.loadtestservice/2025-07-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2025-07-01-preview)
@@ -20808,6 +20841,7 @@
 * **Link**: [2026-10-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-10-01-preview)
 * **Link**: [2026-11-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-11-01-preview)
 * **Link**: [2026-11-10-preview](loadtestservice_1/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-11-10-preview)
+* **Link**: [2026-12-01-preview](loadtestservice_1/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-12-01-preview)
 
 ## microsoft.logic
 ### microsoft.logic/automationprojects
@@ -23057,6 +23091,7 @@
 * **Link**: [2024-01-01-preview](maps/microsoft.maps/2024-01-01-preview/types.md#resource-microsoftmapsaccounts2024-01-01-preview)
 * **Link**: [2024-07-01-preview](maps/microsoft.maps/2024-07-01-preview/types.md#resource-microsoftmapsaccounts2024-07-01-preview)
 * **Link**: [2025-10-01-preview](maps/microsoft.maps/2025-10-01-preview/types.md#resource-microsoftmapsaccounts2025-10-01-preview)
+* **Link**: [2026-12-01](maps/microsoft.maps/2026-12-01/types.md#resource-microsoftmapsaccounts2026-12-01)
 
 ### microsoft.maps/accounts/creators
 * **Link**: [2020-02-01-preview](maps/microsoft.maps/2020-02-01-preview/types.md#resource-microsoftmapsaccountscreators2020-02-01-preview)
@@ -23077,11 +23112,13 @@
 * **Link**: [2023-12-01-preview](maps/microsoft.maps/2023-12-01-preview/types.md#resource-microsoftmapsaccountsprivateendpointconnections2023-12-01-preview)
 * **Link**: [2024-01-01-preview](maps/microsoft.maps/2024-01-01-preview/types.md#resource-microsoftmapsaccountsprivateendpointconnections2024-01-01-preview)
 * **Link**: [2025-10-01-preview](maps/microsoft.maps/2025-10-01-preview/types.md#resource-microsoftmapsaccountsprivateendpointconnections2025-10-01-preview)
+* **Link**: [2026-12-01](maps/microsoft.maps/2026-12-01/types.md#resource-microsoftmapsaccountsprivateendpointconnections2026-12-01)
 
 ### microsoft.maps/accounts/privatelinkresources
 * **Link**: [2023-12-01-preview](maps/microsoft.maps/2023-12-01-preview/types.md#resource-microsoftmapsaccountsprivatelinkresources2023-12-01-preview)
 * **Link**: [2024-01-01-preview](maps/microsoft.maps/2024-01-01-preview/types.md#resource-microsoftmapsaccountsprivatelinkresources2024-01-01-preview)
 * **Link**: [2025-10-01-preview](maps/microsoft.maps/2025-10-01-preview/types.md#resource-microsoftmapsaccountsprivatelinkresources2025-10-01-preview)
+* **Link**: [2026-12-01](maps/microsoft.maps/2026-12-01/types.md#resource-microsoftmapsaccountsprivatelinkresources2026-12-01)
 
 ## microsoft.marketplace
 ### microsoft.marketplace/mysolutions
@@ -23851,6 +23888,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappactivedirectoryconfigs2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappactivedirectoryconfigs2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappactivedirectoryconfigs2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappactivedirectoryconfigs2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccounts2025-09-01-preview)
@@ -23863,6 +23901,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccounts2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccounts2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccounts2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccounts2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticbackuppolicies
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticbackuppolicies2025-09-01-preview)
@@ -23875,6 +23914,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackuppolicies2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackuppolicies2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackuppolicies2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackuppolicies2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticbackupvaults
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaults2025-09-01-preview)
@@ -23887,6 +23927,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaults2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaults2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaults2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaults2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticbackupvaults/elasticbackups
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaultselasticbackups2025-09-01-preview)
@@ -23899,6 +23940,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaultselasticbackups2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaultselasticbackups2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaultselasticbackups2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticbackupvaultselasticbackups2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticcapacitypools
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypools2025-09-01-preview)
@@ -23911,6 +23953,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypools2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypools2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypools2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypools2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticcapacitypools/elasticvolumes
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumes2025-09-01-preview)
@@ -23923,6 +23966,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumes2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumes2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumes2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumes2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticcapacitypools/elasticvolumes/elasticsnapshots
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumeselasticsnapshots2025-09-01-preview)
@@ -23935,6 +23979,7 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumeselasticsnapshots2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumeselasticsnapshots2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumeselasticsnapshots2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticcapacitypoolselasticvolumeselasticsnapshots2026-10-15-preview)
 
 ### microsoft.netapp/elasticaccounts/elasticsnapshotpolicies
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappelasticaccountselasticsnapshotpolicies2025-09-01-preview)
@@ -23947,30 +23992,37 @@
 * **Link**: [2026-07-15-preview](netapp/microsoft.netapp/2026-07-15-preview/types.md#resource-microsoftnetappelasticaccountselasticsnapshotpolicies2026-07-15-preview)
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappelasticaccountselasticsnapshotpolicies2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappelasticaccountselasticsnapshotpolicies2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappelasticaccountselasticsnapshotpolicies2026-10-15-preview)
 
 ### microsoft.netapp/externalcacheconnections
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalcacheconnections2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalcacheconnections2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalcacheconnections2026-10-15-preview)
 
 ### microsoft.netapp/externalclusters
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalclusters2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalclusters2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalclusters2026-10-15-preview)
 
 ### microsoft.netapp/externalclusters/clusterpeers
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeers2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeers2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeers2026-10-15-preview)
 
 ### microsoft.netapp/externalclusters/clusterpeers/svmpeers
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeerssvmpeers2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeerssvmpeers2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalclustersclusterpeerssvmpeers2026-10-15-preview)
 
 ### microsoft.netapp/externalclusters/externalsvms
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvms2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvms2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvms2026-10-15-preview)
 
 ### microsoft.netapp/externalclusters/externalsvms/externalcaches
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvmsexternalcaches2026-08-15-preview)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvmsexternalcaches2026-09-15-preview)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappexternalclustersexternalsvmsexternalcaches2026-10-15-preview)
 
 ### microsoft.netapp/locations/quotalimits
 * **Link**: [2021-06-01](netapp/microsoft.netapp/2021-06-01/types.md#resource-microsoftnetapplocationsquotalimits2021-06-01)
@@ -24025,6 +24077,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetapplocationsquotalimits2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetapplocationsquotalimits2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetapplocationsquotalimits2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetapplocationsquotalimits2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetapplocationsquotalimits2026-10-15-preview)
 
 ### microsoft.netapp/locations/regioninfos
 * **Link**: [2023-05-01-preview](netapp/microsoft.netapp/2023-05-01-preview/types.md#resource-microsoftnetapplocationsregioninfos2023-05-01-preview)
@@ -24068,6 +24122,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetapplocationsregioninfos2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetapplocationsregioninfos2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetapplocationsregioninfos2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetapplocationsregioninfos2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetapplocationsregioninfos2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts
 * **Link**: [2017-08-15](netapp/microsoft.netapp/2017-08-15/types.md#resource-microsoftnetappnetappaccounts2017-08-15)
@@ -24141,6 +24197,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccounts2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccounts2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccounts2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccounts2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccounts2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/accountbackups
 * **Link**: [2020-05-01](netapp/microsoft.netapp/2020-05-01/types.md#resource-microsoftnetappnetappaccountsaccountbackups2020-05-01)
@@ -24227,6 +24285,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountsbackuppolicies2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountsbackuppolicies2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountsbackuppolicies2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountsbackuppolicies2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountsbackuppolicies2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/backupvaults
 * **Link**: [2022-11-01-preview](netapp/microsoft.netapp/2022-11-01-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaults2022-11-01-preview)
@@ -24271,6 +24331,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaults2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountsbackupvaults2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaults2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountsbackupvaults2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaults2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/backupvaults/backups
 * **Link**: [2022-11-01-preview](netapp/microsoft.netapp/2022-11-01-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2022-11-01-preview)
@@ -24315,6 +24377,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountsbackupvaultsbackups2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools
 * **Link**: [2017-08-15](netapp/microsoft.netapp/2017-08-15/types.md#resource-microsoftnetappnetappaccountscapacitypools2017-08-15)
@@ -24388,6 +24452,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypools2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypools2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypools2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypools2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypools2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/caches
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2025-09-01-preview)
@@ -24408,6 +24474,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolscaches2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/volumes
 * **Link**: [2017-08-15](netapp/microsoft.netapp/2017-08-15/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2017-08-15)
@@ -24481,6 +24549,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumes2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/volumes/backups
 * **Link**: [2020-05-01](netapp/microsoft.netapp/2020-05-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbackups2020-05-01)
@@ -24525,6 +24595,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbuckets2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbuckets2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbuckets2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbuckets2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesbuckets2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/volumes/ransomwarereports
 * **Link**: [2025-09-01-preview](netapp/microsoft.netapp/2025-09-01-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2025-09-01-preview)
@@ -24546,6 +24618,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesransomwarereports2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/volumes/snapshots
 * **Link**: [2017-08-15](netapp/microsoft.netapp/2017-08-15/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2017-08-15)
@@ -24619,6 +24693,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessnapshots2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/capacitypools/volumes/subvolumes
 * **Link**: [2021-10-01](netapp/microsoft.netapp/2021-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumessubvolumes2021-10-01)
@@ -24720,6 +24796,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesvolumequotarules2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesvolumequotarules2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesvolumequotarules2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesvolumequotarules2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountscapacitypoolsvolumesvolumequotarules2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/quotalimits
 * **Link**: [2025-01-01-preview](netapp/microsoft.netapp/2025-01-01-preview/types.md#resource-microsoftnetappnetappaccountsquotalimits2025-01-01-preview)
@@ -24747,6 +24825,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountsquotalimits2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountsquotalimits2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountsquotalimits2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountsquotalimits2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountsquotalimits2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/snapshotpolicies
 * **Link**: [2020-05-01](netapp/microsoft.netapp/2020-05-01/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2020-05-01)
@@ -24811,6 +24891,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountssnapshotpolicies2026-10-15-preview)
 
 ### microsoft.netapp/netappaccounts/volumegroups
 * **Link**: [2021-08-01](netapp/microsoft.netapp/2021-08-01/types.md#resource-microsoftnetappnetappaccountsvolumegroups2021-08-01)
@@ -24864,6 +24946,8 @@
 * **Link**: [2026-08-15-preview](netapp/microsoft.netapp/2026-08-15-preview/types.md#resource-microsoftnetappnetappaccountsvolumegroups2026-08-15-preview)
 * **Link**: [2026-09-01](netapp/microsoft.netapp/2026-09-01/types.md#resource-microsoftnetappnetappaccountsvolumegroups2026-09-01)
 * **Link**: [2026-09-15-preview](netapp/microsoft.netapp/2026-09-15-preview/types.md#resource-microsoftnetappnetappaccountsvolumegroups2026-09-15-preview)
+* **Link**: [2026-10-01](netapp/microsoft.netapp/2026-10-01/types.md#resource-microsoftnetappnetappaccountsvolumegroups2026-10-01)
+* **Link**: [2026-10-15-preview](netapp/microsoft.netapp/2026-10-15-preview/types.md#resource-microsoftnetappnetappaccountsvolumegroups2026-10-15-preview)
 
 ## microsoft.network
 ### microsoft.network/applicationgatewayavailablessloptions
@@ -31903,6 +31987,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotas2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotas2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotas2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotas2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/groupquotarequests
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotasgroupquotarequests2023-06-01-preview)
@@ -31913,6 +31998,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotasgroupquotarequests2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotasgroupquotarequests2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotasgroupquotarequests2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotasgroupquotarequests2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/quotaallocationrequests
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotasquotaallocationrequests2023-06-01-preview)
@@ -31925,6 +32011,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotasresourceprovidersgroupquotalimits2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotasresourceprovidersgroupquotalimits2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersgroupquotalimits2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersgroupquotalimits2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/resourceproviders/groupquotarequests
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersgroupquotarequests2023-06-01-preview)
@@ -31936,6 +32023,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotasresourceproviderslocationsettings2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotasresourceproviderslocationsettings2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotasresourceproviderslocationsettings2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotasresourceproviderslocationsettings2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/resourceproviders/quotaallocationrequests
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocationrequests2023-06-01-preview)
@@ -31946,6 +32034,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocationrequests2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocationrequests2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocationrequests2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocationrequests2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/resourceproviders/quotaallocations
 * **Link**: [2024-10-15-preview](quota/microsoft.quota/2024-10-15-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocations2024-10-15-preview)
@@ -31955,6 +32044,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocations2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocations2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocations2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotasresourceprovidersquotaallocations2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/subscriptionrequests
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotassubscriptionrequests2023-06-01-preview)
@@ -31965,6 +32055,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotassubscriptionrequests2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotassubscriptionrequests2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotassubscriptionrequests2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotassubscriptionrequests2026-12-01-preview)
 
 ### microsoft.quota/groupquotas/subscriptions
 * **Link**: [2023-06-01-preview](quota/microsoft.quota/2023-06-01-preview/types.md#resource-microsoftquotagroupquotassubscriptions2023-06-01-preview)
@@ -31975,13 +32066,16 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotagroupquotassubscriptions2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotagroupquotassubscriptions2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotagroupquotassubscriptions2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotagroupquotassubscriptions2026-12-01-preview)
 
 ### microsoft.quota/incomingquotatransfers
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotaincomingquotatransfers2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotaincomingquotatransfers2026-12-01-preview)
 
 ### microsoft.quota/quotarequests
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotaquotarequests2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotaquotarequests2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotaquotarequests2026-12-01-preview)
 
 ### microsoft.quota/quotas
 * **Link**: [2021-03-15-preview](quota/microsoft.quota/2021-03-15-preview/types.md#resource-microsoftquotaquotas2021-03-15-preview)
@@ -31994,9 +32088,11 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotaquotas2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotaquotas2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotaquotas2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotaquotas2026-12-01-preview)
 
 ### microsoft.quota/quotatransfers
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotaquotatransfers2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotaquotatransfers2026-12-01-preview)
 
 ### microsoft.quota/usages
 * **Link**: [2021-03-15-preview](quota/microsoft.quota/2021-03-15-preview/types.md#resource-microsoftquotausages2021-03-15-preview)
@@ -32009,6 +32105,7 @@
 * **Link**: [2025-07-15](quota/microsoft.quota/2025-07-15/types.md#resource-microsoftquotausages2025-07-15)
 * **Link**: [2025-09-01](quota/microsoft.quota/2025-09-01/types.md#resource-microsoftquotausages2025-09-01)
 * **Link**: [2026-09-01-preview](quota/microsoft.quota/2026-09-01-preview/types.md#resource-microsoftquotausages2026-09-01-preview)
+* **Link**: [2026-12-01-preview](quota/microsoft.quota/2026-12-01-preview/types.md#resource-microsoftquotausages2026-12-01-preview)
 
 ## microsoft.recommendationsservice
 ### microsoft.recommendationsservice/accounts
@@ -37072,6 +37169,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlinstancepools2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlinstancepools2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlinstancepools2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlinstancepools2026-11-01-preview)
 
 ### microsoft.sql/instancepools/operations
 * **Link**: [2024-05-01-preview](sql_1/microsoft.sql/2024-05-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2024-05-01-preview)
@@ -37080,6 +37178,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2026-11-01-preview)
 
 ### microsoft.sql/locations/deletedservers
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationsdeletedservers2020-02-02-preview)
@@ -37104,6 +37203,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2026-11-01-preview)
 
 ### microsoft.sql/locations/instancefailovergroups
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2017-10-01-preview)
@@ -37129,6 +37229,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2026-11-01-preview)
 
 ### microsoft.sql/locations/longtermretentionmanagedinstances/longtermretentiondatabases/longtermretentionmanagedinstancebackups
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2018-06-01-preview)
@@ -37154,6 +37255,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2026-11-01-preview)
 
 ### microsoft.sql/locations/longtermretentionservers/longtermretentiondatabases/longtermretentionbackups
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2017-03-01-preview)
@@ -37179,6 +37281,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2026-11-01-preview)
 
 ### microsoft.sql/locations/manageddatabasemoveoperationresults
 * **Link**: [2022-05-01-preview](sql_1/microsoft.sql/2022-05-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2022-05-01-preview)
@@ -37194,6 +37297,16 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstances2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances/restorabledroppedmanageddatabases
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstancesrestorabledroppedmanageddatabases2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances/restorabledroppedmanageddatabases/backupshorttermretentionpolicies
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstancesrestorabledroppedmanageddatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/locations/servertrustgroups
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationsservertrustgroups2020-02-02-preview)
@@ -37218,6 +37331,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2026-11-01-preview)
 
 ### microsoft.sql/locations/timezones
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationstimezones2020-02-02-preview)
@@ -37242,6 +37356,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationstimezones2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationstimezones2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationstimezones2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationstimezones2026-11-01-preview)
 
 ### microsoft.sql/locations/usages
 * **Link**: [2015-05-01](sql_1/microsoft.sql/2015-05-01/types.md#resource-microsoftsqllocationsusages2015-05-01)
@@ -37268,6 +37383,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsusages2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsusages2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsusages2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsusages2026-11-01-preview)
 
 ### microsoft.sql/managedinstances
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlmanagedinstances2015-05-01-preview)
@@ -37294,6 +37410,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstances2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstances2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstances2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstances2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/administrators
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2017-03-01-preview)
@@ -37319,6 +37436,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/advancedthreatprotectionsettings
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2022-02-01-preview)
@@ -37335,6 +37453,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/azureadonlyauthentications
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2020-02-02-preview)
@@ -37359,6 +37478,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2017-03-01-preview)
@@ -37386,6 +37506,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/advancedthreatprotectionsettings
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2022-02-01-preview)
@@ -37402,6 +37523,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/backuplongtermretentionpolicies
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2018-06-01-preview)
@@ -37427,6 +37549,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/backupshorttermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2017-03-01-preview)
@@ -37452,6 +37575,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/ledgerdigestuploads
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2022-08-01-preview)
@@ -37466,6 +37590,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/queries
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2020-02-02-preview)
@@ -37490,6 +37615,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/restoredetails
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2018-06-01-preview)
@@ -37516,6 +37642,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2018-06-01-preview)
@@ -37541,6 +37668,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2018-06-01-preview)
@@ -37566,6 +37694,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables/columns
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2018-06-01-preview)
@@ -37591,6 +37720,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables/columns/sensitivitylabels
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2018-06-01-preview)
@@ -37616,6 +37746,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2017-03-01-preview)
@@ -37641,6 +37772,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/transparentdataencryption
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2020-02-02-preview)
@@ -37665,6 +37797,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2017-10-01-preview)
@@ -37690,6 +37823,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments/rules/baselines
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2017-10-01-preview)
@@ -37715,6 +37849,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments/scans
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2017-10-01-preview)
@@ -37740,6 +37875,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/distributedavailabilitygroups
 * **Link**: [2021-05-01-preview](sql_1/microsoft.sql/2021-05-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2021-05-01-preview)
@@ -37760,6 +37896,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2026-11-01-preview)
+
+### microsoft.sql/managedinstances/distributedavailabilitygroups/databaseoperations
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroupsdatabaseoperations2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/dnsaliases
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2021-11-01)
@@ -37778,6 +37918,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/dtc
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2022-02-01-preview)
@@ -37794,6 +37935,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/encryptionprotector
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2017-10-01-preview)
@@ -37819,6 +37961,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/endpointcertificates
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2021-11-01)
@@ -37837,6 +37980,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/keys
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2017-10-01-preview)
@@ -37862,6 +38006,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/operations
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2018-06-01-preview)
@@ -37888,6 +38033,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/privateendpointconnections
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2020-02-02-preview)
@@ -37912,6 +38058,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/privatelinkresources
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2020-02-02-preview)
@@ -37936,6 +38083,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/recoverabledatabases
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2017-10-01-preview)
@@ -37961,6 +38109,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/restorabledroppeddatabases
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2017-03-01-preview)
@@ -37986,6 +38135,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/restorabledroppeddatabases/backupshorttermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2017-03-01-preview)
@@ -38011,6 +38161,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2017-03-01-preview)
@@ -38036,6 +38187,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/serverconfigurationoptions
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2022-08-01-preview)
@@ -38050,6 +38202,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2026-11-01-preview)
+
+### microsoft.sql/managedinstances/serverprotectionsettings
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/servertrustcertificates
 * **Link**: [2021-05-01-preview](sql_1/microsoft.sql/2021-05-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2021-05-01-preview)
@@ -38070,6 +38226,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/sqlagent
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2020-02-02-preview)
@@ -38094,6 +38251,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/startstopschedules
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2022-08-01-preview)
@@ -38108,6 +38266,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/vulnerabilityassessments
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2018-06-01-preview)
@@ -38133,6 +38292,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlservers2014-04-01)
@@ -38160,6 +38320,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlservers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlservers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlservers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlservers2026-11-01-preview)
 
 ### microsoft.sql/servers/administrators
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversadministrators2014-04-01)
@@ -38187,6 +38348,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadministrators2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadministrators2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadministrators2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadministrators2026-11-01-preview)
 
 ### microsoft.sql/servers/advancedthreatprotectionsettings
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2021-11-01)
@@ -38205,6 +38367,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/advisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversadvisors2014-04-01)
@@ -38231,6 +38394,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadvisors2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadvisors2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadvisors2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadvisors2026-11-01-preview)
 
 ### microsoft.sql/servers/auditingpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversauditingpolicies2014-04-01)
@@ -38259,6 +38423,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/automatictuning
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversautomatictuning2017-03-01-preview)
@@ -38284,6 +38449,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversautomatictuning2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversautomatictuning2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversautomatictuning2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversautomatictuning2026-11-01-preview)
 
 ### microsoft.sql/servers/azureadonlyauthentications
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2020-02-02-preview)
@@ -38308,6 +38474,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2026-11-01-preview)
 
 ### microsoft.sql/servers/communicationlinks
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverscommunicationlinks2014-04-01)
@@ -38332,6 +38499,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabases2014-04-01)
@@ -38360,6 +38528,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advancedthreatprotectionsettings
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2021-11-01)
@@ -38378,6 +38547,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesadvisors2014-04-01)
@@ -38404,6 +38574,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advisors/recommendedactions
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2015-05-01-preview)
@@ -38429,6 +38600,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/auditingpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesauditingpolicies2014-04-01)
@@ -38458,6 +38630,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/automatictuning
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2015-05-01-preview)
@@ -38483,6 +38656,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/backuplongtermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2017-03-01-preview)
@@ -38508,6 +38682,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/backupshorttermretentionpolicies
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2017-10-01-preview)
@@ -38533,6 +38708,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/connectionpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesconnectionpolicies2014-04-01)
@@ -38554,6 +38730,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/datamaskingpolicies/rules
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2014-04-01)
@@ -38572,6 +38749,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/datawarehouseuseractivities
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2017-03-01-preview)
@@ -38597,6 +38775,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/extendedauditingsettings
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2017-03-01-preview)
@@ -38622,6 +38801,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/extensions
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesextensions2014-04-01)
@@ -38646,6 +38826,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/geobackuppolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2014-04-01)
@@ -38664,6 +38845,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/ledgerdigestuploads
 * **Link**: [2021-02-01-preview](sql_1/microsoft.sql/2021-02-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2021-02-01-preview)
@@ -38685,6 +38867,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/replicationlinks
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2014-04-01)
@@ -38710,6 +38893,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/restorepoints
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2017-03-01-preview)
@@ -38735,6 +38919,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2018-06-01-preview)
@@ -38760,6 +38945,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2018-06-01-preview)
@@ -38785,6 +38971,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables/columns
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2018-06-01-preview)
@@ -38810,6 +38997,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables/columns/sensitivitylabels
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2017-03-01-preview)
@@ -38835,6 +39023,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/securityalertpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2014-04-01)
@@ -38861,6 +39050,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/servicetieradvisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesservicetieradvisors2014-04-01)
@@ -38880,6 +39070,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/baselines
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2022-02-01-preview)
@@ -38896,6 +39087,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/baselines/rules
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2022-02-01-preview)
@@ -38912,6 +39104,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/scans
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2022-02-01-preview)
@@ -38928,6 +39121,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/scans/scanresults
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2022-02-01-preview)
@@ -38944,6 +39138,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/syncgroups
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2015-05-01-preview)
@@ -38970,6 +39165,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/syncgroups/syncmembers
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2015-05-01-preview)
@@ -38996,6 +39192,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/transparentdataencryption
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2014-04-01)
@@ -39021,6 +39218,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2017-03-01-preview)
@@ -39046,6 +39244,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments/rules/baselines
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2017-03-01-preview)
@@ -39071,6 +39270,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments/scans
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2017-10-01-preview)
@@ -39096,6 +39296,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/workloadgroups
 * **Link**: [2019-06-01-preview](sql_1/microsoft.sql/2019-06-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2019-06-01-preview)
@@ -39121,6 +39322,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/workloadgroups/workloadclassifiers
 * **Link**: [2019-06-01-preview](sql_1/microsoft.sql/2019-06-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2019-06-01-preview)
@@ -39146,6 +39348,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2026-11-01-preview)
 
 ### microsoft.sql/servers/devopsauditingsettings
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2020-02-02-preview)
@@ -39170,6 +39373,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/disasterrecoveryconfiguration
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdisasterrecoveryconfiguration2014-04-01)
@@ -39198,6 +39402,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdnsaliases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdnsaliases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdnsaliases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdnsaliases2026-11-01-preview)
 
 ### microsoft.sql/servers/elasticpools
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverselasticpools2014-04-01)
@@ -39224,6 +39429,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverselasticpools2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverselasticpools2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverselasticpools2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverselasticpools2026-11-01-preview)
 
 ### microsoft.sql/servers/elasticpools/databases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverselasticpoolsdatabases2014-04-01)
@@ -39252,6 +39458,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2026-11-01-preview)
 
 ### microsoft.sql/servers/extendedauditingsettings
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2017-03-01-preview)
@@ -39277,6 +39484,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/failovergroups
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversfailovergroups2015-05-01-preview)
@@ -39302,6 +39510,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversfailovergroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversfailovergroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversfailovergroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversfailovergroups2026-11-01-preview)
 
 ### microsoft.sql/servers/firewallrules
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversfirewallrules2014-04-01)
@@ -39328,6 +39537,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversfirewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversfirewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversfirewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversfirewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/ipv6firewallrules
 * **Link**: [2021-08-01-preview](sql_1/microsoft.sql/2021-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2021-08-01-preview)
@@ -39347,6 +39557,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagents2017-03-01-preview)
@@ -39372,6 +39583,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagents2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagents2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagents2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagents2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/credentials
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2017-03-01-preview)
@@ -39397,6 +39609,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2017-03-01-preview)
@@ -39422,6 +39635,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2017-03-01-preview)
@@ -39447,6 +39661,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2017-03-01-preview)
@@ -39472,6 +39687,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions/steps/targets
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2017-03-01-preview)
@@ -39497,6 +39713,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2017-03-01-preview)
@@ -39522,6 +39739,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/versions
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2017-03-01-preview)
@@ -39547,6 +39765,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/versions/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2017-03-01-preview)
@@ -39572,6 +39791,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/privateendpoints
 * **Link**: [2023-05-01-preview](sql_1/microsoft.sql/2023-05-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2023-05-01-preview)
@@ -39583,6 +39803,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/targetgroups
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2017-03-01-preview)
@@ -39608,6 +39829,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/keys
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserverskeys2015-05-01-preview)
@@ -39633,6 +39855,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverskeys2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverskeys2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverskeys2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverskeys2026-11-01-preview)
 
 ### microsoft.sql/servers/networksecurityperimeterconfigurations
 * **Link**: [2022-11-01-preview](sql_1/microsoft.sql/2022-11-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2022-11-01-preview)
@@ -39646,6 +39869,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2026-11-01-preview)
 
 ### microsoft.sql/servers/outboundfirewallrules
 * **Link**: [2021-02-01-preview](sql_1/microsoft.sql/2021-02-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2021-02-01-preview)
@@ -39667,6 +39891,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/privateendpointconnections
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2018-06-01-preview)
@@ -39692,6 +39917,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2026-11-01-preview)
 
 ### microsoft.sql/servers/privatelinkresources
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2018-06-01-preview)
@@ -39717,6 +39943,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2026-11-01-preview)
+
+### microsoft.sql/servers/readerendpoints
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversreaderendpoints2026-11-01-preview)
 
 ### microsoft.sql/servers/recommendedelasticpools
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversrecommendedelasticpools2014-04-01)
@@ -39741,6 +39971,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/restorabledroppeddatabases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2014-04-01)
@@ -39766,6 +39997,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2017-03-01-preview)
@@ -39791,6 +40023,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2026-11-01-preview)
+
+### microsoft.sql/servers/serverprotectionsettings
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversserverprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/serviceobjectives
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversserviceobjectives2014-04-01)
@@ -39810,6 +40046,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/syncagents
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserverssyncagents2015-05-01-preview)
@@ -39835,6 +40072,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssyncagents2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssyncagents2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssyncagents2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssyncagents2026-11-01-preview)
 
 ### microsoft.sql/servers/virtualnetworkrules
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2015-05-01-preview)
@@ -39860,6 +40098,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2026-11-01-preview)
 
 ### microsoft.sql/servers/vulnerabilityassessments
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2018-06-01-preview)
@@ -39885,6 +40124,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/virtualclusters
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlvirtualclusters2015-05-01-preview)
@@ -39910,6 +40150,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlvirtualclusters2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlvirtualclusters2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlvirtualclusters2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlvirtualclusters2026-11-01-preview)
 
 ## microsoft.sqlvirtualmachine
 ### microsoft.sqlvirtualmachine/sqlvirtualmachinegroups
@@ -44759,6 +45000,10 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwfirewalls2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewalls2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwfirewalls2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewalls2026-11-27-preview)
+
+### paloaltonetworks.cloudngfw/firewalls/aigatewaylogsettings
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsaigatewaylogsettings2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/firewalls/customcaptureconfigurations
 * **Link**: [2026-05-11-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-05-11-preview/types.md#resource-paloaltonetworkscloudngfwfirewallscustomcaptureconfigurations2026-05-11-preview)
@@ -44766,11 +45011,13 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwfirewallscustomcaptureconfigurations2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallscustomcaptureconfigurations2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwfirewallscustomcaptureconfigurations2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallscustomcaptureconfigurations2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/firewalls/logingestionsettings
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwfirewallslogingestionsettings2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallslogingestionsettings2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwfirewallslogingestionsettings2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallslogingestionsettings2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/firewalls/metrics
 * **Link**: [2025-07-07-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2025-07-07-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsmetrics2025-07-07-preview)
@@ -44781,6 +45028,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsmetrics2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsmetrics2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsmetrics2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsmetrics2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/firewalls/statuses
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwfirewallsstatuses2022-08-29)
@@ -44800,6 +45048,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsstatuses2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsstatuses2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsstatuses2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwfirewallsstatuses2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestacks2022-08-29)
@@ -44819,6 +45068,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacks2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacks2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacks2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacks2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks/certificates
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestackscertificates2022-08-29)
@@ -44838,6 +45088,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackscertificates2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackscertificates2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackscertificates2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackscertificates2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks/fqdnlists
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksfqdnlists2022-08-29)
@@ -44857,6 +45108,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksfqdnlists2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksfqdnlists2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksfqdnlists2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksfqdnlists2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks/postrules
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestackspostrules2022-08-29)
@@ -44876,6 +45128,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackspostrules2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackspostrules2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackspostrules2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestackspostrules2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks/prefixlists
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprefixlists2022-08-29)
@@ -44895,6 +45148,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprefixlists2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprefixlists2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprefixlists2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprefixlists2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/globalrulestacks/prerules
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprerules2022-08-29)
@@ -44914,6 +45168,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprerules2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprerules2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprerules2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwglobalrulestacksprerules2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/localrulestacks
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwlocalrulestacks2022-08-29)
@@ -44933,6 +45188,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacks2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacks2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacks2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacks2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/localrulestacks/certificates
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwlocalrulestackscertificates2022-08-29)
@@ -44952,6 +45208,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackscertificates2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackscertificates2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackscertificates2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackscertificates2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/localrulestacks/fqdnlists
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksfqdnlists2022-08-29)
@@ -44971,6 +45228,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksfqdnlists2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksfqdnlists2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksfqdnlists2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksfqdnlists2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/localrulestacks/localrules
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwlocalrulestackslocalrules2022-08-29)
@@ -44990,6 +45248,7 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackslocalrules2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackslocalrules2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackslocalrules2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestackslocalrules2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/localrulestacks/prefixlists
 * **Link**: [2022-08-29](paloaltonetworks_0/paloaltonetworks.cloudngfw/2022-08-29/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksprefixlists2022-08-29)
@@ -45009,9 +45268,11 @@
 * **Link**: [2026-07-29-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-07-29-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksprefixlists2026-07-29-preview)
 * **Link**: [2026-08-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-08-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksprefixlists2026-08-27-preview)
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksprefixlists2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwlocalrulestacksprefixlists2026-11-27-preview)
 
 ### paloaltonetworks.cloudngfw/marketplaceoffers
 * **Link**: [2026-09-25-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-09-25-preview/types.md#resource-paloaltonetworkscloudngfwmarketplaceoffers2026-09-25-preview)
+* **Link**: [2026-11-27-preview](paloaltonetworks_0/paloaltonetworks.cloudngfw/2026-11-27-preview/types.md#resource-paloaltonetworkscloudngfwmarketplaceoffers2026-11-27-preview)
 
 ## pinecone.vectordb
 ### pinecone.vectordb/organizations
@@ -45026,6 +45287,7 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockreservations2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockreservations2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockreservations2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockreservations2026-11-01-preview)
 
 ### purestorage.block/storagepools
 * **Link**: [2024-10-01-preview](purestorage_0/purestorage.block/2024-10-01-preview/types.md#resource-purestorageblockstoragepools2024-10-01-preview)
@@ -45035,6 +45297,7 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepools2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepools2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepools2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepools2026-11-01-preview)
 
 ### purestorage.block/storagepools/avsstoragecontainers
 * **Link**: [2024-10-01-preview](purestorage_0/purestorage.block/2024-10-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainers2024-10-01-preview)
@@ -45044,6 +45307,7 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainers2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainers2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsavsstoragecontainers2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainers2026-11-01-preview)
 
 ### purestorage.block/storagepools/avsstoragecontainers/volumes
 * **Link**: [2024-10-01-preview](purestorage_0/purestorage.block/2024-10-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainersvolumes2024-10-01-preview)
@@ -45053,6 +45317,7 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainersvolumes2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainersvolumes2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsavsstoragecontainersvolumes2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsavsstoragecontainersvolumes2026-11-01-preview)
 
 ### purestorage.block/storagepools/avsvms
 * **Link**: [2024-10-01-preview](purestorage_0/purestorage.block/2024-10-01-preview/types.md#resource-purestorageblockstoragepoolsavsvms2024-10-01-preview)
@@ -45062,6 +45327,7 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsavsvms2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsavsvms2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsavsvms2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsavsvms2026-11-01-preview)
 
 ### purestorage.block/storagepools/avsvms/avsvmvolumes
 * **Link**: [2024-10-01-preview](purestorage_0/purestorage.block/2024-10-01-preview/types.md#resource-purestorageblockstoragepoolsavsvmsavsvmvolumes2024-10-01-preview)
@@ -45071,26 +45337,34 @@
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsavsvmsavsvmvolumes2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsavsvmsavsvmvolumes2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsavsvmsavsvmvolumes2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsavsvmsavsvmvolumes2026-11-01-preview)
 
 ### purestorage.block/storagepools/recoverablevolumegroups
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsrecoverablevolumegroups2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsrecoverablevolumegroups2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsrecoverablevolumegroups2026-11-01-preview)
+
+### purestorage.block/storagepools/telemetrytargets
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolstelemetrytargets2026-11-01-preview)
 
 ### purestorage.block/storagepools/volumegroups
 * **Link**: [2026-01-01-preview](purestorage_0/purestorage.block/2026-01-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroups2026-01-01-preview)
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroups2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroups2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsvolumegroups2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroups2026-11-01-preview)
 
 ### purestorage.block/storagepools/volumegroups/snapshots
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupssnapshots2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsvolumegroupssnapshots2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupssnapshots2026-11-01-preview)
 
 ### purestorage.block/storagepools/volumegroups/volumes
 * **Link**: [2026-01-01-preview](purestorage_0/purestorage.block/2026-01-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupsvolumes2026-01-01-preview)
 * **Link**: [2026-03-01-preview](purestorage_0/purestorage.block/2026-03-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupsvolumes2026-03-01-preview)
 * **Link**: [2026-05-01-preview](purestorage_0/purestorage.block/2026-05-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupsvolumes2026-05-01-preview)
 * **Link**: [2026-10-01](purestorage_0/purestorage.block/2026-10-01/types.md#resource-purestorageblockstoragepoolsvolumegroupsvolumes2026-10-01)
+* **Link**: [2026-11-01-preview](purestorage_0/purestorage.block/2026-11-01-preview/types.md#resource-purestorageblockstoragepoolsvolumegroupsvolumes2026-11-01-preview)
 
 ## qumulo.storage
 ### qumulo.storage/filesystems

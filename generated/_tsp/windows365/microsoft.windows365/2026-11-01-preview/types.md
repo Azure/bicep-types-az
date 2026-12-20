@@ -56,3 +56,4 @@ The service validates that this principal ID belongs to the connector's system-a
 ### Properties
 ### Additional Properties
 * **Additional Properties Type**: [UserAssignedIdentity](#userassignedidentity) | null
+
