@@ -2,6 +2,7 @@
 // Licensed under the MIT License.
 
 import { getDiscriminator, getProperty, isArrayModelType, Model, ModelProperty, Program, resolveEncodedName } from "@typespec/compiler";
+import { isPathParam } from "@typespec/http";
 import { ObjectTypeProperty, ObjectTypePropertyFlags, TypeReference } from "@azure/bicep-types";
 import { ResourceDefinition } from "./definitions.js";
 
@@ -31,13 +32,22 @@ export function getInheritedIndexer(model: Model): Model["indexer"] {
 
 export function* getAllProperties(program: Program, model: Model, excludedAncestors?: Set<Model>): IterableIterator<[string, ModelProperty]> {
   // Include inherited properties from base models, except those of excluded ancestors
+  const inheritedNames = new Set<string>();
   if (model.baseModel && !excludedAncestors?.has(model.baseModel)) {
-    yield* getAllProperties(program, model.baseModel, excludedAncestors);
+    for (const inherited of getAllProperties(program, model.baseModel, excludedAncestors)) {
+      inheritedNames.add(inherited[0]);
+      yield inherited;
+    }
   }
 
   // Include own properties, keyed by their JSON wire name
   for (const prop of model.properties.values()) {
-    yield [resolveEncodedName(program, prop, "application/json"), prop];
+    const name = resolveEncodedName(program, prop, "application/json");
+    if (inheritedNames.has(name) && isPathParam(program, prop)) {
+      // Like the OpenAPI emitter, `@path` keys are not part of the payload, so the inherited property defines the wire shape.
+      continue;
+    }
+    yield [name, prop];
   }
 }
 

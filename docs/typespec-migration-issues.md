@@ -57,6 +57,7 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 | Legacy `x-ms-secret` OpenAPI extension was not treated as `{sensitive}` | Check `getExtensions(program, prop).get("x-ms-secret") === true` | Fixed in #2942 |
 | Discriminated subtypes duplicated base-model properties; discriminated resources included the discriminator in base properties | Exclude ancestor properties in `variantDefinitions` / `excludedAncestors` and skip discriminator in resource base properties | Fixed in #2942 |
 | Same-`(type, constantName)` multi-scope definitions or action-only duplicate definitions caused resources to be skipped | Collapse same-`(type, constantName)` definitions via `collapseDefinitionScopes` (keeping the more derived `properties` model) and prefer definitions with `hasPathLifecycle !== false` | Fixed in #2942 |
+| A `@visibility(Read) @path @key` property overriding an inherited same-named property (e.g. Front Door `frontendEndpoints[].name`) replaced the writable inherited property, although OpenAPI omits `@path` properties from payloads | Skip own `isPathParam` properties in `getAllProperties` when a base model already provides the same wire name | Fixed in #2937 |
 
 ---
 
@@ -72,8 +73,8 @@ All 12 should be re-tested after #2942 merges; some also noted secondary issues 
 | `containerservice` | #2931 | Multiple TypeSpec projects overwrote each other (184 missing entries) | Unblocked by #2942 — needs re-test |
 | `contosowidgetmanager` | #2931 | Second TypeSpec project overwrote ARM project output | Unblocked by #2942 — needs re-test |
 | `cost-management` | #2931 | Price Estimation overwrote Cost Management ARM output | Unblocked by #2942 — needs re-test |
-| `gcpconnector` | #2937 | 7 projects emitting the same provider/API version overwrote `_tsp/gcpconnector` | Unblocked by #2942 — needs re-test |
-| `guestconfiguration` | #2937 | Multiple projects overwrote `_tsp/guestconfiguration` | Unblocked by #2942 — needs re-test |
+| `gcpconnector` | #2937 | 7 projects emitting the same provider/API version overwrote `_tsp/gcpconnector` | Migrated in #2937 after #2942 |
+| `guestconfiguration` | #2937 | Multiple projects overwrote `_tsp/guestconfiguration` | Migrated in #2937 after #2942 |
 | `kubernetesconfiguration` | #2935 | 7 ARM projects overwrote `_tsp/kubernetesconfiguration` | Unblocked by #2942 — needs re-test |
 | `networksecurity` | #2933 | `agentFabric` and `neuroShield` overwrote output; `etag` wire-name casing also changed (also fixed in #2942) | Unblocked by #2942 — needs re-test |
 | `policyinsights` | #2933 | Final project emitted only actions, overwriting earlier 2018-07-01-preview remediations/functions | Unblocked by #2942 — needs re-test |
@@ -112,7 +113,7 @@ These cannot be migrated until the upstream TypeSpec specs define ARM resources 
 | --- | --- | --- | --- |
 | `ai` | #2936 | Data-plane TypeSpec projects only; no ARM resources | Upstream spec (stay on AutoRest) |
 | `commerce` | #2940 | TypeSpec compiles with `no-arm-resources` (`main` also only has `log.out`) | Upstream spec (stay on AutoRest) |
-| `frontdoor` | #2937 | Defines a local `model Resource` instead of ARM library templates; no ARM resources registered | Upstream spec / emitter gap |
+| `frontdoor` | #2937 | Defines a local `model Resource` instead of ARM library templates; no ARM resources registered | Migrated in #2937 (resources emitted after #2942; also needs the `@path` key shadowing fix under Type Generation) |
 | `purviewpolicy` | #2941 | TypeSpec compiles with `no-arm-resources` | Upstream spec (stay on AutoRest) |
 | `solutions` | #2934 | TypeSpec completes without emitting ARM resource types | Upstream spec (stay on AutoRest) |
 
