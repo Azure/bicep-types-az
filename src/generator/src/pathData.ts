@@ -31,8 +31,12 @@ type SourcePath =
   | { kind: 'autorest'; basePath: string; readmePath: string };
 
 export async function getPathData(specsPath: string, pathPrefix: string | undefined, inputBaseDir: string, tmpOutputPath: string, outputBaseDir: string): Promise<PathData[]> {
+  const pathPrefixes = pathPrefix
+    ?.split(',')
+    .map(prefix => prefix.trim())
+    .filter(prefix => prefix.length > 0);
   const sourcePaths = (await findSourcePaths(specsPath))
-    .filter(x => !pathPrefix || lowerCaseCompare(pathPrefix, x.basePath) === 0)
+    .filter(x => !pathPrefixes || pathPrefixes.length === 0 || pathPrefixes.some(prefix => lowerCaseCompare(prefix, x.basePath) === 0))
     .sort((a, b) => lowerCaseCompare(getSourcePath(a), getSourcePath(b)));
   if (sourcePaths.length === 0) {
     throw `Unable to find specs in folder ${inputBaseDir}`;

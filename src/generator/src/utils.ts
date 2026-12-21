@@ -2,7 +2,7 @@
 // Licensed under the MIT License.
 import path from 'path';
 import { createWriteStream } from 'fs';
-import { readdir, stat, mkdir, rm, copyFile } from 'fs/promises';
+import { readdir, mkdir, rm, copyFile } from 'fs/promises';
 import { series } from 'async';
 import { spawn } from 'child_process';
 import colors from 'colors';
@@ -33,30 +33,11 @@ export async function copyRecursive(sourceBasePath: string, destinationBasePath:
 }
 
 export async function findRecursive(basePath: string, filter: (name: string) => boolean): Promise<string[]> {
-  let results: string[] = [];
-
-  for (const subPathName of await readdir(basePath)) {
-    const subPath = path.resolve(`${basePath}/${subPathName}`);
-
-    const fileStat = await stat(subPath);
-    if (fileStat.isDirectory()) {
-      const pathResults = await findRecursive(subPath, filter);
-      results = results.concat(pathResults);
-      continue;
-    }
-
-    if (!fileStat.isFile()) {
-      continue;
-    }
-
-    if (!filter(subPath)) {
-      continue;
-    }
-
-    results.push(subPath);
-  }
-
-  return results;
+  const entries = await readdir(basePath, { recursive: true, withFileTypes: true });
+  return entries
+    .filter(entry => entry.isFile())
+    .map(entry => path.resolve(entry.parentPath, entry.name))
+    .filter(filter);
 }
 
 export function executeCmd(logger: ILogger, verbose: boolean, cwd: string, cmd: string, args: string[]) : Promise<void> {
