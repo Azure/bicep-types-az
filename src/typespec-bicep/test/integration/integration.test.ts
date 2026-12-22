@@ -147,6 +147,13 @@ describe("regression fixes", () => {
     await rm(outputDir, { recursive: true, force: true });
   });
 
+  it("does not use a child PUT as the parent request model on a subscription list route", () => {
+    const vault = getResource("Test.Regressions/vaults@2024-01-01");
+    const body = getObject(vault.body, "vault body");
+    expect(body.properties.location.flags).toBe(ObjectTypePropertyFlags.Required);
+    expect(body.properties.certificate).toBeUndefined();
+  });
+
   it("isolates cross-provider HTTP resource metadata with matching collection names", () => {
     const jobs = getResource("Test.Regressions/jobs@2024-01-01");
     expect(jobs.readableScopes).toBe(ScopeType.ResourceGroup);

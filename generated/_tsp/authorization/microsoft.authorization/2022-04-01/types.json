@@ -1,0 +1,511 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/providerOperations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-04-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/providerOperations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provider display name."
+      },
+      "resourceTypes": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 2,
+        "description": "The provider resource types"
+      },
+      "operations": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 2,
+        "description": "The provider operations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceType",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource type name."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource type display name."
+      },
+      "operations": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "The resource type operations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProviderOperation",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The operation name."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The operation display name."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The operation description."
+      },
+      "origin": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The operation origin."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/6"
+        },
+        "flags": 0,
+        "description": "The operation properties."
+      },
+      "isDataAction": {
+        "type": {
+          "$ref": "#/7"
+        },
+        "flags": 0,
+        "description": "The dataAction flag to specify the operation type."
+      }
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/5"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/4"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/5"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/providerOperations@2022-04-01",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 1,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleAssignments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-04-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleAssignments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/13"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 1,
+        "description": "Role assignment properties."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 2,
+        "description": "The role assignment scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 1,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 1,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "Description of role assignment"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently the only accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 2,
+        "description": "Time it was created"
+      },
+      "updatedOn": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 2,
+        "description": "Time it was updated"
+      },
+      "createdBy": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 2,
+        "description": "Id of the user who created the assignment"
+      },
+      "updatedBy": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 2,
+        "description": "Id of the user who updated the assignment"
+      },
+      "delegatedManagedIdentityResourceId": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "Id of the delegated managed identity resource"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AgentUser"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AgentServicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/12"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/12"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/12"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleAssignments@2022-04-01",
+    "body": {
+      "$ref": "#/15"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  }
+]

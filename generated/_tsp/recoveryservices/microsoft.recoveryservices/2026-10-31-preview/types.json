@@ -266,13 +266,6 @@
         "flags": 10,
         "description": "The resource api version"
       },
-      "properties": {
-        "type": {
-          "$ref": "#/22"
-        },
-        "flags": 0,
-        "description": "Raw certificate data."
-      },
       "systemData": {
         "type": {
           "$ref": "#/4"
@@ -282,59 +275,60 @@
       },
       "tags": {
         "type": {
-          "$ref": "#/180"
+          "$ref": "#/22"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Resource tags."
       },
       "location": {
         "type": {
           "$ref": "#/0"
         },
-        "flags": 2,
+        "flags": 1,
         "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Properties of the vault."
       },
       "identity": {
         "type": {
-          "$ref": "#/181"
+          "$ref": "#/175"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Identity for the resource."
       },
       "sku": {
         "type": {
-          "$ref": "#/189"
+          "$ref": "#/183"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Identifies the unique system identifier for each Azure resource."
       },
       "etag": {
         "type": {
           "$ref": "#/0"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "etag for the resource."
       }
     }
   },
   {
     "$type": "ObjectType",
-    "name": "RawCertificateDataOrVaultProperties",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VaultProperties",
     "properties": {
-      "authType": {
-        "type": {
-          "$ref": "#/28"
-        },
-        "flags": 4,
-        "description": "Specifies the authentication type."
-      },
-      "certificate": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 4,
-        "description": "The base64 encoded certificate raw data string"
-      },
       "provisioningState": {
         "type": {
           "$ref": "#/0"
@@ -344,174 +338,131 @@
       },
       "upgradeDetails": {
         "type": {
-          "$ref": "#/29"
+          "$ref": "#/24"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Details for upgrading vault."
       },
       "privateEndpointConnections": {
         "type": {
-          "$ref": "#/57"
+          "$ref": "#/52"
         },
         "flags": 2,
         "description": "List of private endpoint connection."
       },
       "privateEndpointStateForBackup": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/55"
         },
         "flags": 2,
         "description": "Private endpoint state for backup."
       },
       "privateEndpointStateForSiteRecovery": {
         "type": {
-          "$ref": "#/63"
+          "$ref": "#/58"
         },
         "flags": 2,
         "description": "Private endpoint state for site recovery."
       },
       "encryption": {
         "type": {
-          "$ref": "#/64"
+          "$ref": "#/59"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Customer Managed Key details of the resource."
       },
       "moveDetails": {
         "type": {
-          "$ref": "#/71"
+          "$ref": "#/66"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "The details of the latest move operation performed on the Azure Resource"
       },
       "moveState": {
         "type": {
-          "$ref": "#/82"
+          "$ref": "#/77"
         },
         "flags": 2,
         "description": "The State of the Resource after the move operation"
       },
       "backupStorageVersion": {
         "type": {
-          "$ref": "#/86"
+          "$ref": "#/81"
         },
         "flags": 2,
         "description": "Backup storage version"
       },
       "publicNetworkAccess": {
         "type": {
-          "$ref": "#/89"
+          "$ref": "#/84"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "property to enable or disable resource provider inbound network traffic from public clients"
       },
       "monitoringSettings": {
         "type": {
-          "$ref": "#/90"
+          "$ref": "#/85"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Monitoring Settings of the vault"
       },
       "costManagementSettings": {
         "type": {
-          "$ref": "#/108"
+          "$ref": "#/103"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Cost Management Settings of the vault"
       },
       "restoreSettings": {
         "type": {
-          "$ref": "#/113"
+          "$ref": "#/108"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Restore Settings of the vault"
       },
       "redundancySettings": {
         "type": {
-          "$ref": "#/119"
+          "$ref": "#/114"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "The redundancy Settings of a Vault"
       },
       "securitySettings": {
         "type": {
-          "$ref": "#/128"
+          "$ref": "#/123"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Security Settings of the vault"
       },
       "secureScore": {
         "type": {
-          "$ref": "#/168"
+          "$ref": "#/163"
         },
         "flags": 2,
         "description": "Secure Score of Recovery Services Vault"
       },
       "bcdrSecurityLevel": {
         "type": {
-          "$ref": "#/173"
+          "$ref": "#/168"
         },
         "flags": 2,
         "description": "Security levels of Recovery Services Vault for business continuity and disaster recovery"
       },
       "resourceGuardOperationRequests": {
         "type": {
-          "$ref": "#/174"
+          "$ref": "#/169"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "ResourceGuardOperationRequests on which LAC check will be performed"
       },
       "regionOfChoiceSettings": {
         "type": {
-          "$ref": "#/175"
+          "$ref": "#/170"
         },
-        "flags": 2,
+        "flags": 0,
         "description": "Region of choice settings for this vault."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Invalid"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ACS"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "AAD"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "AccessControlService"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "AzureActiveDirectory"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/0"
-      },
-      {
-        "$ref": "#/23"
-      },
-      {
-        "$ref": "#/24"
-      },
-      {
-        "$ref": "#/25"
-      },
-      {
-        "$ref": "#/26"
-      },
-      {
-        "$ref": "#/27"
-      }
-    ]
   },
   {
     "$type": "ObjectType",
@@ -547,7 +498,7 @@
       },
       "status": {
         "type": {
-          "$ref": "#/34"
+          "$ref": "#/29"
         },
         "flags": 2,
         "description": "Status of the vault upgrade operation."
@@ -561,7 +512,7 @@
       },
       "triggerType": {
         "type": {
-          "$ref": "#/37"
+          "$ref": "#/32"
         },
         "flags": 2,
         "description": "The way the vault upgrade was triggered."
@@ -605,16 +556,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/30"
+        "$ref": "#/25"
       },
       {
-        "$ref": "#/31"
+        "$ref": "#/26"
       },
       {
-        "$ref": "#/32"
+        "$ref": "#/27"
       },
       {
-        "$ref": "#/33"
+        "$ref": "#/28"
       }
     ]
   },
@@ -633,10 +584,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/35"
+        "$ref": "#/30"
       },
       {
-        "$ref": "#/36"
+        "$ref": "#/31"
       }
     ]
   },
@@ -653,7 +604,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/39"
+          "$ref": "#/34"
         },
         "flags": 2,
         "description": "Private Endpoint Connection Response Properties."
@@ -687,28 +638,28 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/44"
+          "$ref": "#/39"
         },
         "flags": 2,
         "description": "Gets or sets provisioning state of the private endpoint connection."
       },
       "privateEndpoint": {
         "type": {
-          "$ref": "#/45"
+          "$ref": "#/40"
         },
         "flags": 2,
         "description": "The Private Endpoint network resource that is linked to the Private Endpoint connection."
       },
       "privateLinkServiceConnectionState": {
         "type": {
-          "$ref": "#/46"
+          "$ref": "#/41"
         },
         "flags": 2,
         "description": "Gets or sets private link service connection state."
       },
       "groupIds": {
         "type": {
-          "$ref": "#/56"
+          "$ref": "#/51"
         },
         "flags": 0,
         "description": "Group Ids for the Private Endpoint"
@@ -738,16 +689,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/40"
+        "$ref": "#/35"
       },
       {
-        "$ref": "#/41"
+        "$ref": "#/36"
       },
       {
-        "$ref": "#/42"
+        "$ref": "#/37"
       },
       {
-        "$ref": "#/43"
+        "$ref": "#/38"
       }
     ]
   },
@@ -770,7 +721,7 @@
     "properties": {
       "status": {
         "type": {
-          "$ref": "#/51"
+          "$ref": "#/46"
         },
         "flags": 2,
         "description": "Gets or sets the status."
@@ -814,16 +765,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/47"
+        "$ref": "#/42"
       },
       {
-        "$ref": "#/48"
+        "$ref": "#/43"
       },
       {
-        "$ref": "#/49"
+        "$ref": "#/44"
       },
       {
-        "$ref": "#/50"
+        "$ref": "#/45"
       }
     ]
   },
@@ -846,7 +797,41 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/52"
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/50"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/33"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
       },
       {
         "$ref": "#/53"
@@ -857,18 +842,6 @@
     ]
   },
   {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/55"
-    }
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/38"
-    }
-  },
-  {
     "$type": "StringLiteralType",
     "value": "None"
   },
@@ -883,32 +856,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/58"
+        "$ref": "#/56"
       },
       {
-        "$ref": "#/59"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "None"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Enabled"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/0"
-      },
-      {
-        "$ref": "#/61"
-      },
-      {
-        "$ref": "#/62"
+        "$ref": "#/57"
       }
     ]
   },
@@ -918,21 +869,21 @@
     "properties": {
       "keyVaultProperties": {
         "type": {
-          "$ref": "#/65"
+          "$ref": "#/60"
         },
         "flags": 0,
         "description": "The properties of the Key Vault which hosts CMK"
       },
       "kekIdentity": {
         "type": {
-          "$ref": "#/66"
+          "$ref": "#/61"
         },
         "flags": 0,
         "description": "The details of the identity used for CMK"
       },
       "infrastructureEncryption": {
         "type": {
-          "$ref": "#/70"
+          "$ref": "#/65"
         },
         "flags": 0,
         "description": "Enabling/Disabling the Double Encryption state"
@@ -958,7 +909,7 @@
     "properties": {
       "useSystemAssignedIdentity": {
         "type": {
-          "$ref": "#/67"
+          "$ref": "#/62"
         },
         "flags": 0,
         "description": "Indicate that system assigned identity should be used. Mutually exclusive with 'userAssignedIdentity' field"
@@ -990,10 +941,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/68"
+        "$ref": "#/63"
       },
       {
-        "$ref": "#/69"
+        "$ref": "#/64"
       }
     ]
   },
@@ -1085,6 +1036,21 @@
         "$ref": "#/0"
       },
       {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
         "$ref": "#/72"
       },
       {
@@ -1098,21 +1064,6 @@
       },
       {
         "$ref": "#/76"
-      },
-      {
-        "$ref": "#/77"
-      },
-      {
-        "$ref": "#/78"
-      },
-      {
-        "$ref": "#/79"
-      },
-      {
-        "$ref": "#/80"
-      },
-      {
-        "$ref": "#/81"
       }
     ]
   },
@@ -1135,15 +1086,81 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/83"
+        "$ref": "#/78"
       },
       {
-        "$ref": "#/84"
+        "$ref": "#/79"
       },
       {
-        "$ref": "#/85"
+        "$ref": "#/80"
       }
     ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/82"
+      },
+      {
+        "$ref": "#/83"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MonitoringSettings",
+    "properties": {
+      "azureMonitorAlertSettings": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Settings for Azure Monitor based alerts"
+      },
+      "classicAlertSettings": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 0,
+        "description": "Settings for classic alerts"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureMonitorAlertSettings",
+    "properties": {
+      "alertsForAllJobFailures": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0
+      },
+      "alertsForAllReplicationIssues": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0
+      },
+      "alertsForAllFailoverIssues": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0
+      }
+    }
   },
   {
     "$type": "StringLiteralType",
@@ -1168,50 +1185,6 @@
     ]
   },
   {
-    "$type": "ObjectType",
-    "name": "MonitoringSettings",
-    "properties": {
-      "azureMonitorAlertSettings": {
-        "type": {
-          "$ref": "#/91"
-        },
-        "flags": 0,
-        "description": "Settings for Azure Monitor based alerts"
-      },
-      "classicAlertSettings": {
-        "type": {
-          "$ref": "#/101"
-        },
-        "flags": 0,
-        "description": "Settings for classic alerts"
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "AzureMonitorAlertSettings",
-    "properties": {
-      "alertsForAllJobFailures": {
-        "type": {
-          "$ref": "#/94"
-        },
-        "flags": 0
-      },
-      "alertsForAllReplicationIssues": {
-        "type": {
-          "$ref": "#/97"
-        },
-        "flags": 0
-      },
-      "alertsForAllFailoverIssues": {
-        "type": {
-          "$ref": "#/100"
-        },
-        "flags": 0
-      }
-    }
-  },
-  {
     "$type": "StringLiteralType",
     "value": "Enabled"
   },
@@ -1226,54 +1199,32 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/92"
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
       },
       {
         "$ref": "#/93"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Enabled"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Disabled"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/0"
       },
       {
-        "$ref": "#/95"
-      },
-      {
-        "$ref": "#/96"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Enabled"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Disabled"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/0"
-      },
-      {
-        "$ref": "#/98"
-      },
-      {
-        "$ref": "#/99"
+        "$ref": "#/94"
       }
     ]
   },
@@ -1283,13 +1234,13 @@
     "properties": {
       "alertsForCriticalOperations": {
         "type": {
-          "$ref": "#/104"
+          "$ref": "#/99"
         },
         "flags": 0
       },
       "emailNotificationsForSiteRecovery": {
         "type": {
-          "$ref": "#/107"
+          "$ref": "#/102"
         },
         "flags": 0
       }
@@ -1310,10 +1261,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/102"
+        "$ref": "#/97"
       },
       {
-        "$ref": "#/103"
+        "$ref": "#/98"
       }
     ]
   },
@@ -1332,10 +1283,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/105"
+        "$ref": "#/100"
       },
       {
-        "$ref": "#/106"
+        "$ref": "#/101"
       }
     ]
   },
@@ -1345,7 +1296,7 @@
     "properties": {
       "granularityLevel": {
         "type": {
-          "$ref": "#/112"
+          "$ref": "#/107"
         },
         "flags": 0,
         "description": "Settings for granularity level"
@@ -1371,13 +1322,13 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/109"
+        "$ref": "#/104"
       },
       {
-        "$ref": "#/110"
+        "$ref": "#/105"
       },
       {
-        "$ref": "#/111"
+        "$ref": "#/106"
       }
     ]
   },
@@ -1387,7 +1338,7 @@
     "properties": {
       "crossSubscriptionRestoreSettings": {
         "type": {
-          "$ref": "#/114"
+          "$ref": "#/109"
         },
         "flags": 0,
         "description": "Settings for CrossSubscriptionRestore"
@@ -1400,7 +1351,7 @@
     "properties": {
       "crossSubscriptionRestoreState": {
         "type": {
-          "$ref": "#/118"
+          "$ref": "#/113"
         },
         "flags": 0
       }
@@ -1425,13 +1376,13 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/115"
+        "$ref": "#/110"
       },
       {
-        "$ref": "#/116"
+        "$ref": "#/111"
       },
       {
-        "$ref": "#/117"
+        "$ref": "#/112"
       }
     ]
   },
@@ -1441,14 +1392,14 @@
     "properties": {
       "standardTierStorageRedundancy": {
         "type": {
-          "$ref": "#/124"
+          "$ref": "#/119"
         },
         "flags": 0,
         "description": "The storage redundancy setting of a vault"
       },
       "crossRegionRestore": {
         "type": {
-          "$ref": "#/127"
+          "$ref": "#/122"
         },
         "flags": 0,
         "description": "Flag to show if Cross Region Restore is enabled on the Vault or not"
@@ -1478,16 +1429,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/120"
+        "$ref": "#/115"
       },
       {
-        "$ref": "#/121"
+        "$ref": "#/116"
       },
       {
-        "$ref": "#/122"
+        "$ref": "#/117"
       },
       {
-        "$ref": "#/123"
+        "$ref": "#/118"
       }
     ]
   },
@@ -1506,10 +1457,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/125"
+        "$ref": "#/120"
       },
       {
-        "$ref": "#/126"
+        "$ref": "#/121"
       }
     ]
   },
@@ -1519,28 +1470,28 @@
     "properties": {
       "immutabilitySettings": {
         "type": {
-          "$ref": "#/129"
+          "$ref": "#/124"
         },
         "flags": 0,
         "description": "Immutability Settings of a vault"
       },
       "softDeleteSettings": {
         "type": {
-          "$ref": "#/139"
+          "$ref": "#/134"
         },
         "flags": 0,
         "description": "Soft delete Settings of a vault"
       },
       "multiUserAuthorization": {
         "type": {
-          "$ref": "#/154"
+          "$ref": "#/149"
         },
         "flags": 2,
         "description": "MUA Settings of a vault"
       },
       "sourceScanConfiguration": {
         "type": {
-          "$ref": "#/155"
+          "$ref": "#/150"
         },
         "flags": 0,
         "description": "Source scan configuration of vault"
@@ -1553,13 +1504,13 @@
     "properties": {
       "state": {
         "type": {
-          "$ref": "#/133"
+          "$ref": "#/128"
         },
         "flags": 0
       },
       "configuration": {
         "type": {
-          "$ref": "#/134"
+          "$ref": "#/129"
         },
         "flags": 0,
         "description": "Immutability configuration of the vault — selects whether immutability is\ninherited from the backup policy (AsPerPolicy) or fixed for a specific\nduration (TimeBased)."
@@ -1585,13 +1536,13 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/130"
+        "$ref": "#/125"
       },
       {
-        "$ref": "#/131"
+        "$ref": "#/126"
       },
       {
-        "$ref": "#/132"
+        "$ref": "#/127"
       }
     ]
   },
@@ -1601,14 +1552,14 @@
     "properties": {
       "type": {
         "type": {
-          "$ref": "#/137"
+          "$ref": "#/132"
         },
         "flags": 0,
         "description": "Immutability type. 'AsPerPolicy' inherits duration from backup policy; 'TimeBased' requires explicit durationInDays."
       },
       "durationInDays": {
         "type": {
-          "$ref": "#/138"
+          "$ref": "#/133"
         },
         "flags": 0,
         "description": "Duration in days. Required when type is TimeBased, omitted when AsPerPolicy."
@@ -1630,10 +1581,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/135"
+        "$ref": "#/130"
       },
       {
-        "$ref": "#/136"
+        "$ref": "#/131"
       }
     ]
   },
@@ -1648,20 +1599,20 @@
     "properties": {
       "softDeleteState": {
         "type": {
-          "$ref": "#/144"
+          "$ref": "#/139"
         },
         "flags": 0
       },
       "softDeleteRetentionPeriodInDays": {
         "type": {
-          "$ref": "#/145"
+          "$ref": "#/140"
         },
         "flags": 0,
         "description": "Soft delete retention period in days"
       },
       "enhancedSecurityState": {
         "type": {
-          "$ref": "#/150"
+          "$ref": "#/145"
         },
         "flags": 0
       }
@@ -1690,16 +1641,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/140"
+        "$ref": "#/135"
       },
       {
-        "$ref": "#/141"
+        "$ref": "#/136"
       },
       {
-        "$ref": "#/142"
+        "$ref": "#/137"
       },
       {
-        "$ref": "#/143"
+        "$ref": "#/138"
       }
     ]
   },
@@ -1729,6 +1680,38 @@
         "$ref": "#/0"
       },
       {
+        "$ref": "#/141"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
         "$ref": "#/146"
       },
       {
@@ -1736,11 +1719,27 @@
       },
       {
         "$ref": "#/148"
-      },
-      {
-        "$ref": "#/149"
       }
     ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SourceScanConfiguration",
+    "properties": {
+      "state": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0
+      },
+      "sourceScanIdentity": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 0,
+        "description": "Identity details to be used for an operation"
+      }
+    }
   },
   {
     "$type": "StringLiteralType",
@@ -1773,59 +1772,11 @@
   },
   {
     "$type": "ObjectType",
-    "name": "SourceScanConfiguration",
-    "properties": {
-      "state": {
-        "type": {
-          "$ref": "#/159"
-        },
-        "flags": 0
-      },
-      "sourceScanIdentity": {
-        "type": {
-          "$ref": "#/160"
-        },
-        "flags": 0,
-        "description": "Identity details to be used for an operation"
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Invalid"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Enabled"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Disabled"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/0"
-      },
-      {
-        "$ref": "#/156"
-      },
-      {
-        "$ref": "#/157"
-      },
-      {
-        "$ref": "#/158"
-      }
-    ]
-  },
-  {
-    "$type": "ObjectType",
     "name": "AssociatedIdentity",
     "properties": {
       "operationIdentityType": {
         "type": {
-          "$ref": "#/163"
+          "$ref": "#/158"
         },
         "flags": 0,
         "description": "Identity type that should be used for an operation."
@@ -1854,10 +1805,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/161"
+        "$ref": "#/156"
       },
       {
-        "$ref": "#/162"
+        "$ref": "#/157"
       }
     ]
   },
@@ -1884,16 +1835,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/164"
+        "$ref": "#/159"
       },
       {
-        "$ref": "#/165"
+        "$ref": "#/160"
       },
       {
-        "$ref": "#/166"
+        "$ref": "#/161"
       },
       {
-        "$ref": "#/167"
+        "$ref": "#/162"
       }
     ]
   },
@@ -1920,16 +1871,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/169"
+        "$ref": "#/164"
       },
       {
-        "$ref": "#/170"
+        "$ref": "#/165"
       },
       {
-        "$ref": "#/171"
+        "$ref": "#/166"
       },
       {
-        "$ref": "#/172"
+        "$ref": "#/167"
       }
     ]
   },
@@ -1945,7 +1896,7 @@
     "properties": {
       "status": {
         "type": {
-          "$ref": "#/179"
+          "$ref": "#/174"
         },
         "flags": 0,
         "description": "The status of region of choice settings - Enabled or Disabled."
@@ -1971,23 +1922,15 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/176"
+        "$ref": "#/171"
       },
       {
-        "$ref": "#/177"
+        "$ref": "#/172"
       },
       {
-        "$ref": "#/178"
+        "$ref": "#/173"
       }
     ]
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Record",
-    "properties": {},
-    "additionalProperties": {
-      "$ref": "#/0"
-    }
   },
   {
     "$type": "ObjectType",
@@ -2009,14 +1952,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/186"
+          "$ref": "#/180"
         },
         "flags": 1,
         "description": "The type of managed identity used. The type 'SystemAssigned, UserAssigned' includes both an implicitly created identity and a set of user-assigned identities. The type 'None' will remove any identities."
       },
       "userAssignedIdentities": {
         "type": {
-          "$ref": "#/187"
+          "$ref": "#/181"
         },
         "flags": 0,
         "description": "The list of user-assigned identities associated with the resource. The user-assigned identity dictionary keys will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}'."
@@ -2046,16 +1989,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/182"
+        "$ref": "#/176"
       },
       {
-        "$ref": "#/183"
+        "$ref": "#/177"
       },
       {
-        "$ref": "#/184"
+        "$ref": "#/178"
       },
       {
-        "$ref": "#/185"
+        "$ref": "#/179"
       }
     ]
   },
@@ -2064,7 +2007,7 @@
     "name": "TypeSpec.Record",
     "properties": {},
     "additionalProperties": {
-      "$ref": "#/188"
+      "$ref": "#/182"
     }
   },
   {
@@ -2093,7 +2036,7 @@
     "properties": {
       "name": {
         "type": {
-          "$ref": "#/192"
+          "$ref": "#/186"
         },
         "flags": 1,
         "description": "Name of SKU is RS0 (Recovery Services 0th version) and the tier is standard tier. They do not have affect on backend storage redundancy or any other vault settings. To manage storage redundancy, use the backupstorageconfig"
@@ -2143,10 +2086,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/190"
+        "$ref": "#/184"
       },
       {
-        "$ref": "#/191"
+        "$ref": "#/185"
       }
     ]
   },
@@ -2174,6 +2117,102 @@
   {
     "$type": "ObjectType",
     "name": "Microsoft.RecoveryServices/locations/deletedVaults",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/190"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DeletedVaultProperties",
+    "properties": {
+      "vaultId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "ARM Id of the Vault which was deleted."
+      },
+      "vaultDeletionTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Time in UTC at which the Vault was deleted."
+      },
+      "purgeAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Time in UTC at which the DeletedVault will be purged."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.RecoveryServices/locations/deletedVaults@2026-10-31-preview",
+    "body": {
+      "$ref": "#/191"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "vaultExtendedInfo"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.RecoveryServices/vaults/extendedInformation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-10-31-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.RecoveryServices/vaults/extendedInformation",
     "properties": {
       "id": {
         "type": {
@@ -2213,102 +2252,6 @@
       "properties": {
         "type": {
           "$ref": "#/198"
-        },
-        "flags": 2,
-        "description": "The resource-specific properties for this resource."
-      }
-    }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "DeletedVaultProperties",
-    "properties": {
-      "vaultId": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "ARM Id of the Vault which was deleted."
-      },
-      "vaultDeletionTime": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "Time in UTC at which the Vault was deleted."
-      },
-      "purgeAt": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 2,
-        "description": "Time in UTC at which the DeletedVault will be purged."
-      }
-    }
-  },
-  {
-    "$type": "ResourceType",
-    "name": "Microsoft.RecoveryServices/locations/deletedVaults@2026-10-31-preview",
-    "body": {
-      "$ref": "#/197"
-    },
-    "readableScopes": 4,
-    "writableScopes": 0
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "vaultExtendedInfo"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Microsoft.RecoveryServices/vaults/extendedInformation"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "2026-10-31-preview"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "Microsoft.RecoveryServices/vaults/extendedInformation",
-    "properties": {
-      "id": {
-        "type": {
-          "$ref": "#/0"
-        },
-        "flags": 10,
-        "description": "The resource id"
-      },
-      "name": {
-        "type": {
-          "$ref": "#/200"
-        },
-        "flags": 9,
-        "description": "The resource name"
-      },
-      "type": {
-        "type": {
-          "$ref": "#/201"
-        },
-        "flags": 10,
-        "description": "The resource type"
-      },
-      "apiVersion": {
-        "type": {
-          "$ref": "#/202"
-        },
-        "flags": 10,
-        "description": "The resource api version"
-      },
-      "systemData": {
-        "type": {
-          "$ref": "#/4"
-        },
-        "flags": 2,
-        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
-      },
-      "properties": {
-        "type": {
-          "$ref": "#/204"
         },
         "flags": 0,
         "description": "Vault extended information."
@@ -2360,7 +2303,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.RecoveryServices/vaults/extendedInformation@2026-10-31-preview",
     "body": {
-      "$ref": "#/203"
+      "$ref": "#/197"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -2393,21 +2336,21 @@
       },
       "type": {
         "type": {
-          "$ref": "#/206"
+          "$ref": "#/200"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/207"
+          "$ref": "#/201"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/209"
+          "$ref": "#/203"
         },
         "flags": 0,
         "description": "Raw certificate data."
@@ -2420,7 +2363,7 @@
     "properties": {
       "authType": {
         "type": {
-          "$ref": "#/215"
+          "$ref": "#/209"
         },
         "flags": 0,
         "description": "Specifies the authentication type."
@@ -2448,7 +2391,7 @@
       },
       "resourceId": {
         "type": {
-          "$ref": "#/145"
+          "$ref": "#/140"
         },
         "flags": 2,
         "description": "Resource ID of the vault."
@@ -2510,19 +2453,19 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/210"
+        "$ref": "#/204"
       },
       {
-        "$ref": "#/211"
+        "$ref": "#/205"
       },
       {
-        "$ref": "#/212"
+        "$ref": "#/206"
       },
       {
-        "$ref": "#/213"
+        "$ref": "#/207"
       },
       {
-        "$ref": "#/214"
+        "$ref": "#/208"
       }
     ]
   },
@@ -2530,7 +2473,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.RecoveryServices/vaults/certificates@2026-10-31-preview",
     "body": {
-      "$ref": "#/208"
+      "$ref": "#/202"
     },
     "readableScopes": 0,
     "writableScopes": 8
@@ -2541,7 +2484,7 @@
     "properties": {
       "properties": {
         "type": {
-          "$ref": "#/218"
+          "$ref": "#/212"
         },
         "flags": 1,
         "description": "Undelete input properties."
@@ -2595,7 +2538,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/198"
+          "$ref": "#/192"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -2608,10 +2551,10 @@
     "resourceType": "Microsoft.RecoveryServices/locations/deletedVaults",
     "apiVersion": "2026-10-31-preview",
     "output": {
-      "$ref": "#/219"
+      "$ref": "#/213"
     },
     "input": {
-      "$ref": "#/217"
+      "$ref": "#/211"
     }
   },
   {
@@ -2640,7 +2583,7 @@
     "properties": {
       "nameAvailable": {
         "type": {
-          "$ref": "#/67"
+          "$ref": "#/62"
         },
         "flags": 0
       },
@@ -2664,10 +2607,10 @@
     "resourceType": "Microsoft.RecoveryServices/locations",
     "apiVersion": "2026-10-31-preview",
     "output": {
-      "$ref": "#/222"
+      "$ref": "#/216"
     },
     "input": {
-      "$ref": "#/221"
+      "$ref": "#/215"
     }
   },
   {
@@ -2683,7 +2626,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/225"
+          "$ref": "#/219"
         },
         "flags": 0,
         "description": "Capabilities information"
@@ -2696,7 +2639,7 @@
     "properties": {
       "dnsZones": {
         "type": {
-          "$ref": "#/231"
+          "$ref": "#/225"
         },
         "flags": 0
       }
@@ -2708,7 +2651,7 @@
     "properties": {
       "subResource": {
         "type": {
-          "$ref": "#/230"
+          "$ref": "#/224"
         },
         "flags": 0,
         "description": "Subresource type for vault AzureBackup, AzureBackup_secondary or AzureSiteRecovery"
@@ -2734,20 +2677,20 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/227"
+        "$ref": "#/221"
       },
       {
-        "$ref": "#/228"
+        "$ref": "#/222"
       },
       {
-        "$ref": "#/229"
+        "$ref": "#/223"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/226"
+      "$ref": "#/220"
     }
   },
   {
@@ -2763,7 +2706,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/233"
+          "$ref": "#/227"
         },
         "flags": 0,
         "description": "Capabilities properties in response"
@@ -2776,7 +2719,7 @@
     "properties": {
       "dnsZones": {
         "type": {
-          "$ref": "#/240"
+          "$ref": "#/234"
         },
         "flags": 0
       }
@@ -2788,14 +2731,14 @@
     "properties": {
       "subResource": {
         "type": {
-          "$ref": "#/238"
+          "$ref": "#/232"
         },
         "flags": 0,
         "description": "Subresource type for vault AzureBackup, AzureBackup_secondary or AzureSiteRecovery"
       },
       "requiredZoneNames": {
         "type": {
-          "$ref": "#/239"
+          "$ref": "#/233"
         },
         "flags": 0,
         "description": "The private link resource Private link DNS zone names."
@@ -2821,13 +2764,13 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/235"
+        "$ref": "#/229"
       },
       {
-        "$ref": "#/236"
+        "$ref": "#/230"
       },
       {
-        "$ref": "#/237"
+        "$ref": "#/231"
       }
     ]
   },
@@ -2840,7 +2783,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/234"
+      "$ref": "#/228"
     }
   },
   {
@@ -2849,10 +2792,10 @@
     "resourceType": "Microsoft.RecoveryServices/locations",
     "apiVersion": "2026-10-31-preview",
     "output": {
-      "$ref": "#/232"
+      "$ref": "#/226"
     },
     "input": {
-      "$ref": "#/224"
+      "$ref": "#/218"
     }
   }
 ]

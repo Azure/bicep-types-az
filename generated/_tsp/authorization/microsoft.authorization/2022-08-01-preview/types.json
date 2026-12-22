@@ -1,0 +1,1133 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementAlertDefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-08-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementAlertDefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 2,
+        "description": "Alert definition properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertDefinitionProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert display name."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert scope."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert description."
+      },
+      "severityLevel": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 2,
+        "description": "Severity level of the alert."
+      },
+      "securityImpact": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Security impact of the alert."
+      },
+      "mitigationSteps": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The methods to mitigate the alert."
+      },
+      "howToPrevent": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The ways to prevent the alert."
+      },
+      "isRemediatable": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 2,
+        "description": "True if the alert can be remediated; false, otherwise."
+      },
+      "isConfigurable": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 2,
+        "description": "True if the alert configuration can be configured; false, otherwise."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Low"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Medium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "High"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/16"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementAlertDefinitions@2022-08-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementAlertConfigurations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-08-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementAlertConfigurations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "Alert configuration properties."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AlertConfigurationProperties",
+    "discriminator": "alertConfigurationType",
+    "baseProperties": {
+      "alertDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert definition ID."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert scope."
+      },
+      "isEnabled": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "True if the alert is enabled, false will disable the scanning for the specific alert."
+      },
+      "alertDefinition": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The alert definition."
+      }
+    },
+    "elements": {
+      "AzureRolesAssignedOutsidePimAlertConfiguration": {
+        "$ref": "#/27"
+      },
+      "DuplicateRoleCreatedAlertConfiguration": {
+        "$ref": "#/30"
+      },
+      "TooManyOwnersAssignedToResourceAlertConfiguration": {
+        "$ref": "#/33"
+      },
+      "TooManyPermanentOwnersAssignedToResourceAlertConfiguration": {
+        "$ref": "#/37"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertDefinition",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Alert definition properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureRolesAssignedOutsidePimAlertConfigurationProperties",
+    "properties": {
+      "alertConfigurationType": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 1,
+        "description": "The alert configuration type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureRolesAssignedOutsidePimAlertConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureRolesAssignedOutsidePimAlertConfiguration"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DuplicateRoleCreatedAlertConfigurationProperties",
+    "properties": {
+      "alertConfigurationType": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 1,
+        "description": "The alert configuration type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DuplicateRoleCreatedAlertConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DuplicateRoleCreatedAlertConfiguration"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TooManyOwnersAssignedToResourceAlertConfigurationProperties",
+    "properties": {
+      "thresholdNumberOfOwners": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The threshold number of owners."
+      },
+      "thresholdPercentageOfOwnersOutOfAllRoleMembers": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The threshold percentage of owners out of all role members."
+      },
+      "alertConfigurationType": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 1,
+        "description": "The alert configuration type."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyOwnersAssignedToResourceAlertConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyOwnersAssignedToResourceAlertConfiguration"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TooManyPermanentOwnersAssignedToResourceAlertConfigurationProperties",
+    "properties": {
+      "thresholdNumberOfPermanentOwners": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The threshold number of permanent owners."
+      },
+      "thresholdPercentageOfPermanentOwnersOutOfAllOwners": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The threshold percentage of permanent owners out of all owners."
+      },
+      "alertConfigurationType": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 1,
+        "description": "The alert configuration type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyPermanentOwnersAssignedToResourceAlertConfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyPermanentOwnersAssignedToResourceAlertConfiguration"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementAlertConfigurations@2022-08-01-preview",
+    "body": {
+      "$ref": "#/24"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementAlerts/alertIncidents"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-08-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementAlerts/alertIncidents",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "Alert incident properties."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AlertIncidentProperties",
+    "discriminator": "alertIncidentType",
+    "baseProperties": {},
+    "elements": {
+      "AzureRolesAssignedOutsidePimAlertIncident": {
+        "$ref": "#/45"
+      },
+      "DuplicateRoleCreatedAlertIncident": {
+        "$ref": "#/48"
+      },
+      "TooManyOwnersAssignedToResourceAlertIncident": {
+        "$ref": "#/51"
+      },
+      "TooManyPermanentOwnersAssignedToResourceAlertIncident": {
+        "$ref": "#/54"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureRolesAssignedOutsidePimAlertIncidentProperties",
+    "properties": {
+      "assigneeDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee display name."
+      },
+      "assigneeUserPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee user principal name."
+      },
+      "assigneeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee ID."
+      },
+      "roleDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role display name."
+      },
+      "roleTemplateId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role template ID."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role definition ID."
+      },
+      "assignmentActivatedDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The date the assignment was activated."
+      },
+      "requestorId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The requestor ID."
+      },
+      "requestorDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The requestor display name."
+      },
+      "requestorUserPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The requestor user principal name."
+      },
+      "alertIncidentType": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 1,
+        "description": "The alert incident type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureRolesAssignedOutsidePimAlertIncident"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureRolesAssignedOutsidePimAlertIncident"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DuplicateRoleCreatedAlertIncidentProperties",
+    "properties": {
+      "roleName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role name."
+      },
+      "duplicateRoles": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The duplicate roles."
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The reason for the incident."
+      },
+      "alertIncidentType": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 1,
+        "description": "The alert incident type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DuplicateRoleCreatedAlertIncident"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DuplicateRoleCreatedAlertIncident"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TooManyOwnersAssignedToResourceAlertIncidentProperties",
+    "properties": {
+      "assigneeName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee name."
+      },
+      "assigneeType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee type."
+      },
+      "alertIncidentType": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 1,
+        "description": "The alert incident type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyOwnersAssignedToResourceAlertIncident"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyOwnersAssignedToResourceAlertIncident"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TooManyPermanentOwnersAssignedToResourceAlertIncidentProperties",
+    "properties": {
+      "assigneeName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee name."
+      },
+      "assigneeType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The assignee type."
+      },
+      "alertIncidentType": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "The alert incident type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyPermanentOwnersAssignedToResourceAlertIncident"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TooManyPermanentOwnersAssignedToResourceAlertIncident"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementAlerts/alertIncidents@2022-08-01-preview",
+    "body": {
+      "$ref": "#/43"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementAlerts"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-08-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementAlerts",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 2,
+        "description": "Alert properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The alert scope."
+      },
+      "isActive": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "False by default; true if the alert is active."
+      },
+      "incidentCount": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 2,
+        "description": "The number of generated incidents of the alert."
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The date time when the alert configuration was updated or new incidents were generated."
+      },
+      "lastScannedDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The date time when the alert was last scanned."
+      },
+      "alertDefinition": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The alert definition."
+      },
+      "alertIncidents": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 2,
+        "description": "The alert incidents."
+      },
+      "alertConfiguration": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 2,
+        "description": "The alert configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertIncident",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Alert incident properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/62"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "Alert configuration properties."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementAlerts@2022-08-01-preview",
+    "body": {
+      "$ref": "#/60"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "remediate",
+    "resourceType": "Microsoft.Authorization/roleManagementAlerts/alertIncidents",
+    "apiVersion": "2022-08-01-preview",
+    "output": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertOperationResult",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The id of the alert operation."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The status of the alert operation."
+      },
+      "statusDetail": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The status detail of the alert operation."
+      },
+      "createdDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The created date of the alert operation."
+      },
+      "lastActionDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last action date of the alert operation."
+      },
+      "resourceLocation": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The location of the alert associated with the operation."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "refresh",
+    "resourceType": "Microsoft.Authorization/roleManagementAlerts",
+    "apiVersion": "2022-08-01-preview",
+    "output": {
+      "$ref": "#/68"
+    }
+  }
+]

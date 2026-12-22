@@ -144,6 +144,43 @@ model CustomAliasResource extends Azure.ResourceManager.Foundations.ProxyResourc
 
 interface Operations extends Azure.ResourceManager.Operations {}
 
+model Vault is TrackedResource<VaultProperties> {
+  ...ResourceNameParameter<Vault, KeyName = "vaultName", SegmentName = "vaults">;
+}
+
+model VaultProperties {
+  enabled?: boolean;
+}
+
+model CertificateRequest {
+  certificate: string;
+}
+
+@armResourceOperations
+interface VaultOps extends Azure.ResourceManager.Legacy.LegacyOperations<
+  {
+    ...ApiVersionParameter,
+    ...SubscriptionIdParameter,
+    ...ResourceGroupParameter,
+    ...Azure.ResourceManager.Legacy.Provider,
+  },
+  KeysOf<ResourceNameParameter<Vault, KeyName = "vaultName", SegmentName = "vaults">>
+> {}
+
+@armResourceOperations
+interface Vaults {
+  listBySubscription is ArmListBySubscription<Vault>;
+  get is VaultOps.Read<Vault>;
+  createOrUpdate is VaultOps.CreateOrUpdateAsync<Vault>;
+  upload is Azure.ResourceManager.Legacy.CreateOrUpdateSync<
+    Vault,
+    CertificateRequest,
+    Parameters = {
+      @path @segment("certificates") certificateName: string;
+    }
+  >;
+}
+
 @armResourceOperations
 interface Jobs {
   // Public GET-only on Test.Regressions/jobs; must NOT inherit writable scope or body from Test.OtherProvider/jobs.

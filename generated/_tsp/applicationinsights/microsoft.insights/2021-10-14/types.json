@@ -1,0 +1,27 @@
+[
+  {
+    "$type": "ObjectType",
+    "name": "LiveTokenResponse",
+    "properties": {
+      "liveToken": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 2,
+        "description": "JWT token for accessing live metrics stream data."
+      }
+    }
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generatelivetoken",
+    "resourceType": "Microsoft.Insights",
+    "apiVersion": "2021-10-14",
+    "output": {
+      "$ref": "#/0"
+    }
+  }
+]

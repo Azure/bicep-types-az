@@ -13,6 +13,7 @@ import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown 
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
 import { readTypesJsonForIndex } from '../index/readTypesForIndex';
+import { legacyFallbacks, selectLegacyFallbacks } from '../index/legacyFallback';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
 import { TypeSpecOutputStaging } from '../typeSpecOutput';
 
@@ -280,9 +281,13 @@ async function buildTypeIndex(logger: ILogger, baseDir: string) {
     };
   });
 
-  const preliminaryIndex = await buildIndex(typeFiles, () => undefined);
+  // Standalone --out-dir runs may contain only a subset of the checked-in legacy files.
+  const approvals = baseDir === defaultOutDir ? legacyFallbacks : Object.fromEntries(
+    Object.entries(legacyFallbacks).filter(([dir]) => existsSync(path.join(baseDir, legacyOutputFolder, dir, 'types.json'))));
+  const selectedFiles = selectLegacyFallbacks(typeFiles, approvals);
+  const preliminaryIndex = await buildIndex(selectedFiles, () => undefined);
   const { configurationType, typeFile } = await addAzExtensionConfigurationType(baseDir, preliminaryIndex.resources);
-  const indexTypeFiles = [...typeFiles, typeFile];
+  const indexTypeFiles = [...selectedFiles, typeFile];
   const settings: TypeSettings = {
     name: 'AzureResourceManager',
     version: '1.0',

@@ -41,9 +41,30 @@ function own<T>(record: Record<string, T> | undefined, key: string): T | undefin
   return record && Object.prototype.hasOwnProperty.call(record, key) ? record[key] : undefined;
 }
 
+function resourceTypeLiteral(types: BicepType[], root: TypeReference) {
+  const resource = resolve(types, root);
+  if (resource.type !== Kind.ResourceType) return undefined;
+  const body = resolve(types, resource.body);
+  const property = body.type === Kind.ObjectType ? body.properties.type :
+    body.type === Kind.DiscriminatedObjectType ? body.baseProperties.type : undefined;
+  if (!property || !(property.flags & Flags.ReadOnly)) return undefined;
+  const literal = resolve(types, property.type);
+  if (literal.type === Kind.StringLiteralType && literal.value === resource.name.split('@')[0]) {
+    return literal.value.toLowerCase();
+  }
+  return undefined;
+}
+
 export function compareTypes(before: BicepType[], oldRoot: TypeReference, after: BicepType[], newRoot: TypeReference, root: string) {
   const comparer = new TypeComparer(before, after);
   comparer.visit(oldRoot, newRoot, root, 'both');
+  // The generated read-only ARM type mirrors the case-insensitive resource identity.
+  const literal = comparer.changes.find(change =>
+    change.kind === 'fieldChanged' && change.field === 'literal' && change.path === `${root}.type`);
+  if (literal) {
+    const previous = resourceTypeLiteral(before, oldRoot);
+    if (previous && previous === resourceTypeLiteral(after, newRoot)) literal.severity = 'review';
+  }
   return comparer.changes;
 }
 
@@ -165,10 +186,14 @@ class TypeComparer {
     };
     const removed = left.filter(x => !right.some(y => equal(x, y)));
     const added = right.filter(y => !left.some(x => equal(x, y)));
-    if (removed.length === 1 && added.length === 1 &&
-      label(resolve(this.before, removed[0])) === label(resolve(this.after, added[0]))) {
-      this.visit(removed[0], added[0], path, usage);
-      return;
+    // A nullability change should not prevent comparing the underlying shapes.
+    const oldValues = removed.filter(ref => resolve(this.before, ref).type !== Kind.NullType);
+    const newValues = added.filter(ref => resolve(this.after, ref).type !== Kind.NullType);
+    if (oldValues.length === 1 && newValues.length === 1 &&
+      label(resolve(this.before, oldValues[0])) === label(resolve(this.after, newValues[0]))) {
+      this.visit(oldValues[0], newValues[0], path, usage);
+      removed.splice(removed.indexOf(oldValues[0]), 1);
+      added.splice(added.indexOf(newValues[0]), 1);
     }
     const acceptsAnyString = right.some(ref => {
       const type = resolve(this.after, ref);

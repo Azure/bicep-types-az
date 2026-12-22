@@ -274,8 +274,12 @@ function processArmResource(
         continue;
       }
 
+      // A model-wide PUT can target a child (e.g. vaults/certificates), not the parent.
       const createOperation = getWriteOperations(resourcePath.resolved?.operations.lifecycle.createOrUpdate)[0]
-        ?? (resourcePath.ownLifecycleOnly ? undefined : getWriteOperations(lifecycle.createOrUpdate)[0]);
+        ?? (resourcePath.ownLifecycleOnly ? undefined : getWriteOperations(lifecycle.createOrUpdate).find(operation => {
+          const target = getTypeSegmentsFromPath(operation.httpOperation.path);
+          return !target || target.length <= segments.length;
+        }));
       const definition: ResourceDefinition = {
         descriptor: {
           namespace,

@@ -1,0 +1,3217 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 6,
+        "description": "This read-only field specifies the status of an access review instance."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The DateTime when the review instance is scheduled to be start."
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The DateTime when the review instance is scheduled to end."
+      },
+      "reviewers": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 4,
+        "description": "This is the collection of reviewers."
+      },
+      "backupReviewers": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 4,
+        "description": "This is the collection of backup reviewers."
+      },
+      "reviewersType": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 6,
+        "description": "This field specifies the type of reviewers for a review. Usually for a review, reviewers are explicitly assigned. However, in some cases, the reviewers may not be assigned and instead be chosen dynamically. For example managers review or self review."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 2,
+        "description": "Access Review properties."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Initializing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applying"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Starting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/4"
+      },
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewReviewer",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the reviewer(user/servicePrincipal)"
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 2,
+        "description": "The identity type : user/servicePrincipal"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Self"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Managers"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewInstanceProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 2,
+        "description": "This read-only field specifies the status of an access review instance."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The DateTime when the review instance is scheduled to be start."
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The DateTime when the review instance is scheduled to end."
+      },
+      "reviewers": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "This is the collection of reviewers."
+      },
+      "backupReviewers": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "This is the collection of backup reviewers."
+      },
+      "reviewersType": {
+        "type": {
+          "$ref": "#/55"
+        },
+        "flags": 2,
+        "description": "This field specifies the type of reviewers for a review. Usually for a review, reviewers are explicitly assigned. However, in some cases, the reviewers may not be assigned and instead be chosen dynamically. For example managers review or self review."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Initializing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applying"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Starting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Self"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Managers"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances@2021-12-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/accessReviewScheduleDefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The display name for the schedule definition."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 6,
+        "description": "This read-only field specifies the status of an accessReview."
+      },
+      "descriptionForAdmins": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The description provided by the access review creator and visible to admins."
+      },
+      "descriptionForReviewers": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The description provided by the access review creator to be shown to reviewers."
+      },
+      "createdBy": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 6,
+        "description": "The user or other identity who created this review."
+      },
+      "settings": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 4,
+        "description": "Access Review Settings."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 6,
+        "description": "This is used to define what to include in scope of the review. The scope definition includes the resourceId and roleDefinitionId."
+      },
+      "reviewers": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 4,
+        "description": "This is the collection of reviewers."
+      },
+      "backupReviewers": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 4,
+        "description": "This is the collection of backup reviewers."
+      },
+      "reviewersType": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 6,
+        "description": "This field specifies the type of reviewers for a review. Usually for a review, reviewers are explicitly assigned. However, in some cases, the reviewers may not be assigned and instead be chosen dynamically. For example managers review or self review."
+      },
+      "instances": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 4,
+        "description": "This is the collection of instances returned when one does an expand on it."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 2,
+        "description": "Access Review properties."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Initializing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applying"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Starting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewActorIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The identity id"
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 2,
+        "description": "The identity type : user/servicePrincipal"
+      },
+      "principalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The identity display name"
+      },
+      "userPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The user principal name(if valid)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewScheduleSettings",
+    "properties": {
+      "mailNotificationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether sending mails to reviewers and the review creator is enabled."
+      },
+      "reminderNotificationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether sending reminder emails to reviewers are enabled."
+      },
+      "defaultDecisionEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether reviewers are required to provide a justification when reviewing access."
+      },
+      "justificationRequiredOnApproval": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether the reviewer is required to pass justification when recording a decision."
+      },
+      "defaultDecision": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "This specifies the behavior for the autoReview feature when an access review completes."
+      },
+      "autoApplyDecisionsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether auto-apply capability, to automatically change the target object access resource, is enabled. If not enabled, a user must, after the review completes, apply the access review."
+      },
+      "recommendationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether showing recommendations to reviewers is enabled."
+      },
+      "recommendationLookBackDuration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Recommendations for access reviews are calculated by looking back at 30 days of data(w.r.t the start date of the review) by default. However, in some scenarios, customers want to change how far back to look at and want to configure 60 days, 90 days, etc. instead. This setting allows customers to configure this duration. The value should be in ISO  8601 format (http://en.wikipedia.org/wiki/ISO_8601#Durations).This code can be used to convert TimeSpan to a valid interval string: XmlConvert.ToString(new TimeSpan(hours, minutes, seconds))"
+      },
+      "instanceDurationInDays": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "The duration in days for an instance."
+      },
+      "recurrence": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "Access Review Settings."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Recommendation"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/78"
+      },
+      {
+        "$ref": "#/79"
+      },
+      {
+        "$ref": "#/80"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewRecurrenceSettings",
+    "properties": {
+      "pattern": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Access Review schedule definition recurrence pattern."
+      },
+      "range": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Access Review schedule definition recurrence range."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewRecurrencePattern",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "The recurrence type : weekly, monthly, etc."
+      },
+      "interval": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "The interval for recurrence. For a quarterly review, the interval is 3 for type : absoluteMonthly."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "weekly"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "absoluteMonthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewRecurrenceRange",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "The recurrence range type. The possible values are: endDate, noEnd, numbered."
+      },
+      "numberOfOccurrences": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "The number of times to repeat the access review. Required and must be positive if type is numbered."
+      },
+      "startDate": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 0,
+        "description": "The DateTime when the review is scheduled to be start. This could be a date in the future. Required on create."
+      },
+      "endDate": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0,
+        "description": "The DateTime when the review is scheduled to end. Required if type is endDate"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "endDate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "noEnd"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "numbered"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      }
+    ]
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewScope",
+    "properties": {
+      "resourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "ResourceId in which this review is getting created"
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is used to indicate the role being reviewed"
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 2,
+        "description": "The identity type user/servicePrincipal to review"
+      },
+      "assignmentState": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 2,
+        "description": "The role assignment state eligible/active to review"
+      },
+      "inactiveDuration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Duration users are inactive for. The value should be in ISO  8601 format (http://en.wikipedia.org/wiki/ISO_8601#Durations).This code can be used to convert TimeSpan to a valid interval string: XmlConvert.ToString(new TimeSpan(hours, minutes, seconds))"
+      },
+      "expandNestedMemberships": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether to expand nested memberships or not."
+      },
+      "includeInheritedAccess": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether to expand nested memberships or not."
+      },
+      "includeAccessBelowResource": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Flag to indicate whether to expand nested memberships or not."
+      },
+      "excludeResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is used to indicate the resource id(s) to exclude"
+      },
+      "excludeRoleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is used to indicate the role definition id(s) to exclude"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "guestUser"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user,group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "redeemedGuestUser"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/97"
+      },
+      {
+        "$ref": "#/98"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "eligible"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "active"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Self"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Managers"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewInstance",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Access Review properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/112"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewScheduleDefinitionProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The display name for the schedule definition."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 2,
+        "description": "This read-only field specifies the status of an accessReview."
+      },
+      "descriptionForAdmins": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description provided by the access review creator and visible to admins."
+      },
+      "descriptionForReviewers": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description provided by the access review creator to be shown to reviewers."
+      },
+      "createdBy": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 2,
+        "description": "The user or other identity who created this review."
+      },
+      "settings": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 0,
+        "description": "Access Review Settings."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 2,
+        "description": "This is used to define what to include in scope of the review. The scope definition includes the resourceId and roleDefinitionId."
+      },
+      "reviewers": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 0,
+        "description": "This is the collection of reviewers."
+      },
+      "backupReviewers": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 0,
+        "description": "This is the collection of backup reviewers."
+      },
+      "reviewersType": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 2,
+        "description": "This field specifies the type of reviewers for a review. Usually for a review, reviewers are explicitly assigned. However, in some cases, the reviewers may not be assigned and instead be chosen dynamically. For example managers review or self review."
+      },
+      "instances": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "This is the collection of instances returned when one does an expand on it."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Initializing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applying"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AutoReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Starting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      },
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Self"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Managers"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/112"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions@2021-12-01-preview",
+    "body": {
+      "$ref": "#/59"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/accessReviewHistoryDefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/accessReviewHistoryDefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The display name for the history definition."
+      },
+      "reviewHistoryPeriodStartDateTime": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 6,
+        "description": "Date time used when selecting review data, all reviews included in data start on or after this date. For use only with one-time/non-recurring reports."
+      },
+      "reviewHistoryPeriodEndDateTime": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 6,
+        "description": "Date time used when selecting review data, all reviews included in data end on or before this date. For use only with one-time/non-recurring reports."
+      },
+      "decisions": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 4,
+        "description": "Collection of review decisions which the history data should be filtered on. For example if Approve and Deny are supplied the data will only contain review results in which the decision maker approved or denied a review request."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 6,
+        "description": "This read-only field specifies the of the requested review history data. This is either requested, in-progress, done or error."
+      },
+      "createdDateTime": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 6,
+        "description": "Date time when history definition was created"
+      },
+      "createdBy": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 6,
+        "description": "The user or other identity who created this history definition."
+      },
+      "scopes": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 4,
+        "description": "A collection of scopes used when selecting review history data"
+      },
+      "settings": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 4,
+        "description": "Recurrence settings for recurring history reports, skip for one-time reports."
+      },
+      "instances": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 4,
+        "description": "Set of access review history instances for this history definition."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/169"
+        },
+        "flags": 2,
+        "description": "Access Review History Definition properties."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DontKnow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotNotified"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/140"
+      },
+      {
+        "$ref": "#/141"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/145"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/146"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Requested"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Done"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Error"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/148"
+      },
+      {
+        "$ref": "#/149"
+      },
+      {
+        "$ref": "#/150"
+      },
+      {
+        "$ref": "#/151"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/96"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewHistoryScheduleSettings",
+    "properties": {
+      "pattern": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Access Review History Definition recurrence settings."
+      },
+      "range": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Access Review History Definition recurrence settings."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewHistoryInstance",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The access review history definition instance id."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The access review history definition instance unique id."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource type."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 0,
+        "description": "Access Review History Definition Instance properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewHistoryInstanceProperties",
+    "properties": {
+      "reviewHistoryPeriodStartDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Date time used when selecting review data, all reviews included in data start on or after this date. For use only with one-time/non-recurring reports."
+      },
+      "reviewHistoryPeriodEndDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Date time used when selecting review data, all reviews included in data end on or before this date. For use only with one-time/non-recurring reports."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The display name for the parent history definition."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/164"
+        },
+        "flags": 2,
+        "description": "Status of the requested review history instance data. This is either requested, in-progress, done or error. The state transitions are as follows - Requested -> InProgress -> Done -> Expired"
+      },
+      "runDateTime": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 0,
+        "description": "Date time when the history data report is scheduled to be generated."
+      },
+      "fulfilledDateTime": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 0,
+        "description": "Date time when the history data report is scheduled to be generated."
+      },
+      "downloadUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Uri which can be used to retrieve review history data. To generate this Uri, generateDownloadUri() must be called for a specific accessReviewHistoryDefinitionInstance. The link expires after a 24 hour period. Callers can see the expiration date time by looking at the 'se' parameter in the generated uri."
+      },
+      "expiration": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 0,
+        "description": "Date time when history data report expires and the associated data is deleted."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Requested"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Done"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Error"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      },
+      {
+        "$ref": "#/162"
+      },
+      {
+        "$ref": "#/163"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/158"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewHistoryDefinitionProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The display name for the history definition."
+      },
+      "reviewHistoryPeriodStartDateTime": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 2,
+        "description": "Date time used when selecting review data, all reviews included in data start on or after this date. For use only with one-time/non-recurring reports."
+      },
+      "reviewHistoryPeriodEndDateTime": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 2,
+        "description": "Date time used when selecting review data, all reviews included in data end on or before this date. For use only with one-time/non-recurring reports."
+      },
+      "decisions": {
+        "type": {
+          "$ref": "#/179"
+        },
+        "flags": 0,
+        "description": "Collection of review decisions which the history data should be filtered on. For example if Approve and Deny are supplied the data will only contain review results in which the decision maker approved or denied a review request."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/184"
+        },
+        "flags": 2,
+        "description": "This read-only field specifies the of the requested review history data. This is either requested, in-progress, done or error."
+      },
+      "createdDateTime": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 2,
+        "description": "Date time when history definition was created"
+      },
+      "createdBy": {
+        "type": {
+          "$ref": "#/186"
+        },
+        "flags": 2,
+        "description": "The user or other identity who created this history definition."
+      },
+      "scopes": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 0,
+        "description": "A collection of scopes used when selecting review history data"
+      },
+      "settings": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 0,
+        "description": "Recurrence settings for recurring history reports, skip for one-time reports."
+      },
+      "instances": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 0,
+        "description": "Set of access review history instances for this history definition."
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DontKnow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotNotified"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/172"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      },
+      {
+        "$ref": "#/175"
+      },
+      {
+        "$ref": "#/176"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/177"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/178"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Requested"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Done"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Error"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      },
+      {
+        "$ref": "#/182"
+      },
+      {
+        "$ref": "#/183"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/96"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/158"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/accessReviewHistoryDefinitions@2021-12-01-preview",
+    "body": {
+      "$ref": "#/137"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances/decisions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances/decisions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/191"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 2,
+        "description": "Access Review Decision properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionProperties",
+    "properties": {
+      "principal": {
+        "type": {
+          "$ref": "#/202"
+        },
+        "flags": 2,
+        "description": "Principal associated with the decision record. Can be AccessReviewDecisionUserIdentity or AccessReviewDecisionServicePrincipalIdentity"
+      },
+      "resource": {
+        "type": {
+          "$ref": "#/206"
+        },
+        "flags": 2,
+        "description": "Resource associated with this decision record."
+      },
+      "recommendation": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 2,
+        "description": "The feature- generated recommendation shown to the reviewer."
+      },
+      "decision": {
+        "type": {
+          "$ref": "#/216"
+        },
+        "flags": 0,
+        "description": "The decision on the approval step. This value is initially set to NotReviewed. Approvers can take action of Approve/Deny"
+      },
+      "justification": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Justification provided by approvers for their action"
+      },
+      "reviewedDateTime": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 2,
+        "description": "Date Time when a decision was taken."
+      },
+      "reviewedBy": {
+        "type": {
+          "$ref": "#/218"
+        },
+        "flags": 2,
+        "description": "Details of the approver."
+      },
+      "applyResult": {
+        "type": {
+          "$ref": "#/225"
+        },
+        "flags": 2,
+        "description": "The outcome of applying the decision."
+      },
+      "appliedDateTime": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 2,
+        "description": "The date and time when the review decision was applied."
+      },
+      "appliedBy": {
+        "type": {
+          "$ref": "#/227"
+        },
+        "flags": 2,
+        "description": "Details of the approver."
+      },
+      "insights": {
+        "type": {
+          "$ref": "#/235"
+        },
+        "flags": 0,
+        "description": "This is the collection of insights for this decision item."
+      },
+      "principalResourceMembership": {
+        "type": {
+          "$ref": "#/241"
+        },
+        "flags": 2,
+        "description": "Details of the membership type."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AccessReviewDecisionIdentity",
+    "discriminator": "type",
+    "baseProperties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The id of principal whose access was reviewed."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The display name of the user whose access was reviewed."
+      }
+    },
+    "elements": {
+      "user": {
+        "$ref": "#/196"
+      },
+      "servicePrincipal": {
+        "$ref": "#/199"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionUserIdentity",
+    "properties": {
+      "userPrincipalName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The user principal name of the user whose access was reviewed."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/198"
+        },
+        "flags": 1,
+        "description": "The type of decision target : User/ServicePrincipal"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionServicePrincipalIdentity",
+    "properties": {
+      "appId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The appId for the service principal entity being reviewed"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/201"
+        },
+        "flags": 1,
+        "description": "The type of decision target : User/ServicePrincipal"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "servicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/195"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionResource",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 1,
+        "description": "The type of resource"
+      },
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The id of resource associated with a decision record."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The display name of resource associated with a decision record."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "azureRole"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/204"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoInfoAvailable"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotReviewed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DontKnow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotNotified"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/211"
+      },
+      {
+        "$ref": "#/212"
+      },
+      {
+        "$ref": "#/213"
+      },
+      {
+        "$ref": "#/214"
+      },
+      {
+        "$ref": "#/215"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "New"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Applying"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppliedSuccessfully"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppliedWithUnknownFailure"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppliedSuccessfullyButObjectNotFound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ApplyNotSupported"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/219"
+      },
+      {
+        "$ref": "#/220"
+      },
+      {
+        "$ref": "#/221"
+      },
+      {
+        "$ref": "#/222"
+      },
+      {
+        "$ref": "#/223"
+      },
+      {
+        "$ref": "#/224"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionInsight",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The access review insight id."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The access review insight name."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource type."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/229"
+        },
+        "flags": 0,
+        "description": "Access Review Decision Insight properties."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AccessReviewDecisionInsightProperties",
+    "discriminator": "type",
+    "baseProperties": {
+      "insightCreatedDateTime": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 2,
+        "description": "Date Time when the insight was created."
+      }
+    },
+    "elements": {
+      "userSignInInsight": {
+        "$ref": "#/231"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionUserSignInInsightProperties",
+    "properties": {
+      "lastSignInDateTime": {
+        "type": {
+          "$ref": "#/232"
+        },
+        "flags": 2,
+        "description": "Date Time when the user signed into the tenant."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 1,
+        "description": "The type of insight"
+      }
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userSignInInsight"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "userSignInInsight"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/228"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AccessReviewDecisionPrincipalResourceMembership",
+    "properties": {
+      "membershipTypes": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 0,
+        "description": "Every decision item in an access review represents a principal's membership to a resource. This property represents details of the membership. Examples of this detail might be whether the principal has direct access or indirect access"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "direct"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "indirect"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/237"
+      },
+      {
+        "$ref": "#/238"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/239"
+    }
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/236"
+      },
+      {
+        "$ref": "#/93"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances/decisions@2021-12-01-preview",
+    "body": {
+      "$ref": "#/193"
+    },
+    "readableScopes": 1,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/accessReviewScheduleSettings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/accessReviewScheduleSettings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "mailNotificationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether sending mails to reviewers and the review creator is enabled."
+      },
+      "reminderNotificationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether sending reminder emails to reviewers are enabled."
+      },
+      "defaultDecisionEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether reviewers are required to provide a justification when reviewing access."
+      },
+      "justificationRequiredOnApproval": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether the reviewer is required to pass justification when recording a decision."
+      },
+      "defaultDecision": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 4,
+        "description": "This specifies the behavior for the autoReview feature when an access review completes."
+      },
+      "autoApplyDecisionsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether auto-apply capability, to automatically change the target object access resource, is enabled. If not enabled, a user must, after the review completes, apply the access review."
+      },
+      "recommendationsEnabled": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 4,
+        "description": "Flag to indicate whether showing recommendations to reviewers is enabled."
+      },
+      "recommendationLookBackDuration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "Recommendations for access reviews are calculated by looking back at 30 days of data(w.r.t the start date of the review) by default. However, in some scenarios, customers want to change how far back to look at and want to configure 60 days, 90 days, etc. instead. This setting allows customers to configure this duration. The value should be in ISO  8601 format (http://en.wikipedia.org/wiki/ISO_8601#Durations).This code can be used to convert TimeSpan to a valid interval string: XmlConvert.ToString(new TimeSpan(hours, minutes, seconds))"
+      },
+      "instanceDurationInDays": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 4,
+        "description": "The duration in days for an instance."
+      },
+      "recurrence": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 4,
+        "description": "Access Review Settings."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 2,
+        "description": "Access Review properties."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Recommendation"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/247"
+      },
+      {
+        "$ref": "#/248"
+      },
+      {
+        "$ref": "#/249"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/accessReviewScheduleSettings@2021-12-01-preview",
+    "body": {
+      "$ref": "#/246"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "acceptRecommendations",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stop",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RecordAllDecisionsProperties",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The id of principal which needs to be approved/denied."
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The id of resource which needs to be approved/denied."
+      },
+      "decision": {
+        "type": {
+          "$ref": "#/258"
+        },
+        "flags": 0,
+        "description": "The decision to make. Approvers can take action of Approve/Deny"
+      },
+      "justification": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Justification provided by approvers for their action"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approve"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "recordAllDecisions",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    },
+    "input": {
+      "$ref": "#/255"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resetDecisions",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "applyDecisions",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "sendReminders",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stop",
+    "resourceType": "Microsoft.Authorization/accessReviewScheduleDefinitions",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/252"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "generateDownloadUri",
+    "resourceType": "Microsoft.Authorization/accessReviewHistoryDefinitions/instances",
+    "apiVersion": "2021-12-01-preview",
+    "output": {
+      "$ref": "#/158"
+    }
+  }
+]
