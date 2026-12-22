@@ -1,0 +1,2014 @@
+[
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 90,
+    "pattern": "^[a-zA-Z0-9-]{3,90}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServiceProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the service."
+      },
+      "restore": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Flag used to restore soft-deleted API Center service. If specified and set to 'true' all other properties will be ignored."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/21"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/34"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services@2024-03-15-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/deletedServices"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/deletedServices",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DeletedServiceProperties",
+    "properties": {
+      "scheduledPurgeDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "UTC date and time when the service will be automatically purged. The date conforms to the following format: yyyy-MM-ddTHH:mm:ssZ as specified by the ISO 8601 standard."
+      },
+      "softDeletionDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "UTC date and time when the service was soft-deleted. The date conforms to the following format: yyyy-MM-ddTHH:mm:ssZ as specified by the ISO 8601 standard."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/deletedServices@2024-03-15-preview",
+    "body": {
+      "$ref": "#/38"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/metadataSchemas"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/metadataSchemas",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MetadataSchemaProperties",
+    "properties": {
+      "schema": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The schema defining the type."
+      },
+      "assignedTo": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The assignees"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MetadataAssignment",
+    "properties": {
+      "entity": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The entities this metadata schema component gets applied to."
+      },
+      "required": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Required assignment"
+      },
+      "deprecated": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Deprecated assignment"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "api"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "environment"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "deployment"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/45"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/metadataSchemas@2024-03-15-preview",
+    "body": {
+      "$ref": "#/43"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/55"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkspaceProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "Workspace title."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Workspace description."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 50
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces@2024-03-15-preview",
+    "body": {
+      "$ref": "#/54"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces/apis"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "API title."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 1,
+        "description": "Kind of API. For example, REST or GraphQL."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 0,
+        "description": "Description of the API."
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "Short description of the API."
+      },
+      "lifecycleStage": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 2,
+        "description": "Current lifecycle stage of the API."
+      },
+      "termsOfService": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "Terms of service for the API."
+      },
+      "externalDocumentation": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "The set of external documentation"
+      },
+      "contacts": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "The set of contacts"
+      },
+      "license": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "The license information for the API."
+      },
+      "customProperties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The custom metadata defined for API catalog entities."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "rest"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "graphql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "grpc"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "soap"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "webhook"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "websocket"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 1000
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 200
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "design"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "development"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "testing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "preview"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "production"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "deprecated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "retired"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TermsOfService",
+    "properties": {
+      "url": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 1,
+        "description": "URL pointing to the terms of service."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalDocumentation",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "Title of the documentation."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "Description of the documentation."
+      },
+      "url": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 1,
+        "description": "URL pointing to the documentation."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 50
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 500
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/80"
+    },
+    "maxLength": 20
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Contact",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Name of the contact."
+      },
+      "url": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "URL for the contact."
+      },
+      "email": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Email address of the contact."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 100
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/84"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "License",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Name of the license."
+      },
+      "url": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "URL pointing to the license details. The URL field is mutually exclusive of the\nidentifier field."
+      },
+      "identifier": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "SPDX license information for the API. The identifier field is mutually\nexclusive of the URL field."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomProperties",
+    "properties": {}
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis@2024-03-15-preview",
+    "body": {
+      "$ref": "#/60"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces/apis/versions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/versions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiVersionProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "API version title."
+      },
+      "lifecycleStage": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 1,
+        "description": "Current lifecycle stage of the API."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "design"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "development"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "testing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "preview"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "production"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "deprecated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "retired"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      },
+      {
+        "$ref": "#/96"
+      },
+      {
+        "$ref": "#/97"
+      },
+      {
+        "$ref": "#/98"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/versions@2024-03-15-preview",
+    "body": {
+      "$ref": "#/92"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiDefinitionProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "API definition title."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "API definition description."
+      },
+      "specification": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 2,
+        "description": "API specification details."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiDefinitionPropertiesSpecification",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specification name."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specification version."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions@2024-03-15-preview",
+    "body": {
+      "$ref": "#/105"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces/apis/deployments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/deployments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DeploymentProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 0,
+        "description": "API deployment title"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "Description of the deployment."
+      },
+      "environmentId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "API center-scoped environment resource ID."
+      },
+      "definitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "API center-scoped definition resource ID."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "State of API deployment."
+      },
+      "server": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 0,
+        "description": "The deployment server"
+      },
+      "customProperties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The custom metadata defined for API catalog entities."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "inactive"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/113"
+      },
+      {
+        "$ref": "#/114"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DeploymentServer",
+    "properties": {
+      "runtimeUri": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 0,
+        "description": "Base runtime URLs for this deployment."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/70"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces/apis/deployments@2024-03-15-preview",
+    "body": {
+      "$ref": "#/111"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.ApiCenter/services/workspaces/environments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-03-15-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.ApiCenter/services/workspaces/environments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnvironmentProperties",
+    "properties": {
+      "title": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 1,
+        "description": "Environment title."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The environment description."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 1,
+        "description": "Environment kind."
+      },
+      "server": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 0,
+        "description": "Server information of the environment."
+      },
+      "onboarding": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 0,
+        "description": "Environment onboarding information"
+      },
+      "customProperties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The custom metadata defined for API catalog entities."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "development"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "testing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "staging"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "production"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      },
+      {
+        "$ref": "#/126"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EnvironmentServer",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "Type of the server that represents the environment."
+      },
+      "managementPortalUri": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "The location of the management portal"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Azure API Management"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Azure compute service"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Apigee API Management"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AWS API Gateway"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Kong API Gateway"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Kubernetes"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MuleSoft API Management"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      },
+      {
+        "$ref": "#/132"
+      },
+      {
+        "$ref": "#/133"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    },
+    "maxLength": 1
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Onboarding",
+    "properties": {
+      "instructions": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Onboarding guide."
+      },
+      "developerPortalUri": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 0,
+        "description": "The location of the development portal"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    },
+    "maxLength": 1
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.ApiCenter/services/workspaces/environments@2024-03-15-preview",
+    "body": {
+      "$ref": "#/121"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MetadataSchemaExportRequest",
+    "properties": {
+      "assignedTo": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 0,
+        "description": "An entity the metadata schema is requested for."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "api"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "environment"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "deployment"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MetadataSchemaExportResult",
+    "properties": {
+      "format": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "The export format for the schema"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The result of the export operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "inline"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "link"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/147"
+      },
+      {
+        "$ref": "#/148"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "exportMetadataSchema",
+    "resourceType": "Microsoft.ApiCenter/services",
+    "apiVersion": "2024-03-15-preview",
+    "output": {
+      "$ref": "#/146"
+    },
+    "input": {
+      "$ref": "#/141"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiSpecImportRequest",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Value of the API specification source."
+      },
+      "format": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "Format of the API specification source."
+      },
+      "specification": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 0,
+        "description": "API specification details."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "inline"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "link"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/153"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiSpecImportRequestSpecification",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specification name."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specification version."
+      }
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "importSpecification",
+    "resourceType": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions",
+    "apiVersion": "2024-03-15-preview",
+    "output": {
+      "$ref": "#/156"
+    },
+    "input": {
+      "$ref": "#/151"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiSpecExportResult",
+    "properties": {
+      "format": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "The format of exported result"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The result of the export operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "inline"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "link"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/159"
+      },
+      {
+        "$ref": "#/160"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "exportSpecification",
+    "resourceType": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions",
+    "apiVersion": "2024-03-15-preview",
+    "output": {
+      "$ref": "#/158"
+    }
+  }
+]
