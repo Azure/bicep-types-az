@@ -1,0 +1,11 @@
+Generating types for 'specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 333ms <output>/
+
+Compilation completed successfully.
+

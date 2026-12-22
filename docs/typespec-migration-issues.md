@@ -77,9 +77,9 @@ All 12 should be re-tested after #2942 merges; some also noted secondary issues 
 | `gcpconnector` | #2937 | 7 projects emitting the same provider/API version overwrote `_tsp/gcpconnector` | Migrated in #2937 after #2942 |
 | `guestconfiguration` | #2937 | Multiple projects overwrote `_tsp/guestconfiguration` | Migrated in #2937 after #2942 |
 | `kubernetesconfiguration` | #2935 | 7 ARM projects overwrote `_tsp/kubernetesconfiguration` | Unblocked by #2942 — needs re-test |
-| `networksecurity` | #2933 | `agentFabric` and `neuroShield` overwrote output; `etag` wire-name casing also changed (also fixed in #2942) | Unblocked by #2942 — needs re-test |
-| `policyinsights` | #2933 | Final project emitted only actions, overwriting earlier 2018-07-01-preview remediations/functions | Unblocked by #2942 — needs re-test |
-| `portalservices` | #2933 | Extensions project overwrote copilot settings project output | Unblocked by #2942 — needs re-test |
+| `networksecurity` | #2933 | `agentFabric` and `neuroShield` overwrote output; `etag` wire-name casing also changed (also fixed in #2942) | Migrated in #2933 after rebasing on #2942 |
+| `policyinsights` | #2933 | Final project emitted only actions, overwriting earlier 2018-07-01-preview remediations/functions | Re-tested on #2942: still blocked — `2018-07-01-preview` `remediations` (with `cancel`/`listDeployments`) and `policyEvents`/`policyStates` query functions are missing; `checkPolicyRestrictions` input `resourceDetails` becomes required |
+| `portalservices` | #2933 | Extensions project overwrote copilot settings project output | Migrated in #2933 after rebasing on #2942 |
 | `security` | #2934 | 35 ARM projects overwrote `_tsp/security` | Unblocked by #2942 — needs re-test |
 | `workloads` | #2932 | 3 ARM projects overwrote output; remaining SAP Virtual Instance also lost metadata actions and added required inputs | Retested after #2942: project outputs merge, but 21 indexed entries are still missing, including connector and monitor resources and SAP metadata actions |
 
@@ -100,8 +100,8 @@ These were skipped in batches that did not have another batch's emitter fix. Re-
 | `confluent` | #2931 | Agreements and 74 organization access/validation functions missing | Action & resource discovery | Needs re-test after #2942 |
 | `consumption` | #2931 | Budget, Credits, and Price Sheet scopes narrowed | Unified `getScopeFromPath` (`{scope}` → `All`) | Needs re-test after #2942 |
 | `datadog` | #2931 | Agreements and `activateSaaS` provider function missing | Provider action discovery | Needs re-test after #2942 |
-| `postgresql` | #2933 | Missing `flexibleServers/privateEndpointConnections` across 5 versions | Library-namespace (`PrivateEndpoints<>`) discovery | Needs re-test after #2942 |
-| `postgresqlhsc` | #2933 | Missing `serverGroupsv2/coordinatorConfigurations` and `privateEndpointConnections` | Library-namespace resource discovery | Needs re-test after #2942 |
+| `postgresql` | #2933 | Missing `flexibleServers/privateEndpointConnections` across 5 versions | Library-namespace (`PrivateEndpoints<>`) discovery | Migrated in #2933 after rebasing on #2942 |
+| `postgresqlhsc` | #2933 | Missing `serverGroupsv2/coordinatorConfigurations` and `privateEndpointConnections` | Library-namespace resource discovery | Migrated in #2933 after rebasing on #2942 |
 | `saas` | #2934 | Tenant resource marked writable despite exposing only PATCH/DELETE | `PUT`-only write detection | Needs re-test after #2942 |
 | `scvmm` | #2934 | Extension scopes narrowed and wire-cased checkpoint/storage QoS fields dropped | Unified `getScopeFromPath` & `resolveEncodedName` | Needs re-test after #2942 |
 | `subscription` | #2932 | Tenant-policy lost a scope; `acceptChangeTenant` and `changeTenantStatus` not preserved under indexed names | Unified `getScopeFromPath` & route action names | Retested after #2942: migrated with scopes and actions preserved |
@@ -135,11 +135,11 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `datamigration` | #2931 | Missing `databaseMigrations`, `serviceTasks`, and related actions (7 removed entries) | Resource/action discovery | Open |
 | `horizondb` | #2935 | Discriminated singleton `clusters/authentications` sharing a segment with a list-only model is lost (bogus top-level `authentications` emitted); `privateEndpointConnections` & `logCaptureConfigurations` writeability addressed in #2942 | Discriminated singleton modeling | Open (partial fix in #2942) |
 | `network` | #2939 | TypeSpec projects do not yet cover 100 indexed resources and 741 functions produced by AutoRest | Upstream TypeSpec coverage | Open |
-| `networkcloud` | #2933 | LRO action responses (`OperationStatusResult`) fall back to `any` (`memorySizeGB` wire casing fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942) |
-| `operationalinsights` | #2933 | Missing `workspaces/dataSources` and workspace schema/intelligence-pack actions in both overlapping versions | Resource/action discovery | Open |
-| `platformvalidation` | #2933 | `cloudValidations.properties.managedOnBehalfOfConfiguration.moboBrokerResources` becomes read-only on a writable resource | Visibility / schema diff | Open |
-| `portal` | #2933 | Dashboard metadata and markdown-part inputs modeled as empty objects instead of open objects | Open-object (`unknown`/empty model) handling | Open |
-| `privatedns` | #2933 | 8 record-set types lose resource-group writable scope in both overlapping versions | Parameterized segment / write detection | Open |
+| `networkcloud` | #2933 | LRO action responses (`OperationStatusResult`) fall back to `any` (`memorySizeGB` wire casing fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942); still reproduces on #2942 |
+| `operationalinsights` | #2933 | Missing `workspaces/dataSources` and workspace schema/intelligence-pack actions in both overlapping versions | Resource/action discovery | Resolved by #2942; migrated in #2933 |
+| `platformvalidation` | #2933 | `cloudValidations.properties.managedOnBehalfOfConfiguration.moboBrokerResources` becomes read-only on a writable resource | Visibility / schema diff | Open; still reproduces on #2942 |
+| `portal` | #2933 | Dashboard metadata and markdown-part inputs modeled as empty objects instead of open objects | Open-object (`unknown`/empty model) handling | Open; still reproduces on #2942 |
+| `privatedns` | #2933 | 8 record-set types lose resource-group writable scope in both overlapping versions (on #2942 the parameterized `{recordType}` types are no longer emitted at all: `RecordSet` is skipped with `no-resource-scopes`) | Parameterized segment / write detection | Open; still reproduces on #2942 |
 | `securityinsights` | #2934 | Drops indexed entries, narrows extension scopes (partially addressed in #2942), makes optional properties required | Resource discovery & schema | Open |
 | `servicebus` | #2934 | Failover LRO action loses typed final result (PATCH-only DR authorization rules fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942) |
 | `servicefabricmanagedclusters` | #2934 | `partitionDescription` and `serviceTypeName` become required in service variants | Schema diff (TypeSpec vs. Swagger) | Open |

@@ -1,0 +1,11 @@
+Generating types for 'specification/peering/resource-manager/Microsoft.Peering/Peering/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/peering/resource-manager/Microsoft.Peering/Peering'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 591ms <output>/
+
+Compilation completed successfully.
+

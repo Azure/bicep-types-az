@@ -1,0 +1,11 @@
+Generating types for 'specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/onlineexperimentation/resource-manager/Microsoft.OnlineExperimentation/OnlineExperimentation'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 972ms <output>/
+
+Compilation completed successfully.
+

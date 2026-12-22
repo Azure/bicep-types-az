@@ -1,0 +1,11 @@
+Generating types for 'specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/newrelic/resource-manager/NewRelic.Observability/NewRelicObservability'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 1439ms <output>/
+
+Compilation completed successfully.
+

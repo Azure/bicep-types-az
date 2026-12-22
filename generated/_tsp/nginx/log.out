@@ -1,0 +1,11 @@
+Generating types for 'specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/nginx/resource-manager/Nginx.NginxPlus/NginxPlus'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 1339ms <output>/
+
+Compilation completed successfully.
+

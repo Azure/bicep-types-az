@@ -1,0 +1,22 @@
+Generating types for 'specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/agentFabric/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/agentFabric'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 3585ms <output>/
+
+Compilation completed successfully.
+
+Generating types for 'specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/networksecurity/resource-manager/Microsoft.NetworkSecurity/neuroShield'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 694ms <output>/
+
+Compilation completed successfully.
+

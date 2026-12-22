@@ -1,0 +1,22 @@
+Generating types for 'specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/portalservices/resource-manager/Microsoft.PortalServices/copilotSettings'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 481ms <output>/
+
+Compilation completed successfully.
+
+Generating types for 'specification/portalservices/resource-manager/Microsoft.PortalServices/extensions/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/portalservices/resource-manager/Microsoft.PortalServices/extensions'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 851ms <output>/
+
+Compilation completed successfully.
+

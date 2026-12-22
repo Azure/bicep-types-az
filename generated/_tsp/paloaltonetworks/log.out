@@ -1,0 +1,11 @@
+Generating types for 'specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 5900ms <output>/
+
+Compilation completed successfully.
+

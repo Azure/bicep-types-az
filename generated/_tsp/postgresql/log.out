@@ -1,0 +1,11 @@
+Generating types for 'specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql/tspconfig.yaml'
+Running TypeSpec emitter for 'specification/postgresql/resource-manager/Microsoft.DBforPostgreSQL/PostgreSql'
+TypeSpec compiler v1.19.0
+
+- Compiling...
+✔ Compiling
+- Running @azure-tools/typespec-bicep...
+✔ @azure-tools/typespec-bicep 3204ms <output>/
+
+Compilation completed successfully.
+
