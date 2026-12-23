@@ -322,3 +322,100 @@ interface ExtensionVersions {
 interface ExtensionVersionV2s {
   get is ExtensionVersionV2Ops.Read<ExtensionVersionV2>;
 }
+
+// A child resource read through its own route but written by a PUT action on its parent
+// whose path ends in a constant resource name (e.g. ".../customers/{name}/policies/default").
+@doc("Policy owner.")
+model PolicyOwner is TrackedResource<ActionPayload> {
+  ...ResourceNameParameter<PolicyOwner, KeyName = "ownerName", SegmentName = "policyOwners", NamePattern = "">;
+}
+
+@doc("Owner policy.")
+@parentResource(PolicyOwner)
+model OwnerPolicy is ProxyResource<ActionPayload> {
+  ...ResourceNameParameter<OwnerPolicy, KeyName = "policyName", SegmentName = "policies", NamePattern = "">;
+}
+
+@armResourceOperations
+interface PolicyOwners {
+  get is ArmResourceRead<PolicyOwner>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<PolicyOwner>;
+
+  @put
+  @action("policies/default")
+  setPolicy is ArmResourceActionSync<PolicyOwner, OwnerPolicy, ArmResponse<OwnerPolicy>>;
+}
+
+@armResourceOperations
+interface OwnerPolicies {
+  get is ArmResourceRead<OwnerPolicy>;
+}
+
+// ============================================================
+// Read projection on an alternate route whose actions reference the original model
+// ============================================================
+
+model GadgetProperties {
+  displayName?: string;
+
+  @secret
+  @visibility(Lifecycle.Create, Lifecycle.Update)
+  secretValue?: string;
+}
+
+model GadgetProjectionProperties {
+  ...OmitProperties<GadgetProperties, "secretValue">;
+}
+
+@parentResource(Hub)
+model Gadget is ProxyResource<GadgetProperties> {
+  ...ResourceNameParameter<Gadget, KeyName = "gadgetName", SegmentName = "gadgets", NamePattern = "">;
+}
+
+@parentResource(Hub)
+model GadgetProjection is ProxyResource<GadgetProjectionProperties> {
+  ...ResourceNameParameter<GadgetProjection, KeyName = "gadgetName", SegmentName = "gadgets", NamePattern = "">;
+}
+
+@armResourceOperations
+interface Gadgets {
+  get is ArmResourceRead<Gadget>;
+  createOrUpdate is ArmResourceCreateOrReplaceSync<Gadget>;
+}
+
+@armResourceOperations
+interface MirroredGadgetOps
+  extends Azure.ResourceManager.Legacy.LegacyOperations<
+      {
+        ...ApiVersionParameter,
+        ...SubscriptionIdParameter,
+        ...ResourceGroupParameter,
+        ...Azure.ResourceManager.Legacy.Provider,
+
+        @path
+        @segment("hubs")
+        @key
+        hubName: string,
+
+        @path
+        @segment("mirrors")
+        @key
+        mirrorName: string,
+      },
+      {
+        @path
+        @segment("gadgets")
+        @key
+        gadgetName: string,
+      }
+    > {}
+
+@armResourceOperations
+interface MirroredGadgetActions {
+  restore is MirroredGadgetOps.ActionSync<Gadget, ActionPayload, ActionPayload>;
+}
+
+@armResourceOperations
+interface MirroredGadgets {
+  get is MirroredGadgetOps.Read<GadgetProjection>;
+}
