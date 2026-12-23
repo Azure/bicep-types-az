@@ -54,8 +54,10 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
   const httpPutRoutes: HttpPutRoute[] = [];
 
   for (const operation of operations) {
-    // AutoRest treats a PUT to a fixed instance name (e.g. "policies/default") as writing that resource type.
-    const isConstantNamePut = operation.verb === "put" && isConstantNameInstancePath(operation.path);
+    // AutoRest treats a PUT action to a fixed instance name (e.g. "policies/default") as writing that resource type.
+    // A singleton's own createOrUpdate is handled with its resource, and must not write sibling types sharing the segment.
+    const isConstantNamePut = operation.verb === "put" && isConstantNameInstancePath(operation.path)
+      && getArmResourceOperationData(program, operation.operation)?.kind !== "createOrUpdate";
     if (!isResourceInstancePath(operation.path) && !isConstantNamePut) {
       continue;
     }

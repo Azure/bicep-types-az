@@ -87,6 +87,28 @@ interface PasswordCredentials {
   createOrUpdate is ArmResourceCreateOrReplaceSync<PasswordCredential>;
 }
 
+// A list-only collection over the same segment, naming either singleton.
+union CredentialName {
+  string,
+  Key: "key",
+  Password: "password",
+}
+
+model CredentialProperties {
+  @visibility(Lifecycle.Read)
+  state?: string;
+}
+
+@parentResource(Vault)
+model Credential is ProxyResource<CredentialProperties> {
+  ...ResourceNameParameter<Credential, KeyName = "credentialName", SegmentName = "credentials", Type = CredentialName>;
+}
+
+@armResourceOperations
+interface Credentials {
+  list is ArmResourceListByParent<Credential>;
+}
+
 // The name property is inherited from a template base model.
 @parentResource(Vault)
 model PrivateEndpointConnection is PrivateEndpointConnectionResource;
