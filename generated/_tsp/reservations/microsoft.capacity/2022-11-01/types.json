@@ -1,0 +1,4991 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Capacity/reservationOrders/reservations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-11-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Capacity/reservationOrders/reservations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 2,
+        "description": "The properties associated to this reservation"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The Azure region where the reserved resource lives."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 2,
+        "description": "The sku information associated to this reservation"
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 2,
+        "description": "Resource Provider type to be reserved."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationsProperties",
+    "properties": {
+      "reservedResourceType": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "The type of the resource that is being reserved."
+      },
+      "instanceFlexibility": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "Allows reservation discount to be applied across skus within the same auto fit group. Not all skus support instance size flexibility."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Friendly name for user to easily identify the reservation"
+      },
+      "appliedScopes": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "The list of applied scopes"
+      },
+      "appliedScopeType": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "The applied scope type"
+      },
+      "archived": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Indicates if the reservation is archived"
+      },
+      "capabilities": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Capabilities of the reservation"
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity of the skus that are part of the reservation. Must be greater than zero."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "Current state of the reservation."
+      },
+      "effectiveDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime of the reservation starting when this version is effective from."
+      },
+      "benefitStartTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the DateTime when the reservation benefit started."
+      },
+      "lastUpdatedDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "DateTime of the last time the reservation was updated."
+      },
+      "expiryDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date when the reservation will expire."
+      },
+      "expiryDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the reservation will expire."
+      },
+      "reviewDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the Azure Hybrid Benefit needs to be reviewed."
+      },
+      "skuDescription": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Description of the sku in english."
+      },
+      "extendedStatusInfo": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 0,
+        "description": "The message giving detailed information about the status code."
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "The billing plan options available for this sku."
+      },
+      "displayProvisioningState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the reservation for display, e.g. Succeeded"
+      },
+      "provisioningSubState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The provisioning sub-state of the reservation, e.g. Succeeded"
+      },
+      "purchaseDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date when the reservation was purchased."
+      },
+      "purchaseDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the reservation was purchased."
+      },
+      "splitProperties": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "Properties of reservation split"
+      },
+      "mergeProperties": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Properties of reservation merge"
+      },
+      "swapProperties": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Properties of reservation swap"
+      },
+      "appliedScopeProperties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Properties specific to applied scope type. Not required if not applicable. Required and need to provide tenantId and managementGroupId if AppliedScopeType is ManagementGroup"
+      },
+      "billingScopeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Subscription that will be charged for purchasing reservation or savings plan"
+      },
+      "renew": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Setting this to true will automatically purchase a new reservation on the expiration date time."
+      },
+      "renewSource": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reservation Id of the reservation from which this reservation is renewed. Format of the resource Id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}."
+      },
+      "renewDestination": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reservation Id of the reservation which is purchased because of renew. Format of the resource Id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}."
+      },
+      "renewProperties": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "The renew properties for a reservation."
+      },
+      "term": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "Represent the term of reservation."
+      },
+      "userFriendlyAppliedScopeType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The applied scope type of the reservation for display, e.g. Shared"
+      },
+      "userFriendlyRenewState": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The renew state of the reservation for display, e.g. On"
+      },
+      "utilization": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 2,
+        "description": "Reservation utilization"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachines"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDatabases"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SuseLinux"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHat"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDataWarehouse"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VMwareCloudSimple"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHatOsa"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Databricks"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppService"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedDisk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BlockBlob"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedisCache"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureDataExplorer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MySql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MariaDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PostgreSql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DedicatedHost"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SapHana"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlAzureHybridBenefit"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AVS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DataFactory"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NetAppStorage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureFiles"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlEdge"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachineSoftware"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/16"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      },
+      {
+        "$ref": "#/25"
+      },
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      },
+      {
+        "$ref": "#/36"
+      },
+      {
+        "$ref": "#/37"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "On"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Off"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Single"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shared"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagementGroup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Created"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Split"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Merged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExtendedStatusInfo",
+    "properties": {
+      "statusCode": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The message giving detailed information about the status code."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Processing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Active"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PurchaseError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PaymentInstrumentError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Split"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Merged"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Upfront"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/79"
+      },
+      {
+        "$ref": "#/80"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationSplitProperties",
+    "properties": {
+      "splitDestinations": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "List of destination resource id that are created due to split. Format of the resource id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      },
+      "splitSource": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource id of the reservation from which this is split. Format of the resource id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationMergeProperties",
+    "properties": {
+      "mergeDestination": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reservation resource id Created due to the merge. Format of the resource id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      },
+      "mergeSources": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Resource ids of the source reservation's merged to form this reservation. Format of the resource id is /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationSwapProperties",
+    "properties": {
+      "swapSource": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource id of the source reservation that gets swapped. Format of the resource id is /providers/microsoft.capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      },
+      "swapDestination": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reservation resource id that the original resource gets swapped to. Format of the resource id is /providers/microsoft.capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AppliedScopeProperties",
+    "properties": {
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant ID where the savings plan should apply benefit."
+      },
+      "managementGroupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully-qualified identifier of the management group where the benefit must be applied."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully-qualified identifier of the subscription."
+      },
+      "resourceGroupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully-qualified identifier of the resource group."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RenewPropertiesResponse",
+    "properties": {
+      "purchaseProperties": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "The request for reservation purchase"
+      },
+      "pricingCurrencyTotal": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 0,
+        "description": "Amount that Microsoft uses for record. Used during refund for calculating refund limit. Tax is not included. This is locked price 30 days before expiry."
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/136"
+        },
+        "flags": 0,
+        "description": "Currency and amount that customer will be charged in customer's local currency for renewal purchase. Tax is not included."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseRequest",
+    "properties": {
+      "sku": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "The name of sku"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Azure region where the reserved resource lives."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "Properties of reservation purchase request"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuName",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseRequestProperties",
+    "properties": {
+      "reservedResourceType": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 0,
+        "description": "The type of the resource that is being reserved. In addition to below types we have also added the following: OpenAIPTU, MDC, Sentinel."
+      },
+      "billingScopeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Subscription that will be charged for purchasing reservation or savings plan"
+      },
+      "term": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "Represent the term of reservation."
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 0,
+        "description": "Represent the billing plans."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity of the skus that are part of the reservation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Friendly name of the reservation"
+      },
+      "appliedScopeType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Type of the Applied Scope."
+      },
+      "appliedScopes": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 0,
+        "description": "List of the subscriptions that the benefit will be applied. Do not specify if AppliedScopeType is Shared. This property will be deprecated and replaced by appliedScopeProperties instead for Single AppliedScopeType."
+      },
+      "appliedScopeProperties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Properties specific to applied scope type. Not required if not applicable. Required and need to provide tenantId and managementGroupId if AppliedScopeType is ManagementGroup"
+      },
+      "renew": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Setting this to true will automatically purchase a new reservation on the expiration date time."
+      },
+      "reservedResourceProperties": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 0,
+        "description": "Properties specific to each reserved resource type. Not required if not applicable."
+      },
+      "reviewDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the Azure hybrid benefit needs to be reviewed."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachines"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDatabases"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SuseLinux"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHat"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDataWarehouse"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VMwareCloudSimple"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHatOsa"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Databricks"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppService"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedDisk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BlockBlob"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedisCache"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureDataExplorer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MySql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MariaDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PostgreSql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DedicatedHost"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SapHana"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlAzureHybridBenefit"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AVS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DataFactory"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NetAppStorage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureFiles"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlEdge"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachineSoftware"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/92"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      },
+      {
+        "$ref": "#/96"
+      },
+      {
+        "$ref": "#/97"
+      },
+      {
+        "$ref": "#/98"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/113"
+      },
+      {
+        "$ref": "#/114"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P3Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P5Y"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Upfront"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Single"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shared"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagementGroup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseRequestPropertiesReservedResourceProperties",
+    "properties": {
+      "instanceFlexibility": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 0,
+        "description": "Turning this on will apply the reservation discount to other VMs in the same VM size group. Only specify for VirtualMachines reserved resource type."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "On"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Off"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/132"
+      },
+      {
+        "$ref": "#/133"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RenewPropertiesResponsePricingCurrencyTotal",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RenewPropertiesResponseBillingCurrencyTotal",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P3Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P5Y"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationsPropertiesUtilization",
+    "properties": {
+      "trend": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "last 7 day utilization trend for a reservation"
+      },
+      "aggregates": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 0,
+        "description": "The array of aggregates of a reservation's utilization"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationUtilizationAggregates",
+    "properties": {
+      "grain": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "The grain of the aggregate"
+      },
+      "grainUnit": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The grain unit of the aggregate"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "The aggregate value"
+      },
+      "valueUnit": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The aggregate value unit"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/142"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Compute"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Capacity/reservationOrders/reservations@2022-11-01",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 1,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Capacity/reservationOrders"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2022-11-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Capacity/reservationOrders",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 4,
+        "description": "The name of sku"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The Azure region where the reserved resource lives."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "Properties of reservation purchase request"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseRequestPropertiesOrReservationOrderProperties",
+    "properties": {
+      "reservedResourceType": {
+        "type": {
+          "$ref": "#/176"
+        },
+        "flags": 4,
+        "description": "The type of the resource that is being reserved. In addition to below types we have also added the following: OpenAIPTU, MDC, Sentinel."
+      },
+      "billingScopeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "Subscription that will be charged for purchasing reservation or savings plan"
+      },
+      "term": {
+        "type": {
+          "$ref": "#/180"
+        },
+        "flags": 0,
+        "description": "Represent the term of reservation."
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "Represent the billing plans."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 4,
+        "description": "Quantity of the skus that are part of the reservation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Friendly name of the reservation"
+      },
+      "appliedScopeType": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 4,
+        "description": "Type of the Applied Scope."
+      },
+      "appliedScopes": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 4,
+        "description": "List of the subscriptions that the benefit will be applied. Do not specify if AppliedScopeType is Shared. This property will be deprecated and replaced by appliedScopeProperties instead for Single AppliedScopeType."
+      },
+      "appliedScopeProperties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 4,
+        "description": "Properties specific to applied scope type. Not required if not applicable. Required and need to provide tenantId and managementGroupId if AppliedScopeType is ManagementGroup"
+      },
+      "renew": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 4,
+        "description": "Setting this to true will automatically purchase a new reservation on the expiration date time."
+      },
+      "reservedResourceProperties": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 4,
+        "description": "Properties specific to each reserved resource type. Not required if not applicable."
+      },
+      "reviewDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the Azure hybrid benefit needs to be reviewed."
+      },
+      "requestDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the DateTime when the reservation was initially requested for purchase."
+      },
+      "createdDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the DateTime when the reservation was created."
+      },
+      "expiryDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the date when the reservation will expire."
+      },
+      "expiryDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the date-time when the reservation will expire."
+      },
+      "benefitStartTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the DateTime when the reservation benefit started."
+      },
+      "originalQuantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "Total Quantity of the skus purchased in the reservation."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/202"
+        },
+        "flags": 2,
+        "description": "Current state of the reservation."
+      },
+      "planInformation": {
+        "type": {
+          "$ref": "#/203"
+        },
+        "flags": 2,
+        "description": "Information describing the type of billing plan for this reservation."
+      },
+      "reservations": {
+        "type": {
+          "$ref": "#/214"
+        },
+        "flags": 2
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachines"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDatabases"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SuseLinux"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CosmosDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHat"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlDataWarehouse"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VMwareCloudSimple"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedHatOsa"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Databricks"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppService"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedDisk"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BlockBlob"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedisCache"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureDataExplorer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MySql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MariaDb"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PostgreSql"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DedicatedHost"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SapHana"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlAzureHybridBenefit"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AVS"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "DataFactory"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NetAppStorage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureFiles"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SqlEdge"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualMachineSoftware"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/150"
+      },
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/153"
+      },
+      {
+        "$ref": "#/154"
+      },
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/157"
+      },
+      {
+        "$ref": "#/158"
+      },
+      {
+        "$ref": "#/159"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      },
+      {
+        "$ref": "#/162"
+      },
+      {
+        "$ref": "#/163"
+      },
+      {
+        "$ref": "#/164"
+      },
+      {
+        "$ref": "#/165"
+      },
+      {
+        "$ref": "#/166"
+      },
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/169"
+      },
+      {
+        "$ref": "#/170"
+      },
+      {
+        "$ref": "#/171"
+      },
+      {
+        "$ref": "#/172"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      },
+      {
+        "$ref": "#/175"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P3Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P5Y"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/177"
+      },
+      {
+        "$ref": "#/178"
+      },
+      {
+        "$ref": "#/179"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Upfront"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/181"
+      },
+      {
+        "$ref": "#/182"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Single"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shared"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagementGroup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/184"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/186"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Created"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Split"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Merged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/189"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      },
+      {
+        "$ref": "#/193"
+      },
+      {
+        "$ref": "#/194"
+      },
+      {
+        "$ref": "#/195"
+      },
+      {
+        "$ref": "#/196"
+      },
+      {
+        "$ref": "#/197"
+      },
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationOrderBillingPlanInformation",
+    "properties": {
+      "pricingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Amount of money to be paid for the Order. Tax is not included."
+      },
+      "startDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Date when the billing plan has started."
+      },
+      "nextPaymentDueDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "For recurring billing plans, indicates the date when next payment will be processed. Null when total is paid off."
+      },
+      "transactions": {
+        "type": {
+          "$ref": "#/211"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Price",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PaymentDetail",
+    "properties": {
+      "dueDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Date when the payment needs to be done."
+      },
+      "paymentDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Date when the transaction is completed. Is null when it is scheduled."
+      },
+      "pricingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Amount in pricing currency. Tax not included."
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Amount charged in Billing currency. Tax not included. Is null for future payments"
+      },
+      "billingAccount": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Shows the Account that is charged for this payment."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 0,
+        "description": "Describes whether the payment is completed, failed, cancelled or scheduled in the future."
+      },
+      "extendedStatusInfo": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/206"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/205"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The properties associated to this reservation"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Azure region where the reserved resource lives."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "The sku information associated to this reservation"
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "Resource Provider type to be reserved."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Compute"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/212"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Capacity/reservationOrders@2022-11-01",
+    "body": {
+      "$ref": "#/148"
+    },
+    "readableScopes": 1,
+    "writableScopes": 1
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AvailableScopeRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 0,
+        "description": "Available scope request properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AvailableScopeRequestProperties",
+    "properties": {
+      "scopes": {
+        "type": {
+          "$ref": "#/218"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AvailableScopeProperties",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/220"
+        },
+        "flags": 0,
+        "description": "The scopes checked by the available scope api."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubscriptionScopeProperties",
+    "properties": {
+      "scopes": {
+        "type": {
+          "$ref": "#/222"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ScopeProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      },
+      "valid": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/221"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "availableScopes",
+    "resourceType": "Microsoft.Capacity/reservationOrders/reservations",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/219"
+    },
+    "input": {
+      "$ref": "#/216"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "archive",
+    "resourceType": "Microsoft.Capacity/reservationOrders/reservations",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/224"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "unarchive",
+    "resourceType": "Microsoft.Capacity/reservationOrders/reservations",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/224"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SplitRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/228"
+        },
+        "flags": 0,
+        "description": "Properties for reservation split"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SplitProperties",
+    "properties": {
+      "quantities": {
+        "type": {
+          "$ref": "#/229"
+        },
+        "flags": 0,
+        "description": "List of the quantities in the new reservations to create."
+      },
+      "reservationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource id of the reservation to be split. Format of the resource id should be /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/52"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/212"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "split",
+    "resourceType": "Microsoft.Capacity/reservationOrders",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/230"
+    },
+    "input": {
+      "$ref": "#/227"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MergeRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/233"
+        },
+        "flags": 0,
+        "description": "Properties for reservation merge"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MergeProperties",
+    "properties": {
+      "sources": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 0,
+        "description": "Format of the resource id should be /providers/Microsoft.Capacity/reservationOrders/{reservationOrderId}/reservations/{reservationId}"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/212"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "merge",
+    "resourceType": "Microsoft.Capacity/reservationOrders",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/235"
+    },
+    "input": {
+      "$ref": "#/232"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChangeDirectoryRequest",
+    "properties": {
+      "destinationTenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant id GUID that reservation order is to be transferred to"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChangeDirectoryResponse",
+    "properties": {
+      "reservationOrder": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "Change directory result for reservation order or reservation"
+      },
+      "reservations": {
+        "type": {
+          "$ref": "#/240"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ChangeDirectoryResult",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Identifier of the reservation order or reservation"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the reservation order or reservation"
+      },
+      "isSucceeded": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "True if change directory operation succeeded on this reservation order or reservation"
+      },
+      "error": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Error reason if operation failed. Null otherwise"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/239"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "changeDirectory",
+    "resourceType": "Microsoft.Capacity/reservationOrders",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/238"
+    },
+    "input": {
+      "$ref": "#/237"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateRefundRequest",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified identifier of the reservation order being returned"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 0,
+        "description": "Properties needed for calculate refund including the scope and the reservation to be returned."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateRefundRequestProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The scope of the refund, e.g. Reservation"
+      },
+      "reservationToReturn": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 0,
+        "description": "Reservation to return"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationToReturn",
+    "properties": {
+      "reservationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified identifier of the reservation being returned"
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity to be returned. Must be greater than zero."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateRefundResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified identifier of the reservation being returned"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 0,
+        "description": "The refund properties of reservation"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundResponseProperties",
+    "properties": {
+      "sessionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Refund session identifier"
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity to be returned"
+      },
+      "billingRefundAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "pricingRefundAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "policyResult": {
+        "type": {
+          "$ref": "#/247"
+        },
+        "flags": 0,
+        "description": "Refund policy result"
+      },
+      "billingInformation": {
+        "type": {
+          "$ref": "#/310"
+        },
+        "flags": 0,
+        "description": "billing information"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundPolicyResult",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/248"
+        },
+        "flags": 0,
+        "description": "Refund policy result property"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundPolicyResultProperty",
+    "properties": {
+      "consumedRefundsTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "maxRefundLimit": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "policyErrors": {
+        "type": {
+          "$ref": "#/309"
+        },
+        "flags": 0,
+        "description": "Refund Policy errors"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundPolicyError",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 0,
+        "description": "Error code describing the reason that service is not able to process the incoming request"
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSpecified"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InternalServerError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServerTimeout"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AuthorizationFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BadRequest"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ClientCertificateThumbprintNotSet"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidRequestContent"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OperationFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HttpMethodNotSupported"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidRequestUri"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MissingTenantId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidTenantId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidReservationOrderId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidReservationId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReservationIdNotInReservationOrder"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReservationOrderNotFound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidSubscriptionId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidAccessToken"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidLocationId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UnauthenticatedRequestsThrottled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidHealthCheckType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Forbidden"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingScopeIdCannotBeChanged"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppliedScopesNotAssociatedWithCommerceAccount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PatchValuesSameAsExisting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleAssignmentCreationFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReservationOrderCreationFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReservationOrderNotEnabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CapacityUpdateScopesFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UnsupportedReservationTerm"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReservationOrderIdAlreadyExists"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RiskCheckFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CreateQuoteFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ActivateQuoteFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NonsupportedAccountId"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PaymentInstrumentNotFound"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MissingAppliedScopesForSingle"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoValidReservationsToReRate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReRateOnlyAllowedForEA"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OperationCannotBePerformedInCurrentState"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidSingleAppliedScopesCount"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidFulfillmentRequestParameters"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotSupportedCountry"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InvalidRefundQuantity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PurchaseError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingCustomerInputError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingPaymentInstrumentSoftError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingPaymentInstrumentHardError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingTransientError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FulfillmentConfigurationError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FulfillmentOutOfStockError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FulfillmentTransientError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FulfillmentError"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CalculatePriceFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AppliedScopesSameAsExisting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfServiceRefundNotSupported"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RefundLimitExceeded"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/250"
+      },
+      {
+        "$ref": "#/251"
+      },
+      {
+        "$ref": "#/252"
+      },
+      {
+        "$ref": "#/253"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      },
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/261"
+      },
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/263"
+      },
+      {
+        "$ref": "#/264"
+      },
+      {
+        "$ref": "#/265"
+      },
+      {
+        "$ref": "#/266"
+      },
+      {
+        "$ref": "#/267"
+      },
+      {
+        "$ref": "#/268"
+      },
+      {
+        "$ref": "#/269"
+      },
+      {
+        "$ref": "#/270"
+      },
+      {
+        "$ref": "#/271"
+      },
+      {
+        "$ref": "#/272"
+      },
+      {
+        "$ref": "#/273"
+      },
+      {
+        "$ref": "#/274"
+      },
+      {
+        "$ref": "#/275"
+      },
+      {
+        "$ref": "#/276"
+      },
+      {
+        "$ref": "#/277"
+      },
+      {
+        "$ref": "#/278"
+      },
+      {
+        "$ref": "#/279"
+      },
+      {
+        "$ref": "#/280"
+      },
+      {
+        "$ref": "#/281"
+      },
+      {
+        "$ref": "#/282"
+      },
+      {
+        "$ref": "#/283"
+      },
+      {
+        "$ref": "#/284"
+      },
+      {
+        "$ref": "#/285"
+      },
+      {
+        "$ref": "#/286"
+      },
+      {
+        "$ref": "#/287"
+      },
+      {
+        "$ref": "#/288"
+      },
+      {
+        "$ref": "#/289"
+      },
+      {
+        "$ref": "#/290"
+      },
+      {
+        "$ref": "#/291"
+      },
+      {
+        "$ref": "#/292"
+      },
+      {
+        "$ref": "#/293"
+      },
+      {
+        "$ref": "#/294"
+      },
+      {
+        "$ref": "#/295"
+      },
+      {
+        "$ref": "#/296"
+      },
+      {
+        "$ref": "#/297"
+      },
+      {
+        "$ref": "#/298"
+      },
+      {
+        "$ref": "#/299"
+      },
+      {
+        "$ref": "#/300"
+      },
+      {
+        "$ref": "#/301"
+      },
+      {
+        "$ref": "#/302"
+      },
+      {
+        "$ref": "#/303"
+      },
+      {
+        "$ref": "#/304"
+      },
+      {
+        "$ref": "#/305"
+      },
+      {
+        "$ref": "#/306"
+      },
+      {
+        "$ref": "#/307"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/249"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundBillingInformation",
+    "properties": {
+      "billingPlan": {
+        "type": {
+          "$ref": "#/313"
+        },
+        "flags": 0,
+        "description": "Represent the billing plans."
+      },
+      "completedTransactions": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "The number of completed transactions in this reservation's payment"
+      },
+      "totalTransactions": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "The number of total transactions in this reservation's payment"
+      },
+      "billingCurrencyTotalPaidAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingCurrencyProratedAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingCurrencyRemainingCommitmentAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Upfront"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/311"
+      },
+      {
+        "$ref": "#/312"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "calculateRefund",
+    "resourceType": "Microsoft.Capacity/reservationOrders",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/245"
+    },
+    "input": {
+      "$ref": "#/242"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/316"
+        },
+        "flags": 0,
+        "description": "Properties needed for refund request including the session id from calculate refund, the scope, the reservation to be returned and the return reason."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RefundRequestProperties",
+    "properties": {
+      "sessionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "SessionId that was returned by CalculateRefund API."
+      },
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The scope of the refund, e.g. Reservation"
+      },
+      "reservationToReturn": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 0,
+        "description": "Reservation to return"
+      },
+      "returnReason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The reason of returning the reservation"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationOrderResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/318"
+        },
+        "flags": 0,
+        "description": "Properties of a reservation order."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationOrderProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Friendly name for user to easily identified the reservation."
+      },
+      "requestDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the DateTime when the reservation was initially requested for purchase."
+      },
+      "createdDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the DateTime when the reservation was created."
+      },
+      "expiryDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date when the reservation will expire."
+      },
+      "expiryDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the reservation will expire."
+      },
+      "benefitStartTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the DateTime when the reservation benefit started."
+      },
+      "originalQuantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Total Quantity of the skus purchased in the reservation."
+      },
+      "term": {
+        "type": {
+          "$ref": "#/322"
+        },
+        "flags": 0,
+        "description": "Represent the term of reservation."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/336"
+        },
+        "flags": 0,
+        "description": "Current state of the reservation."
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/339"
+        },
+        "flags": 0,
+        "description": "Represent the billing plans."
+      },
+      "planInformation": {
+        "type": {
+          "$ref": "#/203"
+        },
+        "flags": 0,
+        "description": "Information describing the type of billing plan for this reservation."
+      },
+      "reservations": {
+        "type": {
+          "$ref": "#/340"
+        },
+        "flags": 0
+      },
+      "reviewDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This is the date-time when the Azure Hybrid Benefit needs to be reviewed."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P3Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P5Y"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/319"
+      },
+      {
+        "$ref": "#/320"
+      },
+      {
+        "$ref": "#/321"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedResourceHold"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ConfirmedBilling"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Created"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Expired"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BillingFailed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Split"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Merged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/323"
+      },
+      {
+        "$ref": "#/324"
+      },
+      {
+        "$ref": "#/325"
+      },
+      {
+        "$ref": "#/326"
+      },
+      {
+        "$ref": "#/327"
+      },
+      {
+        "$ref": "#/328"
+      },
+      {
+        "$ref": "#/329"
+      },
+      {
+        "$ref": "#/330"
+      },
+      {
+        "$ref": "#/331"
+      },
+      {
+        "$ref": "#/332"
+      },
+      {
+        "$ref": "#/333"
+      },
+      {
+        "$ref": "#/334"
+      },
+      {
+        "$ref": "#/335"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Upfront"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Monthly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/337"
+      },
+      {
+        "$ref": "#/338"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/212"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "return",
+    "resourceType": "Microsoft.Capacity/reservationOrders",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/317"
+    },
+    "input": {
+      "$ref": "#/315"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculatePriceResponse",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/343"
+        },
+        "flags": 0,
+        "description": "Properties for calculate price response"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculatePriceResponseProperties",
+    "properties": {
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/344"
+        },
+        "flags": 0,
+        "description": "Currency and amount that customer will be charged in customer's local currency. Tax is not included."
+      },
+      "netTotal": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Net total amount in pricing currency."
+      },
+      "taxTotal": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Tax amount in pricing currency."
+      },
+      "grandTotal": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Total amount in pricing currency."
+      },
+      "isTaxIncluded": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "Whether or not tax is included in grand total"
+      },
+      "isBillingPartnerManaged": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "True if billing is managed by Microsoft Partner. Used only for CSP accounts."
+      },
+      "reservationOrderId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "GUID that represents reservation order that can be placed after calculating price."
+      },
+      "skuTitle": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Title of sku that is being purchased."
+      },
+      "skuDescription": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Description of sku that is being purchased."
+      },
+      "pricingCurrencyTotal": {
+        "type": {
+          "$ref": "#/345"
+        },
+        "flags": 0,
+        "description": "Amount that Microsoft uses for record. Used during refund for calculating refund limit. Tax is not included."
+      },
+      "paymentSchedule": {
+        "type": {
+          "$ref": "#/346"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculatePriceResponsePropertiesBillingCurrencyTotal",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Amount in pricing currency. Tax is not included."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculatePriceResponsePropertiesPricingCurrencyTotal",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/205"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "calculatePrice",
+    "resourceType": "Microsoft.Capacity",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/342"
+    },
+    "input": {
+      "$ref": "#/89"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateExchangeRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/349"
+        },
+        "flags": 0,
+        "description": "Calculate exchange request properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateExchangeRequestProperties",
+    "properties": {
+      "reservationsToPurchase": {
+        "type": {
+          "$ref": "#/350"
+        },
+        "flags": 0,
+        "description": "List of reservations that are being purchased in this exchange."
+      },
+      "savingsPlansToPurchase": {
+        "type": {
+          "$ref": "#/365"
+        },
+        "flags": 0,
+        "description": "List of savings plans that are being purchased in this exchange."
+      },
+      "reservationsToExchange": {
+        "type": {
+          "$ref": "#/366"
+        },
+        "flags": 0,
+        "description": "List of reservations that are being returned in this exchange."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/89"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SavingsPlanPurchaseRequest",
+    "properties": {
+      "sku": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "The name of sku"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/352"
+        },
+        "flags": 0,
+        "description": "Properties of a savings plan purchase"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SavingsPlanPurchaseRequestProperties",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Friendly name of the savings plan"
+      },
+      "billingScopeId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Subscription that will be charged for purchasing reservation or savings plan"
+      },
+      "term": {
+        "type": {
+          "$ref": "#/355"
+        },
+        "flags": 0,
+        "description": "Represent savings plan term in ISO 8601 format."
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/357"
+        },
+        "flags": 0,
+        "description": "Represents the billing plan in ISO 8601 format. Required only for monthly billing plans."
+      },
+      "appliedScopeType": {
+        "type": {
+          "$ref": "#/361"
+        },
+        "flags": 0,
+        "description": "Type of the Applied Scope."
+      },
+      "appliedScopeProperties": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Properties specific to applied scope type. Not required if not applicable. Required and need to provide tenantId and managementGroupId if AppliedScopeType is ManagementGroup"
+      },
+      "commitment": {
+        "type": {
+          "$ref": "#/362"
+        },
+        "flags": 0,
+        "description": "Commitment towards the benefit."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1Y"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P3Y"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/353"
+      },
+      {
+        "$ref": "#/354"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "P1M"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/356"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Single"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Shared"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagementGroup"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/358"
+      },
+      {
+        "$ref": "#/359"
+      },
+      {
+        "$ref": "#/360"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Commitment",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ISO 4217 3-letter currency code for the currency used by this purchase record."
+      },
+      "amount": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0
+      },
+      "grain": {
+        "type": {
+          "$ref": "#/364"
+        },
+        "flags": 0,
+        "description": "Commitment grain."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Hourly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/363"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/351"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/244"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateExchangeOperationResultResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "It should match what is used to GET the operation result."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "It must match the last segment of the id field, and will typically be a GUID / system generated value."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/372"
+        },
+        "flags": 0,
+        "description": "Status of the operation."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/373"
+        },
+        "flags": 0,
+        "description": "CalculateExchange response properties"
+      },
+      "error": {
+        "type": {
+          "$ref": "#/384"
+        },
+        "flags": 0,
+        "description": "Required if status == failed or status == canceled."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/368"
+      },
+      {
+        "$ref": "#/369"
+      },
+      {
+        "$ref": "#/370"
+      },
+      {
+        "$ref": "#/371"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CalculateExchangeResponseProperties",
+    "properties": {
+      "sessionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Exchange session identifier"
+      },
+      "netPayable": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "refundsTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "purchasesTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "reservationsToPurchase": {
+        "type": {
+          "$ref": "#/375"
+        },
+        "flags": 0,
+        "description": "Details of the reservations being purchased"
+      },
+      "savingsPlansToPurchase": {
+        "type": {
+          "$ref": "#/377"
+        },
+        "flags": 0,
+        "description": "Details of the savings plans being purchased"
+      },
+      "reservationsToExchange": {
+        "type": {
+          "$ref": "#/380"
+        },
+        "flags": 0,
+        "description": "Details of the reservations being returned"
+      },
+      "policyResult": {
+        "type": {
+          "$ref": "#/381"
+        },
+        "flags": 0,
+        "description": "Exchange policy errors"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationToPurchaseCalculateExchange",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "The request for reservation purchase"
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/374"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SavingsPlanToPurchaseCalculateExchange",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/351"
+        },
+        "flags": 0,
+        "description": "Request body for savings plan purchase"
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/376"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationToExchange",
+    "properties": {
+      "reservationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the reservation being returned."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity to be returned"
+      },
+      "billingRefundAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingInformation": {
+        "type": {
+          "$ref": "#/379"
+        },
+        "flags": 0,
+        "description": "billing information"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BillingInformation",
+    "properties": {
+      "billingCurrencyTotalPaidAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingCurrencyProratedAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingCurrencyRemainingCommitmentAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/378"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangePolicyErrors",
+    "properties": {
+      "policyErrors": {
+        "type": {
+          "$ref": "#/383"
+        },
+        "flags": 0,
+        "description": "Exchange Policy errors"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangePolicyError",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/382"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OperationResultError",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Required if status == failed or status == cancelled. If status == failed, provide an invariant error code used for error troubleshooting, aggregation, and analysis."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Required if status == failed. Localized. If status == failed, provide an actionable error message indicating what error occurred, and what the user can do to address the issue."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "calculateExchange",
+    "resourceType": "Microsoft.Capacity",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/367"
+    },
+    "input": {
+      "$ref": "#/348"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangeRequest",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/387"
+        },
+        "flags": 0,
+        "description": "Exchange request properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangeRequestProperties",
+    "properties": {
+      "sessionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "SessionId that was returned by CalculateExchange API."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangeOperationResultResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "It should match what is used to GET the operation result."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "It must match the last segment of the id field, and will typically be a GUID / system generated value."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/394"
+        },
+        "flags": 0,
+        "description": "Status of the operation."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/395"
+        },
+        "flags": 0,
+        "description": "Exchange response properties"
+      },
+      "error": {
+        "type": {
+          "$ref": "#/384"
+        },
+        "flags": 0,
+        "description": "Required if status == failed or status == canceled."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRefunds"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingPurchases"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/389"
+      },
+      {
+        "$ref": "#/390"
+      },
+      {
+        "$ref": "#/391"
+      },
+      {
+        "$ref": "#/392"
+      },
+      {
+        "$ref": "#/393"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExchangeResponseProperties",
+    "properties": {
+      "sessionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Exchange session identifier"
+      },
+      "netPayable": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "refundsTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "purchasesTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "reservationsToPurchase": {
+        "type": {
+          "$ref": "#/402"
+        },
+        "flags": 0,
+        "description": "Details of the reservations being purchased"
+      },
+      "savingsPlansToPurchase": {
+        "type": {
+          "$ref": "#/409"
+        },
+        "flags": 0,
+        "description": "Details of the savings plans being purchased"
+      },
+      "reservationsToExchange": {
+        "type": {
+          "$ref": "#/416"
+        },
+        "flags": 0,
+        "description": "Details of the reservations being returned"
+      },
+      "policyResult": {
+        "type": {
+          "$ref": "#/381"
+        },
+        "flags": 0,
+        "description": "Exchange policy errors"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationToPurchaseExchange",
+    "properties": {
+      "reservationOrderId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the reservationOrder being purchased"
+      },
+      "reservationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the reservation being purchased. This value is only guaranteed to be non-null if the purchase is successful."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "The request for reservation purchase"
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/401"
+        },
+        "flags": 0,
+        "description": "Status of the individual operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/397"
+      },
+      {
+        "$ref": "#/398"
+      },
+      {
+        "$ref": "#/399"
+      },
+      {
+        "$ref": "#/400"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/396"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SavingsPlanToPurchaseExchange",
+    "properties": {
+      "savingsPlanOrderId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the savings plan order being purchased"
+      },
+      "savingsPlanId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the savings plan being purchased. This value is only guaranteed to be non-null if the purchase is successful."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/351"
+        },
+        "flags": 0,
+        "description": "Request body for savings plan purchase"
+      },
+      "billingCurrencyTotal": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/408"
+        },
+        "flags": 0,
+        "description": "Status of the individual operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/404"
+      },
+      {
+        "$ref": "#/405"
+      },
+      {
+        "$ref": "#/406"
+      },
+      {
+        "$ref": "#/407"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/403"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReservationToReturnForExchange",
+    "properties": {
+      "reservationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Fully qualified id of the reservation being returned."
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Quantity to be returned"
+      },
+      "billingRefundAmount": {
+        "type": {
+          "$ref": "#/204"
+        },
+        "flags": 0,
+        "description": "Pricing information containing the amount and the currency code"
+      },
+      "billingInformation": {
+        "type": {
+          "$ref": "#/379"
+        },
+        "flags": 0,
+        "description": "billing information"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/415"
+        },
+        "flags": 0,
+        "description": "Status of the individual operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Cancelled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/411"
+      },
+      {
+        "$ref": "#/412"
+      },
+      {
+        "$ref": "#/413"
+      },
+      {
+        "$ref": "#/414"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/410"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "exchange",
+    "resourceType": "Microsoft.Capacity",
+    "apiVersion": "2022-11-01",
+    "output": {
+      "$ref": "#/388"
+    },
+    "input": {
+      "$ref": "#/386"
+    }
+  }
+]

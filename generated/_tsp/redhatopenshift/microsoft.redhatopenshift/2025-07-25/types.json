@@ -1,0 +1,1287 @@
+[
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 63,
+    "pattern": "^(\\d+)\\.(\\d+)\\.(\\d+)(.*)"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.RedHatOpenShift/locations/openShiftVersions"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-07-25"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.RedHatOpenShift/locations/openShiftVersions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 2,
+        "description": "The properties for the OpenShiftVersion resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OpenShiftVersionProperties",
+    "properties": {
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Version represents the version to create the cluster at."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.RedHatOpenShift/locations/openShiftVersions@2025-07-25",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 63,
+    "pattern": "^(\\d+)\\.(\\d+)"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.RedHatOpenShift/locations/platformWorkloadIdentityRoleSets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-07-25"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.RedHatOpenShift/locations/platformWorkloadIdentityRoleSets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 2,
+        "description": "The properties for the PlatformWorkloadIdentityRoleSet resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlatformWorkloadIdentityRoleSetProperties",
+    "properties": {
+      "openShiftVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "OpenShiftVersion represents the version associated with this set of roles."
+      },
+      "platformWorkloadIdentityRoles": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "PlatformWorkloadIdentityRoles represents the set of roles associated with this version."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlatformWorkloadIdentityRole",
+    "properties": {
+      "operatorName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "OperatorName represents the name of the operator that this role is for."
+      },
+      "roleDefinitionName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "RoleDefinitionName represents the name of the role."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "RoleDefinitionID represents the resource ID of the role definition."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/23"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.RedHatOpenShift/locations/platformWorkloadIdentityRoleSets@2025-07-25",
+    "body": {
+      "$ref": "#/21"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.RedHatOpenShift/openShiftClusters"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-07-25"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.RedHatOpenShift/openShiftClusters",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "The cluster properties."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OpenShiftClusterProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 0,
+        "description": "The cluster provisioning state."
+      },
+      "clusterProfile": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "The cluster profile."
+      },
+      "consoleProfile": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 0,
+        "description": "The console profile."
+      },
+      "servicePrincipalProfile": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The cluster service principal profile."
+      },
+      "platformWorkloadIdentityProfile": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "The workload identity profile."
+      },
+      "networkProfile": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "The cluster network profile."
+      },
+      "masterProfile": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "The cluster master profile."
+      },
+      "workerProfiles": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 0,
+        "description": "The cluster worker profiles."
+      },
+      "workerProfilesStatus": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 2,
+        "description": "The cluster worker profiles status."
+      },
+      "apiserverProfile": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 0,
+        "description": "The cluster API server profile."
+      },
+      "ingressProfiles": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "The cluster ingress profiles."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminUpdating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      },
+      {
+        "$ref": "#/36"
+      },
+      {
+        "$ref": "#/37"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ClusterProfile",
+    "properties": {
+      "pullSecret": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The pull secret for the cluster."
+      },
+      "domain": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The domain for the cluster."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The version of the cluster."
+      },
+      "resourceGroupId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The ID of the cluster resource group."
+      },
+      "fipsValidatedModules": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "If FIPS validated crypto modules are used"
+      },
+      "oidcIssuer": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The URL of the managed OIDC issuer in a workload identity cluster."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConsoleProfile",
+    "properties": {
+      "url": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The URL to access the cluster console."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServicePrincipalProfile",
+    "properties": {
+      "clientId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The client ID used for the cluster."
+      },
+      "clientSecret": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The client secret used for the cluster."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlatformWorkloadIdentityProfile",
+    "properties": {
+      "upgradeableTo": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "UpgradeableTo stores a single OpenShift version a workload identity cluster can be upgraded to"
+      },
+      "platformWorkloadIdentities": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "Dictionary of <PlatformWorkloadIdentity>"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/47"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlatformWorkloadIdentity",
+    "properties": {
+      "resourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The resource ID of the PlatformWorkloadIdentity resource"
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The ClientID of the PlatformWorkloadIdentity resource"
+      },
+      "objectId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The ObjectID of the PlatformWorkloadIdentity resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkProfile",
+    "properties": {
+      "podCidr": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The CIDR used for OpenShift/Kubernetes Pods."
+      },
+      "serviceCidr": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The CIDR used for OpenShift/Kubernetes Services."
+      },
+      "outboundType": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "The OutboundType used for egress traffic."
+      },
+      "loadBalancerProfile": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "The cluster load balancer profile."
+      },
+      "preconfiguredNSG": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Specifies whether subnets are pre-attached with an NSG"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Loadbalancer"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserDefinedRouting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LoadBalancerProfile",
+    "properties": {
+      "managedOutboundIps": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "The desired managed outbound IPs for the cluster public load balancer."
+      },
+      "effectiveOutboundIps": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 2,
+        "description": "The list of effective outbound IP addresses of the public load balancer."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedOutboundIPs",
+    "properties": {
+      "count": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "Count represents the desired number of IPv4 outbound IPs created and managed by Azure for the cluster public load balancer.  Allowed values are in the range of 1 - 20.  The default value is 1."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EffectiveOutboundIP",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The fully qualified Azure resource id of an IP address resource."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MasterProfile",
+    "properties": {
+      "vmSize": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The size of the master VMs."
+      },
+      "subnetId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The Azure resource ID of the master subnet."
+      },
+      "encryptionAtHost": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "Whether master virtual machines are encrypted at host."
+      },
+      "diskEncryptionSetId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The resource ID of an associated DiskEncryptionSet, if applicable."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkerProfile",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The worker profile name."
+      },
+      "vmSize": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The size of the worker VMs."
+      },
+      "diskSizeGB": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "The disk size of the worker VMs."
+      },
+      "subnetId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The Azure resource ID of the worker subnet."
+      },
+      "count": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "The number of worker VMs."
+      },
+      "encryptionAtHost": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 0,
+        "description": "Whether master virtual machines are encrypted at host."
+      },
+      "diskEncryptionSetId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The resource ID of an associated DiskEncryptionSet, if applicable."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/64"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/64"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "APIServerProfile",
+    "properties": {
+      "visibility": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 0,
+        "description": "API server visibility."
+      },
+      "url": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The URL to access the cluster API server."
+      },
+      "ip": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The IP of the cluster API server."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Private"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Public"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IngressProfile",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The ingress profile name."
+      },
+      "visibility": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Ingress visibility."
+      },
+      "ip": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The IP of the ingress."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Private"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Public"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/74"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      },
+      {
+        "$ref": "#/83"
+      },
+      {
+        "$ref": "#/84"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/89"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/87"
+      },
+      {
+        "$ref": "#/88"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.RedHatOpenShift/openShiftClusters@2025-07-25",
+    "body": {
+      "$ref": "#/28"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OpenShiftClusterAdminKubeconfig",
+    "properties": {
+      "kubeconfig": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "The base64-encoded kubeconfig file."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listAdminCredentials",
+    "resourceType": "Microsoft.RedHatOpenShift/openShiftClusters",
+    "apiVersion": "2025-07-25",
+    "output": {
+      "$ref": "#/91"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OpenShiftClusterCredentials",
+    "properties": {
+      "kubeadminUsername": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The username for the kubeadmin user."
+      },
+      "kubeadminPassword": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "The password for the kubeadmin user."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listCredentials",
+    "resourceType": "Microsoft.RedHatOpenShift/openShiftClusters",
+    "apiVersion": "2025-07-25",
+    "output": {
+      "$ref": "#/94"
+    }
+  }
+]
