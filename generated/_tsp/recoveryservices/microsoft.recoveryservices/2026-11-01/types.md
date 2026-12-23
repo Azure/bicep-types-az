@@ -16,15 +16,15 @@
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
 * **apiVersion**: '2026-11-01' (ReadOnly, DeployTimeConstant): The resource api version
-* **etag**: string (ReadOnly): etag for the resource.
+* **etag**: string: etag for the resource.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **identity**: [IdentityData](#identitydata) (ReadOnly): Identity for the resource.
-* **location**: string (ReadOnly): The geo-location where the resource lives
+* **identity**: [IdentityData](#identitydata): Identity for the resource.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [RawCertificateDataOrVaultProperties](#rawcertificatedataorvaultproperties): Raw certificate data.
-* **sku**: [Sku](#sku) (ReadOnly): Identifies the unique system identifier for each Azure resource.
+* **properties**: [VaultProperties](#vaultproperties): Properties of the vault.
+* **sku**: [Sku](#sku): Identifies the unique system identifier for each Azure resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
-* **tags**: [Record](#record) (ReadOnly): Resource tags.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.RecoveryServices/vaults' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Microsoft.RecoveryServices/vaults/certificates@2026-11-01
@@ -233,30 +233,6 @@ duration (TimeBased).
 * **validFrom**: string (ReadOnly): Certificate Validity start Date time.
 * **validTo**: string (ReadOnly): Certificate Validity End Date time.
 
-## RawCertificateDataOrVaultProperties
-### Properties
-* **authType**: 'AAD' | 'ACS' | 'AccessControlService' | 'AzureActiveDirectory' | 'Invalid' | string (WriteOnly): Specifies the authentication type.
-* **backupStorageVersion**: 'Unassigned' | 'V1' | 'V2' | string (ReadOnly): Backup storage version
-* **bcdrSecurityLevel**: 'Excellent' | 'Fair' | 'Good' | 'Poor' | string (ReadOnly): Security levels of Recovery Services Vault for business continuity and disaster recovery
-* **certificate**: string (WriteOnly): The base64 encoded certificate raw data string
-* **costManagementSettings**: [CostManagementSettings](#costmanagementsettings) (ReadOnly): Cost Management Settings of the vault
-* **encryption**: [VaultPropertiesEncryption](#vaultpropertiesencryption) (ReadOnly): Customer Managed Key details of the resource.
-* **monitoringSettings**: [MonitoringSettings](#monitoringsettings) (ReadOnly): Monitoring Settings of the vault
-* **moveDetails**: [VaultPropertiesMoveDetails](#vaultpropertiesmovedetails) (ReadOnly): The details of the latest move operation performed on the Azure Resource
-* **moveState**: 'CommitFailed' | 'CommitTimedout' | 'CriticalFailure' | 'Failure' | 'InProgress' | 'MoveSucceeded' | 'PartialSuccess' | 'PrepareFailed' | 'PrepareTimedout' | 'Unknown' | string (ReadOnly): The State of the Resource after the move operation
-* **privateEndpointConnections**: [PrivateEndpointConnectionVaultProperties](#privateendpointconnectionvaultproperties)[] (ReadOnly): List of private endpoint connection.
-* **privateEndpointStateForBackup**: 'Enabled' | 'None' | string (ReadOnly): Private endpoint state for backup.
-* **privateEndpointStateForSiteRecovery**: 'Enabled' | 'None' | string (ReadOnly): Private endpoint state for site recovery.
-* **provisioningState**: string (ReadOnly): Provisioning State.
-* **publicNetworkAccess**: 'Disabled' | 'Enabled' | string (ReadOnly): property to enable or disable resource provider inbound network traffic from public clients
-* **redundancySettings**: [VaultPropertiesRedundancySettings](#vaultpropertiesredundancysettings) (ReadOnly): The redundancy Settings of a Vault
-* **regionOfChoiceSettings**: [RegionOfChoiceSettings](#regionofchoicesettings) (ReadOnly): Region of choice settings for this vault.
-* **resourceGuardOperationRequests**: string[] (ReadOnly): ResourceGuardOperationRequests on which LAC check will be performed
-* **restoreSettings**: [RestoreSettings](#restoresettings) (ReadOnly): Restore Settings of the vault
-* **secureScore**: 'Adequate' | 'Maximum' | 'Minimum' | 'None' | string (ReadOnly): Secure Score of Recovery Services Vault
-* **securitySettings**: [SecuritySettings](#securitysettings) (ReadOnly): Security Settings of the vault
-* **upgradeDetails**: [UpgradeDetails](#upgradedetails) (ReadOnly): Details for upgrading vault.
-
 ## Record
 ### Properties
 ### Additional Properties
@@ -338,6 +314,28 @@ duration (TimeBased).
 * **encryptionKey**: string: Encryption key.
 * **encryptionKeyThumbprint**: string: Encryption key thumbprint.
 * **integrityKey**: string: Integrity key.
+
+## VaultProperties
+### Properties
+* **backupStorageVersion**: 'Unassigned' | 'V1' | 'V2' | string (ReadOnly): Backup storage version
+* **bcdrSecurityLevel**: 'Excellent' | 'Fair' | 'Good' | 'Poor' | string (ReadOnly): Security levels of Recovery Services Vault for business continuity and disaster recovery
+* **costManagementSettings**: [CostManagementSettings](#costmanagementsettings): Cost Management Settings of the vault
+* **encryption**: [VaultPropertiesEncryption](#vaultpropertiesencryption): Customer Managed Key details of the resource.
+* **monitoringSettings**: [MonitoringSettings](#monitoringsettings): Monitoring Settings of the vault
+* **moveDetails**: [VaultPropertiesMoveDetails](#vaultpropertiesmovedetails): The details of the latest move operation performed on the Azure Resource
+* **moveState**: 'CommitFailed' | 'CommitTimedout' | 'CriticalFailure' | 'Failure' | 'InProgress' | 'MoveSucceeded' | 'PartialSuccess' | 'PrepareFailed' | 'PrepareTimedout' | 'Unknown' | string (ReadOnly): The State of the Resource after the move operation
+* **privateEndpointConnections**: [PrivateEndpointConnectionVaultProperties](#privateendpointconnectionvaultproperties)[] (ReadOnly): List of private endpoint connection.
+* **privateEndpointStateForBackup**: 'Enabled' | 'None' | string (ReadOnly): Private endpoint state for backup.
+* **privateEndpointStateForSiteRecovery**: 'Enabled' | 'None' | string (ReadOnly): Private endpoint state for site recovery.
+* **provisioningState**: string (ReadOnly): Provisioning State.
+* **publicNetworkAccess**: 'Disabled' | 'Enabled' | string: property to enable or disable resource provider inbound network traffic from public clients
+* **redundancySettings**: [VaultPropertiesRedundancySettings](#vaultpropertiesredundancysettings): The redundancy Settings of a Vault
+* **regionOfChoiceSettings**: [RegionOfChoiceSettings](#regionofchoicesettings): Region of choice settings for this vault.
+* **resourceGuardOperationRequests**: string[]: ResourceGuardOperationRequests on which LAC check will be performed
+* **restoreSettings**: [RestoreSettings](#restoresettings): Restore Settings of the vault
+* **secureScore**: 'Adequate' | 'Maximum' | 'Minimum' | 'None' | string (ReadOnly): Secure Score of Recovery Services Vault
+* **securitySettings**: [SecuritySettings](#securitysettings): Security Settings of the vault
+* **upgradeDetails**: [UpgradeDetails](#upgradedetails): Details for upgrading vault.
 
 ## VaultPropertiesEncryption
 ### Properties

@@ -12,7 +12,7 @@ import * as yaml from 'js-yaml'
 import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown } from '@azure/bicep-types';
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
-import { readTypesJsonForIndex } from '../index/readTypesForIndex';
+import { readTypesJsonForIndex, selectLegacyFallbacks } from '../index/readTypesForIndex';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
 import { TypeSpecOutputStaging } from '../typeSpecOutput';
 
@@ -280,9 +280,10 @@ async function buildTypeIndex(logger: ILogger, baseDir: string) {
     };
   });
 
-  const preliminaryIndex = await buildIndex(typeFiles, () => undefined);
+  const selectedFiles = selectLegacyFallbacks(typeFiles);
+  const preliminaryIndex = await buildIndex(selectedFiles, () => undefined);
   const { configurationType, typeFile } = await addAzExtensionConfigurationType(baseDir, preliminaryIndex.resources);
-  const indexTypeFiles = [...typeFiles, typeFile];
+  const indexTypeFiles = [...selectedFiles, typeFile];
   const settings: TypeSettings = {
     name: 'AzureResourceManager',
     version: '1.0',

@@ -13,9 +13,9 @@ sources per top-level spec folder (e.g. `dns`, `cosmos-db`):
 
 Which one runs for a given top-level folder is controlled by `src/generator/src/config.ts`
 (`isTypeSpecEnabled`). When a folder is enabled for TypeSpec, output is written to
-`generated/_tsp/<folder>/...` instead of `generated/<folder>/...`, and `_tsp/...` paths always win
-over any old AutoRest output for the same resource type in `generated/index.json` (first-match-wins,
-sorted alphabetically — `_` sorts before letters). Old AutoRest folders are **not** deleted
+`generated/_tsp/<folder>/...` instead of `generated/<folder>/...`. The indexer sorts `_legacy`
+before `_tsp`, so the generator filters overlapping legacy entries before indexing (Step 5).
+Old AutoRest folders are **not** deleted
 automatically unless you run a *full* generation (no `--path-prefix`), so cleanup is a manual step
 during migration.
 
@@ -97,7 +97,7 @@ each one into `generated/_legacy/` as well. If a destination already exists, rec
 instead of nesting or overwriting the existing folder. Keep API versions not yet covered by
 TypeSpec in `_legacy` so they continue to ship; remove superseded versions in Step 5.
 
-## Step 5 — Remove overlapping AutoRest-generated API versions
+## Step 5 — Reconcile overlapping AutoRest-generated API versions
 
 Once a folder is TypeSpec-enabled, AutoRest is no longer run for it, but any previously-generated
 output has been moved to `generated/_legacy/<folder>/...` in Step 4. Explicitly reconcile the
@@ -105,17 +105,19 @@ legacy and TypeSpec folders:
 
 1. Compare `generated/_legacy/<folder>/` (old AutoRest output) against `generated/_tsp/<folder>/` (new
    TypeSpec output), API version by API version.
-2. For every `<provider>/<api-version>` pair now produced by TypeSpec, delete the corresponding
-  folder under `generated/_legacy/<folder>/` — it's superseded and would otherwise just be dead weight
-   (or a silent duplicate warning) in the repo.
+2. For each overlapping pair, compare the previously **indexed** resources and functions against
+   all merged TypeSpec projects. Delete fully superseded legacy version folders. For genuine
+   partial coverage, retain the original files. TypeSpec automatically wins for matching entries;
+   missing resources and functions fall back independently, without per-service configuration.
+   Review legacy-only entries for emitter bugs or deliberate removals: the semantic diff cannot
+   show a removal masked by fallback. Explicitly clean up retired legacy entries while preserving
+   reference indices, and delete fully superseded files as TypeSpec coverage grows.
 3. If TypeSpec does **not** yet cover every API version AutoRest used to produce for this folder
    (partial migration), leave the AutoRest folders for the *uncovered* API versions in place — they
-  still need `generated/_legacy/<folder>/...` to exist so the old output continues to ship. Only delete the
-   API versions that TypeSpec now generates.
+   still need `generated/_legacy/<folder>/...` to exist so the old output continues to ship.
 4. Re-run `npm run generate -- --specs-dir ... --path-prefix <folder>` and confirm the "Found
    duplicate" warnings for this folder are gone, and `generated/index.json` only references
-   `_tsp/<folder>/...` paths for the migrated API versions
-   (`grep '"_tsp/<folder>/' generated/index.json`).
+   `_tsp/<folder>/...` paths for migrated entries and `_legacy/...` for gaps or uncovered versions.
 5. Also delete the folder's now-orphaned `readme.bicep.md` if one was left behind, and remove any
   now-stale `generated/_legacy/<folder>/log.out` / `summary.log` if they're no longer relevant.
 

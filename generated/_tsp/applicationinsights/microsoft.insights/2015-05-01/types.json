@@ -1,0 +1,958 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Insights/components/exportconfiguration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2015-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Insights/components/exportconfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "RecordTypes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The document types to be exported, as comma separated values. Allowed values include 'Requests', 'Event', 'Exceptions', 'Metrics', 'PageViews', 'PageViewPerformance', 'Rdd', 'PerformanceCounters', 'Availability', 'Messages'."
+      },
+      "DestinationType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Continuous Export destination type. This has to be 'Blob'."
+      },
+      "DestinationAddress": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "The SAS URL for the destination storage container. It must grant write permission."
+      },
+      "IsEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "Set to 'true' to create a Continuous Export configuration as enabled, otherwise set it to 'false'."
+      },
+      "NotificationQueueEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Deprecated"
+      },
+      "NotificationQueueUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "Deprecated"
+      },
+      "DestinationStorageSubscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The subscription ID of the destination storage container."
+      },
+      "DestinationStorageLocationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location ID of the destination storage container."
+      },
+      "DestinationAccountId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of destination storage account."
+      },
+      "ExportId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique ID of the export configuration inside an Application Insights component. It is auto generated when the Continuous Export configuration is created."
+      },
+      "InstrumentationKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The instrumentation key of the Application Insights component."
+      },
+      "ApplicationName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the Application Insights component."
+      },
+      "SubscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The subscription of the Application Insights component."
+      },
+      "ResourceGroup": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource group of the Application Insights component."
+      },
+      "IsUserEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This will be 'true' if the Continuous Export configuration is enabled, otherwise it will be 'false'."
+      },
+      "LastUserUpdate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Last time the Continuous Export configuration was updated."
+      },
+      "ExportStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This indicates current Continuous Export configuration status. The possible values are 'Preparing', 'Success', 'Failure'."
+      },
+      "LastSuccessTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last time data was successfully delivered to the destination storage container for this Continuous Export configuration."
+      },
+      "LastGapTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last time the Continuous Export configuration started failing."
+      },
+      "PermanentErrorReason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the reason the Continuous Export configuration started failing. It can be 'AzureStorageNotFound' or 'AzureStorageAccessDenied'."
+      },
+      "StorageName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the destination storage account."
+      },
+      "ContainerName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the destination storage container."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Insights/components/exportconfiguration@2015-05-01",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Insights/components/ProactiveDetectionConfigs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2015-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Insights/components/ProactiveDetectionConfigs",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/6"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag that indicates whether this rule is enabled by the user"
+      },
+      "sendEmailsToSubscriptionOwners": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag that indicated whether notifications on this rule should be sent to subscription owners"
+      },
+      "customEmails": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "Custom email addresses for this rule notifications"
+      },
+      "lastUpdatedTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The last time this rule was updated"
+      },
+      "ruleDefinitions": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "Static definitions of the ProactiveDetection configuration rule (same values for all components)."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationInsightsComponentProactiveDetectionConfigurationRuleDefinitions",
+    "properties": {
+      "Name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The rule name"
+      },
+      "DisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The rule name as it is displayed in UI"
+      },
+      "Description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The rule description"
+      },
+      "HelpUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "URL which displays additional info about the proactive detection rule"
+      },
+      "IsHidden": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag indicating whether the rule is hidden (from the UI)"
+      },
+      "IsEnabledByDefault": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag indicating whether the rule is enabled by default"
+      },
+      "IsInPreview": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag indicating whether the rule is in preview"
+      },
+      "SupportsEmailNotifications": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "A flag indicating whether email notifications are supported for detections for this rule"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Insights/components/ProactiveDetectionConfigs@2015-05-01",
+    "body": {
+      "$ref": "#/7"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "APIKeyRequest",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the API Key."
+      },
+      "linkedReadProperties": {
+        "type": {
+          "$ref": "#/13"
+        },
+        "flags": 0,
+        "description": "The read access rights of this API Key."
+      },
+      "linkedWriteProperties": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The write access rights of this API Key."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationInsightsComponentAPIKey",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique ID of the API key inside an Application Insights component. It is auto generated when the API key is created."
+      },
+      "apiKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The API key value. It will be only return once when the API Key was created."
+      },
+      "createdDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The create date of this API key."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the API key."
+      },
+      "linkedReadProperties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The read access rights of this API Key."
+      },
+      "linkedWriteProperties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The write access rights of this API Key."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "ApiKeys",
+    "resourceType": "Microsoft.Insights/components",
+    "apiVersion": "2015-05-01",
+    "output": {
+      "$ref": "#/15"
+    },
+    "input": {
+      "$ref": "#/12"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationInsightsComponentExportRequest",
+    "properties": {
+      "RecordTypes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The document types to be exported, as comma separated values. Allowed values include 'Requests', 'Event', 'Exceptions', 'Metrics', 'PageViews', 'PageViewPerformance', 'Rdd', 'PerformanceCounters', 'Availability', 'Messages'."
+      },
+      "DestinationType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Continuous Export destination type. This has to be 'Blob'."
+      },
+      "DestinationAddress": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The SAS URL for the destination storage container. It must grant write permission."
+      },
+      "IsEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Set to 'true' to create a Continuous Export configuration as enabled, otherwise set it to 'false'."
+      },
+      "NotificationQueueEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Deprecated"
+      },
+      "NotificationQueueUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Deprecated"
+      },
+      "DestinationStorageSubscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The subscription ID of the destination storage container."
+      },
+      "DestinationStorageLocationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The location ID of the destination storage container."
+      },
+      "DestinationAccountId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of destination storage account."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationInsightsComponentExportConfiguration",
+    "properties": {
+      "ExportId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The unique ID of the export configuration inside an Application Insights component. It is auto generated when the Continuous Export configuration is created."
+      },
+      "InstrumentationKey": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The instrumentation key of the Application Insights component."
+      },
+      "RecordTypes": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "This comma separated list of document types that will be exported. The possible values include 'Requests', 'Event', 'Exceptions', 'Metrics', 'PageViews', 'PageViewPerformance', 'Rdd', 'PerformanceCounters', 'Availability', 'Messages'."
+      },
+      "ApplicationName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the Application Insights component."
+      },
+      "SubscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The subscription of the Application Insights component."
+      },
+      "ResourceGroup": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource group of the Application Insights component."
+      },
+      "DestinationStorageSubscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The destination storage account subscription ID."
+      },
+      "DestinationStorageLocationId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The destination account location ID."
+      },
+      "DestinationAccountId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of destination account."
+      },
+      "DestinationType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The destination type."
+      },
+      "IsUserEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This will be 'true' if the Continuous Export configuration is enabled, otherwise it will be 'false'."
+      },
+      "LastUserUpdate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Last time the Continuous Export configuration was updated."
+      },
+      "NotificationQueueEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Deprecated"
+      },
+      "ExportStatus": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This indicates current Continuous Export configuration status. The possible values are 'Preparing', 'Success', 'Failure'."
+      },
+      "LastSuccessTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last time data was successfully delivered to the destination storage container for this Continuous Export configuration."
+      },
+      "LastGapTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last time the Continuous Export configuration started failing."
+      },
+      "PermanentErrorReason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "This is the reason the Continuous Export configuration started failing. It can be 'AzureStorageNotFound' or 'AzureStorageAccessDenied'."
+      },
+      "StorageName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the destination storage account."
+      },
+      "ContainerName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the destination storage container."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/20"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "exportconfiguration",
+    "resourceType": "Microsoft.Insights/components",
+    "apiVersion": "2015-05-01",
+    "output": {
+      "$ref": "#/21"
+    },
+    "input": {
+      "$ref": "#/19"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkItemCreateConfiguration",
+    "properties": {
+      "ConnectorId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Unique connector id"
+      },
+      "ConnectorDataConfiguration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Serialized JSON object for detailed properties"
+      },
+      "ValidateOnly": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "Boolean indicating validate only"
+      },
+      "WorkItemProperties": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "Custom work item properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "WorkItemConfiguration",
+    "properties": {
+      "ConnectorId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Connector identifier where work item is created"
+      },
+      "ConfigDisplayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Configuration friendly name"
+      },
+      "IsDefault": {
+        "type": {
+          "$ref": "#/8"
+        },
+        "flags": 0,
+        "description": "Boolean value indicating whether configuration is default"
+      },
+      "Id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Unique Id for work item"
+      },
+      "ConfigProperties": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Serialized JSON object for detailed properties"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "WorkItemConfigs",
+    "resourceType": "Microsoft.Insights/components",
+    "apiVersion": "2015-05-01",
+    "output": {
+      "$ref": "#/25"
+    },
+    "input": {
+      "$ref": "#/23"
+    }
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Insights/components/favorites"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2015-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Insights/components/favorites",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "Name": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "The user-defined name of the favorite."
+      },
+      "Config": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Configuration of this particular favorite, which are driven by the Azure portal UX. Configuration data is a string containing valid JSON"
+      },
+      "Version": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "This instance's version of the data model. This can change as new features are added that can be marked favorite. Current examples include MetricsExplorer (ME) and Search."
+      },
+      "FavoriteId": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "Internally assigned unique id of the favorite definition."
+      },
+      "FavoriteType": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "Enum indicating if this favorite definition is owned by a specific user or is shared between all users with access to the Application Insights component."
+      },
+      "SourceType": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "The source of the favorite definition."
+      },
+      "TimeModified": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "Date and time in UTC of the last modification that was made to this favorite definition."
+      },
+      "Tags": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "A list of 0 or more tags that are associated with this favorite definition"
+      },
+      "Category": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Favorite category, as defined by the user at creation time."
+      },
+      "IsGeneratedFromTemplate": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 0,
+        "description": "Flag denoting wether or not this favorite was generated from a template."
+      },
+      "UserId": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "Unique user id of the specific user that owns this favorite."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "shared"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/27"
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Insights/components/favorites@2015-05-01",
+    "body": {
+      "$ref": "#/30"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  }
+]

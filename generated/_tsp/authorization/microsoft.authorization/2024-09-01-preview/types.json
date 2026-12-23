@@ -1,0 +1,4423 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleAssignmentSchedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleAssignmentSchedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 2,
+        "description": "Role assignment schedule properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role assignment schedule scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 0,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "roleAssignmentScheduleRequestId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of roleAssignmentScheduleRequest used to create this roleAssignmentSchedule"
+      },
+      "linkedRoleEligibilityScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of roleEligibilitySchedule used to activated this roleAssignmentSchedule"
+      },
+      "assignmentType": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "Assignment type of the role assignment schedule"
+      },
+      "memberType": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "Membership type of the role assignment schedule"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "The status of the role assignment schedule."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Start DateTime when role assignment schedule"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "End DateTime when role assignment schedule"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role assignment schedule was created"
+      },
+      "updatedOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role assignment schedule was modified"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/16"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Activated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inherited"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Direct"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/25"
+      },
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      },
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      },
+      {
+        "$ref": "#/35"
+      },
+      {
+        "$ref": "#/36"
+      },
+      {
+        "$ref": "#/37"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExpandedProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "Details of the resource scope"
+      },
+      "roleDefinition": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "Details of role definition"
+      },
+      "principal": {
+        "type": {
+          "$ref": "#/55"
+        },
+        "flags": 0,
+        "description": "Details of the principal"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExpandedPropertiesScope",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Scope id of the resource"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExpandedPropertiesRoleDefinition",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the role definition"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the role definition"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the role definition"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExpandedPropertiesPrincipal",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the principal"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the principal"
+      },
+      "email": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Email id of the principal"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the principal"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleAssignmentSchedules@2024-09-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleAssignmentScheduleInstances"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleAssignmentScheduleInstances",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 2,
+        "description": "Role assignment schedule instance properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleInstanceProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role assignment schedule scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "roleAssignmentScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the master role assignment schedule"
+      },
+      "originRoleAssignmentId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Role Assignment Id in external system"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "The status of the role assignment schedule instance."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The startDateTime of the role assignment schedule instance"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endDateTime of the role assignment schedule instance"
+      },
+      "linkedRoleEligibilityScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "roleEligibilityScheduleId used to activate"
+      },
+      "linkedRoleEligibilityScheduleInstanceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "roleEligibilityScheduleInstanceId linked to this roleAssignmentScheduleInstance"
+      },
+      "assignmentType": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Assignment type of the role assignment schedule"
+      },
+      "memberType": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 0,
+        "description": "Membership type of the role assignment schedule"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role assignment schedule was created"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/62"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      },
+      {
+        "$ref": "#/78"
+      },
+      {
+        "$ref": "#/79"
+      },
+      {
+        "$ref": "#/80"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      },
+      {
+        "$ref": "#/83"
+      },
+      {
+        "$ref": "#/84"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/87"
+      },
+      {
+        "$ref": "#/88"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Activated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Assigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/90"
+      },
+      {
+        "$ref": "#/91"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inherited"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Direct"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleAssignmentScheduleInstances@2024-09-01-preview",
+    "body": {
+      "$ref": "#/59"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleAssignmentScheduleRequests"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleAssignmentScheduleRequests",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Role assignment schedule request properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleRequestProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role assignment schedule request scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 2,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "requestType": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 1,
+        "description": "The type of the role assignment schedule request. Eg: SelfActivate, AdminAssign etc"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 2,
+        "description": "The status of the role assignment schedule request."
+      },
+      "approvalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The approvalId of the role assignment schedule request."
+      },
+      "targetRoleAssignmentScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resultant role assignment schedule id or the role assignment schedule id being updated"
+      },
+      "targetRoleAssignmentScheduleInstanceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role assignment schedule instance id being updated"
+      },
+      "scheduleInfo": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "Schedule info of the role assignment schedule"
+      },
+      "linkedRoleEligibilityScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The linked role eligibility schedule id - to activate an eligibility."
+      },
+      "justification": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Justification for the role assignment"
+      },
+      "ticketInfo": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "Ticket Info of the role assignment"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "DateTime when role assignment schedule request was created"
+      },
+      "requestorId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Id of the user who created this request"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminAssign"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminRemove"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminUpdate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminExtend"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminRenew"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfActivate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfDeactivate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfExtend"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfRenew"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/113"
+      },
+      {
+        "$ref": "#/114"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/118"
+      },
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      },
+      {
+        "$ref": "#/132"
+      },
+      {
+        "$ref": "#/133"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleRequestPropertiesScheduleInfo",
+    "properties": {
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Start DateTime of the role assignment schedule."
+      },
+      "expiration": {
+        "type": {
+          "$ref": "#/142"
+        },
+        "flags": 0,
+        "description": "Expiration of the role assignment schedule"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleRequestPropertiesScheduleInfoExpiration",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "Type of the role assignment schedule expiration"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "End DateTime of the role assignment schedule."
+      },
+      "duration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Duration of the role assignment schedule in TimeSpan."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AfterDuration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AfterDateTime"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoExpiration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      },
+      {
+        "$ref": "#/145"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleRequestPropertiesTicketInfo",
+    "properties": {
+      "ticketNumber": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Ticket number for the role assignment"
+      },
+      "ticketSystem": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Ticket system name for the role assignment"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleAssignmentScheduleRequests@2024-09-01-preview",
+    "body": {
+      "$ref": "#/100"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleEligibilitySchedules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleEligibilitySchedules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/150"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 2,
+        "description": "role eligibility schedule properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role eligibility schedule scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 0,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "roleEligibilityScheduleRequestId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of roleEligibilityScheduleRequest used to create this roleAssignmentSchedule"
+      },
+      "memberType": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "Membership type of the role eligibility schedule"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 0,
+        "description": "The status of the role eligibility schedule."
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Start DateTime when role eligibility schedule"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "End DateTime when role eligibility schedule"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role eligibility schedule was created"
+      },
+      "updatedOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role eligibility schedule was modified"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/153"
+      },
+      {
+        "$ref": "#/154"
+      },
+      {
+        "$ref": "#/155"
+      },
+      {
+        "$ref": "#/156"
+      },
+      {
+        "$ref": "#/157"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inherited"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Direct"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/159"
+      },
+      {
+        "$ref": "#/160"
+      },
+      {
+        "$ref": "#/161"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/163"
+      },
+      {
+        "$ref": "#/164"
+      },
+      {
+        "$ref": "#/165"
+      },
+      {
+        "$ref": "#/166"
+      },
+      {
+        "$ref": "#/167"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/169"
+      },
+      {
+        "$ref": "#/170"
+      },
+      {
+        "$ref": "#/171"
+      },
+      {
+        "$ref": "#/172"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      },
+      {
+        "$ref": "#/175"
+      },
+      {
+        "$ref": "#/176"
+      },
+      {
+        "$ref": "#/177"
+      },
+      {
+        "$ref": "#/178"
+      },
+      {
+        "$ref": "#/179"
+      },
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      },
+      {
+        "$ref": "#/182"
+      },
+      {
+        "$ref": "#/183"
+      },
+      {
+        "$ref": "#/184"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleEligibilitySchedules@2024-09-01-preview",
+    "body": {
+      "$ref": "#/151"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleEligibilityScheduleInstances"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleEligibilityScheduleInstances",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/190"
+        },
+        "flags": 2,
+        "description": "Role eligibility schedule instance properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleInstanceProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role eligibility schedule scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/196"
+        },
+        "flags": 0,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "roleEligibilityScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the master role eligibility schedule"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 0,
+        "description": "The status of the role eligibility schedule instance"
+      },
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The startDateTime of the role eligibility schedule instance"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The endDateTime of the role eligibility schedule instance"
+      },
+      "memberType": {
+        "type": {
+          "$ref": "#/223"
+        },
+        "flags": 0,
+        "description": "Membership type of the role eligibility schedule"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "DateTime when role eligibility schedule was created"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      },
+      {
+        "$ref": "#/193"
+      },
+      {
+        "$ref": "#/194"
+      },
+      {
+        "$ref": "#/195"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/197"
+      },
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/204"
+      },
+      {
+        "$ref": "#/205"
+      },
+      {
+        "$ref": "#/206"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      },
+      {
+        "$ref": "#/210"
+      },
+      {
+        "$ref": "#/211"
+      },
+      {
+        "$ref": "#/212"
+      },
+      {
+        "$ref": "#/213"
+      },
+      {
+        "$ref": "#/214"
+      },
+      {
+        "$ref": "#/215"
+      },
+      {
+        "$ref": "#/216"
+      },
+      {
+        "$ref": "#/217"
+      },
+      {
+        "$ref": "#/218"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Inherited"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Direct"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/220"
+      },
+      {
+        "$ref": "#/221"
+      },
+      {
+        "$ref": "#/222"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleEligibilityScheduleInstances@2024-09-01-preview",
+    "body": {
+      "$ref": "#/189"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleEligibilityScheduleRequests"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleEligibilityScheduleRequests",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/225"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/228"
+        },
+        "flags": 0,
+        "description": "Role eligibility schedule request properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleRequestProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The role eligibility schedule request scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The role definition ID."
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The principal ID."
+      },
+      "principalType": {
+        "type": {
+          "$ref": "#/234"
+        },
+        "flags": 2,
+        "description": "The principal type of the assigned principal ID."
+      },
+      "requestType": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 1,
+        "description": "The type of the role assignment schedule request. Eg: SelfActivate, AdminAssign etc"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/267"
+        },
+        "flags": 2,
+        "description": "The status of the role eligibility schedule request."
+      },
+      "approvalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The approvalId of the role eligibility schedule request."
+      },
+      "scheduleInfo": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 0,
+        "description": "Schedule info of the role eligibility schedule"
+      },
+      "targetRoleEligibilityScheduleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resultant role eligibility schedule id or the role eligibility schedule id being updated"
+      },
+      "targetRoleEligibilityScheduleInstanceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role eligibility schedule instance id being updated"
+      },
+      "justification": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Justification for the role eligibility"
+      },
+      "ticketInfo": {
+        "type": {
+          "$ref": "#/274"
+        },
+        "flags": 0,
+        "description": "Ticket Info of the role eligibility"
+      },
+      "condition": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The conditions on the role assignment. This limits the resources it can be assigned to. e.g.: @Resource[Microsoft.Storage/storageAccounts/blobServices/containers:ContainerName] StringEqualsIgnoreCase 'foo_storage_container'"
+      },
+      "conditionVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Version of the condition. Currently accepted value is '2.0'"
+      },
+      "createdOn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "DateTime when role eligibility schedule request was created"
+      },
+      "requestorId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Id of the user who created this request"
+      },
+      "expandedProperties": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 2,
+        "description": "Additional properties of principal, scope and role definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ForeignGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Device"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/229"
+      },
+      {
+        "$ref": "#/230"
+      },
+      {
+        "$ref": "#/231"
+      },
+      {
+        "$ref": "#/232"
+      },
+      {
+        "$ref": "#/233"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminAssign"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminRemove"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminUpdate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminExtend"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminRenew"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfActivate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfDeactivate"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfExtend"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SelfRenew"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/235"
+      },
+      {
+        "$ref": "#/236"
+      },
+      {
+        "$ref": "#/237"
+      },
+      {
+        "$ref": "#/238"
+      },
+      {
+        "$ref": "#/239"
+      },
+      {
+        "$ref": "#/240"
+      },
+      {
+        "$ref": "#/241"
+      },
+      {
+        "$ref": "#/242"
+      },
+      {
+        "$ref": "#/243"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Accepted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingEvaluation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Granted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Denied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Provisioned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingRevocation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Revoked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApprovalProvisioning"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingApproval"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailedAsResourceIsLocked"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingAdminDecision"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminApproved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AdminDenied"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TimedOut"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ProvisioningStarted"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Invalid"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingScheduleCreation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ScheduleCreated"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PendingExternalProvisioning"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/245"
+      },
+      {
+        "$ref": "#/246"
+      },
+      {
+        "$ref": "#/247"
+      },
+      {
+        "$ref": "#/248"
+      },
+      {
+        "$ref": "#/249"
+      },
+      {
+        "$ref": "#/250"
+      },
+      {
+        "$ref": "#/251"
+      },
+      {
+        "$ref": "#/252"
+      },
+      {
+        "$ref": "#/253"
+      },
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      },
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/261"
+      },
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/263"
+      },
+      {
+        "$ref": "#/264"
+      },
+      {
+        "$ref": "#/265"
+      },
+      {
+        "$ref": "#/266"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleRequestPropertiesScheduleInfo",
+    "properties": {
+      "startDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Start DateTime of the role eligibility schedule."
+      },
+      "expiration": {
+        "type": {
+          "$ref": "#/269"
+        },
+        "flags": 0,
+        "description": "Expiration of the role eligibility schedule"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleRequestPropertiesScheduleInfoExpiration",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/273"
+        },
+        "flags": 0,
+        "description": "Type of the role eligibility schedule expiration"
+      },
+      "endDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "End DateTime of the role eligibility schedule."
+      },
+      "duration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Duration of the role eligibility schedule in TimeSpan."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AfterDuration"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AfterDateTime"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoExpiration"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/270"
+      },
+      {
+        "$ref": "#/271"
+      },
+      {
+        "$ref": "#/272"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleRequestPropertiesTicketInfo",
+    "properties": {
+      "ticketNumber": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Ticket number for the role eligibility"
+      },
+      "ticketSystem": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Ticket system name for the role eligibility"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleEligibilityScheduleRequests@2024-09-01-preview",
+    "body": {
+      "$ref": "#/227"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementPolicies"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementPolicies",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/276"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/277"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/279"
+        },
+        "flags": 2,
+        "description": "Role management policy properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role management policy scope."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role management policy display name."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role management policy description."
+      },
+      "isOrganizationDefault": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The role management policy is default policy."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/281"
+        },
+        "flags": 2,
+        "description": "The name of the entity last modified it"
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The last modified date time."
+      },
+      "rules": {
+        "type": {
+          "$ref": "#/353"
+        },
+        "flags": 0,
+        "description": "The rule applied to the policy."
+      },
+      "effectiveRules": {
+        "type": {
+          "$ref": "#/354"
+        },
+        "flags": 2,
+        "description": "The readonly computed rule applied to the policy."
+      },
+      "policyProperties": {
+        "type": {
+          "$ref": "#/355"
+        },
+        "flags": 2,
+        "description": "Additional properties of scope"
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Principal",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the principal made changes"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the principal made changes"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of principal such as user , group etc"
+      },
+      "email": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Email of principal"
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "RoleManagementPolicyRule",
+    "discriminator": "ruleType",
+    "baseProperties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The id of the rule."
+      },
+      "target": {
+        "type": {
+          "$ref": "#/283"
+        },
+        "flags": 0,
+        "description": "The target of the current rule."
+      }
+    },
+    "elements": {
+      "RoleManagementPolicyApprovalRule": {
+        "$ref": "#/288"
+      },
+      "RoleManagementPolicyAuthenticationContextRule": {
+        "$ref": "#/306"
+      },
+      "RoleManagementPolicyEnablementRule": {
+        "$ref": "#/309"
+      },
+      "RoleManagementPolicyExpirationRule": {
+        "$ref": "#/317"
+      },
+      "RoleManagementPolicyNotificationRule": {
+        "$ref": "#/321"
+      },
+      "RoleManagementPolicyPimOnlyModeRule": {
+        "$ref": "#/335"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyRuleTarget",
+    "properties": {
+      "caller": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The caller of the setting."
+      },
+      "operations": {
+        "type": {
+          "$ref": "#/284"
+        },
+        "flags": 0,
+        "description": "The type of operation."
+      },
+      "level": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The assignment level to which rule is applied."
+      },
+      "targetObjects": {
+        "type": {
+          "$ref": "#/285"
+        },
+        "flags": 0,
+        "description": "The list of target objects."
+      },
+      "inheritableSettings": {
+        "type": {
+          "$ref": "#/286"
+        },
+        "flags": 0,
+        "description": "The list of inheritable settings."
+      },
+      "enforcedSettings": {
+        "type": {
+          "$ref": "#/287"
+        },
+        "flags": 0,
+        "description": "The list of enforced settings."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyApprovalRule",
+    "properties": {
+      "setting": {
+        "type": {
+          "$ref": "#/289"
+        },
+        "flags": 0,
+        "description": "The approval setting"
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/305"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalSettings",
+    "properties": {
+      "isApprovalRequired": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "Determines whether approval is required or not."
+      },
+      "isApprovalRequiredForExtension": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "Determines whether approval is required for assignment extension."
+      },
+      "isRequestorJustificationRequired": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "Determine whether requestor justification is required."
+      },
+      "approvalMode": {
+        "type": {
+          "$ref": "#/294"
+        },
+        "flags": 0,
+        "description": "The type of rule"
+      },
+      "approvalStages": {
+        "type": {
+          "$ref": "#/303"
+        },
+        "flags": 0,
+        "description": "The approval stages of the request."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SingleStage"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Serial"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Parallel"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NoApproval"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/290"
+      },
+      {
+        "$ref": "#/291"
+      },
+      {
+        "$ref": "#/292"
+      },
+      {
+        "$ref": "#/293"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApprovalStage",
+    "properties": {
+      "approvalStageTimeOutInDays": {
+        "type": {
+          "$ref": "#/296"
+        },
+        "flags": 0,
+        "description": "The time in days when approval request would be timed out"
+      },
+      "isApproverJustificationRequired": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "Determines whether approver need to provide justification for his decision."
+      },
+      "escalationTimeInMinutes": {
+        "type": {
+          "$ref": "#/296"
+        },
+        "flags": 0,
+        "description": "The time in minutes when the approval request would be escalated if the primary approver does not approve"
+      },
+      "primaryApprovers": {
+        "type": {
+          "$ref": "#/301"
+        },
+        "flags": 0,
+        "description": "The primary approver of the request."
+      },
+      "isEscalationEnabled": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The value determine whether escalation feature is enabled."
+      },
+      "escalationApprovers": {
+        "type": {
+          "$ref": "#/302"
+        },
+        "flags": 0,
+        "description": "The escalation approver of the request."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserSet",
+    "properties": {
+      "userType": {
+        "type": {
+          "$ref": "#/300"
+        },
+        "flags": 0,
+        "description": "The type of user."
+      },
+      "isBackup": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The value indicating whether the user is a backup fallback approver"
+      },
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The object id of the user."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The description of the user."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/298"
+      },
+      {
+        "$ref": "#/299"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/297"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/297"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/295"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyApprovalRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyApprovalRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyAuthenticationContextRule",
+    "properties": {
+      "isEnabled": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The value indicating if rule is enabled."
+      },
+      "claimValue": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The claim value."
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/308"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyAuthenticationContextRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyAuthenticationContextRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyEnablementRule",
+    "properties": {
+      "enabledRules": {
+        "type": {
+          "$ref": "#/314"
+        },
+        "flags": 0,
+        "description": "The list of enabled rules."
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/316"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MultiFactorAuthentication"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Justification"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Ticketing"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/310"
+      },
+      {
+        "$ref": "#/311"
+      },
+      {
+        "$ref": "#/312"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/313"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyEnablementRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyEnablementRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyExpirationRule",
+    "properties": {
+      "isExpirationRequired": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "The value indicating whether expiration is required."
+      },
+      "maximumDuration": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The maximum duration of expiration in timespan."
+      },
+      "exceptionMembers": {
+        "type": {
+          "$ref": "#/318"
+        },
+        "flags": 0,
+        "description": "The members not restricted by expiration rule."
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/320"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/297"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyExpirationRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyExpirationRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyNotificationRule",
+    "properties": {
+      "notificationType": {
+        "type": {
+          "$ref": "#/323"
+        },
+        "flags": 0,
+        "description": "The type of notification."
+      },
+      "notificationLevel": {
+        "type": {
+          "$ref": "#/327"
+        },
+        "flags": 0,
+        "description": "The notification level."
+      },
+      "recipientType": {
+        "type": {
+          "$ref": "#/331"
+        },
+        "flags": 0,
+        "description": "The recipient type."
+      },
+      "notificationRecipients": {
+        "type": {
+          "$ref": "#/332"
+        },
+        "flags": 0,
+        "description": "The list of notification recipients."
+      },
+      "isDefaultRecipientsEnabled": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 0,
+        "description": "Determines if the notification will be sent to the recipient type specified in the policy rule."
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/334"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Email"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/322"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Critical"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "All"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/324"
+      },
+      {
+        "$ref": "#/325"
+      },
+      {
+        "$ref": "#/326"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Requestor"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approver"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Admin"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/328"
+      },
+      {
+        "$ref": "#/329"
+      },
+      {
+        "$ref": "#/330"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyNotificationRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyNotificationRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyPimOnlyModeRule",
+    "properties": {
+      "pimOnlyModeSettings": {
+        "type": {
+          "$ref": "#/336"
+        },
+        "flags": 0,
+        "description": "The PIM Only Mode settings"
+      },
+      "ruleType": {
+        "type": {
+          "$ref": "#/352"
+        },
+        "flags": 1,
+        "description": "The type of rule"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PIMOnlyModeSettings",
+    "properties": {
+      "mode": {
+        "type": {
+          "$ref": "#/340"
+        },
+        "flags": 0,
+        "description": "Determines whether the setting is enabled, disabled or report only."
+      },
+      "excludes": {
+        "type": {
+          "$ref": "#/346"
+        },
+        "flags": 0,
+        "description": "The list of excluded entities that the rule does not apply to."
+      },
+      "excludedAssignmentTypes": {
+        "type": {
+          "$ref": "#/350"
+        },
+        "flags": 0,
+        "description": "The list of excluded assignment types allowed."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReportOnly"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/337"
+      },
+      {
+        "$ref": "#/338"
+      },
+      {
+        "$ref": "#/339"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UsersOrServicePrincipalSet",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/345"
+        },
+        "flags": 0,
+        "description": "The type of user."
+      },
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The object id of the entity."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The display Name of the entity."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Group"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipal"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/342"
+      },
+      {
+        "$ref": "#/343"
+      },
+      {
+        "$ref": "#/344"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/341"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipalsAsTarget"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServicePrincipalsAsRequestor"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/347"
+      },
+      {
+        "$ref": "#/348"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/349"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyPimOnlyModeRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoleManagementPolicyPimOnlyModeRule"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/282"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/282"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/356"
+        },
+        "flags": 2,
+        "description": "Details of the resource scope"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyPropertiesScope",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Scope id of the resource"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementPolicies@2024-09-01-preview",
+    "body": {
+      "$ref": "#/278"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Authorization/roleManagementPolicyAssignments"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Authorization/roleManagementPolicyAssignments",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/358"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/359"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/361"
+        },
+        "flags": 0,
+        "description": "Role management policy properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleManagementPolicyAssignmentProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role management policy scope."
+      },
+      "roleDefinitionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The role definition of management policy assignment."
+      },
+      "policyId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The policy id role management policy assignment."
+      },
+      "effectiveRules": {
+        "type": {
+          "$ref": "#/362"
+        },
+        "flags": 2,
+        "description": "The readonly computed rule applied to the policy."
+      },
+      "policyAssignmentProperties": {
+        "type": {
+          "$ref": "#/363"
+        },
+        "flags": 2,
+        "description": "Additional properties of scope, role definition and policy"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/282"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyAssignmentProperties",
+    "properties": {
+      "scope": {
+        "type": {
+          "$ref": "#/364"
+        },
+        "flags": 0,
+        "description": "Details of the resource scope"
+      },
+      "roleDefinition": {
+        "type": {
+          "$ref": "#/365"
+        },
+        "flags": 0,
+        "description": "Details of role definition"
+      },
+      "policy": {
+        "type": {
+          "$ref": "#/366"
+        },
+        "flags": 0,
+        "description": "Details of the policy"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyAssignmentPropertiesScope",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Scope id of the resource"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyAssignmentPropertiesRoleDefinition",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the role definition"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Display name of the role definition"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Type of the role definition"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PolicyAssignmentPropertiesPolicy",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Id of the policy"
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/281"
+        },
+        "flags": 2,
+        "description": "The name of the entity last modified it"
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The last modified date time."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Authorization/roleManagementPolicyAssignments@2024-09-01-preview",
+    "body": {
+      "$ref": "#/360"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "cancel",
+    "resourceType": "Microsoft.Authorization/roleAssignmentScheduleRequests",
+    "apiVersion": "2024-09-01-preview",
+    "output": {
+      "$ref": "#/368"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleAssignmentScheduleRequest",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Role assignment schedule request properties."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validate",
+    "resourceType": "Microsoft.Authorization/roleAssignmentScheduleRequests",
+    "apiVersion": "2024-09-01-preview",
+    "output": {
+      "$ref": "#/370"
+    },
+    "input": {
+      "$ref": "#/370"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "cancel",
+    "resourceType": "Microsoft.Authorization/roleEligibilityScheduleRequests",
+    "apiVersion": "2024-09-01-preview",
+    "output": {
+      "$ref": "#/368"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RoleEligibilityScheduleRequest",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/228"
+        },
+        "flags": 0,
+        "description": "Role eligibility schedule request properties."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validate",
+    "resourceType": "Microsoft.Authorization/roleEligibilityScheduleRequests",
+    "apiVersion": "2024-09-01-preview",
+    "output": {
+      "$ref": "#/373"
+    },
+    "input": {
+      "$ref": "#/373"
+    }
+  }
+]

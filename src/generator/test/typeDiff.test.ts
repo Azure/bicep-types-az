@@ -28,6 +28,38 @@ function property(type: TypeReference, flags = Flags.None) {
 }
 
 describe('semantic type diff', () => {
+  it('reports casing only as review for the generated read-only resource type, not other literals', () => {
+    function resource(f: TypeFactory, target: string, flags: Flags) {
+      const literal = f.addStringLiteralType(target);
+      const body = f.addObjectType('Body', { type: property(literal, flags), mode: property(literal, Flags.ReadOnly) });
+      return f.addResourceType(`${target}@v1`, body, ScopeType.Subscription, ScopeType.Subscription);
+    }
+    for (const flags of [Flags.ReadOnly, Flags.None]) {
+      const a = new TypeFactory();
+      const b = new TypeFactory();
+      const oldRoot = resource(a, 'Test/items', flags);
+      const newRoot = resource(b, 'TEST/items', flags);
+      expect(compareTypes(a.types, oldRoot, b.types, newRoot, 'root')).toEqual([
+        expect.objectContaining({ path: 'root.mode', severity: 'breaking' }),
+        expect.objectContaining({ path: 'root.type', severity: flags === Flags.ReadOnly ? 'review' : 'breaking' }),
+      ]);
+    }
+  });
+
+  it('compares nested changes separately from nullability without hiding required inputs', () => {
+    const f = new TypeFactory();
+    const text = f.addStringType();
+    const nullable = (ref: TypeReference) => f.addUnionType([f.addNullType(), ref]);
+    const oldSettings = f.addObjectType('Old', { date: property(text) });
+    const newSettings = nullable(f.addObjectType('New', { date: property(nullable(text)), id: property(text, Flags.Required) }));
+    const body = (ref: TypeReference) => f.addObjectType('Body', { settings: property(ref, Flags.WriteOnly) });
+    expect(compareTypes(f.types, body(oldSettings), f.types, body(newSettings), 'root')).toEqual([
+      expect.objectContaining({ path: 'root.settings.date', kind: 'unionMemberAdded', severity: 'additive' }),
+      expect.objectContaining({ path: 'root.settings.id', kind: 'propertyAdded', severity: 'breaking' }),
+      expect.objectContaining({ path: 'root.settings', kind: 'unionMemberAdded', severity: 'additive' }),
+    ]);
+  });
+
   it('matches resource and function targets across casing changes without hiding property changes', () => {
     function reader(target: string, flags: Flags) {
       const f = new TypeFactory();

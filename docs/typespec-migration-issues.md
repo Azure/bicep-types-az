@@ -5,6 +5,8 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 ## Summary
 
 - **Batch migration coverage (#2931–#2941):** 156 of 215 base paths migrated; 59 skipped.
+- **Partial coverage pilot:** `applicationinsights`, `authorization` and `containerregistry` now use TypeSpec with 23 legacy resources and 9 legacy functions across four overlapping versions. [Index generation](../src/generator/src/index/readTypesForIndex.ts) automatically prefers matching TypeSpec entries and preserves legacy reference indices for gaps. The batch counts above are historical.
+- **Batch 9 overlaps (#2941):** `recoveryservices`, `resourcegraph` and `resources` retain 17 resources and 11 functions across 14 overlapping versions. Vaults use their own PUT request model rather than the child certificate request.
 - **Consolidated fixes PR (#2942):** Resolves the multi-project output collision bug, data-plane project filtering, semantic diff discriminated-element comparison, and all emitter fixes discovered across #2929 and #2931–#2941.
 - **Expected impact of #2942 on skipped services:** Many of the 59 skipped base paths were blocked by bugs fixed in #2942 (12 by multi-project output overwrites alone, plus additional services blocked by emitter fixes that lived in other batch branches) and should be re-tested once rebased on #2942.
 
@@ -71,7 +73,7 @@ All 12 should be re-tested after #2942 merges; some also noted secondary issues 
 
 | Base path | Batch PR | Original reason | Status |
 | --- | --- | --- | --- |
-| `containerregistry` | #2931 | Registry Tasks overwrote Registry output (24 dropped contracts) | Unblocked by #2942 — needs re-test |
+| `containerregistry` | #2931 | RegistryTasks alone targets `2025-03-01-preview` | Migrated; retain 14 Registry resources and 9 functions from `containerregistry_0`. Bodyless archive version PUTs preserve read-only response properties. |
 | `containerservice` | #2931 | Multiple TypeSpec projects overwrote each other (184 missing entries) | Unblocked by #2942 — needs re-test |
 | `contosowidgetmanager` | #2931 | Second TypeSpec project overwrote ARM project output | Unblocked by #2942 — needs re-test |
 | `cost-management` | #2931 | Price Estimation overwrote Cost Management ARM output | Unblocked by #2942 — needs re-test |
@@ -96,7 +98,7 @@ These were skipped in batches that did not have another batch's emitter fix. Re-
 | `appcomplianceautomation` | #2936 | 6 provider-level functions missing | Provider action discovery | Migrated in #2936 |
 | `appconfiguration` | #2936 | Missing `snapshots`, `locations` `checkNameAvailability`, NSP `reconcile` | Location-scoped & resource action discovery | Migrated in #2936 |
 | `attestation` | #2936 | Missing `privateEndpointConnections@2021-06-01` (name type) | Library-namespace resource discovery | Migrated in #2936 |
-| `authorization` | #2936 | Missing accessReview actions and `roleDefinitions@2022-04-01` | Action discovery, unified scopes & multi-project merge | Re-tested in #2936: still missing `roleDefinitions` and `roleAssignments` at `2015-07-01`, and `roleDefinitions` at `2022-04-01` |
+| `authorization` | #2936 | Version coverage differs between ClassicAdmin, RoleAssignment and RoleDefinitions | Partial coverage | Migrated; retain role assignments and definitions at `2015-07-01` and role definitions at `2022-04-01` |
 | `azure-native-integrations` | #2936 | Missing `activateSaaS` provider function | Provider action discovery | Migrated in #2936 |
 | `confluent` | #2931 | Agreements and 74 organization access/validation functions missing | Action & resource discovery | Needs re-test after #2942 |
 | `consumption` | #2931 | Budget, Credits, and Price Sheet scopes narrowed | Unified `getScopeFromPath` (`{scope}` → `All`) | Needs re-test after #2942 |
@@ -125,7 +127,7 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 
 | Base path | Batch PR | Issue | Category | Status |
 | --- | --- | --- | --- | --- |
-| `applicationinsights` | #2936 | Missing `workbooks/revisions@2023-06-01`; after #2942, `2015-05-01` is still missing `components`, `webtests`, `workbooks`, `myworkbooks`, `analyticsItems`, and `myAnalyticsItems` | Resource discovery / spec coverage | Open |
+| `applicationinsights` | #2936 | Workbook revisions recovered; only some projects target `2015-05-01` | Partial coverage | Migrated; retain six resources at `2015-05-01` |
 | `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23`; after #2942, only `runbooks/draft` is still missing | Resource discovery / spec coverage | Open |
 | `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Migrated in #2936 (fixed by #2942) |
 | `computebulkactions` | #2931 | Cannot determine name type for `launchBulkInstancesOperations`; no ARM resource indexed | Name-type resolution | Open |
