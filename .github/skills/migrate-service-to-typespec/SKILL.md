@@ -107,19 +107,17 @@ legacy and TypeSpec folders:
    TypeSpec output), API version by API version.
 2. For each overlapping pair, compare the previously **indexed** resources and functions against
    all merged TypeSpec projects. Delete fully superseded legacy version folders. For genuine
-   partial coverage, retain the original files unchanged and list only approved missing entries in
-   [legacyFallback.ts](../../../src/generator/src/index/legacyFallback.ts), with a reason.
-   Use the numbered AutoRest directory where applicable. List resource paths relative to the provider,
-   `path:action` for resource functions, and `:action` for provider functions. Check actions independently
-   of their resources. Do not approve deliberate removals or use fallback to hide emitter bugs.
-   When TypeSpec gains coverage, remove superseded approvals and delete files with no remaining approvals.
+   partial coverage, retain the original files. TypeSpec automatically wins for matching entries;
+   missing resources and functions fall back independently, without per-service configuration.
+   Review legacy-only entries for emitter bugs or deliberate removals: the semantic diff cannot
+   show a removal masked by fallback. Explicitly clean up retired legacy entries while preserving
+   reference indices, and delete fully superseded files as TypeSpec coverage grows.
 3. If TypeSpec does **not** yet cover every API version AutoRest used to produce for this folder
    (partial migration), leave the AutoRest folders for the *uncovered* API versions in place — they
-  still need `generated/_legacy/<folder>/...` to exist so the old output continues to ship. Only delete the
-   API versions that TypeSpec now generates.
+   still need `generated/_legacy/<folder>/...` to exist so the old output continues to ship.
 4. Re-run `npm run generate -- --specs-dir ... --path-prefix <folder>` and confirm the "Found
    duplicate" warnings for this folder are gone, and `generated/index.json` only references
-   `_tsp/<folder>/...` paths for migrated entries and `_legacy/...` for approved gaps or uncovered versions.
+   `_tsp/<folder>/...` paths for migrated entries and `_legacy/...` for gaps or uncovered versions.
 5. Also delete the folder's now-orphaned `readme.bicep.md` if one was left behind, and remove any
   now-stale `generated/_legacy/<folder>/log.out` / `summary.log` if they're no longer relevant.
 

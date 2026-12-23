@@ -12,8 +12,7 @@ import * as yaml from 'js-yaml'
 import { TypeFile, TypeSettings, buildIndex, writeIndexJson, writeIndexMarkdown } from '@azure/bicep-types';
 import { executeSynchronous, getLogger, logErr, logOut, ILogger, defaultLogger, executeCmd, findRecursive, replaceRecursive } from '../utils';
 import { addAzExtensionConfigurationType } from '../index/azExtensionConfiguration';
-import { readTypesJsonForIndex } from '../index/readTypesForIndex';
-import { legacyFallbacks, selectLegacyFallbacks } from '../index/legacyFallback';
+import { readTypesJsonForIndex, selectLegacyFallbacks } from '../index/readTypesForIndex';
 import { getPathData, legacyOutputFolder, typeSpecOutputFolder } from '../pathData';
 import { TypeSpecOutputStaging } from '../typeSpecOutput';
 
@@ -281,10 +280,7 @@ async function buildTypeIndex(logger: ILogger, baseDir: string) {
     };
   });
 
-  // Standalone --out-dir runs may contain only a subset of the checked-in legacy files.
-  const approvals = baseDir === defaultOutDir ? legacyFallbacks : Object.fromEntries(
-    Object.entries(legacyFallbacks).filter(([dir]) => existsSync(path.join(baseDir, legacyOutputFolder, dir, 'types.json'))));
-  const selectedFiles = selectLegacyFallbacks(typeFiles, approvals);
+  const selectedFiles = selectLegacyFallbacks(typeFiles);
   const preliminaryIndex = await buildIndex(selectedFiles, () => undefined);
   const { configurationType, typeFile } = await addAzExtensionConfigurationType(baseDir, preliminaryIndex.resources);
   const indexTypeFiles = [...selectedFiles, typeFile];

@@ -1,8 +1,7 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 import { buildIndex, readTypesJson, TypeBaseKind, writeIndexJson, writeIndexMarkdown } from '@azure/bicep-types';
-import { readTypesJsonForIndex } from '../src/index/readTypesForIndex';
-import { selectLegacyFallbacks } from '../src/index/legacyFallback';
+import { readTypesJsonForIndex, selectLegacyFallbacks } from '../src/index/readTypesForIndex';
 
 describe('selectLegacyFallbacks', () => {
   const directory = 'widgets_0/contoso/v1';
@@ -15,13 +14,12 @@ describe('selectLegacyFallbacks', () => {
   });
   const tsp = file('_tsp/widgets/contoso/v1/types.json', resource('Widgets'), action('RUN'));
   const legacy = file(`_legacy/${directory}/types.json`, resource('widgets'), action('run'), resource('old'),
-    action('listKeys'), action('check', 'Contoso'), resource('retired'));
+    action('listKeys'), action('check', 'Contoso'));
 
-  it('mixes approved actions and resources without renumbering, resurrecting retired entries or mutating files', () => {
+  it('prefers TypeSpec while retaining missing resources and actions at their original indices', () => {
     const files = [legacy, tsp];
-    const approvals = { [directory]: ['old', 'widgets:listKeys', ':check'] };
     const warn = jest.fn();
-    const index = buildIndex(selectLegacyFallbacks(files, approvals), warn);
+    const index = buildIndex(selectLegacyFallbacks(files), warn);
     expect(index.resources).toEqual({
       'Contoso/Widgets@v1': { relativePath: tsp.relativePath, index: 1 },
       'Contoso/old@v1': { relativePath: legacy.relativePath, index: 3 },
@@ -31,17 +29,20 @@ describe('selectLegacyFallbacks', () => {
     ]);
     expect(index.resourceFunctions.contoso.v1).toEqual([{ relativePath: legacy.relativePath, index: 5 }]);
     expect(warn).not.toHaveBeenCalled();
-    expect(buildIndex(selectLegacyFallbacks([...files].reverse(), approvals), warn)).toEqual(index);
+    expect(buildIndex(selectLegacyFallbacks([...files].reverse()), warn)).toEqual(index);
     expect(legacy.types[1].type).toBe(TypeBaseKind.ResourceType);
   });
 
-  it('preserves uncovered versions but rejects unreviewed overlap, stale approvals and ambiguous actions', () => {
-    expect(selectLegacyFallbacks([legacy], {})).toEqual([legacy]);
-    expect(() => selectLegacyFallbacks([legacy, tsp], {})).toThrow(/Reconcile/);
-    expect(() => selectLegacyFallbacks([legacy, tsp], { [directory]: ['widgets:run'] })).toThrow(/superseded/);
-    expect(() => selectLegacyFallbacks([tsp], { [directory]: ['old'] })).toThrow(/Missing approved/);
-    const duplicate = file(legacy.relativePath, action('listKeys'), action('LISTKEYS'));
-    expect(() => selectLegacyFallbacks([duplicate, tsp], { [directory]: ['widgets:listKeys'] })).toThrow(/Duplicate/);
+  it('automatically retires matching fallbacks without hiding other versions or targets', () => {
+    const added = file('_tsp/other/contoso/v1/types.json', resource('old'), action('LISTKEYS'),
+      action('check', 'Contoso/widgets'), { ...action('run'), apiVersion: 'v2' });
+    const warn = jest.fn();
+    const index = buildIndex(selectLegacyFallbacks([legacy, tsp, added]), warn);
+    expect(index.resources['Contoso/old@v1'].relativePath).toBe(added.relativePath);
+    expect(index.resourceFunctions['contoso/widgets'].v1.every(ref => ref.relativePath.startsWith('_tsp/'))).toBe(true);
+    expect(index.resourceFunctions['contoso/widgets'].v2).toEqual([{ relativePath: added.relativePath, index: 4 }]);
+    expect(index.resourceFunctions.contoso.v1).toEqual([{ relativePath: legacy.relativePath, index: 5 }]);
+    expect(warn).not.toHaveBeenCalled();
   });
 });
 

@@ -5,7 +5,7 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 ## Summary
 
 - **Batch migration coverage (#2931–#2941):** 156 of 215 base paths migrated; 59 skipped.
-- **Partial coverage pilot:** `applicationinsights`, `authorization` and `containerregistry` now use TypeSpec with 23 resource and 9 function approvals across four overlapping versions. [Legacy fallback selection](../src/generator/src/index/legacyFallback.ts) preserves original reference indices and rejects stale approvals. The batch counts above are historical.
+- **Partial coverage pilot:** `applicationinsights`, `authorization` and `containerregistry` now use TypeSpec with 23 legacy resources and 9 legacy functions across four overlapping versions. [Index generation](../src/generator/src/index/readTypesForIndex.ts) automatically prefers matching TypeSpec entries and preserves legacy reference indices for gaps. The batch counts above are historical.
 - **Batch 9 overlaps (#2941):** `recoveryservices`, `resourcegraph` and `resources` retain 17 resources and 11 functions across 14 overlapping versions. Vaults use their own PUT request model rather than the child certificate request.
 - **Consolidated fixes PR (#2942):** Resolves the multi-project output collision bug, data-plane project filtering, semantic diff discriminated-element comparison, and all emitter fixes discovered across #2929 and #2931–#2941.
 - **Expected impact of #2942 on skipped services:** Many of the 59 skipped base paths were blocked by bugs fixed in #2942 (12 by multi-project output overwrites alone, plus additional services blocked by emitter fixes that lived in other batch branches) and should be re-tested once rebased on #2942.
