@@ -1,0 +1,4016 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9-]{3,24}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Marketplace/products"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Marketplace/products",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductSummary",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product display name"
+      },
+      "popularity": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Popularity of the product"
+      },
+      "categoryIds": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "Array of product categories"
+      },
+      "industryIds": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 0,
+        "description": "List of industry IDs the item belongs to"
+      },
+      "publisherId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Publisher id"
+      },
+      "azureBenefit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Indicates whether product purchases count toward Azure consumption commitment benefits for enterprise customers.\n- `Eligible` - Product costs apply to Azure consumption commitment benefit calculations and credits\n- `NotEligible` - Product costs do not qualify for Azure consumption commitment benefit programs"
+      },
+      "badges": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "Displays certification and qualification badges earned by the product for marketplace visibility.\n- `PreferredSolution` - Microsoft-recognized solution meeting specific quality and partnership criteria\n- `PowerBICertified` - Certified compatibility and integration with Microsoft Power BI platform\n- `AdditionalPurchaseRequirement` - Product requires additional purchases or subscriptions for full functionality"
+      },
+      "publisherType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Identifies the publisher relationship to Microsoft for support and partnership classification.\n- `Microsoft` - First-party Microsoft product with direct Microsoft support and development\n- `ThirdParty` - Independent software vendor product with publisher-provided support and maintenance"
+      },
+      "publishingStage": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Indicates the product availability status and customer access level within Azure Marketplace.\n- `Preview` - Limited availability to selected customers for testing and early access evaluation\n- `Public` - General availability to all Azure Marketplace customers for production deployment"
+      },
+      "uniqueProductId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Unique product identifier"
+      },
+      "productType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Specifies the primary deployment model and hosting architecture for the marketplace product stored in the Marketplace Catalog.\n- `None` - Unspecified product type, typically used for products without a defined deployment model\n- `ManagedApplication` - Azure Managed Applications that deploy and manage resources in customer subscriptions\n- `VirtualMachine` - Pre-configured virtual machine images deployable to Azure compute infrastructure\n- `AzureApplication` - Native Azure applications leveraging platform services and APIs\n- `Container` - Containerized applications deployed through Azure Container Instances or similar services\n- `SaaS` - Software as a Service solutions hosted and managed by the publisher\n- `SolutionTemplate` - Azure Resource Manager templates that provision multiple Azure resources\n- `IotEdgeModules` - Modules designed for deployment to Azure IoT Edge runtime environments\n- `ManagedServices` - Fully managed services where the publisher handles infrastructure and operations\n- `ContainerApps` - Applications built for Azure Container Apps serverless container platform\n- `DynamicsOps` - Microsoft Dynamics 365 Finance and Operations applications and extensions\n- `DynamicsCE` - Microsoft Dynamics 365 Customer Engagement applications and customizations\n- `DynamicsBC` - Microsoft Dynamics 365 Business Central applications and add-ons\n- `PowerBI` - Microsoft Power BI reports, dashboards, and data visualization components\n- `ConsultingServices` - Professional services offerings including implementation and advisory services\n- `CosellOnly` - Products available exclusively through Microsoft co-sell partner programs\n- `CoreVirtualMachine` - Core virtual machine offerings with baseline Azure compute capabilities\n- `PowerBIVisuals` - Custom visualizations for Microsoft Power BI reporting platform\n- `Office365` - Microsoft 365 and Office 365 applications, add-ins, and integrations\n- `AADApps` - Azure Active Directory integrated applications supporting organizational identity\n- `AzureServices` - Native Azure platform services and resource providers\n- `AppService` - Web applications hosted on Azure App Service platform\n- `LogAnalytics` - Azure Monitor Log Analytics solutions and workspace configurations\n- `MicrosoftProduct` - First-party Microsoft products available through marketplace channels"
+      },
+      "productSubType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product sub type"
+      },
+      "productFamily": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product Family"
+      },
+      "operatingSystems": {
+        "type": {
+          "$ref": "#/21"
+        },
+        "flags": 0,
+        "description": "Operating system info for this product"
+      },
+      "pricingTypes": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "Indicates the billing models and cost structures available for the plan.\n- `Free` - No charge for plan usage, typically for community editions or basic service tiers\n- `FreeTrial` - Time-limited free access period before transitioning to paid billing model\n- `Byol` - Bring Your Own License model where customers provide existing software licenses\n- `Payg` - Pay As You Go consumption-based billing calculated on actual resource usage\n- `Ri` - Reserved Instance billing with upfront commitment for discounted long-term pricing\n- `ContactPublisher` - Pricing is not listed and the customer must contact the publisher to obtain pricing details\n- `Freemium` - Free base tier with paid upgrades, applies to Microsoft managed products\n- `RequestPrivateOffer` - Customer must request a private offer to obtain pricing, applies to Marketplace products\n- `PrivateOffer` - Indicates the plan is a promo plan tied to a private offer"
+      },
+      "publisherDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Publisher display name"
+      },
+      "longSummary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product long summary"
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product summary"
+      },
+      "smallIconUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "URI to the small product icon"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The product description text"
+      },
+      "cspLegalTermsUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The legal terms of the product for the CSP"
+      },
+      "privacyPolicyUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The privacy policy of the product"
+      },
+      "ratingBuckets": {
+        "type": {
+          "$ref": "#/23"
+        },
+        "flags": 0,
+        "description": "Categorizes products by customer rating thresholds for marketplace filtering and discovery.\n- `AboveOne` - Products with customer ratings exceeding 1.0 stars based on marketplace reviews\n- `AboveTwo` - Products with customer ratings exceeding 2.0 stars based on marketplace reviews\n- `AboveThree` - Products with customer ratings exceeding 3.0 stars based on marketplace reviews\n- `AboveFour` - Products with customer ratings exceeding 4.0 stars based on marketplace reviews"
+      },
+      "ratingAverage": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Average rating for the offer"
+      },
+      "ratingCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of ratings for the offer"
+      },
+      "supportedProducts": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "Maps to the list of compatible products"
+      },
+      "applicableProducts": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "Product categories the offer belongs to"
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Latest update date of the product"
+      },
+      "locations": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "List of locations which are available on the SKUs"
+      },
+      "serviceFamily": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The service family of the product, such as 'Compute'"
+      },
+      "service": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The service name of the product, such as 'Virtual Machines'"
+      },
+      "productId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The unique id of the product"
+      },
+      "hasRiPlans": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication whether the product has plans with reservations"
+      },
+      "hasMarketplaceFootprint": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication if product has a representation in the marketplace"
+      },
+      "attributes": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 0,
+        "description": "Set of products attributes"
+      },
+      "offeringType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Offering type of product family Offers"
+      },
+      "plans": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 0,
+        "description": "Full set of plan/SKU attributes"
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Attribute",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The attribute key"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The attribute value"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/28"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlanSummary",
+    "properties": {
+      "planId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan identifier"
+      },
+      "uniquePlanId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Unique plan identifier which is prefixed by combining uniqueProductId and PlanId with no separator in between"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Display name of the plan / sku"
+      },
+      "vmArchitectureType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specifies the virtual machine processor architecture and generation. Applies exclusively to Virtual Machine product types.\n- `X64Gen1` - x64 processor architecture with Generation 1 virtual machine firmware and BIOS support\n- `X64Gen2` - x64 processor architecture with Generation 2 virtual machine firmware and UEFI support\n- `Arm64` - ARM 64-bit processor architecture optimized for energy efficiency and cloud-native workloads"
+      },
+      "cspState": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Controls plan availability and partner access within the Microsoft Cloud Solution Provider (CSP) program.\n- `OptIn` - Enables all authorized Cloud Solution Provider partners to resell and deploy the product to customers\n- `OptOut` - Excluded from Cloud Solution Provider program, available only through direct channels\n- `SelectiveOptIn` - Available only to selected Cloud Solution Provider partners for resale and customer deployment"
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Expanded plan/SKU metadata."
+      },
+      "altStackReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Alternative stack reference"
+      },
+      "stackType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Stack type : Classic, Gen1, Gen2"
+      },
+      "altArchitectureReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The alternative architecture reference"
+      },
+      "categoryIds": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "Plan CategoryIds"
+      },
+      "hasProtectedArtifacts": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Set to true if plan has artifacts that are to be hidden for non authenticated users"
+      },
+      "pricingTypes": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "Indicates the billing models and cost structures available for the plan.\n- `Free` - No charge for plan usage, typically for community editions or basic service tiers\n- `FreeTrial` - Time-limited free access period before transitioning to paid billing model\n- `Byol` - Bring Your Own License model where customers provide existing software licenses\n- `Payg` - Pay As You Go consumption-based billing calculated on actual resource usage\n- `Ri` - Reserved Instance billing with upfront commitment for discounted long-term pricing\n- `ContactPublisher` - Pricing is not listed and the customer must contact the publisher to obtain pricing details\n- `Freemium` - Free base tier with paid upgrades, applies to Microsoft managed products\n- `RequestPrivateOffer` - Customer must request a private offer to obtain pricing, applies to Marketplace products\n- `PrivateOffer` - Indicates the plan is a promo plan tied to a private offer"
+      },
+      "vmSecuritytypes": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "Defines the security enhancement level for virtual machine deployments. Applies exclusively to Virtual Machine product types.\n- `None` - Standard virtual machine security without additional protection features\n- `Trusted` - Trusted Launch security with secure boot and virtual Trusted Platform Module capabilities\n- `Confidential` - Confidential computing with memory encryption and attestation for sensitive workloads"
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The plan summary text"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan / sku description"
+      },
+      "skuId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The SKU id"
+      },
+      "planType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Specifies the primary deployment model and hosting architecture for the marketplace product. Currently supported values are:\n- `None` - Unspecified product type, typically used for products without a defined deployment model\n- `DevService` - Development-focused services and tools for software creation workflows\n- `ManagedApplication` - Azure Managed Applications that deploy and manage resources in customer subscriptions\n- `VirtualMachine` - Pre-configured virtual machine images deployable to Azure compute infrastructure\n- `AzureApplication` - Native Azure applications leveraging platform services and APIs\n- `Container` - Containerized applications deployed through Azure Container Instances or similar services\n- `SaaS` - Software as a Service solutions hosted and managed by the publisher\n- `SolutionTemplate` - Azure Resource Manager templates that provision multiple Azure resources\n- `IotEdgeModules` - Modules designed for deployment to Azure IoT Edge runtime environments\n- `ManagedServices` - Fully managed services where the publisher handles infrastructure and operations\n- `ContainerApps` - Applications built for Azure Container Apps serverless container platform\n- `VisualStudioExtension` - Extensions that integrate with Visual Studio IDE functionality\n- `DynamicsOps` - Microsoft Dynamics 365 Finance and Operations applications and extensions\n- `DynamicsCE` - Microsoft Dynamics 365 Customer Engagement applications and customizations\n- `DynamicsBC` - Microsoft Dynamics 365 Business Central applications and add-ons\n- `PowerBI` - Microsoft Power BI reports, dashboards, and data visualization components\n- `ConsultingServices` - Professional services offerings including implementation and advisory services\n- `CosellOnly` - Products available exclusively through Microsoft co-sell partner programs\n- `CoreVirtualMachine` - Core virtual machine offerings with baseline Azure compute capabilities\n- `PowerBIVisuals` - Custom visualizations for Microsoft Power BI reporting platform\n- `Office365` - Microsoft 365 and Office 365 applications, add-ins, and integrations\n- `AADApps` - Azure Active Directory integrated applications supporting organizational identity\n- `AzureServices` - Native Azure platform services and resource providers\n- `AppService` - Web applications hosted on Azure App Service platform\n- `LogAnalytics` - Azure Monitor Log Analytics solutions and workspace configurations\n- `MicrosoftProduct` - First-party Microsoft products available through marketplace channels"
+      },
+      "displayRank": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The order the plan is displayed in the 'Plans' table"
+      },
+      "isPrivate": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication that the plan is accessible to restricted audience only"
+      },
+      "hasRi": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication whether the SKU supports reservations"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlanMetadata",
+    "properties": {
+      "generation": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The VM image generation (applicable to Virtual Machine products only)"
+      },
+      "altStackReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Pointing to a planId which holds the alternative stack reference"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/30"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Marketplace/products@2025-05-01",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 21,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Marketplace/productSingles"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Marketplace/productSingles",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductDetails",
+    "properties": {
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product display name"
+      },
+      "popularity": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Popularity of the product"
+      },
+      "categoryIds": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 0,
+        "description": "Array of product categories"
+      },
+      "industryIds": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 0,
+        "description": "List of industry IDs the item belongs to"
+      },
+      "publisherId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Publisher id"
+      },
+      "azureBenefit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Indicates whether product purchases count toward Azure consumption commitment benefits for enterprise customers.\n- `Eligible` - Product costs apply to Azure consumption commitment benefit calculations and credits\n- `NotEligible` - Product costs do not qualify for Azure consumption commitment benefit programs"
+      },
+      "badges": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 0,
+        "description": "Displays certification and qualification badges earned by the product for marketplace visibility.\n- `PreferredSolution` - Microsoft-recognized solution meeting specific quality and partnership criteria\n- `PowerBICertified` - Certified compatibility and integration with Microsoft Power BI platform\n- `AdditionalPurchaseRequirement` - Product requires additional purchases or subscriptions for full functionality"
+      },
+      "publisherType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Identifies the publisher relationship to Microsoft for support and partnership classification.\n- `Microsoft` - First-party Microsoft product with direct Microsoft support and development\n- `ThirdParty` - Independent software vendor product with publisher-provided support and maintenance"
+      },
+      "publishingStage": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Indicates the product availability status and customer access level within Azure Marketplace.\n- `Preview` - Limited availability to selected customers for testing and early access evaluation\n- `Public` - General availability to all Azure Marketplace customers for production deployment"
+      },
+      "uniqueProductId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Unique product identifier"
+      },
+      "productType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Specifies the primary deployment model and hosting architecture for the marketplace product stored in the Marketplace Catalog.\n- `None` - Unspecified product type, typically used for products without a defined deployment model\n- `ManagedApplication` - Azure Managed Applications that deploy and manage resources in customer subscriptions\n- `VirtualMachine` - Pre-configured virtual machine images deployable to Azure compute infrastructure\n- `AzureApplication` - Native Azure applications leveraging platform services and APIs\n- `Container` - Containerized applications deployed through Azure Container Instances or similar services\n- `SaaS` - Software as a Service solutions hosted and managed by the publisher\n- `SolutionTemplate` - Azure Resource Manager templates that provision multiple Azure resources\n- `IotEdgeModules` - Modules designed for deployment to Azure IoT Edge runtime environments\n- `ManagedServices` - Fully managed services where the publisher handles infrastructure and operations\n- `ContainerApps` - Applications built for Azure Container Apps serverless container platform\n- `DynamicsOps` - Microsoft Dynamics 365 Finance and Operations applications and extensions\n- `DynamicsCE` - Microsoft Dynamics 365 Customer Engagement applications and customizations\n- `DynamicsBC` - Microsoft Dynamics 365 Business Central applications and add-ons\n- `PowerBI` - Microsoft Power BI reports, dashboards, and data visualization components\n- `ConsultingServices` - Professional services offerings including implementation and advisory services\n- `CosellOnly` - Products available exclusively through Microsoft co-sell partner programs\n- `CoreVirtualMachine` - Core virtual machine offerings with baseline Azure compute capabilities\n- `PowerBIVisuals` - Custom visualizations for Microsoft Power BI reporting platform\n- `Office365` - Microsoft 365 and Office 365 applications, add-ins, and integrations\n- `AADApps` - Azure Active Directory integrated applications supporting organizational identity\n- `AzureServices` - Native Azure platform services and resource providers\n- `AppService` - Web applications hosted on Azure App Service platform\n- `LogAnalytics` - Azure Monitor Log Analytics solutions and workspace configurations\n- `MicrosoftProduct` - First-party Microsoft products available through marketplace channels"
+      },
+      "productSubType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product sub type"
+      },
+      "productFamily": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product Family"
+      },
+      "operatingSystems": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "Operating system info for this product"
+      },
+      "pricingTypes": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 0,
+        "description": "Indicates the billing models and cost structures available for the plan.\n- `Free` - No charge for plan usage, typically for community editions or basic service tiers\n- `FreeTrial` - Time-limited free access period before transitioning to paid billing model\n- `Byol` - Bring Your Own License model where customers provide existing software licenses\n- `Payg` - Pay As You Go consumption-based billing calculated on actual resource usage\n- `Ri` - Reserved Instance billing with upfront commitment for discounted long-term pricing\n- `ContactPublisher` - Pricing is not listed and the customer must contact the publisher to obtain pricing details\n- `Freemium` - Free base tier with paid upgrades, applies to Microsoft managed products\n- `RequestPrivateOffer` - Customer must request a private offer to obtain pricing, applies to Marketplace products\n- `PrivateOffer` - Indicates the plan is a promo plan tied to a private offer"
+      },
+      "publisherDisplayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Publisher display name"
+      },
+      "longSummary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product long summary"
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product summary"
+      },
+      "smallIconUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "URI to the small product icon"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The product description text"
+      },
+      "cspLegalTermsUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The legal terms of the product for the CSP"
+      },
+      "privacyPolicyUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The privacy policy of the product"
+      },
+      "ratingBuckets": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 0,
+        "description": "Categorizes products by customer rating thresholds for marketplace filtering and discovery.\n- `AboveOne` - Products with customer ratings exceeding 1.0 stars based on marketplace reviews\n- `AboveTwo` - Products with customer ratings exceeding 2.0 stars based on marketplace reviews\n- `AboveThree` - Products with customer ratings exceeding 3.0 stars based on marketplace reviews\n- `AboveFour` - Products with customer ratings exceeding 4.0 stars based on marketplace reviews"
+      },
+      "ratingAverage": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Average rating for the offer"
+      },
+      "ratingCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Total number of ratings for the offer"
+      },
+      "supportedProducts": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 0,
+        "description": "Maps to the list of compatible products"
+      },
+      "applicableProducts": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 0,
+        "description": "Product categories the offer belongs to"
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Latest update date of the product"
+      },
+      "locations": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "List of locations which are available on the SKUs"
+      },
+      "serviceFamily": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The service family of the product, such as 'Compute'"
+      },
+      "service": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The service name of the product, such as 'Virtual Machines'"
+      },
+      "productId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The unique id of the product"
+      },
+      "hasRiPlans": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication whether the product has plans with reservations"
+      },
+      "hasMarketplaceFootprint": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication if product has a representation in the marketplace"
+      },
+      "attributes": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "Set of products attributes"
+      },
+      "offeringType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Offering type of product family Offers"
+      },
+      "videos": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "List of product videos"
+      },
+      "images": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "List of Images"
+      },
+      "linkedAddIns": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "List of linked add ins provided for the item"
+      },
+      "links": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "List of Links provided for the item"
+      },
+      "language": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The product language"
+      },
+      "hasStandardContractAmendments": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "A value indicating whether standard contract amendments are present"
+      },
+      "offerId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The offer id"
+      },
+      "standardContractAmendmentsRevisionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Standard contract amendments for the product"
+      },
+      "universalAmendmentUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The universal amendment link for an enterprise contract"
+      },
+      "isPrivate": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "Indicates if a product is private"
+      },
+      "isStopSell": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "Indicates if a product is no longer available for sale"
+      },
+      "legalTermsUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Legal terms URI"
+      },
+      "legalTermsType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Identifies the legal agreement framework governing product licensing and usage terms.\n- `None` - Standard marketplace terms apply without additional legal agreement requirements\n- `EA` - Microsoft Enterprise Agreement terms for volume licensing and enterprise customer deployments"
+      },
+      "supportUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Support uri of the product"
+      },
+      "uiDefinitionUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "User interface definition uri"
+      },
+      "screenshotUris": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "List of screenshot image URIs"
+      },
+      "mediumIconUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "URI to the medium product icon"
+      },
+      "largeIconUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "URI to the large product icon"
+      },
+      "wideIconUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "URI to the wide product icon"
+      },
+      "pricingDetailsUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Pricing details uri of the product"
+      },
+      "isReseller": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "A value indicating whether microsoft is acting as a reseller"
+      },
+      "productOwnershipSellingMotion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product ownership selling motion"
+      },
+      "disableSendEmailOnPurchase": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication to disable sending email on purchase"
+      },
+      "isCoreVm": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates if VM was originally a Core Virtual Machine"
+      },
+      "stopSellInfo": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "A StopSellInfo object providing stop sell related data"
+      },
+      "marketingMaterial": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "Includes links to the learning and marketing materials as configured by the publisher"
+      },
+      "artifacts": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "List of artifacts"
+      },
+      "plans": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 0,
+        "description": "Full set of plan/SKU attributes"
+      },
+      "hasAddOns": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates that the SKU has add-ons"
+      },
+      "productCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The product code"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/28"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductVideo",
+    "properties": {
+      "caption": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Video Caption"
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Video uri"
+      },
+      "videoPurpose": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Video purpose"
+      },
+      "previewImage": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "Preview image"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PreviewImage",
+    "properties": {
+      "caption": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Image caption"
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Image uri"
+      },
+      "imagePurpose": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Purpose of the image"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/51"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ImageGroup",
+    "properties": {
+      "context": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Context of the image group"
+      },
+      "items": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 0,
+        "description": "List of images"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Image",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Image id"
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Image uri"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Image type"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/54"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LinkProperties",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Id of the link"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Display name of the link"
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Uri of the link"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/59"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StopSellInfo",
+    "properties": {
+      "startDate": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A value indicating when the sale of this item is going to be stopped"
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specifies the business or technical justification for discontinuing product sales in the marketplace.\n- `EndOfSupport` - Product lifecycle has reached end-of-support status with no further updates or maintenance\n- `SecurityIssue` - Critical security vulnerability or compliance issue requiring immediate sales suspension\n- `Other` - Alternative business reason not covered by standard discontinuation categories"
+      },
+      "alternativeOfferId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A value indicating an ID of an alternative offer provided by the same publisher"
+      },
+      "alternativePlanId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "A value indicating an ID of an alternative plan of the same offer"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MarketingMaterial",
+    "properties": {
+      "path": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Path to the marketing site"
+      },
+      "learnUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Path to the learn site"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Artifact",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Artifact name"
+      },
+      "uri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Artifact uri"
+      },
+      "artifactType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Defines the artifact resource type and its role in the marketplace offering deployment process.\n- `Template` - Primary Azure Resource Manager template containing the main deployment configuration\n- `Fragment` - Nested Azure Resource Manager template referenced by the primary template for modular deployments\n- `Custom` - Publisher-defined artifact with specialized deployment or configuration requirements\n- `Metadata` - Supplementary information and configuration data supporting the deployment process"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/64"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PlanDetails",
+    "properties": {
+      "planId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan identifier"
+      },
+      "uniquePlanId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Unique plan identifier which is prefixed by combining uniqueProductId and PlanId with no separator in between"
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Display name of the plan / sku"
+      },
+      "vmArchitectureType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Specifies the virtual machine processor architecture and generation. Applies exclusively to Virtual Machine product types.\n- `X64Gen1` - x64 processor architecture with Generation 1 virtual machine firmware and BIOS support\n- `X64Gen2` - x64 processor architecture with Generation 2 virtual machine firmware and UEFI support\n- `Arm64` - ARM 64-bit processor architecture optimized for energy efficiency and cloud-native workloads"
+      },
+      "cspState": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Controls plan availability and partner access within the Microsoft Cloud Solution Provider (CSP) program.\n- `OptIn` - Enables all authorized Cloud Solution Provider partners to resell and deploy the product to customers\n- `OptOut` - Excluded from Cloud Solution Provider program, available only through direct channels\n- `SelectiveOptIn` - Available only to selected Cloud Solution Provider partners for resale and customer deployment"
+      },
+      "metadata": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "Expanded plan/SKU metadata."
+      },
+      "altStackReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Alternative stack reference"
+      },
+      "stackType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Stack type : Classic, Gen1, Gen2"
+      },
+      "altArchitectureReference": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The alternative architecture reference"
+      },
+      "categoryIds": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 0,
+        "description": "Plan CategoryIds"
+      },
+      "hasProtectedArtifacts": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Set to true if plan has artifacts that are to be hidden for non authenticated users"
+      },
+      "pricingTypes": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 0,
+        "description": "Indicates the billing models and cost structures available for the plan.\n- `Free` - No charge for plan usage, typically for community editions or basic service tiers\n- `FreeTrial` - Time-limited free access period before transitioning to paid billing model\n- `Byol` - Bring Your Own License model where customers provide existing software licenses\n- `Payg` - Pay As You Go consumption-based billing calculated on actual resource usage\n- `Ri` - Reserved Instance billing with upfront commitment for discounted long-term pricing\n- `ContactPublisher` - Pricing is not listed and the customer must contact the publisher to obtain pricing details\n- `Freemium` - Free base tier with paid upgrades, applies to Microsoft managed products\n- `RequestPrivateOffer` - Customer must request a private offer to obtain pricing, applies to Marketplace products\n- `PrivateOffer` - Indicates the plan is a promo plan tied to a private offer"
+      },
+      "vmSecuritytypes": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 0,
+        "description": "Defines the security enhancement level for virtual machine deployments. Applies exclusively to Virtual Machine product types.\n- `None` - Standard virtual machine security without additional protection features\n- `Trusted` - Trusted Launch security with secure boot and virtual Trusted Platform Module capabilities\n- `Confidential` - Confidential computing with memory encryption and attestation for sensitive workloads"
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The plan summary text"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan / sku description"
+      },
+      "skuId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The SKU id"
+      },
+      "planType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Specifies the primary deployment model and hosting architecture for the marketplace product. Currently supported values are:\n- `None` - Unspecified product type, typically used for products without a defined deployment model\n- `DevService` - Development-focused services and tools for software creation workflows\n- `ManagedApplication` - Azure Managed Applications that deploy and manage resources in customer subscriptions\n- `VirtualMachine` - Pre-configured virtual machine images deployable to Azure compute infrastructure\n- `AzureApplication` - Native Azure applications leveraging platform services and APIs\n- `Container` - Containerized applications deployed through Azure Container Instances or similar services\n- `SaaS` - Software as a Service solutions hosted and managed by the publisher\n- `SolutionTemplate` - Azure Resource Manager templates that provision multiple Azure resources\n- `IotEdgeModules` - Modules designed for deployment to Azure IoT Edge runtime environments\n- `ManagedServices` - Fully managed services where the publisher handles infrastructure and operations\n- `ContainerApps` - Applications built for Azure Container Apps serverless container platform\n- `VisualStudioExtension` - Extensions that integrate with Visual Studio IDE functionality\n- `DynamicsOps` - Microsoft Dynamics 365 Finance and Operations applications and extensions\n- `DynamicsCE` - Microsoft Dynamics 365 Customer Engagement applications and customizations\n- `DynamicsBC` - Microsoft Dynamics 365 Business Central applications and add-ons\n- `PowerBI` - Microsoft Power BI reports, dashboards, and data visualization components\n- `ConsultingServices` - Professional services offerings including implementation and advisory services\n- `CosellOnly` - Products available exclusively through Microsoft co-sell partner programs\n- `CoreVirtualMachine` - Core virtual machine offerings with baseline Azure compute capabilities\n- `PowerBIVisuals` - Custom visualizations for Microsoft Power BI reporting platform\n- `Office365` - Microsoft 365 and Office 365 applications, add-ins, and integrations\n- `AADApps` - Azure Active Directory integrated applications supporting organizational identity\n- `AzureServices` - Native Azure platform services and resource providers\n- `AppService` - Web applications hosted on Azure App Service platform\n- `LogAnalytics` - Azure Monitor Log Analytics solutions and workspace configurations\n- `MicrosoftProduct` - First-party Microsoft products available through marketplace channels"
+      },
+      "displayRank": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The order the plan is displayed in the 'Plans' table"
+      },
+      "isPrivate": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication that the plan is accessible to restricted audience only"
+      },
+      "hasRi": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indication whether the SKU supports reservations"
+      },
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The id"
+      },
+      "availabilities": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 0,
+        "description": "List of availabilities for this plan"
+      },
+      "uiDefinitionUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "What blade to open when someone wants to create a marketplace item"
+      },
+      "artifacts": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 0,
+        "description": "Files related to the marketplace item"
+      },
+      "version": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Version of the marketplace item"
+      },
+      "isHidden": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "A value indicating whether the plan is hidden"
+      },
+      "isStopSell": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "A value indicating whether plan has been stopped from selling"
+      },
+      "stopSellInfo": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "A StopSellInfo object providing stop sell related data"
+      },
+      "minQuantity": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Min quantity"
+      },
+      "maxQuantity": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Max quantity"
+      },
+      "isQuantifiable": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "A value indicating whether the plan is quantifiable"
+      },
+      "billingComponents": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 0,
+        "description": "Billing components"
+      },
+      "purchaseDurationDiscounts": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "List of purchase duration discounts"
+      },
+      "isHiddenPrivateOffer": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "A value indicating whether the plan is used as hidden private offer requiring a quote"
+      },
+      "certifications": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "List of certifications"
+      },
+      "customerInstruction": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan's customer instruction for purchasing"
+      },
+      "planLabels": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "Plan labels"
+      },
+      "skuType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "SKU type"
+      },
+      "skuTitle": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Sku title localized"
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "SKU location"
+      },
+      "armRegionName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The Arm region name"
+      },
+      "cloud": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Applicable cloud, such as 'Global'"
+      },
+      "locationType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The location type, such as 'Region'"
+      },
+      "region": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The region"
+      },
+      "skuGroupId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The sku group id"
+      },
+      "zone": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The zone, such as 'Zone 1'"
+      },
+      "feature": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The feature, such as 'Spot'"
+      },
+      "serviceType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The service type"
+      },
+      "skuAttributes": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Set of SKU attributes (varies per sku type), where each attribute is represented by a pair of key (attribute name) and value(attribute value)"
+      },
+      "skuProperties": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "The sku properties"
+      },
+      "offeringProperties": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "SKU price related properties."
+      },
+      "hasConsumptionComponents": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates if this SKU has consumption components"
+      },
+      "isEndUserEligible": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates if this SKU is available for end users"
+      },
+      "isAdminEligible": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates if this SKU is available for admins"
+      },
+      "entraIdVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The entra id version for products that come with entra id support"
+      },
+      "technicalRequirements": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Technical Requirements"
+      },
+      "faqUri": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The URI to the FAQ page"
+      },
+      "fulfillmentData": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "Fulfillment instructions for this SKU"
+      },
+      "benefits": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 0,
+        "description": "Provides promotion data"
+      },
+      "constraintsData": {
+        "type": {
+          "$ref": "#/111"
+        },
+        "flags": 0,
+        "description": "Contains constraint product properties to determine eligibility"
+      },
+      "meterTypeDescriptions": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 0,
+        "description": "Meter type descriptions"
+      },
+      "usageUnit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Usage unit"
+      },
+      "skuName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Sku name"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Availability",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The document id"
+      },
+      "actions": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 0,
+        "description": "List of allowed actions"
+      },
+      "meter": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 0,
+        "description": "Applicable billing meter information"
+      },
+      "pricingAudience": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Specifies the distribution channel and customer segment for product pricing and availability. Possible values:\n- `Direct-Commercial` - Available through direct Azure Marketplace purchases for commercial customers without intermediaries like partners or resellers\n- `Partner-Commercial` - Available through Cloud Solution Provider partner channel for reseller distribution"
+      },
+      "terms": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "List of applicable terms"
+      },
+      "hasFreeTrials": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "A value indicating whether it has free trials"
+      },
+      "consumptionUnitType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Consumption unit type"
+      },
+      "displayRank": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Display rank"
+      },
+      "prerequisiteConstraints": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "Prerequisite constraints for the availability"
+      },
+      "subscriptionStatusConstraints": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "Subscription status eligibility constraints for the availability"
+      },
+      "pricingBenefit": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Pricing benefit applicable to the availability (e.g. percent discounts)"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Meter",
+    "properties": {
+      "meterId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Meter id"
+      },
+      "partNumber": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Compute part number"
+      },
+      "consumptionResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Consumption resource id"
+      },
+      "price": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 0,
+        "description": "Retail price with currency"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Type of this meter"
+      },
+      "includedQuantityProperties": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "Included quantity properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Price",
+    "properties": {
+      "currencyCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Currency code i.e. 'USD'"
+      },
+      "isPiRequired": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 1,
+        "description": "A value indicating whether a payment instrument is required"
+      },
+      "listPrice": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Retail price for the item"
+      },
+      "msrp": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "Manufacturer's suggested retail price for the item"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IncludedQuantityProperty",
+    "properties": {
+      "termId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term id"
+      },
+      "quantity": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Included quantity"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/74"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Term",
+    "properties": {
+      "termDescriptionParameters": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Term description parameters"
+      },
+      "termId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term id"
+      },
+      "termUnit": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term unit"
+      },
+      "prorationPolicy": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "Defines the rules for calculating prorated charges or refunds for a subscription."
+      },
+      "termDescription": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term description"
+      },
+      "price": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 0,
+        "description": "Retail price with currency"
+      },
+      "renewTermId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Renew term id"
+      },
+      "renewTermUnits": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Renew term units"
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "Billing Plan"
+      },
+      "renewToTermBillingPlan": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Renew Billing Plan"
+      },
+      "isAutorenewable": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 0,
+        "description": "Indicates if autorenew is enabled"
+      },
+      "lifecyclePolicy": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 0,
+        "description": "Defines the lifecycle management policy for the term"
+      },
+      "productCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product code for this term"
+      },
+      "state": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term state"
+      },
+      "actions": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "Term Actions"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TermDescriptionParameter",
+    "properties": {
+      "parameter": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Description parameter"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Parameter's value"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/77"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProrationPolicy",
+    "properties": {
+      "minimumProratedUnits": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Minimum prorated units"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BillingPlan",
+    "properties": {
+      "billingPeriod": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Billing period"
+      },
+      "title": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Title of the billing plan"
+      },
+      "description": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Description of the billing plan"
+      },
+      "price": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 0,
+        "description": "Retail price with currency"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LifecyclePolicy",
+    "properties": {
+      "graceDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Grace period duration where customers retain access to their product. Examples: 'P1M' (1 month), 'P30D' (30 days), 'P0D' (0 days)"
+      },
+      "inactiveDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Inactive period duration"
+      },
+      "lockoutDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Lockout period duration"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/76"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrerequisiteConstraints",
+    "properties": {
+      "mustHaveAll": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Constraint requiring all of the specified prerequisites to be met"
+      },
+      "mustHaveAny": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Constraint requiring any of the specified prerequisites to be met"
+      },
+      "mustHaveNone": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 0,
+        "description": "Constraint requiring none of the specified prerequisites to be met"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrerequisiteConstraint",
+    "properties": {
+      "products": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 0,
+        "description": "Prerequisite products"
+      },
+      "seatConstraint": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 0,
+        "description": "Seat constraint"
+      },
+      "lookbackWindow": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 0,
+        "description": "Lookback window"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrerequisiteProduct",
+    "properties": {
+      "basePlanId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Base plan id"
+      },
+      "minSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Minimum seats"
+      },
+      "maxSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Maximum seats"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/86"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MinMaxSeatsConstraint",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Constraint type"
+      },
+      "minSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Minimum seats"
+      },
+      "maxSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Maximum seats"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LookbackWindow",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Lookback window type"
+      },
+      "period": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Lookback window period"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SubscriptionStatusConstraints",
+    "properties": {
+      "requireAnyOf": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "List of subscription statuses of which any must be satisfied"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PricingBenefit",
+    "properties": {
+      "rank": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Rank of the pricing benefit"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Type of the pricing benefit (e.g. PercentDiscount)"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Value of the pricing benefit (e.g. 0.2 for a 20% discount)"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/70"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/64"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BillingComponent",
+    "properties": {
+      "billingTag": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Billing Tag"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/95"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PurchaseDurationDiscount",
+    "properties": {
+      "duration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The duration"
+      },
+      "discountPercentage": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "The discount percentage"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/97"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/59"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/28"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuProperties",
+    "properties": {
+      "category": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The sku category"
+      },
+      "dataDiskType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The data disk type, such as 'Ssd'"
+      },
+      "diskType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The disk type, such as 'Ssd'"
+      },
+      "numberOfCores": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The number of cores"
+      },
+      "ram": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The RAM"
+      },
+      "vCpu": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The number of virtual CPUs"
+      },
+      "armSkuName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The ARM SKU name"
+      },
+      "accessTier": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The access tier, such as 'Standard'"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OfferingProperties",
+    "properties": {
+      "productCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The product code (UPN)"
+      },
+      "termId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The term id"
+      },
+      "meterType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The meter type"
+      },
+      "billingMeterId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The billing meter id"
+      },
+      "offeringId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The offering id"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Entitlement, Consumption or Reservation"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/103"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FulfillmentData",
+    "properties": {
+      "fulfillmentType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Differentiates between fulfillment types"
+      },
+      "attributes": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 0,
+        "description": "Fulfillment attributes"
+      },
+      "additionalProducts": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "Bundled products included defining additional product/SKU combinations"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FulfillmentAttributes",
+    "properties": {
+      "fulfillmentTiming": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Timing configuration for product fulfillment"
+      },
+      "fulfillmentDelayMitigation": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Mitigation explanation for delayed fulfillment"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductFulfillmentConfig",
+    "properties": {
+      "productSkuId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product and SKU ID for bundled products included with the license"
+      },
+      "defaultKeyActivationCount": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Quantity of the bundled product per license"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/107"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Benefit",
+    "properties": {
+      "benefitType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Benefit type"
+      },
+      "basePlanId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Base plan ID"
+      },
+      "billingPlan": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Billing plan"
+      },
+      "termDuration": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Term duration. Examples: 'P1M' (1 month), 'P30D' (30 days)"
+      },
+      "meterType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Meter type"
+      },
+      "baseProductCode": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Base product code"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/109"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConstraintsData",
+    "properties": {
+      "seatConstraints": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 0,
+        "description": "Seat constraint configurations defining minimum and maximum seat limits"
+      },
+      "assetOwnershipLimits": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 0,
+        "description": "Asset ownership limits"
+      },
+      "prerequisiteSkus": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "Lists eligible prerequisite SKUs"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/88"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AssetOwnershipLimit",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Limit type"
+      },
+      "minAssets": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Minimum number of assets"
+      },
+      "maxAssets": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Maximum number of assets"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/113"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Prerequisites",
+    "properties": {
+      "mustHaveAll": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 0,
+        "description": "Prerequisite sets where all specified SKUs must be owned"
+      },
+      "mustHaveAny": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 0,
+        "description": "Prerequisite sets where any one of the specified SKUs must be owned"
+      },
+      "seatConstraints": {
+        "type": {
+          "$ref": "#/121"
+        },
+        "flags": 0,
+        "description": "Percentage-based seat constraints for prerequisite SKUs"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrerequisiteSet",
+    "properties": {
+      "productId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product ID"
+      },
+      "skuIds": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 0,
+        "description": "SKU IDs"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/116"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/116"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MinMaxPercentageSeatsConstraint",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Constraint type"
+      },
+      "minPercentSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Minimum percent seats"
+      },
+      "maxPercentSeats": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "Maximum percent seats"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/120"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MeterTypeDescription",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Meter Type Description key"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Meter type description value"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MeterTypeDescriptionValue",
+    "properties": {
+      "meterType": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The type of meter"
+      },
+      "unitOfMeasure": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The unit of measurement for the meter"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/122"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Marketplace/productSingles@2025-05-01",
+    "body": {
+      "$ref": "#/39"
+    },
+    "readableScopes": 16,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9-]{3,24}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Marketplace/skus"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-05-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Marketplace/skus",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/127"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/142"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/133"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/129"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      },
+      {
+        "$ref": "#/140"
+      },
+      {
+        "$ref": "#/141"
+      },
+      {
+        "$ref": "#/129"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuSummary",
+    "properties": {
+      "productId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "The unique id of the product."
+      },
+      "productDisplayName": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Product display name."
+      },
+      "productDescription": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The product description text."
+      },
+      "serviceFamily": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The service family of the product, such as 'Compute'."
+      },
+      "service": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The service name of the product, such as 'Virtual Machines'."
+      },
+      "publisherId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Publisher id."
+      },
+      "publisherType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Identifies the publisher relationship to Microsoft for support and partnership classification.\\n- `Microsoft` - First-party Microsoft product with direct Microsoft support and development\\n- `ThirdParty` - Independent software vendor product with publisher-provided support and maintenance"
+      },
+      "productType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Offer type."
+      },
+      "productSubType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Product sub type."
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Product summary."
+      },
+      "productAttributes": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 0,
+        "description": "The product attributes."
+      },
+      "skuName": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "SKU name."
+      },
+      "skuId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 3,
+        "description": "SKU id."
+      },
+      "skuType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "SKU type."
+      },
+      "language": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "Language code for the SKU content."
+      },
+      "skuDescription": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "SKU description localized."
+      },
+      "skuTitle": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "SKU title localized."
+      },
+      "lastModifiedDateTime": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Latest update date of the SKU."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "Location (region)."
+      },
+      "armRegionName": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The ARM region name."
+      },
+      "cloud": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "The cloud, such as 'Global'."
+      },
+      "locationType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "The location type, such as 'Region'."
+      },
+      "region": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The region."
+      },
+      "skuGroupId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The SKU group id."
+      },
+      "zone": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The zone, such as 'Zone 1'."
+      },
+      "feature": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The feature."
+      },
+      "serviceType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The service type."
+      },
+      "minQuantity": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "Minimum order quantity."
+      },
+      "maxQuantity": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "Maximum order quantity."
+      },
+      "cspState": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Controls plan availability and partner access within the Microsoft Cloud Solution Provider (CSP) program.\\n- `OptIn` - Enables all authorized Cloud Solution Provider partners to resell and deploy the product to customers\\n- `OptOut` - Excluded from Cloud Solution Provider program, available only through direct channels\\n- `SelectiveOptIn` - Available only to selected Cloud Solution Provider partners for resale and customer deployment"
+      },
+      "hasRi": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "A value indicating whether the SKU supports reservations."
+      },
+      "skuAttributes": {
+        "type": {
+          "$ref": "#/148"
+        },
+        "flags": 0,
+        "description": "The SKU attributes."
+      },
+      "skuProperties": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "The SKU properties."
+      },
+      "offeringProperties": {
+        "type": {
+          "$ref": "#/151"
+        },
+        "flags": 0,
+        "description": "Offering properties such as: product code (UPN), term id, meter type, offering id."
+      },
+      "alternateIds": {
+        "type": {
+          "$ref": "#/152"
+        },
+        "flags": 0,
+        "description": "Alternate ids for the SKU."
+      },
+      "offeringType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Offering type of product family Offers."
+      },
+      "categoryIds": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 0,
+        "description": "Category IDs for this SKU."
+      },
+      "pricingAudiences": {
+        "type": {
+          "$ref": "#/169"
+        },
+        "flags": 0,
+        "description": "Pricing audiences for the SKU."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Attribute",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The attribute key."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The attribute value."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/144"
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/144"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuProperties",
+    "properties": {
+      "category": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The SKU category."
+      },
+      "dataDiskType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The data disk type, such as 'Ssd'."
+      },
+      "diskType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The disk type, such as 'Ssd'."
+      },
+      "numberOfCores": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The number of cores."
+      },
+      "ram": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The RAM."
+      },
+      "vCpu": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The number of virtual CPUs."
+      },
+      "armSkuName": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The ARM SKU name."
+      },
+      "accessTier": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The access tier, such as 'Standard'."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OfferingProperties",
+    "properties": {
+      "meterType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The meter type."
+      },
+      "billingMeterId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The billing meter id."
+      },
+      "offeringId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The offering id."
+      },
+      "productCode": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The product code (UPN)."
+      },
+      "termId": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The term id."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "The pricing property type (e.g., Consumption, Reservation, Entitlement)."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/150"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuAlternateIds",
+    "properties": {
+      "aadSkuId": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 0,
+        "description": "AAD SKU identifiers."
+      },
+      "legacyOfferGuid": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 0,
+        "description": "Legacy offer GUID identifiers."
+      },
+      "applicablePromotion": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 0,
+        "description": "Applicable promotion identifiers."
+      },
+      "addOnParent": {
+        "type": {
+          "$ref": "#/156"
+        },
+        "flags": 0,
+        "description": "Add-on parent identifiers."
+      },
+      "applicableFuturePriceConcession": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "Applicable future price concession identifiers."
+      },
+      "benefitSku": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 0,
+        "description": "Benefit SKU identifiers."
+      },
+      "includedInBundle": {
+        "type": {
+          "$ref": "#/159"
+        },
+        "flags": 0,
+        "description": "Included in bundle identifiers."
+      },
+      "associatedSku": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "Associated SKU identifiers."
+      },
+      "products": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "Product-level alternate ids (product id without SKU id), used for OData lookup on SKUs of a specific product."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ProductAlternateIds",
+    "properties": {
+      "applicablePromotion": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "Applicable promotion product identifiers."
+      },
+      "addOnParent": {
+        "type": {
+          "$ref": "#/163"
+        },
+        "flags": 0,
+        "description": "Add-on parent product identifiers."
+      },
+      "applicableFuturePriceConcession": {
+        "type": {
+          "$ref": "#/164"
+        },
+        "flags": 0,
+        "description": "Applicable future price concession product identifiers."
+      },
+      "benefitSku": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 0,
+        "description": "Benefit SKU product identifiers."
+      },
+      "includedInBundle": {
+        "type": {
+          "$ref": "#/166"
+        },
+        "flags": 0,
+        "description": "Included in bundle product identifiers."
+      },
+      "associatedSku": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 0,
+        "description": "Associated SKU product identifiers."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/129"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Marketplace/skus@2025-05-01",
+    "body": {
+      "$ref": "#/131"
+    },
+    "readableScopes": 16,
+    "writableScopes": 0
+  }
+]
