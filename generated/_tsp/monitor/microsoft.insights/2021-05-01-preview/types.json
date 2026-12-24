@@ -1,0 +1,479 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Insights/diagnosticSettings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-05-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Insights/diagnosticSettings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Properties of a Diagnostic Settings Resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiagnosticSettings",
+    "properties": {
+      "storageAccountId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource ID of the storage account to which you would like to send Diagnostic Logs."
+      },
+      "serviceBusRuleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The service bus rule Id of the diagnostic setting. This is here to maintain backwards compatibility."
+      },
+      "eventHubAuthorizationRuleId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource Id for the event hub authorization rule."
+      },
+      "eventHubName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The name of the event hub. If none is specified, the default event hub will be selected."
+      },
+      "metrics": {
+        "type": {
+          "$ref": "#/20"
+        },
+        "flags": 0,
+        "description": "The list of metric settings."
+      },
+      "logs": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "The list of logs settings."
+      },
+      "workspaceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The full ARM resource ID of the Log Analytics workspace to which you would like to send Diagnostic Logs. Example: /subscriptions/4b9e8510-67ab-4e9a-95a9-e2f1e570ea9c/resourceGroups/insights-integration/providers/Microsoft.OperationalInsights/workspaces/viruela2"
+      },
+      "marketplacePartnerId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The full ARM resource ID of the Marketplace resource to which you would like to send Diagnostic Logs."
+      },
+      "logAnalyticsDestinationType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "A string indicating whether the export to Log Analytics should use the default destination type, i.e. AzureDiagnostics, or use a destination type constructed as follows: <normalized service identity>_<normalized category name>. Possible values are: Dedicated and null (null is default.)"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiagnosticsMetricSettings",
+    "properties": {
+      "timeGrain": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "the timegrain of the metric in ISO8601 format."
+      },
+      "category": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of a Diagnostic Metric category for a resource type this setting is applied to. To obtain the list of Diagnostic metric categories for a resource, first perform a GET diagnostic settings operation."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "a value indicating whether this category is enabled."
+      },
+      "retentionPolicy": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "the retention policy for this category."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RetentionPolicy",
+    "properties": {
+      "enabled": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "a value indicating whether the retention policy is enabled."
+      },
+      "days": {
+        "type": {
+          "$ref": "#/19"
+        },
+        "flags": 1,
+        "description": "the number of days for the retention in days. A value of 0 will retain the events indefinitely."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/16"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiagnosticsLogSettings",
+    "properties": {
+      "category": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of a Diagnostic Log category for a resource type this setting is applied to. To obtain the list of Diagnostic Log categories for a resource, first perform a GET diagnostic settings operation."
+      },
+      "categoryGroup": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of a Diagnostic Log category group for a resource type this setting is applied to. To obtain the list of Diagnostic Log categories for a resource, first perform a GET diagnostic settings operation."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 1,
+        "description": "a value indicating whether this log is enabled."
+      },
+      "retentionPolicy": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 0,
+        "description": "the retention policy for this log."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/21"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Insights/diagnosticSettings@2021-05-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 31,
+    "writableScopes": 31
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Insights/diagnosticSettingsCategories"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2021-05-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Insights/diagnosticSettingsCategories",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "The properties of a Diagnostic Settings Category."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiagnosticSettingsCategory",
+    "properties": {
+      "categoryType": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "The type of the diagnostic settings category."
+      },
+      "categoryGroups": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 0,
+        "description": "the collection of what category groups are supported."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Metrics"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Logs"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Insights/diagnosticSettingsCategories@2021-05-01-preview",
+    "body": {
+      "$ref": "#/26"
+    },
+    "readableScopes": 31,
+    "writableScopes": 0
+  }
+]
