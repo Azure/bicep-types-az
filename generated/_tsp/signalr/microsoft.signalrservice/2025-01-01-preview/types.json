@@ -1,0 +1,3014 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/privateEndpointConnections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/privateEndpointConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Private endpoint connection properties"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnectionProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "privateEndpoint": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 0,
+        "description": "Private endpoint"
+      },
+      "groupIds": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "Group IDs"
+      },
+      "privateLinkServiceConnectionState": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 0,
+        "description": "Connection state of the private endpoint connection"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/16"
+      },
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpoint",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Full qualified Id of the private endpoint"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkServiceConnectionState",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 0,
+        "description": "Indicates whether the connection has been Approved/Rejected/Removed by the owner of the service."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The reason for approval/rejection of the connection."
+      },
+      "actionsRequired": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "A message indicating if changes on the service provider require any updates on the consumer."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disconnected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/31"
+      },
+      {
+        "$ref": "#/32"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/privateEndpointConnections@2025-01-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 3,
+    "maxLength": 63,
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/sharedPrivateLinkResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/sharedPrivateLinkResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Describes the properties of an existing Shared Private Link Resource"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SharedPrivateLinkResourceProperties",
+    "properties": {
+      "groupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The group id from the provider of resource the shared private link resource is for"
+      },
+      "privateLinkResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The resource id of the resource the shared private link resource is for"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "requestMessage": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The request message for requesting approval of the shared private link resource"
+      },
+      "fqdns": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 0,
+        "description": "A list of FQDNs for third party private link service"
+      },
+      "status": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 2,
+        "description": "Status of the shared private link resource"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/41"
+      },
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disconnected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Timeout"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/sharedPrivateLinkResources@2025-01-01-preview",
+    "body": {
+      "$ref": "#/38"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/replicas/sharedPrivateLinkResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/replicas/sharedPrivateLinkResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Describes the properties of an existing Shared Private Link Resource"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/replicas/sharedPrivateLinkResources@2025-01-01-preview",
+    "body": {
+      "$ref": "#/60"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "A class that describes the properties of the resource"
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 0,
+        "description": "The billing information of the resource."
+      },
+      "kind": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "The kind of the service"
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/184"
+        },
+        "flags": 0,
+        "description": "A class represent managed identities used for request and response"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/76"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "externalIP": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The publicly accessible IP of the resource."
+      },
+      "hostName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "FQDN of the service instance."
+      },
+      "publicPort": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 2,
+        "description": "The publicly accessible port of the resource which is designed for browser/client side usage."
+      },
+      "serverPort": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 2,
+        "description": "The publicly accessible port of the resource which is designed for customer server side usage."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Version of the resource. Probably you need the same or higher version of client SDKs."
+      },
+      "privateEndpointConnections": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 2,
+        "description": "Private endpoint connections to the resource."
+      },
+      "sharedPrivateLinkResources": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 2,
+        "description": "The list of shared private link resources."
+      },
+      "tls": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 0,
+        "description": "TLS settings for the resource"
+      },
+      "hostNamePrefix": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Deprecated."
+      },
+      "features": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 0,
+        "description": "List of the featureFlags.\n\nFeatureFlags that are not included in the parameters for the update operation will not be modified.\nAnd the response will only include featureFlags that are explicitly set.\nWhen a featureFlag is not explicitly set, its globally default value will be used\nBut keep in mind, the default value doesn't mean \"false\". It varies in terms of different FeatureFlags."
+      },
+      "liveTraceConfiguration": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Live trace configuration of a Microsoft.SignalRService resource."
+      },
+      "resourceLogConfiguration": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0,
+        "description": "Resource log configuration of a Microsoft.SignalRService resource."
+      },
+      "cors": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "Cross-Origin Resource Sharing (CORS) settings."
+      },
+      "serverless": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "Serverless settings."
+      },
+      "upstream": {
+        "type": {
+          "$ref": "#/102"
+        },
+        "flags": 0,
+        "description": "The settings for the Upstream when the service is in server-less mode."
+      },
+      "networkACLs": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 0,
+        "description": "Network ACLs for the resource"
+      },
+      "applicationFirewall": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "Application firewall settings for the resource"
+      },
+      "publicNetworkAccess": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Enable or disable public network access. Default to \"Enabled\".\nWhen it's Enabled, network ACLs still apply.\nWhen it's Disabled, public network access is always disabled no matter what you set in network ACLs."
+      },
+      "disableLocalAuth": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "DisableLocalAuth\nEnable or disable local auth with AccessKey\nWhen set as true, connection with AccessKey=xxx won't work."
+      },
+      "disableAadAuth": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "DisableLocalAuth\nEnable or disable aad auth\nWhen set as true, connection with AuthType=aad won't work."
+      },
+      "regionEndpointEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Enable or disable the regional endpoint. Default to \"Enabled\".\nWhen it's Disabled, new connections will not be routed to this endpoint, however existing connections will not be affected.\nThis property is replica specific. Disable the regional endpoint without replica is not allowed."
+      },
+      "resourceStopped": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Stop or start the resource.  Default to \"False\".\nWhen it's true, the data plane of the resource is shutdown.\nWhen it's false, the data plane of the resource is started."
+      },
+      "routeSettings": {
+        "type": {
+          "$ref": "#/173"
+        },
+        "flags": 0,
+        "description": "Route settings for the resource"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      },
+      {
+        "$ref": "#/75"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnection",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Private endpoint connection properties"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/78"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SharedPrivateLinkResource",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "Describes the properties of an existing Shared Private Link Resource"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/80"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRTlsSettings",
+    "properties": {
+      "clientCertEnabled": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "Request client certificate during TLS handshake if enabled. Not supported for free tier. Any input will be ignored for free tier."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRFeature",
+    "properties": {
+      "flag": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 1,
+        "description": "FeatureFlags is the supported features of Azure SignalR service.\n- ServiceMode: Flag for backend server for SignalR service. Values allowed: \"Default\": have your own backend server; \"Serverless\": your application doesn't have a backend server; \"Classic\": for backward compatibility. Support both Default and Serverless mode but not recommended; \"PredefinedOnly\": for future use.\n- EnableConnectivityLogs: \"true\"/\"false\", to enable/disable the connectivity log category respectively.\n- EnableMessagingLogs: \"true\"/\"false\", to enable/disable the connectivity log category respectively.\n- EnableLiveTrace: Live Trace allows you to know what's happening inside Azure SignalR service, it will give you live traces in real time, it will be helpful when you developing your own Azure SignalR based web application or self-troubleshooting some issues. Please note that live traces are counted as outbound messages that will be charged. Values allowed: \"true\"/\"false\", to enable/disable live trace feature."
+      },
+      "value": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Value of the feature flag. See Azure SignalR service document https://docs.microsoft.com/azure/azure-signalr/ for allowed values."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "Optional properties related to this feature."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServiceMode"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnableConnectivityLogs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnableMessagingLogs"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "EnableLiveTrace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/87"
+      },
+      {
+        "$ref": "#/88"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 128
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/84"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LiveTraceConfiguration",
+    "properties": {
+      "enabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Indicates whether or not enable live trace.\nWhen it's set to true, live trace client can connect to the service.\nOtherwise, live trace client can't connect to the service, so that you are unable to receive any log, no matter what you configure in \"categories\".\nAvailable values: true, false.\nCase insensitive."
+      },
+      "categories": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 0,
+        "description": "Gets or sets the list of category configurations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LiveTraceCategory",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the live trace category's name.\nAvailable values: ConnectivityLogs, MessagingLogs.\nCase insensitive."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Indicates whether or the live trace category is enabled.\nAvailable values: true, false.\nCase insensitive."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/93"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceLogConfiguration",
+    "properties": {
+      "categories": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 0,
+        "description": "Gets or sets the list of category configurations."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceLogCategory",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the resource log category's name.\nAvailable values: ConnectivityLogs, MessagingLogs.\nCase insensitive."
+      },
+      "enabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Indicates whether or the resource log category is enabled.\nAvailable values: true, false.\nCase insensitive."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/96"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRCorsSettings",
+    "properties": {
+      "allowedOrigins": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "Gets or sets the list of origins that should be allowed to make cross-origin calls (for example: http://example.com:12345). Use \"*\" to allow all. If omitted, allow all by default."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerlessSettings",
+    "properties": {
+      "connectionTimeoutInSeconds": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Gets or sets Client Connection Timeout. Optional to be set.\nValue in seconds.\nDefault value is 30 seconds.\nCustomer should set the timeout to a shorter period if messages are expected to be sent in shorter intervals,\nand want the client to disconnect more quickly after the last message is sent.\nYou can set the timeout to a longer period if messages are expected to be sent in longer intervals,\nand they want to keep the same client connection alive during this session.\nThe service considers the client disconnected if it hasn't received a message (including keep-alive) in this interval."
+      },
+      "keepAliveIntervalInSeconds": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Gets or sets the Keep-Alive Interval. Optional to set.\nValue is in seconds.\nThe default value is 15 seconds.\nCustomers should set this value to a shorter period if they want the service to send keep-alive messages more frequently,\nensuring timely checks of the connection status.\nConversely, customers can set this value to a longer period if they want the service to send keep-alive messages less frequently,\nreducing network traffic, but note that it may take longer to detect a disconnection.\nThis interval ensures that the connection is maintained by sending periodic keep-alive messages to the client."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 120
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerlessUpstreamSettings",
+    "properties": {
+      "templates": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 0,
+        "description": "Gets or sets the list of Upstream URL templates. Order matters, and the first matching template takes effects."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UpstreamTemplate",
+    "properties": {
+      "hubPattern": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the matching pattern for hub names. If not set, it matches any hub.\nThere are 3 kind of patterns supported:\n1. \"*\", it to matches any hub name.\n2. Combine multiple hubs with \",\", for example \"hub1,hub2\", it matches \"hub1\" and \"hub2\".\n3. The single hub name, for example, \"hub1\", it matches \"hub1\"."
+      },
+      "eventPattern": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the matching pattern for event names. If not set, it matches any event.\nThere are 3 kind of patterns supported:\n1. \"*\", it to matches any event name.\n2. Combine multiple events with \",\", for example \"connect,disconnect\", it matches event \"connect\" and \"disconnect\".\n3. The single event name, for example, \"connect\", it matches \"connect\"."
+      },
+      "categoryPattern": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Gets or sets the matching pattern for category names. If not set, it matches any category.\nThere are 3 kind of patterns supported:\n1. \"*\", it to matches any category name.\n2. Combine multiple categories with \",\", for example \"connections,messages\", it matches category \"connections\" and \"messages\".\n3. The single category name, for example, \"connections\", it matches the category \"connections\"."
+      },
+      "urlTemplate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Gets or sets the Upstream URL template. You can use 3 predefined parameters {hub}, {category} {event} inside the template, the value of the Upstream URL is dynamically calculated when the client request comes in.\nFor example, if the urlTemplate is `http://example.com/{hub}/api/{event}`, with a client request from hub `chat` connects, it will first POST to this URL: `http://example.com/chat/api/connect`."
+      },
+      "auth": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "Upstream auth settings. If not set, no auth is used for upstream messages."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UpstreamAuthSettings",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/107"
+        },
+        "flags": 0,
+        "description": "Upstream auth type enum."
+      },
+      "managedIdentity": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "Managed identity settings for upstream."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedIdentitySettings",
+    "properties": {
+      "resource": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Resource indicating the App ID URI of the target resource.\nIt also appears in the aud (audience) claim of the issued token."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/103"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRNetworkACLs",
+    "properties": {
+      "defaultAction": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 0,
+        "description": "Azure Networking ACL Action."
+      },
+      "publicNetwork": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 0,
+        "description": "Network ACL"
+      },
+      "privateEndpoints": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "ACLs for requests from private endpoints"
+      },
+      "ipRules": {
+        "type": {
+          "$ref": "#/145"
+        },
+        "flags": 0,
+        "description": "IP rules for filtering public traffic"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NetworkACL",
+    "properties": {
+      "allow": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Allowed request types. The value can be one or more of: ClientConnection, ServerConnection, RESTAPI."
+      },
+      "deny": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 0,
+        "description": "Denied request types. The value can be one or more of: ClientConnection, ServerConnection, RESTAPI."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ClientConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServerConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RESTAPI"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/119"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ClientConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServerConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RESTAPI"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/121"
+      },
+      {
+        "$ref": "#/122"
+      },
+      {
+        "$ref": "#/123"
+      },
+      {
+        "$ref": "#/124"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/125"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointACL",
+    "properties": {
+      "allow": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Allowed request types. The value can be one or more of: ClientConnection, ServerConnection, RESTAPI."
+      },
+      "deny": {
+        "type": {
+          "$ref": "#/139"
+        },
+        "flags": 0,
+        "description": "Denied request types. The value can be one or more of: ClientConnection, ServerConnection, RESTAPI."
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Name of the private endpoint connection"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ClientConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServerConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RESTAPI"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/129"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/132"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ClientConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ServerConnection"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RESTAPI"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Trace"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/137"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/138"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/127"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IPRule",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "An IP or CIDR or ServiceTag"
+      },
+      "action": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 0,
+        "description": "Azure Networking ACL Action."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Allow"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deny"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/141"
+    },
+    "maxLength": 30
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationFirewallSettings",
+    "properties": {
+      "clientConnectionCountRules": {
+        "type": {
+          "$ref": "#/158"
+        },
+        "flags": 0,
+        "description": "Rules to control the client connection count"
+      },
+      "clientTrafficControlRules": {
+        "type": {
+          "$ref": "#/171"
+        },
+        "flags": 0,
+        "description": "Rules to control the client traffic"
+      },
+      "maxClientConnectionLifetimeInSeconds": {
+        "type": {
+          "$ref": "#/172"
+        },
+        "flags": 0,
+        "description": "Config to control the client connection lifetime in seconds, can be set to 0 to disable the config"
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ClientConnectionCountRule",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "ThrottleByJwtCustomClaimRule": {
+        "$ref": "#/148"
+      },
+      "ThrottleByJwtSignatureRule": {
+        "$ref": "#/152"
+      },
+      "ThrottleByUserIdRule": {
+        "$ref": "#/155"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ThrottleByJwtCustomClaimRule",
+    "properties": {
+      "claimName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The name of the claim in the JWT token. The client connection with the same claim value will be aggregated. If the claim is not found in the token, the connection will be allowed."
+      },
+      "maxCount": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "Maximum connection count allowed for the same Jwt claim value. Clients with the same Jwt claim will get rejected if the connection count exceeds this value. Default value is 20."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/151"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 2147483647
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByJwtCustomClaimRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByJwtCustomClaimRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ThrottleByJwtSignatureRule",
+    "properties": {
+      "maxCount": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "Maximum connection count allowed for the same JWT signature. Clients with the same JWT signature will get rejected if the connection count exceeds this value. Default value is 20."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByJwtSignatureRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByJwtSignatureRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ThrottleByUserIdRule",
+    "properties": {
+      "maxCount": {
+        "type": {
+          "$ref": "#/149"
+        },
+        "flags": 0,
+        "description": "Maximum connection count allowed for the same user ID. Clients with the same user ID will get rejected if the connection count exceeds this value. Default value is 20."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByUserIdRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ThrottleByUserIdRule"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/147"
+    },
+    "maxLength": 10
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ClientTrafficControlRule",
+    "discriminator": "type",
+    "baseProperties": {},
+    "elements": {
+      "TrafficThrottleByJwtCustomClaimRule": {
+        "$ref": "#/160"
+      },
+      "TrafficThrottleByJwtSignatureRule": {
+        "$ref": "#/165"
+      },
+      "TrafficThrottleByUserIdRule": {
+        "$ref": "#/168"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TrafficThrottleByJwtCustomClaimRule",
+    "properties": {
+      "claimName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The name of the claim in the JWT token. The message bytes with the same claim value will be aggregated. If the claim is not found in the token, the rule will be skipped."
+      },
+      "maxInboundMessageBytes": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "Maximum accumulated inbound message bytes allowed for the same JWT signature within a time window. Clients with the same JWT claim will get disconnected if the message bytes exceeds this value. Default value is 1GB."
+      },
+      "aggregationWindowInSeconds": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "The aggregation window for the message bytes. The message bytes will be aggregated in this window and be reset after the window. Default value is 60 seconds."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/164"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 10,
+    "maxValue": 3600
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByJwtCustomClaimRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByJwtCustomClaimRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TrafficThrottleByJwtSignatureRule",
+    "properties": {
+      "maxInboundMessageBytes": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "Maximum accumulated inbound message bytes allowed for the same JWT signature within a time window. Clients with the same JWT signature will get disconnected if the message bytes exceeds this value. Default value is 1GB."
+      },
+      "aggregationWindowInSeconds": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "The aggregation window for the message bytes. The message bytes will be aggregated in this window and be reset after the window. Default value is 60 seconds."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByJwtSignatureRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByJwtSignatureRule"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TrafficThrottleByUserIdRule",
+    "properties": {
+      "maxInboundMessageBytes": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 0,
+        "description": "Maximum accumulated inbound message bytes allowed for the same user ID within a time window. Clients with the same user ID will get disconnected if the message bytes exceeds this value. Default value is 1GB."
+      },
+      "aggregationWindowInSeconds": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 0,
+        "description": "The aggregation window for the message bytes. The message bytes will be aggregated in this window and be reset after the window. Default value is 60 seconds."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 1
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByUserIdRule"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TrafficThrottleByUserIdRule"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/159"
+    },
+    "maxLength": 10
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 604800
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RouteSettings",
+    "properties": {
+      "serverBalanceWeight": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "Gets or sets the server balance weight.\nA higher value means a greater balance of client connections across different app server instances.\nA value of 0 distributes connections randomly, while a value of 255 ensures maximum balancing.\nThe default value is 255.\nRecommended ```255``` for multiple app servers in same size."
+      },
+      "connectionBalanceWeight": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "Gets or sets the connection balance weight.\nA higher value means a greater balance of client connections across different server connections.\nA value of 0 distributes connections randomly, while a value of 255 ensures maximum balancing.\nThe default value is 255.\nRecommended ```255``` for all of the cases."
+      },
+      "latencyWeight": {
+        "type": {
+          "$ref": "#/174"
+        },
+        "flags": 0,
+        "description": "Gets or sets the weight for latency-based routing.\nA higher value increases the influence of latency-based routing.\nA value of 0 disables latency-based routing entirely, while a value of 255 enables it fully.\nThe default value is 0.\nRecommended ```255``` for replicas or app servers in different regions for disaster recovery."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 255
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceSku",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The name of the SKU. Required.\n\nAllowed values: Standard_S1, Free_F1, Premium_P1, Premium_P2"
+      },
+      "tier": {
+        "type": {
+          "$ref": "#/180"
+        },
+        "flags": 0,
+        "description": "Optional tier of this particular SKU. 'Standard' or 'Free'.\n\n`Basic` is deprecated, use `Standard` instead."
+      },
+      "size": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Not used. Retained for future use."
+      },
+      "family": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Not used. Retained for future use."
+      },
+      "capacity": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 0,
+        "description": "Optional, integer. The unit count of the resource.\n1 for Free_F1/Standard_S1/Premium_P1, 100 for Premium_P2 by default.\n\nIf present, following values are allowed:\nFree_F1: 1;\nStandard_S1: 1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100;\nPremium_P1:  1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100;\nPremium_P2:  100,200,300,400,500,600,700,800,900,1000;"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Free"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Basic"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Premium"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/176"
+      },
+      {
+        "$ref": "#/177"
+      },
+      {
+        "$ref": "#/178"
+      },
+      {
+        "$ref": "#/179"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SignalR"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RawWebSockets"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/181"
+      },
+      {
+        "$ref": "#/182"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedIdentity",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/188"
+        },
+        "flags": 0,
+        "description": "Represents the identity type: systemAssigned, userAssigned, None"
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 0,
+        "description": "Get or set the user assigned identities"
+      },
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Get the principal id for the system assigned identity.\nOnly be used in response."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Get the tenant id for the system assigned identity.\nOnly be used in response"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/185"
+      },
+      {
+        "$ref": "#/186"
+      },
+      {
+        "$ref": "#/187"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/190"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentityProperty",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Get the principal id for the user assigned identity"
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Get the client id for the user assigned identity"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR@2025-01-01-preview",
+    "body": {
+      "$ref": "#/64"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/customCertificates"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/customCertificates",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/192"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 1,
+        "description": "Custom certificate properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomCertificateProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "keyVaultBaseUri": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Base uri of the KeyVault that stores certificate."
+      },
+      "keyVaultSecretName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Certificate secret name."
+      },
+      "keyVaultSecretVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Certificate secret version."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/196"
+      },
+      {
+        "$ref": "#/197"
+      },
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/204"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/customCertificates@2025-01-01-preview",
+    "body": {
+      "$ref": "#/194"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/customDomains"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/customDomains",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/207"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/208"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/210"
+        },
+        "flags": 1,
+        "description": "Properties of a custom domain."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CustomDomainProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/220"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "domainName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The custom domain name."
+      },
+      "customCertificate": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 1,
+        "description": "Reference to a resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/211"
+      },
+      {
+        "$ref": "#/212"
+      },
+      {
+        "$ref": "#/213"
+      },
+      {
+        "$ref": "#/214"
+      },
+      {
+        "$ref": "#/215"
+      },
+      {
+        "$ref": "#/216"
+      },
+      {
+        "$ref": "#/217"
+      },
+      {
+        "$ref": "#/218"
+      },
+      {
+        "$ref": "#/219"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceReference",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource ID."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/customDomains@2025-01-01-preview",
+    "body": {
+      "$ref": "#/209"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.SignalRService/signalR/replicas"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-01-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.SignalRService/signalR/replicas",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/35"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/223"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/224"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 0
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 0,
+        "description": "The billing information of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ReplicaProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/236"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the resource."
+      },
+      "regionEndpointEnabled": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Enable or disable the regional endpoint. Default to \"Enabled\".\nWhen it's Disabled, new connections will not be routed to this endpoint, however existing connections will not be affected."
+      },
+      "resourceStopped": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Stop or start the resource.  Default to \"false\".\nWhen it's true, the data plane of the resource is shutdown.\nWhen it's false, the data plane of the resource is started."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Moving"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/227"
+      },
+      {
+        "$ref": "#/228"
+      },
+      {
+        "$ref": "#/229"
+      },
+      {
+        "$ref": "#/230"
+      },
+      {
+        "$ref": "#/231"
+      },
+      {
+        "$ref": "#/232"
+      },
+      {
+        "$ref": "#/233"
+      },
+      {
+        "$ref": "#/234"
+      },
+      {
+        "$ref": "#/235"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.SignalRService/signalR/replicas@2025-01-01-preview",
+    "body": {
+      "$ref": "#/225"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalRKeys",
+    "properties": {
+      "primaryKey": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "The primary access key."
+      },
+      "secondaryKey": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "The secondary access key."
+      },
+      "primaryConnectionString": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "Connection string constructed via the primaryKey"
+      },
+      "secondaryConnectionString": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 0,
+        "description": "Connection string constructed via the secondaryKey"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "listKeys",
+    "resourceType": "Microsoft.SignalRService/signalR",
+    "apiVersion": "2025-01-01-preview",
+    "output": {
+      "$ref": "#/238"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RegenerateKeyParameters",
+    "properties": {
+      "keyType": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 0,
+        "description": "The type of access key."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Primary"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Secondary"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Salt"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/242"
+      },
+      {
+        "$ref": "#/243"
+      },
+      {
+        "$ref": "#/244"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "regenerateKey",
+    "resourceType": "Microsoft.SignalRService/signalR",
+    "apiVersion": "2025-01-01-preview",
+    "output": {
+      "$ref": "#/238"
+    },
+    "input": {
+      "$ref": "#/241"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restart",
+    "resourceType": "Microsoft.SignalRService/signalR",
+    "apiVersion": "2025-01-01-preview",
+    "output": {
+      "$ref": "#/247"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restart",
+    "resourceType": "Microsoft.SignalRService/signalR/replicas",
+    "apiVersion": "2025-01-01-preview",
+    "output": {
+      "$ref": "#/247"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NameAvailabilityParameters",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The resource type. Can be \"Microsoft.SignalRService/SignalR\", \"Microsoft.SignalRService/WebPubSub\", \"Microsoft.SignalRService/SignalR/replicas\" or \"Microsoft.SignalRService/WebPubSub/replicas\""
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The resource name to validate. e.g.\"my-resource-name\""
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NameAvailability",
+    "properties": {
+      "nameAvailable": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "Indicates whether the name is available or not."
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The reason of the availability. Required if name is not available."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The message of the operation."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNameAvailability",
+    "resourceType": "Microsoft.SignalRService/locations",
+    "apiVersion": "2025-01-01-preview",
+    "output": {
+      "$ref": "#/251"
+    },
+    "input": {
+      "$ref": "#/250"
+    }
+  }
+]
