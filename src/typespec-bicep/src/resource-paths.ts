@@ -9,7 +9,7 @@ import { HttpResourceEntry, ResourceRoute, ResourceScopes } from "./http-resourc
 import { getArmOperationPath, getArmOperationScope, getInstanceNameParameter, getResponseBodyModels, getWriteOperations,
   isClientScopedOperation, PublicLifecycleOperations } from "./operation-helpers.js";
 import { getDefaultScopeFromKind, getResolvedTypeSegments, getScopeFromPath, getTypeSegmentsFromPath, hasUnresolvedSegments,
-  isResourceInstancePath, resourceTypeKey } from "./resource-helpers.js";
+  isResourceInstancePath, parseArmPath, resourceTypeKey } from "./resource-helpers.js";
 
 const armEnvelopeModelNames = new Set(["Resource", "ProxyResource", "TrackedResource", "ExtensionResource", "AzureEntityResource"]);
 
@@ -141,6 +141,28 @@ export function getResourceScopesFromArm(
 }
 
 /**
+ * ARM resolution omits parents with a fixed name (e.g. "hostruntime/runtime" in ".../hostruntime/runtime/workflows/{name}")
+ * from the instance path and resource type, so take the type from the lifecycle route that only differs by such parents.
+ */
+function getInstancePathTypeSegments(resolved: ResolvedResource): string[] | undefined {
+  const { read, createOrUpdate } = resolved.operations.lifecycle;
+  const instanceTail = parseArmPath(resolved.resourceInstancePath).tail.join("/").toLowerCase();
+  for (const { path } of [...(read ?? []), ...getWriteOperations(createOrUpdate)]) {
+    const typeSegments = isResourceInstancePath(path) ? getTypeSegmentsFromPath(path) : undefined;
+    if (!typeSegments || typeSegments.length <= resolved.resourceType.types.length || hasUnresolvedSegments(typeSegments)) {
+      continue;
+    }
+
+    const { tail } = parseArmPath(path);
+    const isNamed = (index: number) => tail[index - (index % 2) + 1]?.startsWith("{");
+    if (tail.filter((_, index) => isNamed(index)).join("/").toLowerCase() === instanceTail) {
+      return typeSegments;
+    }
+  }
+  return undefined;
+}
+
+/**
  * Build the list of resource paths with fallback priority:
  * 1. If resolved matches exist from ARM library, use those
  * 2. Else if custom HTTP routes exist, use those
@@ -158,10 +180,10 @@ export function buildResourcePaths(
   const { readableScopes, writableScopes } = scopes;
 
   if (resolvedMatches.length > 0) {
-    const getSegments = (resolved: ResolvedResource) =>
+    const getSegments = (resolved: ResolvedResource) => getInstancePathTypeSegments(resolved) ?? (
       !isCollectionPath(resolved, armResource) && !isConstantNameChild(resolved, armResource)
         ? [...resolved.resourceType.types]
-        : getResolvedTypeSegments(resolved.resourceType.types, armResource.collectionName, resolved.resourceInstancePath);
+        : getResolvedTypeSegments(resolved.resourceType.types, armResource.collectionName, resolved.resourceInstancePath));
     const typeKey = (resolved: ResolvedResource) => getSegments(resolved).join("/").toLowerCase();
     const multipleTypes = new Set(resolvedMatches.map(typeKey)).size > 1;
 

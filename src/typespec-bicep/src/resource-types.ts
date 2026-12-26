@@ -53,7 +53,7 @@ export function processResource(
   logWarning: (message: string) => void,
 ): { descriptor: ResourceDescriptor; bodyType: TypeReference } | null {
   let definitions = collapseDefinitionScopes(allDefinitions);
-  if (definitions.length > 1) {
+  if (definitions.some((def) => !def.descriptor.constantName)) {
     // Prefer models with lifecycle operations at this path over models that only expose actions here.
     const lifecycleDefinitions = definitions.filter((def) => def.hasPathLifecycle !== false);
     if (lifecycleDefinitions.length === 1) {
@@ -88,6 +88,9 @@ export function processResource(
   return {
     descriptor: {
       ...definitions[0].descriptor,
+      // The type is readable or writable wherever any of its instances is.
+      readableScopes: definitions.reduce((scopes, def) => scopes | def.descriptor.readableScopes, ScopeType.None),
+      writableScopes: definitions.reduce((scopes, def) => scopes | def.descriptor.writableScopes, ScopeType.None),
       constantName: undefined,
     },
     bodyType: discriminatedBodyType,
