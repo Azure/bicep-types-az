@@ -1,54 +1,71 @@
-# Microsoft.Web @ 2025-03-01
+# Microsoft.Web @ 2026-03-01-preview
 
-## Resource Microsoft.Web/certificates@2025-03-01
+## Resource Microsoft.Web/aigateways@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **location**: string (Required): The geo-location where the resource lives
+* **name**: string {pattern: "[a-zA-Z0-9_.()-]{0,79}$"} (Required, DeployTimeConstant): The resource name
+* **properties**: [AiGatewayProperties](#aigatewayproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
+* **type**: 'Microsoft.Web/aigateways' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Microsoft.Web/certificates@2026-03-01-preview
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [CertificateProperties](#certificateproperties): Certificate resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/certificates' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/deletedSites@2025-03-01
+## Resource Microsoft.Web/deletedSites@2026-03-01-preview
 * **Readable Scope(s)**: Subscription
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DeletedSiteProperties](#deletedsiteproperties) (ReadOnly): DeletedSite resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/deletedSites' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [AppServiceEnvironment](#appserviceenvironment): Core resource properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/hostingEnvironments' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/capacities@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/capacities@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'virtualip' (Required, DeployTimeConstant): The resource name
 * **properties**: [AddressResponseProperties](#addressresponseproperties) (ReadOnly): AddressResponse resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/capacities' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/configurations@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/configurations@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -57,214 +74,232 @@
 
 ### Microsoft.Web/hostingEnvironments/configurations
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'customdnssuffix' (Required, DeployTimeConstant): The resource name
 * **properties**: [CustomDnsSuffixConfigurationProperties](#customdnssuffixconfigurationproperties): CustomDnsSuffixConfiguration resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/configurations' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/hostingEnvironments/configurations
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'networking' (Required, DeployTimeConstant): The resource name
 * **properties**: [AseV3NetworkingConfigurationProperties](#asev3networkingconfigurationproperties): AseV3NetworkingConfiguration resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/configurations' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/hostingEnvironments/detectors@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/detectors@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DetectorResponseProperties](#detectorresponseproperties) (ReadOnly): DetectorResponse resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/detectors' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/multiRolePools@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/multiRolePools@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: 'default' (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkerPool](#workerpool): Core resource properties
 * **sku**: [SkuDescription](#skudescription): Description of a SKU for a scalable resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/multiRolePools' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/privateEndpointConnections@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/privateEndpointConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RemotePrivateEndpointConnectionARMResourceProperties](#remoteprivateendpointconnectionarmresourceproperties): RemotePrivateEndpointConnectionARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/privateEndpointConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/recommendations@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/recommendations@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RecommendationRuleProperties](#recommendationruleproperties) (ReadOnly): RecommendationRule resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/recommendations' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/hostingEnvironments/workerPools@2025-03-01
+## Resource Microsoft.Web/hostingEnvironments/workerPools@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkerPool](#workerpool): Core resource properties
 * **sku**: [SkuDescription](#skudescription): Description of a SKU for a scalable resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/hostingEnvironments/workerPools' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/kubeEnvironments@2025-03-01
+## Resource Microsoft.Web/kubeEnvironments@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **extendedLocation**: [ExtendedLocation](#extendedlocation): Extended Location.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **kind**: string: Kind of resource.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [KubeEnvironmentProperties](#kubeenvironmentproperties): KubeEnvironment resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/kubeEnvironments' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/locations/deletedSites@2025-03-01
+## Resource Microsoft.Web/locations/deletedSites@2026-03-01-preview
 * **Readable Scope(s)**: Subscription
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DeletedSiteProperties](#deletedsiteproperties) (ReadOnly): DeletedSite resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/locations/deletedSites' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/publishingUsers@2025-03-01
+## Resource Microsoft.Web/publishingUsers@2026-03-01-preview
 * **Readable Scope(s)**: Tenant
 * **Writable Scope(s)**: Tenant
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'web' (Required, DeployTimeConstant): The resource name
 * **properties**: [UserProperties](#userproperties): User resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/publishingUsers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms@2025-03-01
+## Resource Microsoft.Web/serverfarms@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **extendedLocation**: [ExtendedLocation](#extendedlocation): Extended Location.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [AppServicePlanProperties](#appserviceplanproperties): AppServicePlan resource specific properties
 * **sku**: [SkuDescription](#skudescription): Description of a SKU for a scalable resource.
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/serverfarms' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays@2025-03-01
+## Resource Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [HybridConnectionProperties](#hybridconnectionproperties) (ReadOnly): HybridConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms/hybridConnectionPlanLimits@2025-03-01
+## Resource Microsoft.Web/serverfarms/hybridConnectionPlanLimits@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'limit' (Required, DeployTimeConstant): The resource name
 * **properties**: [HybridConnectionLimitsProperties](#hybridconnectionlimitsproperties) (ReadOnly): HybridConnectionLimits resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/serverfarms/hybridConnectionPlanLimits' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms/virtualNetworkConnections@2025-03-01
+## Resource Microsoft.Web/serverfarms/virtualNetworkConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetInfo](#vnetinfo) (ReadOnly): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/serverfarms/virtualNetworkConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms/virtualNetworkConnections/gateways@2025-03-01
+## Resource Microsoft.Web/serverfarms/virtualNetworkConnections/gateways@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetGatewayProperties](#vnetgatewayproperties): VnetGateway resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/serverfarms/virtualNetworkConnections/gateways' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/serverfarms/virtualNetworkConnections/routes@2025-03-01
+## Resource Microsoft.Web/serverfarms/virtualNetworkConnections/routes@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string (WriteOnly): Kind of resource.
+* **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [VnetRouteProperties](#vnetrouteproperties) (WriteOnly): VnetRoute resource specific properties
+* **properties**: [VnetRouteProperties](#vnetrouteproperties): VnetRoute resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/serverfarms/virtualNetworkConnections/routes' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites@2025-03-01
+## Resource Microsoft.Web/sites@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **extendedLocation**: [ExtendedLocation](#extendedlocation): Extended Location.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteProperties](#siteproperties): Site resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/backups@2025-03-01
+## Resource Microsoft.Web/sites/backups@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [BackupItemProperties](#backupitemproperties) (ReadOnly): BackupItem resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/backups' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/basicPublishingCredentialsPolicies@2025-03-01
+## Resource Microsoft.Web/sites/basicPublishingCredentialsPolicies@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -273,38 +308,41 @@
 
 ### Microsoft.Web/sites/basicPublishingCredentialsPolicies
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'ftp' (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmPublishingCredentialsPoliciesEntityProperties](#csmpublishingcredentialspoliciesentityproperties): CsmPublishingCredentialsPoliciesEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/basicPublishingCredentialsPolicies' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/basicPublishingCredentialsPolicies
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'scm' (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmPublishingCredentialsPoliciesEntityProperties](#csmpublishingcredentialspoliciesentityproperties): CsmPublishingCredentialsPoliciesEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/basicPublishingCredentialsPolicies' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/sites/certificates@2025-03-01
+## Resource Microsoft.Web/sites/certificates@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [CertificateProperties](#certificateproperties): Certificate resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites/certificates' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/config@2025-03-01
-* **Readable Scope(s)**: None
+## Resource Microsoft.Web/sites/config@2026-03-01-preview
+* **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
 
@@ -312,16 +350,16 @@
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'appsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'authsettings' (Required, DeployTimeConstant): The resource name
@@ -330,25 +368,26 @@
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: 'authsettingsV2' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteAuthSettingsV2Properties](#siteauthsettingsv2properties): SiteAuthSettingsV2 resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'azurestorageaccounts' (Required, DeployTimeConstant): The resource name
-* **properties**: [AzureStoragePropertyDictionaryResourceProperties](#azurestoragepropertydictionaryresourceproperties): Azure storage accounts.
+* **properties**: [TypeSpec.Record2](#typespecrecord2): Azure storage accounts.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'backup' (Required, DeployTimeConstant): The resource name
@@ -357,34 +396,35 @@
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'connectionstrings' (Required, DeployTimeConstant): The resource name
-* **properties**: [ConnectionStringDictionaryProperties](#connectionstringdictionaryproperties): Connection strings.
+* **properties**: [TypeSpec.Record4](#typespecrecord4): Connection strings.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'logs' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteLogsConfigProperties](#sitelogsconfigproperties): SiteLogsConfig resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'metadata' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'pushsettings' (Required, DeployTimeConstant): The resource name
@@ -393,145 +433,158 @@
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'slotConfigNames' (Required, DeployTimeConstant): The resource name
 * **properties**: [SlotConfigNames](#slotconfignames): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: 'web' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteConfig](#siteconfig): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/sites/config/appsettings@2025-03-01
+## Resource Microsoft.Web/sites/config/appsettings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ApiKVReferenceProperties](#apikvreferenceproperties) (ReadOnly): ApiKVReference resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config/appsettings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/config/connectionstrings@2025-03-01
+## Resource Microsoft.Web/sites/config/connectionstrings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ApiKVReferenceProperties](#apikvreferenceproperties) (ReadOnly): ApiKVReference resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config/connectionstrings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/config/snapshots@2025-03-01
+## Resource Microsoft.Web/sites/config/snapshots@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string (ReadOnly): Kind of resource.
+* **kind**: string (ReadOnly): Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteConfig](#siteconfig) (ReadOnly): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/config/snapshots' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/continuouswebjobs@2025-03-01
+## Resource Microsoft.Web/sites/continuouswebjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ContinuousWebJobProperties](#continuouswebjobproperties) (ReadOnly): ContinuousWebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/continuouswebjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/deployments@2025-03-01
+## Resource Microsoft.Web/sites/deployments@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DeploymentProperties](#deploymentproperties): Deployment resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/deployments' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/deploymentStatus@2025-03-01
+## Resource Microsoft.Web/sites/deploymentStatus@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmDeploymentStatusProperties](#csmdeploymentstatusproperties) (ReadOnly): CsmDeploymentStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/deploymentStatus' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/detectors@2025-03-01
+## Resource Microsoft.Web/sites/detectors@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DetectorResponseProperties](#detectorresponseproperties) (ReadOnly): DetectorResponse resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/detectors' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/diagnostics@2025-03-01
+## Resource Microsoft.Web/sites/diagnostics@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DiagnosticCategoryProperties](#diagnosticcategoryproperties) (ReadOnly): DiagnosticCategory resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/diagnostics' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/diagnostics/analyses@2025-03-01
+## Resource Microsoft.Web/sites/diagnostics/analyses@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [AnalysisDefinitionProperties](#analysisdefinitionproperties) (ReadOnly): AnalysisDefinition resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/diagnostics/analyses' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/diagnostics/detectors@2025-03-01
+## Resource Microsoft.Web/sites/diagnostics/detectors@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DetectorDefinition](#detectordefinition) (ReadOnly): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/diagnostics/detectors' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/domainOwnershipIdentifiers@2025-03-01
+## Resource Microsoft.Web/sites/domainOwnershipIdentifiers@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [IdentifierProperties](#identifierproperties): Identifier resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/domainOwnershipIdentifiers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/extensions@2025-03-01
+## Resource Microsoft.Web/sites/extensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -540,379 +593,411 @@
 
 ### Microsoft.Web/sites/extensions
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'MSDeploy' (Required, DeployTimeConstant): The resource name
-* **properties**: [MSDeployCoreOrMSDeployStatusProperties](#msdeploycoreormsdeploystatusproperties): Core resource properties
+* **properties**: [MSDeployPropertiesOrMSDeployStatusProperties](#msdeploypropertiesormsdeploystatusproperties): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/extensions' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/extensions
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: 'onedeploy' (Required, DeployTimeConstant): The resource name
 * **type**: 'Microsoft.Web/sites/extensions' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/sites/functions@2025-03-01
+## Resource Microsoft.Web/sites/functions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [FunctionEnvelopeProperties](#functionenvelopeproperties): FunctionEnvelope resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/functions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/functions/keys@2025-03-01
+## Resource Microsoft.Web/sites/functions/keys@2026-03-01-preview
 * **Readable Scope(s)**: None
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **type**: 'Microsoft.Web/sites/functions/keys' (ReadOnly, DeployTimeConstant): The resource type
 * **value**: string: Key value
 
-## Resource Microsoft.Web/sites/hostNameBindings@2025-03-01
+## Resource Microsoft.Web/sites/hostNameBindings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [HostNameBindingProperties](#hostnamebindingproperties): HostNameBinding resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hostNameBindings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowRunProperties](#workflowrunproperties) (ReadOnly): The workflow run properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowRunActionProperties](#workflowrunactionproperties) (ReadOnly): The workflow run action properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string (ReadOnly): The resource location.
+* **location**: string (ReadOnly): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowRunActionRepetitionProperties](#workflowrunactionrepetitionproperties) (ReadOnly): The workflow run action repetition properties definition.
-* **tags**: [WorkflowResourceTags](#workflowresourcetags) (ReadOnly): The resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record) (ReadOnly): Resource tags.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions/requestHistories@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions/requestHistories@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string (ReadOnly): The resource location.
+* **location**: string (ReadOnly): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RequestHistoryProperties](#requesthistoryproperties) (ReadOnly): The request history properties.
-* **tags**: [WorkflowResourceTags](#workflowresourcetags) (ReadOnly): The resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record) (ReadOnly): Resource tags.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions/requestHistories' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/scopeRepetitions@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/scopeRepetitions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string (ReadOnly): The resource location.
+* **location**: string (ReadOnly): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowRunActionRepetitionProperties](#workflowrunactionrepetitionproperties) (ReadOnly): The workflow run action repetition properties definition.
-* **tags**: [WorkflowResourceTags](#workflowresourcetags) (ReadOnly): The resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record) (ReadOnly): Resource tags.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/scopeRepetitions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowTriggerProperties](#workflowtriggerproperties) (ReadOnly): The workflow trigger properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers/histories@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers/histories@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowTriggerHistoryProperties](#workflowtriggerhistoryproperties) (ReadOnly): Gets the workflow trigger history properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers/histories' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/versions@2025-03-01
+## Resource Microsoft.Web/sites/hostruntime/webhooks/api/workflows/versions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string (ReadOnly): The resource location.
+* **location**: string (ReadOnly): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WorkflowVersionProperties](#workflowversionproperties) (ReadOnly): The workflow version properties.
-* **tags**: [WorkflowResourceTags](#workflowresourcetags) (ReadOnly): The resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record) (ReadOnly): Resource tags.
 * **type**: 'Microsoft.Web/sites/hostruntime/webhooks/api/workflows/versions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hybridconnection@2025-03-01
+## Resource Microsoft.Web/sites/hybridconnection@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RelayServiceConnectionEntityProperties](#relayserviceconnectionentityproperties): RelayServiceConnectionEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hybridconnection' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/hybridConnectionNamespaces/relays@2025-03-01
+## Resource Microsoft.Web/sites/hybridConnectionNamespaces/relays@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [HybridConnectionProperties](#hybridconnectionproperties): HybridConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/hybridConnectionNamespaces/relays' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/instances@2025-03-01
+## Resource Microsoft.Web/sites/instances@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WebSiteInstanceStatusProperties](#websiteinstancestatusproperties) (ReadOnly): WebSiteInstanceStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/instances' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/instances/extensions@2025-03-01
+## Resource Microsoft.Web/sites/instances/extensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'MSDeploy' (Required, DeployTimeConstant): The resource name
-* **properties**: [MSDeployCoreOrMSDeployStatusProperties](#msdeploycoreormsdeploystatusproperties): Core resource properties
+* **properties**: [MSDeployPropertiesOrMSDeployStatusProperties](#msdeploypropertiesormsdeploystatusproperties): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/instances/extensions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/instances/processes@2025-03-01
+## Resource Microsoft.Web/sites/instances/processes@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessInfoProperties](#processinfoproperties) (ReadOnly): ProcessInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/instances/processes' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/instances/processes/modules@2025-03-01
+## Resource Microsoft.Web/sites/instances/processes/modules@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessModuleInfoProperties](#processmoduleinfoproperties) (ReadOnly): ProcessModuleInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/instances/processes/modules' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/migratemysql@2025-03-01
+## Resource Microsoft.Web/sites/migratemysql@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'status' (Required, DeployTimeConstant): The resource name
 * **properties**: [MigrateMySqlStatusProperties](#migratemysqlstatusproperties) (ReadOnly): MigrateMySqlStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/migratemysql' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/networkConfig@2025-03-01
+## Resource Microsoft.Web/sites/networkConfig@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'virtualNetwork' (Required, DeployTimeConstant): The resource name
 * **properties**: [SwiftVirtualNetworkProperties](#swiftvirtualnetworkproperties): SwiftVirtualNetwork resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/networkConfig' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/networkFeatures@2025-03-01
+## Resource Microsoft.Web/sites/networkFeatures@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [NetworkFeaturesProperties](#networkfeaturesproperties) (ReadOnly): NetworkFeatures resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/networkFeatures' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/premieraddons@2025-03-01
+## Resource Microsoft.Web/sites/premieraddons@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **kind**: string: Kind of resource.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [PremierAddOnProperties](#premieraddonproperties): PremierAddOn resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites/premieraddons' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/privateAccess@2025-03-01
+## Resource Microsoft.Web/sites/privateAccess@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'virtualNetworks' (Required, DeployTimeConstant): The resource name
 * **properties**: [PrivateAccessProperties](#privateaccessproperties): PrivateAccess resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/privateAccess' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/privateEndpointConnections@2025-03-01
+## Resource Microsoft.Web/sites/privateEndpointConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RemotePrivateEndpointConnectionARMResourceProperties](#remoteprivateendpointconnectionarmresourceproperties): RemotePrivateEndpointConnectionARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/privateEndpointConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/processes@2025-03-01
+## Resource Microsoft.Web/sites/processes@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessInfoProperties](#processinfoproperties) (ReadOnly): ProcessInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/processes' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/processes/modules@2025-03-01
+## Resource Microsoft.Web/sites/processes/modules@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessModuleInfoProperties](#processmoduleinfoproperties) (ReadOnly): ProcessModuleInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/processes/modules' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/publicCertificates@2025-03-01
+## Resource Microsoft.Web/sites/publicCertificates@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [PublicCertificateProperties](#publiccertificateproperties): PublicCertificate resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/publicCertificates' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/recommendations@2025-03-01
+## Resource Microsoft.Web/sites/recommendations@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RecommendationRuleProperties](#recommendationruleproperties) (ReadOnly): RecommendationRule resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/recommendations' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/resourceHealthMetadata@2025-03-01
+## Resource Microsoft.Web/sites/resourceHealthMetadata@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'default' (Required, DeployTimeConstant): The resource name
 * **properties**: [ResourceHealthMetadataProperties](#resourcehealthmetadataproperties) (ReadOnly): ResourceHealthMetadata resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/resourceHealthMetadata' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/sitecontainers@2025-03-01
+## Resource Microsoft.Web/sites/sitecontainers@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string {pattern: "(^[a-zA-Z0-9]$)|(^[a-zA-Z0-9][a-zA-Z0-9-]*[a-zA-Z0-9]$)"} (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteContainerProperties](#sitecontainerproperties): SiteContainer resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/sitecontainers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/siteextensions@2025-03-01
+## Resource Microsoft.Web/sites/siteextensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteExtensionInfoProperties](#siteextensioninfoproperties) (ReadOnly): SiteExtensionInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/siteextensions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots@2025-03-01
+## Resource Microsoft.Web/sites/slots@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **extendedLocation**: [ExtendedLocation](#extendedlocation): Extended Location.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteProperties](#siteproperties): Site resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites/slots' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/backups@2025-03-01
+## Resource Microsoft.Web/sites/slots/backups@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [BackupItemProperties](#backupitemproperties) (ReadOnly): BackupItem resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/backups' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies@2025-03-01
+## Resource Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -921,38 +1006,41 @@
 
 ### Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'ftp' (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmPublishingCredentialsPoliciesEntityProperties](#csmpublishingcredentialspoliciesentityproperties): CsmPublishingCredentialsPoliciesEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'scm' (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmPublishingCredentialsPoliciesEntityProperties](#csmpublishingcredentialspoliciesentityproperties): CsmPublishingCredentialsPoliciesEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/basicPublishingCredentialsPolicies' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/sites/slots/certificates@2025-03-01
+## Resource Microsoft.Web/sites/slots/certificates@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [CertificateProperties](#certificateproperties): Certificate resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites/slots/certificates' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/config@2025-03-01
-* **Readable Scope(s)**: None
+## Resource Microsoft.Web/sites/slots/config@2026-03-01-preview
+* **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
 
@@ -960,16 +1048,16 @@
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'appsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'authsettings' (Required, DeployTimeConstant): The resource name
@@ -978,25 +1066,26 @@
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: 'authsettingsV2' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteAuthSettingsV2Properties](#siteauthsettingsv2properties): SiteAuthSettingsV2 resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'azurestorageaccounts' (Required, DeployTimeConstant): The resource name
-* **properties**: [AzureStoragePropertyDictionaryResourceProperties](#azurestoragepropertydictionaryresourceproperties): Azure storage accounts.
+* **properties**: [TypeSpec.Record2](#typespecrecord2): Azure storage accounts.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'backup' (Required, DeployTimeConstant): The resource name
@@ -1005,34 +1094,35 @@
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'connectionstrings' (Required, DeployTimeConstant): The resource name
-* **properties**: [ConnectionStringDictionaryProperties](#connectionstringdictionaryproperties): Connection strings.
+* **properties**: [TypeSpec.Record4](#typespecrecord4): Connection strings.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'logs' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteLogsConfigProperties](#sitelogsconfigproperties): SiteLogsConfig resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'metadata' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'pushsettings' (Required, DeployTimeConstant): The resource name
@@ -1041,559 +1131,634 @@
 
 ### Microsoft.Web/sites/slots/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: 'web' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteConfig](#siteconfig): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/sites/slots/config/appsettings@2025-03-01
+## Resource Microsoft.Web/sites/slots/config/appsettings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ApiKVReferenceProperties](#apikvreferenceproperties) (ReadOnly): ApiKVReference resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config/appsettings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/config/connectionstrings@2025-03-01
+## Resource Microsoft.Web/sites/slots/config/connectionstrings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ApiKVReferenceProperties](#apikvreferenceproperties) (ReadOnly): ApiKVReference resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config/connectionstrings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/config/snapshots@2025-03-01
+## Resource Microsoft.Web/sites/slots/config/snapshots@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string (ReadOnly): Kind of resource.
+* **kind**: string (ReadOnly): Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteConfig](#siteconfig) (ReadOnly): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/config/snapshots' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/continuouswebjobs@2025-03-01
+## Resource Microsoft.Web/sites/slots/continuouswebjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ContinuousWebJobProperties](#continuouswebjobproperties) (ReadOnly): ContinuousWebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/continuouswebjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/deployments@2025-03-01
+## Resource Microsoft.Web/sites/slots/deployments@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DeploymentProperties](#deploymentproperties): Deployment resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/deployments' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/deploymentStatus@2025-03-01
+## Resource Microsoft.Web/sites/slots/deploymentStatus@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [CsmDeploymentStatusProperties](#csmdeploymentstatusproperties) (ReadOnly): CsmDeploymentStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/deploymentStatus' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/detectors@2025-03-01
+## Resource Microsoft.Web/sites/slots/detectors@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DetectorResponseProperties](#detectorresponseproperties) (ReadOnly): DetectorResponse resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/detectors' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/diagnostics@2025-03-01
+## Resource Microsoft.Web/sites/slots/diagnostics@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DiagnosticCategoryProperties](#diagnosticcategoryproperties) (ReadOnly): DiagnosticCategory resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/diagnostics' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/diagnostics/analyses@2025-03-01
+## Resource Microsoft.Web/sites/slots/diagnostics/analyses@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [AnalysisDefinitionProperties](#analysisdefinitionproperties) (ReadOnly): AnalysisDefinition resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/diagnostics/analyses' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/diagnostics/detectors@2025-03-01
+## Resource Microsoft.Web/sites/slots/diagnostics/detectors@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [DetectorDefinition](#detectordefinition) (ReadOnly): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/diagnostics/detectors' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/domainOwnershipIdentifiers@2025-03-01
+## Resource Microsoft.Web/sites/slots/domainOwnershipIdentifiers@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [IdentifierProperties](#identifierproperties): Identifier resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/domainOwnershipIdentifiers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/extensions@2025-03-01
+## Resource Microsoft.Web/sites/slots/extensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'MSDeploy' (Required, DeployTimeConstant): The resource name
-* **properties**: [MSDeployCoreOrMSDeployStatusProperties](#msdeploycoreormsdeploystatusproperties): Core resource properties
+* **properties**: [MSDeployPropertiesOrMSDeployStatusProperties](#msdeploypropertiesormsdeploystatusproperties): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/extensions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/functions@2025-03-01
+## Resource Microsoft.Web/sites/slots/functions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [FunctionEnvelopeProperties](#functionenvelopeproperties): FunctionEnvelope resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/functions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/functions/keys@2025-03-01
+## Resource Microsoft.Web/sites/slots/functions/keys@2026-03-01-preview
 * **Readable Scope(s)**: None
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **type**: 'Microsoft.Web/sites/slots/functions/keys' (ReadOnly, DeployTimeConstant): The resource type
 * **value**: string: Key value
 
-## Resource Microsoft.Web/sites/slots/hostNameBindings@2025-03-01
+## Resource Microsoft.Web/sites/slots/hostNameBindings@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [HostNameBindingProperties](#hostnamebindingproperties): HostNameBinding resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/hostNameBindings' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/hybridconnection@2025-03-01
+## Resource Microsoft.Web/sites/slots/hybridconnection@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RelayServiceConnectionEntityProperties](#relayserviceconnectionentityproperties): RelayServiceConnectionEntity resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/hybridconnection' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/hybridConnectionNamespaces/relays@2025-03-01
+## Resource Microsoft.Web/sites/slots/hybridConnectionNamespaces/relays@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [HybridConnectionProperties](#hybridconnectionproperties): HybridConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/hybridConnectionNamespaces/relays' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/instances@2025-03-01
+## Resource Microsoft.Web/sites/slots/instances@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WebSiteInstanceStatusProperties](#websiteinstancestatusproperties) (ReadOnly): WebSiteInstanceStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/instances' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/instances/extensions@2025-03-01
+## Resource Microsoft.Web/sites/slots/instances/extensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'MSDeploy' (Required, DeployTimeConstant): The resource name
-* **properties**: [MSDeployCoreOrMSDeployStatusProperties](#msdeploycoreormsdeploystatusproperties): Core resource properties
+* **properties**: [MSDeployPropertiesOrMSDeployStatusProperties](#msdeploypropertiesormsdeploystatusproperties): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/instances/extensions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/instances/processes@2025-03-01
+## Resource Microsoft.Web/sites/slots/instances/processes@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessInfoProperties](#processinfoproperties) (ReadOnly): ProcessInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/instances/processes' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/instances/processes/modules@2025-03-01
+## Resource Microsoft.Web/sites/slots/instances/processes/modules@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessModuleInfoProperties](#processmoduleinfoproperties) (ReadOnly): ProcessModuleInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/instances/processes/modules' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/migratemysql@2025-03-01
+## Resource Microsoft.Web/sites/slots/migratemysql@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'status' (Required, DeployTimeConstant): The resource name
 * **properties**: [MigrateMySqlStatusProperties](#migratemysqlstatusproperties) (ReadOnly): MigrateMySqlStatus resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/migratemysql' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/networkConfig@2025-03-01
+## Resource Microsoft.Web/sites/slots/networkConfig@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'virtualNetwork' (Required, DeployTimeConstant): The resource name
 * **properties**: [SwiftVirtualNetworkProperties](#swiftvirtualnetworkproperties): SwiftVirtualNetwork resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/networkConfig' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/networkFeatures@2025-03-01
+## Resource Microsoft.Web/sites/slots/networkFeatures@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [NetworkFeaturesProperties](#networkfeaturesproperties) (ReadOnly): NetworkFeatures resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/networkFeatures' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/premieraddons@2025-03-01
+## Resource Microsoft.Web/sites/slots/premieraddons@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **kind**: string: Kind of resource.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [PremierAddOnProperties](#premieraddonproperties): PremierAddOn resource specific properties
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/sites/slots/premieraddons' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/privateAccess@2025-03-01
+## Resource Microsoft.Web/sites/slots/privateAccess@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'virtualNetworks' (Required, DeployTimeConstant): The resource name
 * **properties**: [PrivateAccessProperties](#privateaccessproperties): PrivateAccess resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/privateAccess' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/privateEndpointConnections@2025-03-01
+## Resource Microsoft.Web/sites/slots/privateEndpointConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RemotePrivateEndpointConnectionARMResourceProperties](#remoteprivateendpointconnectionarmresourceproperties): RemotePrivateEndpointConnectionARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/privateEndpointConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/processes@2025-03-01
+## Resource Microsoft.Web/sites/slots/processes@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessInfoProperties](#processinfoproperties) (ReadOnly): ProcessInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/processes' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/processes/modules@2025-03-01
+## Resource Microsoft.Web/sites/slots/processes/modules@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [ProcessModuleInfoProperties](#processmoduleinfoproperties) (ReadOnly): ProcessModuleInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/processes/modules' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/publicCertificates@2025-03-01
+## Resource Microsoft.Web/sites/slots/publicCertificates@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [PublicCertificateProperties](#publiccertificateproperties): PublicCertificate resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/publicCertificates' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/resourceHealthMetadata@2025-03-01
+## Resource Microsoft.Web/sites/slots/resourceHealthMetadata@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: 'default' (Required, DeployTimeConstant): The resource name
 * **properties**: [ResourceHealthMetadataProperties](#resourcehealthmetadataproperties) (ReadOnly): ResourceHealthMetadata resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/resourceHealthMetadata' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/sitecontainers@2025-03-01
+## Resource Microsoft.Web/sites/slots/sitecontainers@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string {pattern: "(^[a-zA-Z0-9]$)|(^[a-zA-Z0-9][a-zA-Z0-9-]*[a-zA-Z0-9]$)"} (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteContainerProperties](#sitecontainerproperties): SiteContainer resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/sitecontainers' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/siteextensions@2025-03-01
+## Resource Microsoft.Web/sites/slots/siteextensions@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteExtensionInfoProperties](#siteextensioninfoproperties) (ReadOnly): SiteExtensionInfo resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/siteextensions' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/sourcecontrols@2025-03-01
+## Resource Microsoft.Web/sites/slots/sourcecontrols@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'web' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteSourceControlProperties](#sitesourcecontrolproperties): SiteSourceControl resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/sourcecontrols' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/triggeredwebjobs@2025-03-01
+## Resource Microsoft.Web/sites/slots/triggeredwebjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [TriggeredWebJobProperties](#triggeredwebjobproperties) (ReadOnly): TriggeredWebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/triggeredwebjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/triggeredwebjobs/history@2025-03-01
+## Resource Microsoft.Web/sites/slots/triggeredwebjobs/history@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [TriggeredJobHistoryProperties](#triggeredjobhistoryproperties) (ReadOnly): TriggeredJobHistory resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/triggeredwebjobs/history' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/virtualNetworkConnections@2025-03-01
+## Resource Microsoft.Web/sites/slots/virtualNetworkConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetInfo](#vnetinfo): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/virtualNetworkConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/virtualNetworkConnections/gateways@2025-03-01
+## Resource Microsoft.Web/sites/slots/virtualNetworkConnections/gateways@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetGatewayProperties](#vnetgatewayproperties): VnetGateway resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/virtualNetworkConnections/gateways' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/slots/webjobs@2025-03-01
+## Resource Microsoft.Web/sites/slots/webjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WebJobProperties](#webjobproperties) (ReadOnly): WebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/slots/webjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/sourcecontrols@2025-03-01
+## Resource Microsoft.Web/sites/slots/workflows@2026-03-01-preview
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: None
+### Properties
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **kind**: string (ReadOnly): The resource kind.
+* **location**: string (ReadOnly): The resource location.
+* **name**: string {minLength: 3, maxLength: 63, pattern: "^[a-z][a-z0-9]*$"} (Required, DeployTimeConstant): The resource name
+* **properties**: [WorkflowEnvelopeProperties](#workflowenvelopeproperties) (ReadOnly): Additional workflow properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Microsoft.Web/sites/slots/workflows' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Microsoft.Web/sites/sourcecontrols@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'web' (Required, DeployTimeConstant): The resource name
 * **properties**: [SiteSourceControlProperties](#sitesourcecontrolproperties): SiteSourceControl resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/sourcecontrols' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/triggeredwebjobs@2025-03-01
+## Resource Microsoft.Web/sites/triggeredwebjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [TriggeredWebJobProperties](#triggeredwebjobproperties) (ReadOnly): TriggeredWebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/triggeredwebjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/triggeredwebjobs/history@2025-03-01
+## Resource Microsoft.Web/sites/triggeredwebjobs/history@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [TriggeredJobHistoryProperties](#triggeredjobhistoryproperties) (ReadOnly): TriggeredJobHistory resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/triggeredwebjobs/history' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/virtualNetworkConnections@2025-03-01
+## Resource Microsoft.Web/sites/virtualNetworkConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetInfo](#vnetinfo): Core resource properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/virtualNetworkConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/virtualNetworkConnections/gateways@2025-03-01
+## Resource Microsoft.Web/sites/virtualNetworkConnections/gateways@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [VnetGatewayProperties](#vnetgatewayproperties): VnetGateway resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/virtualNetworkConnections/gateways' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sites/webjobs@2025-03-01
+## Resource Microsoft.Web/sites/webjobs@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [WebJobProperties](#webjobproperties) (ReadOnly): WebJob resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sites/webjobs' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/sourcecontrols@2025-03-01
+## Resource Microsoft.Web/sites/workflows@2026-03-01-preview
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: None
+### Properties
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **kind**: string (ReadOnly): The resource kind.
+* **location**: string (ReadOnly): The resource location.
+* **name**: string {minLength: 3, maxLength: 63, pattern: "^[a-z][a-z0-9]*$"} (Required, DeployTimeConstant): The resource name
+* **properties**: [WorkflowEnvelopeProperties](#workflowenvelopeproperties) (ReadOnly): Additional workflow properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Microsoft.Web/sites/workflows' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Microsoft.Web/sourcecontrols@2026-03-01-preview
 * **Readable Scope(s)**: Tenant
 * **Writable Scope(s)**: Tenant
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [SourceControlProperties](#sourcecontrolproperties): SourceControl resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/sourcecontrols' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites@2025-03-01
+## Resource Microsoft.Web/staticSites@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
-* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
-* **location**: string (Required): Resource Location.
+* **kind**: string: Kind of resource.
+* **location**: string (Required): The geo-location where the resource lives
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSite](#staticsite): Core resource properties
 * **sku**: [SkuDescription](#skudescription): Description of a SKU for a scalable resource.
-* **tags**: [ResourceTags](#resourcetags): Resource tags.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
 * **type**: 'Microsoft.Web/staticSites' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/basicAuth@2025-03-01
+## Resource Microsoft.Web/staticSites/basicAuth@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'default' | string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteBasicAuthPropertiesARMResourceProperties](#staticsitebasicauthpropertiesarmresourceproperties): StaticSiteBasicAuthPropertiesARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/basicAuth' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/builds@2025-03-01
+## Resource Microsoft.Web/staticSites/builds@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: None
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string (ReadOnly): Kind of resource.
-* **name**: string (Required, DeployTimeConstant): The resource name
+* **name**: string {pattern: "^[a-zA-Z0-9]+$"} (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteBuildARMResourceProperties](#staticsitebuildarmresourceproperties) (ReadOnly): StaticSiteBuildARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/builds' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/builds/config@2025-03-01
+## Resource Microsoft.Web/staticSites/builds/config@2026-03-01-preview
 * **Readable Scope(s)**: None
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -1602,57 +1767,60 @@
 
 ### Microsoft.Web/staticSites/builds/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'appsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/staticSites/builds/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/staticSites/builds/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'functionappsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/staticSites/builds/config' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/staticSites/builds/databaseConnections@2025-03-01
+## Resource Microsoft.Web/staticSites/builds/databaseConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string {pattern: "^[a-zA-Z0-9]+$"} (Required, DeployTimeConstant): The resource name
 * **properties**: [DatabaseConnectionProperties](#databaseconnectionproperties): DatabaseConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/builds/databaseConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/builds/linkedBackends@2025-03-01
+## Resource Microsoft.Web/staticSites/builds/linkedBackends@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteLinkedBackendARMResourceProperties](#staticsitelinkedbackendarmresourceproperties): StaticSiteLinkedBackendARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/builds/linkedBackends' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/builds/userProvidedFunctionApps@2025-03-01
+## Resource Microsoft.Web/staticSites/builds/userProvidedFunctionApps@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteUserProvidedFunctionAppARMResourceProperties](#staticsiteuserprovidedfunctionapparmresourceproperties): StaticSiteUserProvidedFunctionAppARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/builds/userProvidedFunctionApps' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/config@2025-03-01
+## Resource Microsoft.Web/staticSites/config@2026-03-01-preview
 * **Readable Scope(s)**: None
 * **Writable Scope(s)**: ResourceGroup
 * **Discriminator**: name
@@ -1661,219 +1829,849 @@
 
 ### Microsoft.Web/staticSites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'appsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/staticSites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 ### Microsoft.Web/staticSites/config
 #### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: 'functionappsettings' (Required, DeployTimeConstant): The resource name
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: 'Microsoft.Web/staticSites/config' (ReadOnly, DeployTimeConstant): The resource type
 
 
-## Resource Microsoft.Web/staticSites/customDomains@2025-03-01
+## Resource Microsoft.Web/staticSites/customDomains@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteCustomDomainRequestPropertiesARMResourcePropertiesOrStaticSiteCustomDomainOverviewARMResourceProperties](#staticsitecustomdomainrequestpropertiesarmresourcepropertiesorstaticsitecustomdomainoverviewarmresourceproperties): StaticSiteCustomDomainRequestPropertiesARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/customDomains' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/databaseConnections@2025-03-01
+## Resource Microsoft.Web/staticSites/databaseConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string {pattern: "^[a-zA-Z0-9]+$"} (Required, DeployTimeConstant): The resource name
 * **properties**: [DatabaseConnectionProperties](#databaseconnectionproperties): DatabaseConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/databaseConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/linkedBackends@2025-03-01
+## Resource Microsoft.Web/staticSites/linkedBackends@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteLinkedBackendARMResourceProperties](#staticsitelinkedbackendarmresourceproperties): StaticSiteLinkedBackendARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/linkedBackends' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/privateEndpointConnections@2025-03-01
+## Resource Microsoft.Web/staticSites/privateEndpointConnections@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [RemotePrivateEndpointConnectionARMResourceProperties](#remoteprivateendpointconnectionarmresourceproperties): RemotePrivateEndpointConnectionARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/privateEndpointConnections' (ReadOnly, DeployTimeConstant): The resource type
 
-## Resource Microsoft.Web/staticSites/userProvidedFunctionApps@2025-03-01
+## Resource Microsoft.Web/staticSites/userProvidedFunctionApps@2026-03-01-preview
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
-* **apiVersion**: '2025-03-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **apiVersion**: '2026-03-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **kind**: string: Kind of resource.
 * **name**: string (Required, DeployTimeConstant): The resource name
 * **properties**: [StaticSiteUserProvidedFunctionAppARMResourceProperties](#staticsiteuserprovidedfunctionapparmresourceproperties): StaticSiteUserProvidedFunctionAppARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Web/staticSites/userProvidedFunctionApps' (ReadOnly, DeployTimeConstant): The resource type
 
-## Function list (Microsoft.Web/sites/backups@2025-03-01)
-* **Resource**: Microsoft.Web/sites/backups
-* **ApiVersion**: 2025-03-01
-* **Input**: [BackupRequest](#backuprequest)
-* **Output**: [BackupItem](#backupitem)
-
-## Function list (Microsoft.Web/sites/config@2025-03-01)
-* **Resource**: Microsoft.Web/sites/config
-* **ApiVersion**: 2025-03-01
-* **Output**: [StringDictionary](#stringdictionary)
-
-## Function list (Microsoft.Web/sites/slots/backups@2025-03-01)
-* **Resource**: Microsoft.Web/sites/slots/backups
-* **ApiVersion**: 2025-03-01
-* **Input**: [BackupRequest](#backuprequest)
-* **Output**: [BackupItem](#backupitem)
-
-## Function list (Microsoft.Web/sites/slots/config@2025-03-01)
-* **Resource**: Microsoft.Web/sites/slots/config
-* **ApiVersion**: 2025-03-01
-* **Output**: [StringDictionary](#stringdictionary)
-
-## Function listAppSettings (Microsoft.Web/staticSites/builds@2025-03-01)
-* **Resource**: Microsoft.Web/staticSites/builds
-* **ApiVersion**: 2025-03-01
-* **Output**: [StringDictionary](#stringdictionary)
-
-## Function listAppSettings (Microsoft.Web/staticSites@2025-03-01)
-* **Resource**: Microsoft.Web/staticSites
-* **ApiVersion**: 2025-03-01
-* **Output**: [StringDictionary](#stringdictionary)
-
-## Function listbackups (Microsoft.Web/sites@2025-03-01)
+## Function applySlotConfig (Microsoft.Web/sites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites
-* **ApiVersion**: 2025-03-01
-* **Output**: [BackupItemCollection](#backupitemcollection)
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: any
 
-## Function listbackups (Microsoft.Web/sites/slots@2025-03-01)
+## Function applySlotConfig (Microsoft.Web/sites/slots@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: any
+
+## Function backup (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [BackupRequest](#backuprequest)
+* **Output**: [BackupItem](#backupitem)
+
+## Function backup (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [BackupRequest](#backuprequest)
+* **Output**: [BackupItem](#backupitem)
+
+## Function cancel (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function changeVirtualNetwork (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [VirtualNetworkProfile](#virtualnetworkprofile)
+* **Output**: [WebAppCollection](#webappcollection)
+
+## Function checknameavailability (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [ResourceNameAvailabilityRequest](#resourcenameavailabilityrequest)
+* **Output**: [ResourceNameAvailability](#resourcenameavailability)
+
+## Function checknameavailability (Microsoft.Web/locations@2026-03-01-preview)
+* **Resource**: Microsoft.Web/locations
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [DnlResourceNameAvailabilityRequest](#dnlresourcenameavailabilityrequest)
+* **Output**: [DnlResourceNameAvailability](#dnlresourcenameavailability)
+
+## Function containerlogs (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function containerlogs (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function createUserInvitation (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteUserInvitationRequestResource](#staticsiteuserinvitationrequestresource)
+* **Output**: [StaticSiteUserInvitationResponseResource](#staticsiteuserinvitationresponseresource)
+
+## Function deployWorkflowArtifacts (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [WorkflowArtifacts](#workflowartifacts)
+* **Output**: any
+
+## Function deployWorkflowArtifacts (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [WorkflowArtifacts](#workflowartifacts)
+* **Output**: any
+
+## Function detach (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function disable (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function disable (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function disable (Microsoft.Web/hostingEnvironments/recommendations@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments/recommendations
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function disable (Microsoft.Web/sites/recommendations@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/recommendations
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function disable (Microsoft.Web/recommendations@2026-03-01-preview)
+* **Resource**: Microsoft.Web/recommendations
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function discoverbackup (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: [RestoreRequest](#restorerequest)
+
+## Function discoverbackup (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: [RestoreRequest](#restorerequest)
+
+## Function download (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function download (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function download (Microsoft.Web/sites/slots/containerlogs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/containerlogs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function download (Microsoft.Web/sites/containerlogs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/containerlogs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function execute (Microsoft.Web/sites/diagnostics/analyses@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/diagnostics/analyses
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DiagnosticAnalysis](#diagnosticanalysis)
+
+## Function execute (Microsoft.Web/sites/slots/diagnostics/analyses@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/diagnostics/analyses
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DiagnosticAnalysis](#diagnosticanalysis)
+
+## Function execute (Microsoft.Web/sites/diagnostics/detectors@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/diagnostics/detectors
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DiagnosticDetectorResponse](#diagnosticdetectorresponse)
+
+## Function execute (Microsoft.Web/sites/slots/diagnostics/detectors@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/diagnostics/detectors
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DiagnosticDetectorResponse](#diagnosticdetectorresponse)
+
+## Function getrdppassword (Microsoft.Web/serverfarms@2026-03-01-preview)
+* **Resource**: Microsoft.Web/serverfarms
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [ServerFarmRdpDetails](#serverfarmrdpdetails)
+
+## Function iscloneable (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [SiteCloneability](#sitecloneability)
+
+## Function iscloneable (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [SiteCloneability](#sitecloneability)
+
+## Function list (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [User](#user)
+
+## Function list (Microsoft.Web/sites/backups@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/backups
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [BackupRequest](#backuprequest)
+* **Output**: [BackupItem](#backupitem)
+
+## Function list (Microsoft.Web/sites/slots/backups@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/backups
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [BackupRequest](#backuprequest)
+* **Output**: [BackupItem](#backupitem)
+
+## Function list (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [StringDictionary](#stringdictionary)
+
+## Function list (Microsoft.Web/sites/slots/config@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/config
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [StringDictionary](#stringdictionary)
+
+## Function list (Microsoft.Web/sites/config@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/config
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [StringDictionary](#stringdictionary)
+
+## Function listAppSettings (Microsoft.Web/staticSites/builds@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/builds
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [StringDictionary](#stringdictionary)
+
+## Function listAppSettings (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [StringDictionary](#stringdictionary)
+
+## Function listbackups (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [BackupItemCollection](#backupitemcollection)
 
-## Function listCallbackUrl (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers@2025-03-01)
+## Function listbackups (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [BackupItemCollection](#backupitemcollection)
+
+## Function listCallbackUrl (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [WorkflowTriggerCallbackUrl](#workflowtriggercallbackurl)
 
-## Function listConfiguredRoles (Microsoft.Web/staticSites@2025-03-01)
+## Function listConfiguredRoles (Microsoft.Web/staticSites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/staticSites
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringList](#stringlist)
 
-## Function listExpressionTraces (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions@2025-03-01)
-* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions
-* **ApiVersion**: 2025-03-01
-* **Output**: [ExpressionTraces](#expressiontraces)
-
-## Function listExpressionTraces (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions@2025-03-01)
+## Function listExpressionTraces (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions/repetitions
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [ExpressionTraces](#expressiontraces)
 
-## Function listFunctionAppSettings (Microsoft.Web/staticSites/builds@2025-03-01)
+## Function listExpressionTraces (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/runs/actions
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [ExpressionTraces](#expressiontraces)
+
+## Function listFunctionAppSettings (Microsoft.Web/staticSites/builds@2026-03-01-preview)
 * **Resource**: Microsoft.Web/staticSites/builds
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringDictionary](#stringdictionary)
 
-## Function listFunctionAppSettings (Microsoft.Web/staticSites@2025-03-01)
+## Function listFunctionAppSettings (Microsoft.Web/staticSites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/staticSites
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringDictionary](#stringdictionary)
 
-## Function listinstances (Microsoft.Web/serverfarms@2025-03-01)
+## Function listinstances (Microsoft.Web/serverfarms@2026-03-01-preview)
 * **Resource**: Microsoft.Web/serverfarms
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [ServerFarmInstanceDetails](#serverfarminstancedetails)
 
-## Function listKeys (Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays@2025-03-01)
+## Function listkeys (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [HostKeys](#hostkeys)
+
+## Function listKeys (Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays@2026-03-01-preview)
 * **Resource**: Microsoft.Web/serverfarms/hybridConnectionNamespaces/relays
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [HybridConnectionKey](#hybridconnectionkey)
 
-## Function listkeys (Microsoft.Web/sites/functions@2025-03-01)
+## Function listkeys (Microsoft.Web/sites/functions@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/functions
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringDictionary](#stringdictionary)
 
-## Function listkeys (Microsoft.Web/sites/host@2025-03-01)
-* **Resource**: Microsoft.Web/sites/host
-* **ApiVersion**: 2025-03-01
-* **Output**: [HostKeys](#hostkeys)
-
-## Function listkeys (Microsoft.Web/sites/slots/functions@2025-03-01)
+## Function listkeys (Microsoft.Web/sites/slots/functions@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots/functions
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringDictionary](#stringdictionary)
 
-## Function listkeys (Microsoft.Web/sites/slots/host@2025-03-01)
+## Function listkeys (Microsoft.Web/sites/slots/host@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots/host
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [HostKeys](#hostkeys)
 
-## Function listSecrets (Microsoft.Web/staticSites@2025-03-01)
+## Function listkeys (Microsoft.Web/sites/host@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/host
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [HostKeys](#hostkeys)
+
+## Function listSecrets (Microsoft.Web/staticSites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/staticSites
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StringDictionary](#stringdictionary)
 
-## Function listsecrets (Microsoft.Web/sites/functions@2025-03-01)
+## Function listsecrets (Microsoft.Web/sites/functions@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/functions
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [FunctionSecrets](#functionsecrets)
 
-## Function listsecrets (Microsoft.Web/sites/slots/functions@2025-03-01)
+## Function listsecrets (Microsoft.Web/sites/slots/functions@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots/functions
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [FunctionSecrets](#functionsecrets)
 
-## Function listsyncfunctiontriggerstatus (Microsoft.Web/sites@2025-03-01)
+## Function listSitesAssignedToHostName (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [NameIdentifier](#nameidentifier)
+* **Output**: [IdentifierCollection](#identifiercollection)
+
+## Function listsyncfunctiontriggerstatus (Microsoft.Web/sites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [FunctionSecrets](#functionsecrets)
 
-## Function listsyncfunctiontriggerstatus (Microsoft.Web/sites/slots@2025-03-01)
+## Function listsyncfunctiontriggerstatus (Microsoft.Web/sites/slots@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [FunctionSecrets](#functionsecrets)
 
-## Function listUsers (Microsoft.Web/staticSites/authproviders@2025-03-01)
+## Function listsyncstatus (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function listsyncstatus (Microsoft.Web/sites/slots/host@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/host
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function listsyncstatus (Microsoft.Web/sites/host@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/host
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function listUsers (Microsoft.Web/staticSites/authproviders@2026-03-01-preview)
 * **Resource**: Microsoft.Web/staticSites/authproviders
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [StaticSiteUserCollection](#staticsiteusercollection)
 
-## Function listWorkflowsConnections (Microsoft.Web/sites@2025-03-01)
+## Function listWorkflowsConnections (Microsoft.Web/sites@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [WorkflowEnvelope](#workflowenvelope)
 
-## Function listWorkflowsConnections (Microsoft.Web/sites/slots@2025-03-01)
+## Function listWorkflowsConnections (Microsoft.Web/sites/slots@2026-03-01-preview)
 * **Resource**: Microsoft.Web/sites/slots
-* **ApiVersion**: 2025-03-01
+* **ApiVersion**: 2026-03-01-preview
 * **Output**: [WorkflowEnvelope](#workflowenvelope)
+
+## Function migratemysql (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [MigrateMySqlRequest](#migratemysqlrequest)
+* **Output**: [Operation](#operation)
+
+## Function moveResources (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmMoveResourceEnvelope](#csmmoveresourceenvelope)
+* **Output**: any
+
+## Function newpassword (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function newpassword (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function previewStaticSiteWorkflowFile (Microsoft.Web/locations@2026-03-01-preview)
+* **Resource**: Microsoft.Web/locations
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSitesWorkflowPreviewRequest](#staticsitesworkflowpreviewrequest)
+* **Output**: [StaticSitesWorkflowPreview](#staticsitesworkflowpreview)
+
+## Function publishxml (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmPublishingProfileOptions](#csmpublishingprofileoptions)
+* **Output**: string
+
+## Function publishxml (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmPublishingProfileOptions](#csmpublishingprofileoptions)
+* **Output**: string
+
+## Function reboot (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function reboot (Microsoft.Web/serverfarms/workers@2026-03-01-preview)
+* **Resource**: Microsoft.Web/serverfarms/workers
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function recover (Microsoft.Web/sites/config/snapshots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/config/snapshots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function recover (Microsoft.Web/sites/slots/config/snapshots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/config/snapshots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function recycleinstance (Microsoft.Web/serverfarms/workers@2026-03-01-preview)
+* **Resource**: Microsoft.Web/serverfarms/workers
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [Operation](#operation)
+
+## Function regenerateAccessKey (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RegenerateActionParameter](#regenerateactionparameter)
+* **Output**: any
+
+## Function regenerateAccessKey (Microsoft.Web/sites/hostruntime/webhooks/api/workflows@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RegenerateActionParameter](#regenerateactionparameter)
+* **Output**: any
+
+## Function reset (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function reset (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function resetapikey (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteResetPropertiesARMResource](#staticsiteresetpropertiesarmresource)
+* **Output**: any
+
+## Function resetSlotConfig (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function resetSlotConfig (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function restart (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function restart (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function restartSites (Microsoft.Web/serverfarms@2026-03-01-preview)
+* **Resource**: Microsoft.Web/serverfarms
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function restore (Microsoft.Web/sites/backups@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/backups
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: any
+
+## Function restore (Microsoft.Web/sites/slots/backups@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/backups
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: any
+
+## Function restoreFromBackupBlob (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: any
+
+## Function restoreFromBackupBlob (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [RestoreRequest](#restorerequest)
+* **Output**: any
+
+## Function restoreFromDeletedApp (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [DeletedAppRestoreRequest](#deletedapprestorerequest)
+* **Output**: any
+
+## Function restoreFromDeletedApp (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [DeletedAppRestoreRequest](#deletedapprestorerequest)
+* **Output**: any
+
+## Function restoreSnapshot (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [SnapshotRestoreRequest](#snapshotrestorerequest)
+* **Output**: any
+
+## Function restoreSnapshot (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [SnapshotRestoreRequest](#snapshotrestorerequest)
+* **Output**: any
+
+## Function resubmit (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers/histories@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers/histories
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function resume (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [WebAppCollection](#webappcollection)
+
+## Function run (Microsoft.Web/sites/triggeredwebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/triggeredwebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function run (Microsoft.Web/sites/slots/triggeredwebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/triggeredwebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function run (Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows/triggers
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function show (Microsoft.Web/staticSites/databaseConnections@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/databaseConnections
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DatabaseConnection](#databaseconnection)
+
+## Function show (Microsoft.Web/staticSites/builds/databaseConnections@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/builds/databaseConnections
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DatabaseConnection](#databaseconnection)
+
+## Function showDatabaseConnections (Microsoft.Web/staticSites/builds@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/builds
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DatabaseConnectionCollection](#databaseconnectioncollection)
+
+## Function showDatabaseConnections (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [DatabaseConnectionCollection](#databaseconnectioncollection)
+
+## Function slotsdiffs (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: [SlotDifferenceCollection](#slotdifferencecollection)
+
+## Function slotsdiffs (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: [SlotDifferenceCollection](#slotdifferencecollection)
+
+## Function slotsswap (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: any
+
+## Function slotsswap (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmSlotEntity](#csmslotentity)
+* **Output**: any
+
+## Function start (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function start (Microsoft.Web/sites/continuouswebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/continuouswebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function start (Microsoft.Web/sites/slots/continuouswebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/continuouswebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function start (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: string
+
+## Function startNetworkTrace (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [NetworkTrace](#networktrace)[]
+
+## Function startNetworkTrace (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [NetworkTrace](#networktrace)[]
+
+## Function startOperation (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [NetworkTrace](#networktrace)[]
+
+## Function stop (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function stop (Microsoft.Web/sites/continuouswebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/continuouswebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function stop (Microsoft.Web/sites/slots/continuouswebjobs@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/continuouswebjobs
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function stop (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function stopNetworkTrace (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function stopNetworkTrace (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function suspend (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: [WebAppCollection](#webappcollection)
+
+## Function sync (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function sync (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function sync (Microsoft.Web/sites/slots/host@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots/host
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function sync (Microsoft.Web/sites/host@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/host
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function syncfunctiontriggers (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function syncfunctiontriggers (Microsoft.Web/sites/slots@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/slots
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function testUpgradeAvailableNotification (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function updatemachinekey (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function upgrade (Microsoft.Web/hostingEnvironments@2026-03-01-preview)
+* **Resource**: Microsoft.Web/hostingEnvironments
+* **ApiVersion**: 2026-03-01-preview
+* **Output**: any
+
+## Function validate (Microsoft.Web/sites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [Workflow](#workflow)
+* **Output**: any
+
+## Function validate (Microsoft.Web/staticSites/customDomains@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/customDomains
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteCustomDomainRequestPropertiesARMResource](#staticsitecustomdomainrequestpropertiesarmresource)
+* **Output**: any
+
+## Function validate (Microsoft.Web/staticSites/linkedBackends@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/linkedBackends
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteLinkedBackendARMResource](#staticsitelinkedbackendarmresource)
+* **Output**: any
+
+## Function validate (Microsoft.Web/staticSites/builds/linkedBackends@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/builds/linkedBackends
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteLinkedBackendARMResource](#staticsitelinkedbackendarmresource)
+* **Output**: any
+
+## Function validate (Microsoft.Web/sites/hostruntime/webhooks/api/workflows@2026-03-01-preview)
+* **Resource**: Microsoft.Web/sites/hostruntime/webhooks/api/workflows
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [Workflow](#workflow)
+* **Output**: any
+
+## Function validate (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [ValidateRequest](#validaterequest)
+* **Output**: [ValidateResponse](#validateresponse)
+
+## Function validateMoveResources (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [CsmMoveResourceEnvelope](#csmmoveresourceenvelope)
+* **Output**: any
+
+## Function verifyHostingEnvironmentVnet (Microsoft.Web@2026-03-01-preview)
+* **Resource**: Microsoft.Web
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [VnetParameters](#vnetparameters)
+* **Output**: [VnetValidationFailureDetails](#vnetvalidationfailuredetails)
+
+## Function zipdeploy (Microsoft.Web/staticSites/builds@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites/builds
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteZipDeploymentARMResource](#staticsitezipdeploymentarmresource)
+* **Output**: any
+
+## Function zipdeploy (Microsoft.Web/staticSites@2026-03-01-preview)
+* **Resource**: Microsoft.Web/staticSites
+* **ApiVersion**: 2026-03-01-preview
+* **Input**: [StaticSiteZipDeploymentARMResource](#staticsitezipdeploymentarmresource)
+* **Output**: any
+
+## AbnormalTimePeriod
+### Properties
+* **endTime**: string: End time of the downtime
+* **events**: [DetectorAbnormalTimePeriod](#detectorabnormaltimeperiod)[]: List of Possible Cause of downtime
+* **solutions**: [Solution](#solution)[]: List of proposed solutions
+* **startTime**: string: Start time of the downtime
 
 ## AddressResponseProperties
 ### Properties
@@ -1881,6 +2679,10 @@
 * **outboundIpAddresses**: string[]: IP addresses appearing on outbound connections.
 * **serviceIpAddress**: string: Main public virtual IP.
 * **vipMappings**: [VirtualIPMapping](#virtualipmapping)[]: Additional virtual IPs.
+
+## AiGatewayProperties
+### Properties
+* **aiGatewayId**: string (ReadOnly): The description of the resource.
 
 ## AllowedAudiencesValidation
 ### Properties
@@ -1890,6 +2692,14 @@
 ### Properties
 * **groups**: string[]: The list of the allowed groups.
 * **identities**: string[]: The list of the allowed identities.
+
+## AnalysisData
+### Properties
+* **data**: [NameValuePair](#namevaluepair)[][]: Additional Source Data
+* **detectorDefinition**: [DetectorDefinition](#detectordefinition): Detector Definition
+* **detectorMetaData**: [ResponseMetaData](#responsemetadata): Detector Meta Data
+* **metrics**: [DiagnosticMetricSet](#diagnosticmetricset)[]: Source Metrics
+* **source**: string: Name of the Detector
 
 ## AnalysisDefinitionProperties
 ### Properties
@@ -1959,7 +2769,7 @@
 * **provisioningState**: 'Canceled' | 'Deleting' | 'Failed' | 'InProgress' | 'Succeeded' (ReadOnly): Provisioning state of the App Service Environment.
 * **status**: 'Deleting' | 'Preparing' | 'Ready' | 'Scaling' (ReadOnly): Current status of the App Service Environment.
 * **suspended**: bool (ReadOnly): <code>true</code> if the App Service Environment is suspended; otherwise, <code>false</code>. The environment can be suspended, e.g. when the management endpoint is no longer available
- (most likely because NSG blocked the incoming traffic).
+(most likely because NSG blocked the incoming traffic).
 * **upgradeAvailability**: 'None' | 'Ready' | string (ReadOnly): Whether an upgrade is available for this App Service Environment.
 * **upgradePreference**: 'Early' | 'Late' | 'Manual' | 'None' | string: Upgrade Preference
 * **userWhitelistedIpRanges**: string[]: User added ip ranges to whitelist on ASE db
@@ -2028,11 +2838,12 @@ If <code>false</code>, this App Service Plan will not perform availability zone 
 
 ## AseV3NetworkingConfiguration
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [AseV3NetworkingConfigurationProperties](#asev3networkingconfigurationproperties): AseV3NetworkingConfiguration resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## AseV3NetworkingConfigurationProperties
 ### Properties
@@ -2098,7 +2909,7 @@ a user logs in. Each parameter must be in the form "key=value".
 ## AzureActiveDirectoryRegistration
 ### Properties
 * **clientId**: string: The Client ID of this relying party application, known as the client_id.
-This setting is required for enabling OpenID Connection authentication with Azure Active Directory or 
+This setting is required for enabling OpenID Connection authentication with Azure Active Directory or
 other 3rd party OpenID Connect providers.
 More information on OpenID Connect: http://openid.net/specs/openid-connect-core-1_0.html
 * **clientSecretCertificateIssuer**: string: An alternative to the client secret thumbprint, that is the issuer of a certificate used for signing purposes. This property acts as
@@ -2160,16 +2971,6 @@ Remove blobs older than X days.
 * **state**: 'InvalidCredentials' | 'InvalidShare' | 'NotValidated' | 'Ok' (ReadOnly): State of the storage account.
 * **type**: 'AzureBlob' | 'AzureFiles': Type of storage.
 
-## AzureStoragePropertyDictionaryResourceProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [AzureStorageInfoValue](#azurestorageinfovalue)
-
-## AzureStoragePropertyDictionaryResourceProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [AzureStorageInfoValue](#azurestorageinfovalue)
-
 ## AzureTableStorageApplicationLogsConfig
 ### Properties
 * **level**: 'Error' | 'Information' | 'Off' | 'Verbose' | 'Warning': Log level.
@@ -2177,16 +2978,17 @@ Remove blobs older than X days.
 
 ## BackupItem
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [BackupItemProperties](#backupitemproperties): BackupItem resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## BackupItemCollection
 ### Properties
-* **nextLink**: string (ReadOnly): Link to next page of resources.
-* **value**: [BackupItem](#backupitem)[] (Required): Collection of resources.
+* **nextLink**: string: The link to the next page of items
+* **value**: [BackupItem](#backupitem)[] (Required): The BackupItem items on this page
 
 ## BackupItemProperties
 ### Properties
@@ -2243,7 +3045,7 @@ Remove blobs older than X days.
 ## CertificateProperties
 ### Properties
 * **canonicalName**: string: CNAME of the certificate to be issued via free certificate
-* **cerBlob**: any (ReadOnly): Raw bytes of .cer file
+* **cerBlob**: string (ReadOnly): Raw bytes of .cer file
 * **domainValidationMethod**: string: Method of domain validation for free cert
 * **expirationDate**: string (ReadOnly): Certificate expiration date.
 * **friendlyName**: string (ReadOnly): Friendly name of the certificate.
@@ -2254,8 +3056,8 @@ Remove blobs older than X days.
 * **keyVaultId**: string: Azure Key Vault Csm resource Id.
 * **keyVaultSecretName**: string: Azure Key Vault secret name.
 * **keyVaultSecretStatus**: 'AzureServiceUnauthorizedToAccessKeyVault' | 'CertificateOrderFailed' | 'ExternalPrivateKey' | 'Initialized' | 'KeyVaultDoesNotExist' | 'KeyVaultSecretDoesNotExist' | 'OperationNotPermittedOnKeyVault' | 'Succeeded' | 'Unknown' | 'UnknownError' | 'WaitingOnCertificateOrder' (ReadOnly): Status of the Key Vault secret.
-* **password**: string {sensitive}: Certificate password.
-* **pfxBlob**: any: Pfx blob.
+* **password**: string: Certificate password.
+* **pfxBlob**: string: Pfx blob.
 * **publicKeyHash**: string (ReadOnly): Public key hash.
 * **selfLink**: string (ReadOnly): Self link.
 * **serverFarmId**: string: Resource ID of the associated App Service plan.
@@ -2271,7 +3073,7 @@ Remove blobs older than X days.
 
 ## CloningInfo
 ### Properties
-* **appSettingsOverrides**: [CloningInfoAppSettingsOverrides](#cloninginfoappsettingsoverrides): Application setting overrides for cloned app. If specified, these settings override the settings cloned 
+* **appSettingsOverrides**: [Record](#record): Application setting overrides for cloned app. If specified, these settings override the settings cloned
 from source app. Otherwise, application settings from source app are retained.
 * **cloneCustomHostNames**: bool: <code>true</code> to clone custom hostnames from source app; otherwise, <code>false</code>.
 * **cloneSourceControl**: bool: <code>true</code> to clone source control from source app; otherwise, <code>false</code>.
@@ -2280,28 +3082,13 @@ from source app. Otherwise, application settings from source app are retained.
 together to use the same snapshot.
 * **hostingEnvironment**: string: App Service Environment.
 * **overwrite**: bool: <code>true</code> to overwrite destination app; otherwise, <code>false</code>.
-* **sourceWebAppId**: string (Required): ARM resource ID of the source app. App resource ID is of the form 
-/subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName} for production slots and 
+* **sourceWebAppId**: string (Required): ARM resource ID of the source app. App resource ID is of the form
+/subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName} for production slots and
 /subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slotName} for other slots.
 * **sourceWebAppLocation**: string: Location of source app ex: West US or North Europe
-* **trafficManagerProfileId**: string: ARM resource ID of the Traffic Manager profile to use, if it exists. Traffic Manager resource ID is of the form 
+* **trafficManagerProfileId**: string: ARM resource ID of the Traffic Manager profile to use, if it exists. Traffic Manager resource ID is of the form
 /subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/trafficManagerProfiles/{profileName}.
 * **trafficManagerProfileName**: string: Name of Traffic Manager profile to create. This is only needed if Traffic Manager profile does not already exist.
-
-## CloningInfoAppSettingsOverrides
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ConnectionStringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [ConnStringValueTypePair](#connstringvaluetypepair)
-
-## ConnectionStringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [ConnStringValueTypePair](#connstringvaluetypepair)
 
 ## ConnStringInfo
 ### Properties
@@ -2391,16 +3178,11 @@ together to use the same snapshot.
 * **extra_info_url**: string: Extra Info URL.
 * **log_url**: string: Log URL.
 * **run_command**: string: Run command.
-* **settings**: [ContinuousWebJobPropertiesSettings](#continuouswebjobpropertiessettings): Job settings.
+* **settings**: [TypeSpec.Record6](#typespecrecord6): Job settings.
 * **status**: 'Initializing' | 'PendingRestart' | 'Running' | 'Starting' | 'Stopped': Job status.
 * **url**: string: Job URL.
 * **using_sdk**: bool: Using SDK?
 * **web_job_type**: 'Continuous' | 'Triggered': Job type.
-
-## ContinuousWebJobPropertiesSettings
-### Properties
-### Additional Properties
-* **Additional Properties Type**: any
 
 ## CookieExpiration
 ### Properties
@@ -2415,7 +3197,7 @@ together to use the same snapshot.
 ### Properties
 * **allowedOrigins**: string[]: Gets or sets the list of origins that should be allowed to make cross-origin
 calls (for example: http://example.com:12345). Use "*" to allow all.
-* **supportCredentials**: bool: Gets or sets whether CORS requests with credentials are allowed. See 
+* **supportCredentials**: bool: Gets or sets whether CORS requests with credentials are allowed. See
 https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#Requests_with_credentials
 for more details.
 
@@ -2429,17 +3211,36 @@ for more details.
 * **numberOfInstancesSuccessful**: int: Number of site instances provisioned successfully.
 * **status**: 'BuildAborted' | 'BuildFailed' | 'BuildInProgress' | 'BuildPending' | 'BuildRequestReceived' | 'BuildSuccessful' | 'PostBuildRestartRequired' | 'RuntimeFailed' | 'RuntimeStarting' | 'RuntimeSuccessful' | 'StartPolling' | 'StartPollingWithRestart' | 'TimedOut' | string: Deployment build status.
 
+## CsmMoveResourceEnvelope
+### Properties
+* **resources**: string[]
+* **targetResourceGroup**: string {minLength: 1, maxLength: 90, pattern: " ^[-\w\._\(\)]+[^\.]$"}
+
 ## CsmPublishingCredentialsPoliciesEntityProperties
 ### Properties
 * **allow**: bool (Required): <code>true</code> to allow access to a publishing method; otherwise, <code>false</code>.
 
+## CsmPublishingProfileOptions
+### Properties
+* **format**: 'FileZilla3' | 'Ftp' | 'WebDeploy' | string: Name of the format. Valid values are:
+FileZilla3
+WebDeploy -- default
+Ftp
+* **includeDisasterRecoveryEndpoints**: bool: Include the DisasterRecover endpoint if true
+
+## CsmSlotEntity
+### Properties
+* **preserveVnet**: bool (Required): <code>true</code> to preserve Virtual Network to the slot during swap; otherwise, <code>false</code>.
+* **targetSlot**: string (Required): Destination deployment slot during swap operation.
+
 ## CustomDnsSuffixConfiguration
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [CustomDnsSuffixConfigurationProperties](#customdnssuffixconfigurationproperties): CustomDnsSuffixConfiguration resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## CustomDnsSuffixConfigurationProperties
 ### Properties
@@ -2473,6 +3274,20 @@ This is used during restore with overwrite connection strings options.
 * **databaseType**: 'LocalMySql' | 'MySql' | 'PostgreSql' | 'SqlAzure' | string (Required): Database type (e.g. SqlAzure / MySql).
 * **name**: string
 
+## DatabaseConnection
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [DatabaseConnectionProperties](#databaseconnectionproperties): DatabaseConnection resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
+## DatabaseConnectionCollection
+### Properties
+* **nextLink**: string: The link to the next page of items
+* **value**: [DatabaseConnection](#databaseconnection)[] (Required): The DatabaseConnection items on this page
+
 ## DatabaseConnectionOverview
 ### Properties
 * **configurationFiles**: [StaticSiteDatabaseConnectionConfigurationFileOverview](#staticsitedatabaseconnectionconfigurationfileoverview)[] (ReadOnly): A list of configuration files associated with this database connection.
@@ -2485,7 +3300,7 @@ This is used during restore with overwrite connection strings options.
 ### Properties
 * **configurationFiles**: [StaticSiteDatabaseConnectionConfigurationFileOverview](#staticsitedatabaseconnectionconfigurationfileoverview)[] (ReadOnly): A list of configuration files associated with this database connection.
 * **connectionIdentity**: string: If present, the identity is used in conjunction with connection string to connect to the database. Use of the system-assigned managed identity is indicated with the string 'SystemAssigned', while use of a user-assigned managed identity is indicated with the resource id of the managed identity resource.
-* **connectionString**: string {sensitive}: The connection string to use to connect to the database.
+* **connectionString**: string: The connection string to use to connect to the database.
 * **region**: string (Required): The region of the database resource.
 * **resourceId**: string (Required): The resource id of the database.
 
@@ -2493,6 +3308,11 @@ This is used during restore with overwrite connection strings options.
 ### Properties
 * **propertyBag**: [KeyValuePairStringObject](#keyvaluepairstringobject)[] (ReadOnly): Settings for the data provider
 * **providerName**: string
+
+## DataSource
+### Properties
+* **dataSourceUri**: [NameValuePair](#namevaluepair)[]: Datasource Uri Links
+* **instructions**: string[]: Instructions if any for the data source
 
 ## DataTableResponseColumn
 ### Properties
@@ -2516,6 +3336,23 @@ This is used during restore with overwrite connection strings options.
 * **identityType**: 'None' | 'SystemAssigned' | 'SystemAssigned, UserAssigned' | 'UserAssigned'
 * **userAssignedIdentityResourceId**: string
 
+## DeletedAppRestoreRequest
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [DeletedAppRestoreRequestProperties](#deletedapprestorerequestproperties): DeletedAppRestoreRequest resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## DeletedAppRestoreRequestProperties
+### Properties
+* **deletedSiteId**: string: ARM resource ID of the deleted app. Example:
+/subscriptions/{subId}/providers/Microsoft.Web/deletedSites/{deletedSiteId}
+* **recoverConfiguration**: bool: If true, deleted site configuration, in addition to content, will be restored.
+* **snapshotTime**: string: Point in time to restore the deleted app from, formatted as a DateTime string.
+If unspecified, default value is the time that the app was deleted.
+* **useDRSecondary**: bool: If true, the snapshot is retrieved from DRSecondary endpoint.
+
 ## DeletedSiteProperties
 ### Properties
 * **deletedSiteId**: int (ReadOnly): Numeric id for the deleted site
@@ -2538,6 +3375,17 @@ This is used during restore with overwrite connection strings options.
 * **message**: string: Details about deployment status.
 * **start_time**: string: Start time.
 * **status**: int: Deployment status.
+
+## DetectorAbnormalTimePeriod
+### Properties
+* **endTime**: string: End time of the correlated event
+* **message**: string: Message describing the event
+* **metaData**: [NameValuePair](#namevaluepair)[][]: Downtime metadata
+* **priority**: int: Represents the rank of the Detector
+* **solutions**: [Solution](#solution)[]: List of proposed solutions
+* **source**: string: Represents the name of the Detector
+* **startTime**: string: Start time of the correlated event
+* **type**: 'AppCrash' | 'AppDeployment' | 'AseDeployment' | 'Other' | 'PlatformIssue' | 'RuntimeIssueDetected' | 'ServiceIncident' | 'UserIssue': Represents the type of the Detector
 
 ## DetectorDefinition
 ### Properties
@@ -2566,6 +3414,22 @@ This is used during restore with overwrite connection strings options.
 * **status**: [Status](#status): Indicates status of the most severe insight.
 * **suggestedUtterances**: [QueryUtterancesResults](#queryutterancesresults): Suggested utterances where the detector can be applicable.
 
+## DiagnosticAnalysis
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [DiagnosticAnalysisProperties](#diagnosticanalysisproperties): DiagnosticAnalysis resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## DiagnosticAnalysisProperties
+### Properties
+* **abnormalTimePeriods**: [AbnormalTimePeriod](#abnormaltimeperiod)[]: List of time periods.
+* **endTime**: string: End time of the period
+* **nonCorrelatedDetectors**: [DetectorDefinition](#detectordefinition)[]: Data by each detector for detectors that did not corelate
+* **payload**: [AnalysisData](#analysisdata)[]: Data by each detector
+* **startTime**: string: Start time of the period
+
 ## DiagnosticCategoryProperties
 ### Properties
 * **description**: string (ReadOnly): Description of the diagnostic category
@@ -2574,6 +3438,61 @@ This is used during restore with overwrite connection strings options.
 ### Properties
 * **renderingProperties**: [Rendering](#rendering): Properties that describe how the table should be rendered
 * **table**: [DataTableResponseObject](#datatableresponseobject): Data in table form
+
+## DiagnosticDetectorResponse
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [DiagnosticDetectorResponseProperties](#diagnosticdetectorresponseproperties): DiagnosticDetectorResponse resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## DiagnosticDetectorResponseProperties
+### Properties
+* **abnormalTimePeriods**: [DetectorAbnormalTimePeriod](#detectorabnormaltimeperiod)[]: List of Correlated events found by the detector
+* **data**: [NameValuePair](#namevaluepair)[][]: Additional Data that detector wants to send.
+* **detectorDefinition**: [DetectorDefinition](#detectordefinition): Detector's definition
+* **endTime**: string: End time of the period
+* **issueDetected**: bool: Flag representing Issue was detected.
+* **metrics**: [DiagnosticMetricSet](#diagnosticmetricset)[]: Metrics provided by the detector
+* **responseMetaData**: [ResponseMetaData](#responsemetadata): Meta Data
+* **startTime**: string: Start time of the period
+
+## DiagnosticMetricSample
+### Properties
+* **isAggregated**: bool: Whether the values are aggregates across all workers or not
+* **maximum**: int: Maximum of the metric sampled during the time period
+* **minimum**: int: Minimum of the metric sampled during the time period
+* **roleInstance**: string: Role Instance. Null if this counter is not per instance
+This is returned and should be whichever instance name we desire to be returned
+i.e. CPU and Memory return RDWORKERNAME (LargeDed..._IN_0)
+where RDWORKERNAME is Machine name below and RoleInstance name in parenthesis
+* **timestamp**: string: Time at which metric is measured
+* **total**: int: Total value of the metric. If multiple measurements are made this will have sum of all.
+
+## DiagnosticMetricSet
+### Properties
+* **endTime**: string: End time of the period
+* **name**: string: Name of the metric
+* **startTime**: string: Start time of the period
+* **timeGrain**: string: Presented time grain. Supported grains at the moment are PT1M, PT1H, P1D
+* **unit**: string: Metric's unit
+* **values**: [DiagnosticMetricSample](#diagnosticmetricsample)[]: Collection of metric values for the selected period based on the {Microsoft.Web.Hosting.Administration.DiagnosticMetricSet.TimeGrain}
+
+## DnlResourceNameAvailability
+### Properties
+* **hostName**: string
+* **message**: string: If reason == invalid, provide the user with the reason why the given name is invalid, and provide the resource naming requirements so that the user can select a valid name. If reason == AlreadyExists, explain that resource name is already in use, and direct them to select a different name.
+* **nameAvailable**: bool: <code>true</code> indicates name is valid and available. <code>false</code> indicates the name is invalid, unavailable, or both.
+* **reason**: 'AlreadyExists' | 'Invalid' | string: <code>Invalid</code> indicates the name provided does not match Azure App Service naming requirements. <code>AlreadyExists</code> indicates that the name is already in use and is therefore unavailable.
+
+## DnlResourceNameAvailabilityRequest
+### Properties
+* **autoGeneratedDomainNameLabelScope**: string: Indicates the endpoint name reuse scope.The default value is TenantReuse.
+Supported values are TenantReuse, SubscriptionReuse, ResourceGroupReuse, NoReuse
+* **name**: string (Required): Resource name to verify.
+* **resourceGroupName**: string: Resource group name
+* **type**: 'HostingEnvironment' | 'Microsoft.Web/hostingEnvironments' | 'Microsoft.Web/publishingUsers' | 'Microsoft.Web/sites' | 'Microsoft.Web/sites/slots' | 'PublishingUser' | 'Site' | 'Slot' | string (Required): Resource type used for verification.
 
 ## EnabledConfig
 ### Properties
@@ -2627,7 +3546,7 @@ This is used during restore with overwrite connection strings options.
 ### Properties
 * **inputs**: [ExpressionRoot](#expressionroot)[]
 * **nextLink**: string: The link used to get the next page of recommendations.
-* **value**: any: Anything
+* **value**: any
 
 ## ExtendedLocation
 ### Properties
@@ -2696,12 +3615,13 @@ Value can range between 25 and 100.
 * **deployment**: [FunctionsDeployment](#functionsdeployment): Function app deployment configuration.
 * **runtime**: [FunctionsRuntime](#functionsruntime): Function app runtime settings.
 * **scaleAndConcurrency**: [FunctionsScaleAndConcurrency](#functionsscaleandconcurrency): Function app scale and concurrency settings.
+* **siteUpdateStrategy**: [FunctionsSiteUpdateStrategy](#functionssiteupdatestrategy): Function app site update strategy configuration.
 
 ## FunctionEnvelopeProperties
 ### Properties
 * **config**: any: Config information.
 * **config_href**: string: Config URI.
-* **files**: [FunctionEnvelopePropertiesFiles](#functionenvelopepropertiesfiles): File list.
+* **files**: [Record](#record): File list.
 * **function_app_id**: string: Function App ID.
 * **href**: string: Function URI.
 * **invoke_url_template**: string: The invocation URL
@@ -2712,11 +3632,6 @@ Value can range between 25 and 100.
 * **secrets_file_href**: string: Secrets file URI.
 * **test_data**: string: Test data used when testing via the Azure Portal.
 * **test_data_href**: string: Test data URI.
-
-## FunctionEnvelopePropertiesFiles
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
 
 ## FunctionsAlwaysReadyConfig
 ### Properties
@@ -2747,13 +3662,13 @@ Value can range between 25 and 100.
 ## FunctionsRuntime
 ### Properties
 * **name**: 'custom' | 'dotnet-isolated' | 'java' | 'node' | 'powershell' | 'python' | string: Function app runtime name. Available options: dotnet-isolated, node, java, powershell, python, custom
-* **version**: string: Function app runtime version. Example: 8 (for dotnet-isolated)
+* **version**: null | string: Function app runtime version. Example: 8 (for dotnet-isolated)
 
 ## FunctionsScaleAndConcurrency
 ### Properties
 * **alwaysReady**: [FunctionsAlwaysReadyConfig](#functionsalwaysreadyconfig)[]: 'Always Ready' configuration for the function app.
 * **instanceMemoryMB**: int: Set the amount of memory allocated to each instance of the function app in MB. CPU and network bandwidth are allocated proportionally.
-* **maximumInstanceCount**: int: The maximum number of instances for the function app.
+* **maximumInstanceCount**: int: The maximum number of on demand instances per function group.
 * **triggers**: [FunctionsScaleAndConcurrencyTriggers](#functionsscaleandconcurrencytriggers): Scale and concurrency settings for the function app triggers.
 
 ## FunctionsScaleAndConcurrencyTriggers
@@ -2763,6 +3678,10 @@ Value can range between 25 and 100.
 ## FunctionsScaleAndConcurrencyTriggersHttp
 ### Properties
 * **perInstanceConcurrency**: int: The maximum number of concurrent HTTP trigger invocations per instance.
+
+## FunctionsSiteUpdateStrategy
+### Properties
+* **type**: 'Recreate' | 'RollingUpdate' | string: Function app site update strategy type. Available options: Recreate, RollingUpdate
 
 ## GitHub
 ### Properties
@@ -2819,19 +3738,9 @@ action is set to "RedirectToLoginPage".
 
 ## HostKeys
 ### Properties
-* **functionKeys**: [HostKeysFunctionKeys](#hostkeysfunctionkeys): Host level function keys.
+* **functionKeys**: [Record](#record): Host level function keys.
 * **masterKey**: string: Secret key.
-* **systemKeys**: [HostKeysSystemKeys](#hostkeyssystemkeys): System keys.
-
-## HostKeysFunctionKeys
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## HostKeysSystemKeys
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **systemKeys**: [Record](#record): System keys.
 
 ## HostNameBindingProperties
 ### Properties
@@ -2871,11 +3780,12 @@ action is set to "RedirectToLoginPage".
 
 ## HybridConnection
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [HybridConnectionProperties](#hybridconnectionproperties): HybridConnection resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## HybridConnectionKey
 ### Properties
@@ -2907,6 +3817,20 @@ normally, use the POST /listKeys API instead.
 * **serviceBusNamespace**: string: The name of the Service Bus namespace.
 * **serviceBusSuffix**: string: The suffix for the service bus endpoint. By default this is .servicebus.windows.net
 
+## Identifier
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [IdentifierProperties](#identifierproperties): Identifier resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
+## IdentifierCollection
+### Properties
+* **nextLink**: string: The link to the next page of items
+* **value**: [Identifier](#identifier)[] (Required): The Identifier items on this page
+
 ## IdentifierProperties
 ### Properties
 * **id**: string: String representation of the identity.
@@ -2916,18 +3840,13 @@ normally, use the POST /listKeys API instead.
 * **apple**: [Apple](#apple): The configuration settings of the Apple provider.
 * **azureActiveDirectory**: [AzureActiveDirectory](#azureactivedirectory): The configuration settings of the Azure Active directory provider.
 * **azureStaticWebApps**: [AzureStaticWebApps](#azurestaticwebapps): The configuration settings of the Azure Static Web Apps provider.
-* **customOpenIdConnectProviders**: [IdentityProvidersCustomOpenIdConnectProviders](#identityproviderscustomopenidconnectproviders): The map of the name of the alias of each custom Open ID Connect provider to the
+* **customOpenIdConnectProviders**: [TypeSpec.Record5](#typespecrecord5): The map of the name of the alias of each custom Open ID Connect provider to the
 configuration settings of the custom Open ID Connect provider.
 * **facebook**: [Facebook](#facebook): The configuration settings of the Facebook provider.
 * **gitHub**: [GitHub](#github): The configuration settings of the GitHub provider.
 * **google**: [Google](#google): The configuration settings of the Google provider.
 * **legacyMicrosoftAccount**: [LegacyMicrosoftAccount](#legacymicrosoftaccount): The configuration settings of the legacy Microsoft Account provider.
 * **twitter**: [Twitter](#twitter): The configuration settings of the Twitter provider.
-
-## IdentityProvidersCustomOpenIdConnectProviders
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [CustomOpenIdConnectProvider](#customopenidconnectprovider)
 
 ## InstallScript
 ### Properties
@@ -2951,13 +3870,13 @@ configuration settings of the custom Open ID Connect provider.
 ### Properties
 * **action**: string: Allow or Deny access for this IP range.
 * **description**: string: IP restriction rule description.
-* **headers**: [IpSecurityRestrictionHeaders](#ipsecurityrestrictionheaders): IP restriction rule headers.
-X-Forwarded-Host (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Forwarded-Host#Examples). 
+* **headers**: [TypeSpec.Record](#typespecrecord): IP restriction rule headers.
+X-Forwarded-Host (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Forwarded-Host#Examples).
 The matching logic is ..
 - If the property is null or empty (default), all hosts(or lack of) are allowed.
 - A value is compared using ordinal-ignore-case (excluding port number).
 - Subdomain wildcards are permitted but don't match the root domain. For example, *.contoso.com matches the subdomain foo.contoso.com
- but not the root domain contoso.com or multi-level foo.bar.contoso.com
+but not the root domain contoso.com or multi-level foo.bar.contoso.com
 - Unicode host names are allowed but are converted to Punycode for matching.
 
 X-Forwarded-For (https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Forwarded-For#Examples).
@@ -2978,11 +3897,6 @@ SubnetMask property must not be specified.
 * **tag**: 'Default' | 'ServiceTag' | 'XffProxy' | string: Defines what this IP filter will be used for. This is to support IP filtering on proxies.
 * **vnetSubnetResourceId**: string: Virtual network resource id
 * **vnetTrafficTag**: int: (internal) Vnet traffic tag
-
-## IpSecurityRestrictionHeaders
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string[]
 
 ## JwtClaimChecks
 ### Properties
@@ -3058,12 +3972,20 @@ Note that URLs within the current domain are always implicitly allowed.
 * **principalId**: string (ReadOnly): Principal Id of managed service identity.
 * **tenantId**: string (ReadOnly): Tenant of managed service identity.
 * **type**: 'None' | 'SystemAssigned' | 'SystemAssigned, UserAssigned' | 'UserAssigned': Type of managed service identity.
-* **userAssignedIdentities**: [ManagedServiceIdentityUserAssignedIdentities](#managedserviceidentityuserassignedidentities): The list of user assigned identities associated with the resource. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}
+* **userAssignedIdentities**: [TypeSpec.Record3](#typespecrecord3): The list of user assigned identities associated with the resource. The user identity dictionary key references will be ARM resource ids in the form: '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{identityName}
 
-## ManagedServiceIdentityUserAssignedIdentities
+## MigrateMySqlRequest
 ### Properties
-### Additional Properties
-* **Additional Properties Type**: [UserAssignedIdentity](#userassignedidentity)
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [MigrateMySqlRequestProperties](#migratemysqlrequestproperties): MigrateMySqlRequest resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## MigrateMySqlRequestProperties
+### Properties
+* **connectionString**: string (Required): Connection string to the remote MySQL database.
+* **migrationType**: 'LocalToRemote' | 'RemoteToLocal' (Required): The type of migration operation to be done
 
 ## MigrateMySqlStatusProperties
 ### Properties
@@ -3071,8 +3993,23 @@ Note that URLs within the current domain are always implicitly allowed.
 * **migrationOperationStatus**: 'Created' | 'Failed' | 'InProgress' | 'Succeeded' | 'TimedOut' (ReadOnly): Status of the migration task.
 * **operationId**: string (ReadOnly): Operation ID for the migration task.
 
-## MSDeployCoreOrMSDeployStatusProperties
+## MSDeployCore
 ### Properties
+* **appOffline**: bool: Sets the AppOffline rule while the MSDeploy operation executes.
+Setting is <code>false</code> by default.
+* **connectionString**: string: SQL Connection String
+* **dbType**: string: Database Type
+* **packageUri**: string: Package URI
+* **setParameters**: [Record](#record): MSDeploy Parameters. Must not be set if SetParametersXmlFileUri is used.
+* **setParametersXmlFileUri**: string: URI of MSDeploy Parameters file. Must not be set if SetParameters is used.
+* **skipAppData**: bool: Controls whether the MSDeploy operation skips the App_Data directory.
+If set to <code>true</code>, the existing App_Data directory on the destination
+will not be deleted, and any App_Data directory in the source will be ignored.
+Setting is <code>false</code> by default.
+
+## MSDeployPropertiesOrMSDeployStatusProperties
+### Properties
+* **addOnPackages**: [MSDeployCore](#msdeploycore)[] (WriteOnly): List of Add-On packages. Add-On packages implicitly enable the Do Not Delete MSDeploy rule.
 * **appOffline**: bool (WriteOnly): Sets the AppOffline rule while the MSDeploy operation executes.
 Setting is <code>false</code> by default.
 * **complete**: bool (ReadOnly): Whether the deployment operation has completed
@@ -3082,7 +4019,7 @@ Setting is <code>false</code> by default.
 * **endTime**: string (ReadOnly): End time of deploy operation
 * **packageUri**: string (WriteOnly): Package URI
 * **provisioningState**: 'accepted' | 'canceled' | 'failed' | 'running' | 'succeeded' (ReadOnly): Provisioning state
-* **setParameters**: [MSDeployCoreSetParameters](#msdeploycoresetparameters) (WriteOnly): MSDeploy Parameters. Must not be set if SetParametersXmlFileUri is used.
+* **setParameters**: [Record](#record) (WriteOnly): MSDeploy Parameters. Must not be set if SetParametersXmlFileUri is used.
 * **setParametersXmlFileUri**: string (WriteOnly): URI of MSDeploy Parameters file. Must not be set if SetParameters is used.
 * **skipAppData**: bool (WriteOnly): Controls whether the MSDeploy operation skips the App_Data directory.
 If set to <code>true</code>, the existing App_Data directory on the destination
@@ -3090,10 +4027,9 @@ will not be deleted, and any App_Data directory in the source will be ignored.
 Setting is <code>false</code> by default.
 * **startTime**: string (ReadOnly): Start time of deploy operation
 
-## MSDeployCoreSetParameters
+## NameIdentifier
 ### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **name**: string: Name of the object.
 
 ## NameValuePair
 ### Properties
@@ -3107,6 +4043,12 @@ Setting is <code>false</code> by default.
 * **virtualNetworkConnection**: [VnetInfo](#vnetinfo) (ReadOnly): The Virtual Network summary view.
 * **virtualNetworkName**: string (ReadOnly): The Virtual Network name.
 
+## NetworkTrace
+### Properties
+* **message**: string: Detailed message of a network trace operation, e.g. error message in case of failure.
+* **path**: string: Local file path for the captured network trace file.
+* **status**: string: Current status of the network trace operation, same as Operation.Status (InProgress/Succeeded/Failed).
+
 ## Nonce
 ### Properties
 * **nonceExpirationInterval**: string: The time after the request is made when the nonce should expire.
@@ -3114,12 +4056,7 @@ Setting is <code>false</code> by default.
 
 ## OpenAuthenticationAccessPolicies
 ### Properties
-* **policies**: [OpenAuthenticationAccessPolicies](#openauthenticationaccesspolicies): Open authentication policies.
-
-## OpenAuthenticationAccessPolicies
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [OpenAuthenticationAccessPolicy](#openauthenticationaccesspolicy)
+* **policies**: [TypeSpec.Record9](#typespecrecord9): Open authentication policies.
 
 ## OpenAuthenticationAccessPolicy
 ### Properties
@@ -3155,6 +4092,17 @@ Setting is <code>false</code> by default.
 * **clientId**: string: The client id of the custom Open ID Connect provider.
 * **openIdConnectConfiguration**: [OpenIdConnectConfig](#openidconnectconfig): The configuration settings of the endpoints used for the custom Open ID Connect provider.
 
+## Operation
+### Properties
+* **createdTime**: string: Time when operation has started.
+* **errors**: [ErrorEntity](#errorentity)[]: Any errors associate with the operation.
+* **expirationTime**: string: Time when operation will expire.
+* **geoMasterOperationId**: string {minLength: 36, maxLength: 36, pattern: "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"}: Applicable only for stamp operation ids.
+* **id**: string: Operation ID.
+* **modifiedTime**: string: Time when operation has been updated.
+* **name**: string: Operation name.
+* **status**: 'Created' | 'Failed' | 'InProgress' | 'Succeeded' | 'TimedOut': The current status of the operation.
+
 ## OutboundVnetRouting
 ### Properties
 * **allTraffic**: bool: Enables all other routing options defined in OutboundVnetRouting if this setting is set to true.
@@ -3162,6 +4110,7 @@ Setting is <code>false</code> by default.
 * **backupRestoreTraffic**: bool: Enables Backup and Restore operations over virtual network. Previously called VnetBackupRestoreEnabled
 * **contentShareTraffic**: bool: Enables accessing content over virtual network. Previously called VnetContentShareEnabled
 * **imagePullTraffic**: bool: Enables pulling image over Virtual Network. Previously called VnetImagePullEnabled.
+* **managedIdentityTraffic**: bool: Enables Managed Identity operations over virtual network.
 
 ## PremierAddOnProperties
 ### Properties
@@ -3200,7 +4149,7 @@ Setting is <code>false</code> by default.
 * **command_line**: string: Command line.
 * **deployment_name**: string: Deployment name.
 * **description**: string: Description of process.
-* **environment_variables**: [ProcessInfoPropertiesEnvironmentVariables](#processinfopropertiesenvironmentvariables): List of environment variables.
+* **environment_variables**: [Record](#record): List of environment variables.
 * **file_name**: string: File name of this process.
 * **handle_count**: int: Handle count.
 * **href**: string: HRef URI.
@@ -3233,18 +4182,14 @@ Setting is <code>false</code> by default.
 * **virtual_memory**: int: Virtual memory size.
 * **working_set**: int: Working set.
 
-## ProcessInfoPropertiesEnvironmentVariables
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
 ## ProcessModuleInfo
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [ProcessModuleInfoProperties](#processmoduleinfoproperties): ProcessModuleInfo resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## ProcessModuleInfoProperties
 ### Properties
@@ -3285,7 +4230,7 @@ Setting is <code>false</code> by default.
 
 ## PublicCertificateProperties
 ### Properties
-* **blob**: any: Public Certificate byte array
+* **blob**: string: Public Certificate byte array
 * **publicCertificateLocation**: 'CurrentUserMy' | 'LocalMachineMy' | 'Unknown': Public Certificate Location
 * **thumbprint**: string (ReadOnly): Certificate Thumbprint
 
@@ -3322,8 +4267,8 @@ Validation should be performed at the PushRequestHandler.
 * **actionHostName**: string: Hostname of a slot to which the traffic will be redirected if decided to. E.g. myapp-stage.azurewebsites.net.
 * **changeDecisionCallbackUrl**: string: Custom decision algorithm can be provided in TiPCallback site extension which URL can be specified.
 * **changeIntervalInMinutes**: int: Specifies interval in minutes to reevaluate ReroutePercentage.
-* **changeStep**: int: In auto ramp up scenario this is the step to add/remove from <code>ReroutePercentage</code> until it reaches \n<code>MinReroutePercentage</code> or 
-<code>MaxReroutePercentage</code>. Site metrics are checked every N minutes specified in <code>ChangeIntervalInMinutes</code>.\nCustom decision algorithm 
+* **changeStep**: int: In auto ramp up scenario this is the step to add/remove from <code>ReroutePercentage</code> until it reaches \n<code>MinReroutePercentage</code> or
+<code>MaxReroutePercentage</code>. Site metrics are checked every N minutes specified in <code>ChangeIntervalInMinutes</code>.\nCustom decision algorithm
 can be provided in TiPCallback site extension which URL can be specified in <code>ChangeDecisionCallbackUrl</code>.
 * **maxReroutePercentage**: int: Specifies upper boundary below which ReroutePercentage will stay.
 * **minReroutePercentage**: int: Specifies lower boundary above which ReroutePercentage will stay.
@@ -3347,6 +4292,11 @@ can be provided in TiPCallback site extension which URL can be specified in <cod
 If such an object doesn't exist, it is set to null.
 * **recommendationName**: string: Unique name of the rule.
 
+## Record
+### Properties
+### Additional Properties
+* **Additional Properties Type**: string
+
 ## RecurrenceSchedule
 ### Properties
 * **hours**: int[]: The hours.
@@ -3360,6 +4310,10 @@ If such an object doesn't exist, it is set to null.
 * **day**: 'Friday' | 'Monday' | 'Saturday' | 'Sunday' | 'Thursday' | 'Tuesday' | 'Wednesday': The day of the week.
 * **occurrence**: int: The occurrence.
 
+## RegenerateActionParameter
+### Properties
+* **keyType**: 'NotSpecified' | 'Primary' | 'Secondary' | string: The key type.
+
 ## RegistryAdapter
 ### Properties
 * **keyVaultSecretReference**: [KeyVaultReferenceWithStatus](#keyvaultreferencewithstatus): Key vault reference to the value that will be placed in the registry location
@@ -3368,11 +4322,12 @@ If such an object doesn't exist, it is set to null.
 
 ## RelayServiceConnectionEntity
 ### Properties
-* **id**: string (ReadOnly): Resource Id.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **kind**: string: Kind of resource.
-* **name**: string (ReadOnly): Resource Name.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [RelayServiceConnectionEntityProperties](#relayserviceconnectionentityproperties): RelayServiceConnectionEntity resource specific properties
-* **type**: string (ReadOnly): Resource type.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## RelayServiceConnectionEntityProperties
 ### Properties
@@ -3445,66 +4400,24 @@ If such an object doesn't exist, it is set to null.
 * **category**: string: The category that the resource matches in the RHC Policy File
 * **signalAvailability**: bool: Is there a health signal for the resource
 
+## ResourceNameAvailability
+### Properties
+* **message**: string: If reason == invalid, provide the user with the reason why the given name is invalid, and provide the resource naming requirements so that the user can select a valid name. If reason == AlreadyExists, explain that resource name is already in use, and direct them to select a different name.
+* **nameAvailable**: bool: <code>true</code> indicates name is valid and available. <code>false</code> indicates the name is invalid, unavailable, or both.
+* **reason**: 'AlreadyExists' | 'Invalid' | string: <code>Invalid</code> indicates the name provided does not match Azure App Service naming requirements. <code>AlreadyExists</code> indicates that the name is already in use and is therefore unavailable.
+
+## ResourceNameAvailabilityRequest
+### Properties
+* **environmentId**: string: Azure Resource Manager ID of the customer's selected Container Apps Environment on which to host the Function app. This must be of the form /subscriptions/{subscriptionId}/resourceGroups/{resourceGroup}/providers/Microsoft.App/managedEnvironments/{managedEnvironmentName}
+* **isFqdn**: bool: Is fully qualified domain name.
+* **name**: string (Required): Resource name to verify.
+* **type**: 'HostingEnvironment' | 'Microsoft.Web/hostingEnvironments' | 'Microsoft.Web/publishingUsers' | 'Microsoft.Web/sites' | 'Microsoft.Web/sites/slots' | 'PublishingUser' | 'Site' | 'Slot' | string (Required): Resource type used for verification.
+
 ## ResourceReference
 ### Properties
 * **id**: string: The resource id.
 * **name**: string (ReadOnly): Gets the resource name.
 * **type**: string (ReadOnly): Gets the resource type.
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## ResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
 
 ## Response
 ### Properties
@@ -3525,14 +4438,35 @@ For example: /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupId}/pr
 * **properties**: [RemotePrivateEndpointConnection](#remoteprivateendpointconnection): Resource specific properties.
 * **sku**: [SkuDescription](#skudescription): SKU description of the resource.
 * **status**: string: Azure-AsyncOperation Status info.
-* **tags**: [ResponseMessageEnvelopeRemotePrivateEndpointConnectionTags](#responsemessageenveloperemoteprivateendpointconnectiontags): Tags associated with resource.
+* **tags**: [Record](#record): Tags associated with resource.
 * **type**: string: Type of resource e.g "Microsoft.Web/sites".
 * **zones**: string[]: Logical Availability Zones the service is hosted in
 
-## ResponseMessageEnvelopeRemotePrivateEndpointConnectionTags
+## ResponseMetaData
 ### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **dataSource**: [DataSource](#datasource): Source of the Data
+
+## RestoreRequest
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [RestoreRequestProperties](#restorerequestproperties): RestoreRequest resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## RestoreRequestProperties
+### Properties
+* **adjustConnectionStrings**: bool: <code>true</code> if SiteConfig.ConnectionStrings should be set in new app; otherwise, <code>false</code>.
+* **appServicePlan**: string: Specify app service plan that will own restored site.
+* **blobName**: string: Name of a blob which contains the backup.
+* **databases**: [DatabaseBackupSetting](#databasebackupsetting)[]: Collection of databases which should be restored. This list has to match the list of databases included in the backup.
+* **hostingEnvironment**: string: App Service Environment name, if needed (only when restoring an app to an App Service Environment).
+* **ignoreConflictingHostNames**: bool: Changes a logic when restoring an app with custom domains. <code>true</code> to remove custom domains automatically. If <code>false</code>, custom domains are added to \nthe app's object when it is being restored, but that might fail due to conflicts during the operation.
+* **ignoreDatabases**: bool: Ignore the databases and only restore the site content
+* **operationType**: 'Clone' | 'CloudFS' | 'Default' | 'Relocation' | 'Snapshot': Operation type.
+* **overwrite**: bool (Required): <code>true</code> if the restore operation can overwrite target app; otherwise, <code>false</code>. <code>true</code> is needed if trying to restore over an existing app.
+* **siteName**: string: Name of an app.
+* **storageAccountUrl**: string (Required): SAS URL to the container.
 
 ## RetryHistory
 ### Properties
@@ -3571,12 +4505,30 @@ For example: /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupId}/pr
 ### Properties
 * **virtualNetworkSubnetId**: string: Azure Resource Manager ID of the Virtual network and subnet to be joined by Regional VNET Integration. This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/virtualNetworks/{vnetName}/subnets/{subnetName}
 
+## ServerFarmRdpDetails
+### Properties
+* **rdpPassword**: string {sensitive}: The RDP password for the server farm.
+* **rdpPasswordExpiry**: string: The RDP password expiry date.
+
+## Site
+### Properties
+* **extendedLocation**: [ExtendedLocation](#extendedlocation): Extended Location.
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
+* **kind**: string: Kind of resource. If the resource is an app, you can refer to https://github.com/Azure/app-service-linux-docs/blob/master/Things_You_Should_Know/kind_property.md#app-service-resource-kind-reference for details supported values for kind.
+* **location**: string (Required): The geo-location where the resource lives
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [SiteProperties](#siteproperties): Site resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **tags**: [Record](#record): Resource tags.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
 ## SiteAuthSettingsProperties
 ### Properties
 * **aadClaimsAuthorization**: string: Gets a JSON string containing the Azure AD Acl settings.
 * **additionalLoginParams**: string[]: Login parameters to send to the OpenID Connect authorization endpoint when
 a user logs in. Each parameter must be in the form "key=value".
-* **allowedAudiences**: string[]: Allowed audience values to consider when validating JSON Web Tokens issued by 
+* **allowedAudiences**: string[]: Allowed audience values to consider when validating JSON Web Tokens issued by
 Azure Active Directory. Note that the <code>ClientID</code> value is always considered an
 allowed audience, regardless of this setting.
 * **allowedExternalRedirectUrls**: string[]: External URLs that can be redirected to as part of logging in or logging out of the app. Note that the query string part of the URL is ignored.
@@ -3585,7 +4537,7 @@ Note that URLs within the current domain are always implicitly allowed.
 * **authFilePath**: string: The path of the config file containing auth settings.
 If the path is relative, base will the site's root directory.
 * **clientId**: string: The Client ID of this relying party application, known as the client_id.
-This setting is required for enabling OpenID Connection authentication with Azure Active Directory or 
+This setting is required for enabling OpenID Connection authentication with Azure Active Directory or
 other 3rd party OpenID Connect providers.
 More information on OpenID Connect: http://openid.net/specs/openid-connect-core-1_0.html
 * **clientSecret**: string: The Client Secret of this relying party application (in Azure Active Directory, this is also referred to as the Key).
@@ -3625,7 +4577,7 @@ Google Sign-In documentation: https://developers.google.com/identity/sign-in/web
 * **googleClientSecret**: string: The client secret associated with the Google web application.
 This setting is required for enabling Google Sign-In.
 Google Sign-In documentation: https://developers.google.com/identity/sign-in/web/
-* **googleClientSecretSettingName**: string: The app setting name that contains the client secret associated with 
+* **googleClientSecretSettingName**: string: The app setting name that contains the client secret associated with
 the Google web application.
 * **googleOAuthScopes**: string[]: The OAuth 2.0 scopes that will be requested as part of Google Sign-In authentication.
 This setting is optional. If not specified, "openid", "profile", and "email" are used as default scopes.
@@ -3652,7 +4604,7 @@ The setting in this value can control the behavior of certain features in the Au
 * **tokenRefreshExtensionHours**: int: The number of hours after session token expiration that a session token can be used to
 call the token refresh API. The default is 72 hours.
 * **tokenStoreEnabled**: bool: <code>true</code> to durably store platform-specific security tokens that are obtained during login flows; otherwise, <code>false</code>.
- The default is <code>false</code>.
+The default is <code>false</code>.
 * **twitterConsumerKey**: string: The OAuth 1.0a consumer key of the Twitter application used for sign-in.
 This setting is required for enabling Twitter Sign-In.
 Twitter Sign-In documentation: https://dev.twitter.com/web/sign-in
@@ -3672,6 +4624,19 @@ application used for sign-in.
 * **login**: [Login](#login): The configuration settings of the login flow of users using App Service Authentication/Authorization.
 * **platform**: [AuthPlatform](#authplatform): The configuration settings of the platform of App Service Authentication/Authorization.
 
+## SiteCloneability
+### Properties
+* **blockingCharacteristics**: [SiteCloneabilityCriterion](#sitecloneabilitycriterion)[]: List of blocking application characteristics.
+* **blockingFeatures**: [SiteCloneabilityCriterion](#sitecloneabilitycriterion)[]: List of features enabled on app that prevent cloning.
+* **result**: 'Cloneable' | 'NotCloneable' | 'PartiallyCloneable': Name of app.
+* **unsupportedFeatures**: [SiteCloneabilityCriterion](#sitecloneabilitycriterion)[]: List of features enabled on app that are non-blocking but cannot be cloned. The app can still be cloned
+but the features in this list will not be set up on cloned app.
+
+## SiteCloneabilityCriterion
+### Properties
+* **description**: string: Description of criterion.
+* **name**: string: Name of criterion.
+
 ## SiteConfig
 ### Properties
 * **acrUseManagedIdentityCreds**: bool: Flag to use Managed Identity Creds for ACR pull
@@ -3684,7 +4649,7 @@ application used for sign-in.
 * **autoHealEnabled**: bool: <code>true</code> if Auto Heal is enabled; otherwise, <code>false</code>.
 * **autoHealRules**: [AutoHealRules](#autohealrules): Auto Heal rules.
 * **autoSwapSlotName**: string: Auto-swap slot name.
-* **azureStorageAccounts**: [SiteConfigAzureStorageAccounts](#siteconfigazurestorageaccounts): List of Azure Storage Accounts.
+* **azureStorageAccounts**: [TypeSpec.Record2](#typespecrecord2): List of Azure Storage Accounts.
 * **connectionStrings**: [ConnStringInfo](#connstringinfo)[] (WriteOnly): Connection strings. This property is not returned in response to normal create and read requests since it may contain sensitive information.
 * **cors**: [CorsSettings](#corssettings): Cross-Origin Resource Sharing (CORS) settings.
 * **defaultDocuments**: string[]: Default documents.
@@ -3754,11 +4719,6 @@ This setting only applies to the Consumption and Elastic Plans
 * **windowsFxVersion**: string: Xenon App Framework and version
 * **xManagedServiceIdentityId**: int: Explicit Managed Service Identity Id
 
-## SiteConfigAzureStorageAccounts
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [AzureStorageInfoValue](#azurestorageinfovalue)
-
 ## SiteContainerProperties
 ### Properties
 * **authType**: 'Anonymous' | 'SystemIdentity' | 'UserAssigned' | 'UserCredentials': Auth Type
@@ -3768,7 +4728,7 @@ This setting only applies to the Consumption and Elastic Plans
 * **inheritAppSettingsAndConnectionStrings**: bool: <code>true</code> if all AppSettings and ConnectionStrings have to be passed to the container as environment variables; <code>false</code> otherwise.
 * **isMain**: bool (Required): <code>true</code> if the container is the main site container; <code>false</code> otherwise.
 * **lastModifiedTime**: string (ReadOnly): Last Modified Time
-* **passwordSecret**: string {sensitive}: Password Secret
+* **passwordSecret**: string: Password Secret
 * **startUpCommand**: string: StartUp Command
 * **targetPort**: string: Target Port
 * **userManagedIdentityClientId**: string: UserManagedIdentity ClientId
@@ -3801,7 +4761,7 @@ This setting only applies to the Consumption and Elastic Plans
 * **local_is_latest_version**: bool: <code>true</code> if the local version is the latest version; <code>false</code> otherwise.
 * **local_path**: string: Local path.
 * **project_url**: string: Project URL.
-* **provisioningState**: string: Provisioning state.
+* **provisioningState**: string (ReadOnly): Provisioning state.
 * **published_date_time**: string: Published timestamp.
 * **summary**: string: Summary description.
 * **title**: string
@@ -3855,7 +4815,7 @@ the app is not served on those hostnames.
 * **hostingEnvironmentProfile**: [HostingEnvironmentProfile](#hostingenvironmentprofile): App Service Environment to use for the app.
 * **hostNames**: string[] (ReadOnly): Hostnames associated with the app.
 * **hostNamesDisabled**: bool: <code>true</code> to disable the public hostnames of the app; otherwise, <code>false</code>.
- If <code>true</code>, the app is only accessible via API management process.
+If <code>true</code>, the app is only accessible via API management process.
 * **hostNameSslStates**: [HostNameSslState](#hostnamesslstate)[]: Hostname SSL states are used to manage the SSL bindings for app's hostnames.
 * **httpsOnly**: bool: HttpsOnly: configures a web site to accept only https requests. Issues redirect for
 http requests
@@ -3929,6 +4889,29 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **azureStorageConfigNames**: string[]: List of external Azure storage account identifiers.
 * **connectionStringNames**: string[]: List of connection string names.
 
+## SlotDifference
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [SlotDifferenceProperties](#slotdifferenceproperties): SlotDifference resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## SlotDifferenceCollection
+### Properties
+* **nextLink**: string: The link to the next page of items
+* **value**: [SlotDifference](#slotdifference)[] (Required): The SlotDifference items on this page
+
+## SlotDifferenceProperties
+### Properties
+* **description**: string (ReadOnly): Description of the setting difference.
+* **diffRule**: string (ReadOnly): Rule that describes how to process the setting difference during a slot swap.
+* **level**: string (ReadOnly): Level of the difference: Information, Warning or Error.
+* **settingName**: string (ReadOnly): Name of the setting.
+* **settingType**: string (ReadOnly): The type of the setting: General, AppSetting or ConnectionString.
+* **valueInCurrentSlot**: string (ReadOnly): Value of the setting in the current slot.
+* **valueInTargetSlot**: string (ReadOnly): Value of the setting in the target slot.
+
 ## SlotSwapStatus
 ### Properties
 * **destinationSlotName**: string (ReadOnly): The destination slot of the last swap operation.
@@ -3941,6 +4924,42 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **path**: string: Request Path.
 * **timeInterval**: string: Time interval.
 * **timeTaken**: string: Time taken.
+
+## SnapshotRecoverySource
+### Properties
+* **id**: string: ARM resource ID of the source app.
+/subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName} for production slots and
+/subscriptions/{subId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Web/sites/{siteName}/slots/{slotName} for other slots.
+* **location**: string: Geographical location of the source web app, e.g. SouthEastAsia, SouthCentralUS
+
+## SnapshotRestoreRequest
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [SnapshotRestoreRequestProperties](#snapshotrestorerequestproperties): SnapshotRestoreRequest resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## SnapshotRestoreRequestProperties
+### Properties
+* **ignoreConflictingHostNames**: bool: If true, custom hostname conflicts will be ignored when recovering to a target web app.
+This setting is only necessary when RecoverConfiguration is enabled.
+* **overwrite**: bool (Required): If <code>true</code> the restore operation can overwrite source app; otherwise, <code>false</code>.
+* **recoverConfiguration**: bool: If true, site configuration, in addition to content, will be reverted.
+* **recoverySource**: [SnapshotRecoverySource](#snapshotrecoverysource): Optional. Specifies the web app that snapshot contents will be retrieved from.
+If empty, the targeted web app will be used as the source.
+* **snapshotTime**: string: Point in time in which the app restore should be done, formatted as a DateTime string.
+* **useDRSecondary**: bool: If true, the snapshot is retrieved from DRSecondary endpoint.
+
+## Solution
+### Properties
+* **data**: [NameValuePair](#namevaluepair)[][]: Solution Data.
+* **description**: string: Description of the solution
+* **displayName**: string: Display Name of the solution
+* **id**: int: Solution Id.
+* **metadata**: [NameValuePair](#namevaluepair)[][]: Solution Metadata.
+* **order**: int: Order of the solution.
+* **type**: 'BestPractices' | 'DeepInvestigation' | 'QuickSolution': Type of Solution
 
 ## SourceControlProperties
 ### Properties
@@ -3964,7 +4983,7 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **privateEndpointConnections**: [ResponseMessageEnvelopeRemotePrivateEndpointConnection](#responsemessageenveloperemoteprivateendpointconnection)[] (ReadOnly): Private endpoint connections
 * **provider**: string: The provider that submitted the last deployment to the primary environment of the static site.
 * **publicNetworkAccess**: string: State indicating whether public traffic are allowed or not for a static web app. Allowed Values: 'Enabled', 'Disabled' or an empty string.
-* **repositoryToken**: string: A user's github repository token. This is used to setup the Github Actions workflow file and API secrets.
+* **repositoryToken**: string {sensitive}: A user's github repository token. This is used to setup the Github Actions workflow file and API secrets.
 * **repositoryUrl**: string: URL for the repository of the static site.
 * **stagingEnvironmentPolicy**: 'Disabled' | 'Enabled': State indicating whether staging environments are allowed or not allowed for a static web app.
 * **templateProperties**: [StaticSiteTemplateOptions](#staticsitetemplateoptions): Template options for generating a new repository.
@@ -3974,7 +4993,7 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 ### Properties
 * **applicableEnvironmentsMode**: string (Required): State indicating if basic auth is enabled and for what environments it is active.
 * **environments**: string[]: The list of enabled environments for Basic Auth if ApplicableEnvironmentsMode is set to SpecifiedEnvironments.
-* **password**: string {sensitive}: The password for basic auth.
+* **password**: string: The password for basic auth.
 * **secretState**: string (ReadOnly): State indicating if basic auth has a secret and what type it is.
 * **secretUrl**: string: Url to the secret in Key Vault.
 
@@ -4002,6 +5021,18 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **outputLocation**: string: The output path of the app after building.
 * **skipGithubActionWorkflowGeneration**: bool: Skip Github Action workflow generation.
 
+## StaticSiteCustomDomainRequestPropertiesARMResource
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSiteCustomDomainRequestPropertiesARMResourceProperties](#staticsitecustomdomainrequestpropertiesarmresourceproperties): StaticSiteCustomDomainRequestPropertiesARMResource resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSiteCustomDomainRequestPropertiesARMResourceProperties
+### Properties
+* **validationMethod**: string: Validation method for adding a custom domain
+
 ## StaticSiteCustomDomainRequestPropertiesARMResourcePropertiesOrStaticSiteCustomDomainOverviewARMResourceProperties
 ### Properties
 * **createdOn**: string (ReadOnly): The date and time on which the custom domain was created for the static site.
@@ -4024,12 +5055,61 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **provisioningState**: string (ReadOnly): The provisioning state of the linking process.
 * **region**: string: The region of the backend linked to the static site
 
+## StaticSiteLinkedBackendARMResource
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [StaticSiteLinkedBackendARMResourceProperties](#staticsitelinkedbackendarmresourceproperties): StaticSiteLinkedBackendARMResource resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
 ## StaticSiteLinkedBackendARMResourceProperties
 ### Properties
 * **backendResourceId**: string: The resource id of the backend linked to the static site
 * **createdOn**: string (ReadOnly): The date and time on which the backend was linked to the static site.
 * **provisioningState**: string (ReadOnly): The provisioning state of the linking process.
 * **region**: string: The region of the backend linked to the static site
+
+## StaticSiteResetPropertiesARMResource
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSiteResetPropertiesARMResourceProperties](#staticsiteresetpropertiesarmresourceproperties): StaticSiteResetPropertiesARMResource resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSiteResetPropertiesARMResourceProperties
+### Properties
+* **repositoryToken**: string: The token which proves admin privileges to the repository.
+* **shouldUpdateRepository**: bool: Determines whether the repository should be updated with the new properties.
+
+## StaticSitesWorkflowPreview
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSitesWorkflowPreviewProperties](#staticsitesworkflowpreviewproperties): StaticSitesWorkflowPreview resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSitesWorkflowPreviewProperties
+### Properties
+* **contents**: string (ReadOnly): The contents for the workflow file to be generated
+* **path**: string (ReadOnly): The path for the workflow file to be generated
+
+## StaticSitesWorkflowPreviewRequest
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSitesWorkflowPreviewRequestProperties](#staticsitesworkflowpreviewrequestproperties): StaticSitesWorkflowPreviewRequest resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSitesWorkflowPreviewRequestProperties
+### Properties
+* **branch**: string: The target branch in the repository.
+* **buildProperties**: [StaticSiteBuildProperties](#staticsitebuildproperties): Build properties to configure on the repository.
+* **repositoryUrl**: string: URL for the repository of the static site.
 
 ## StaticSiteTemplateOptions
 ### Properties
@@ -4056,8 +5136,37 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 
 ## StaticSiteUserCollection
 ### Properties
-* **nextLink**: string (ReadOnly): Link to next page of resources.
-* **value**: [StaticSiteUserARMResource](#staticsiteuserarmresource)[] (Required): Collection of resources.
+* **nextLink**: string: The link to the next page of items
+* **value**: [StaticSiteUserARMResource](#staticsiteuserarmresource)[] (Required): The StaticSiteUserARMResource items on this page
+
+## StaticSiteUserInvitationRequestResource
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSiteUserInvitationRequestResourceProperties](#staticsiteuserinvitationrequestresourceproperties): StaticSiteUserInvitationRequestResource resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSiteUserInvitationRequestResourceProperties
+### Properties
+* **domain**: string: The domain name for the static site custom domain.
+* **numHoursToExpiration**: int: The number of hours the sas token stays valid
+* **provider**: string: The identity provider for the static site user.
+* **roles**: string: The roles for the static site user, in free-form string format
+* **userDetails**: string: The user id for the static site user.
+
+## StaticSiteUserInvitationResponseResource
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSiteUserInvitationResponseResourceProperties](#staticsiteuserinvitationresponseresourceproperties): StaticSiteUserInvitationResponseResource resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## StaticSiteUserInvitationResponseResourceProperties
+### Properties
+* **expiresOn**: string (ReadOnly): The expiration time of the invitation
+* **invitationUrl**: string (ReadOnly): The url for the invitation link
 
 ## StaticSiteUserProvidedFunctionApp
 ### Properties
@@ -4078,6 +5187,22 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **createdOn**: string (ReadOnly): The date and time on which the function app was registered with the static site.
 * **functionAppRegion**: string: The region of the function app registered with the static site
 * **functionAppResourceId**: string: The resource id of the function app registered with the static site
+
+## StaticSiteZipDeployment
+### Properties
+* **apiZipUrl**: string: URL for the zipped api content
+* **appZipUrl**: string: URL for the zipped app content
+* **deploymentTitle**: string: A title to label the deployment
+* **functionLanguage**: string: The language of the api content, if it exists
+* **provider**: string: The provider submitting this deployment
+
+## StaticSiteZipDeploymentARMResource
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [StaticSiteZipDeployment](#staticsitezipdeployment): Core resource properties
+* **type**: string (ReadOnly): Resource type.
 
 ## Status
 ### Properties
@@ -4113,53 +5238,8 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **id**: string (ReadOnly): Resource Id.
 * **kind**: string: Kind of resource.
 * **name**: string (ReadOnly): Resource Name.
-* **properties**: [StringDictionaryProperties](#stringdictionaryproperties): Settings.
+* **properties**: [Record](#record): Settings.
 * **type**: string (ReadOnly): Resource type.
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## StringDictionaryProperties
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
 
 ## StringList
 ### Properties
@@ -4179,11 +5259,20 @@ This must be of the form /subscriptions/{subscriptionName}/resourceGroups/{resou
 * **subnetResourceId**: string: The Virtual Network subnet's resource ID. This is the subnet that this Web App will join. This subnet must have a delegation to Microsoft.Web/serverFarms defined first.
 * **swiftSupported**: bool: A flag that specifies if the scale unit this Web App is on supports Swift integration.
 
+## SystemData
+### Properties
+* **createdAt**: string: The timestamp of resource creation (UTC).
+* **createdBy**: string: The identity that created the resource.
+* **createdByType**: 'Application' | 'Key' | 'ManagedIdentity' | 'User' | string: The type of identity that created the resource.
+* **lastModifiedAt**: string: The timestamp of resource last modification (UTC)
+* **lastModifiedBy**: string: The identity that last modified the resource.
+* **lastModifiedByType**: 'Application' | 'Key' | 'ManagedIdentity' | 'User' | string: The type of identity that last modified the resource.
+
 ## TokenStore
 ### Properties
 * **azureBlobStorage**: [BlobStorageTokenStore](#blobstoragetokenstore): The configuration settings of the storage of the tokens if blob storage is used.
 * **enabled**: bool: <code>true</code> to durably store platform-specific security tokens that are obtained during login flows; otherwise, <code>false</code>.
- The default is <code>false</code>.
+The default is <code>false</code>.
 * **fileSystem**: [FileSystemTokenStore](#filesystemtokenstore): The configuration settings of the storage of the tokens if a file system is used.
 * **tokenRefreshExtensionHours**: int: The number of hours after session token expiration that a session token can be used to
 call the token refresh API. The default is 72 hours.
@@ -4200,7 +5289,7 @@ call the token refresh API. The default is 72 hours.
 * **job_name**: string: Job name.
 * **output_url**: string: Output URL.
 * **start_time**: string: Start time.
-* **status**: 'Error' | 'Failed' | 'Success': Job status.
+* **status**: 'Aborted' | 'Error' | 'Failed' | 'Running' | 'Success': Job status.
 * **trigger**: string: Job trigger.
 * **url**: string: Job URL.
 * **web_job_id**: string: Job ID.
@@ -4215,16 +5304,11 @@ call the token refresh API. The default is 72 hours.
 * **publicNetworkAccess**: string: Property to allow or block all public traffic. Allowed Values: 'Enabled', 'Disabled' or an empty string.
 * **run_command**: string: Run command.
 * **scheduler_logs_url**: string: Scheduler Logs URL.
-* **settings**: [TriggeredWebJobPropertiesSettings](#triggeredwebjobpropertiessettings): Job settings.
+* **settings**: [TypeSpec.Record6](#typespecrecord6): Job settings.
 * **storageAccountRequired**: bool: Checks if Customer provided storage account is required
 * **url**: string: Job URL.
 * **using_sdk**: bool: Using SDK?
 * **web_job_type**: 'Continuous' | 'Triggered': Job type.
-
-## TriggeredWebJobPropertiesSettings
-### Properties
-### Additional Properties
-* **Additional Properties Type**: any
 
 ## Twitter
 ### Properties
@@ -4239,6 +5323,65 @@ Twitter Sign-In documentation: https://dev.twitter.com/web/sign-in
 * **consumerSecretSettingName**: string: The app setting name that contains the OAuth 1.0a consumer secret of the Twitter
 application used for sign-in.
 
+## TypeSpec.Record
+### Properties
+### Additional Properties
+* **Additional Properties Type**: string[]
+
+## TypeSpec.Record10
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [WorkflowParameter](#workflowparameter)
+
+## TypeSpec.Record2
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [AzureStorageInfoValue](#azurestorageinfovalue)
+
+## TypeSpec.Record3
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [UserAssignedIdentity](#userassignedidentity)
+
+## TypeSpec.Record4
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [ConnStringValueTypePair](#connstringvaluetypepair)
+
+## TypeSpec.Record5
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [CustomOpenIdConnectProvider](#customopenidconnectprovider)
+
+## TypeSpec.Record6
+### Properties
+### Additional Properties
+* **Additional Properties Type**: any
+
+## TypeSpec.Record7
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [ContainerInfo](#containerinfo)
+
+## TypeSpec.Record8
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [WorkflowOutputParameter](#workflowoutputparameter)
+
+## TypeSpec.Record9
+### Properties
+### Additional Properties
+* **Additional Properties Type**: [OpenAuthenticationAccessPolicy](#openauthenticationaccesspolicy)
+
+## User
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [UserProperties](#userproperties): User resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
 ## UserAssignedIdentity
 ### Properties
 * **clientId**: string (ReadOnly): Client Id of user assigned identity
@@ -4246,11 +5389,45 @@ application used for sign-in.
 
 ## UserProperties
 ### Properties
-* **publishingPassword**: string: Password used for publishing.
-* **publishingPasswordHash**: string: Password hash used for publishing.
-* **publishingPasswordHashSalt**: string: Password hash salt used for publishing.
+* **publishingPassword**: string {sensitive}: Password used for publishing.
+* **publishingPasswordHash**: string {sensitive}: Password hash used for publishing.
+* **publishingPasswordHashSalt**: string {sensitive}: Password hash salt used for publishing.
 * **publishingUserName**: string (Required): Username used for publishing.
 * **scmUri**: string: Url of SCM site.
+
+## ValidateProperties
+### Properties
+* **appServiceEnvironment**: [AppServiceEnvironment](#appserviceenvironment): App Service Environment Properties
+* **capacity**: int {minValue: 1}: Target capacity of the App Service plan (number of VMs).
+* **containerImagePlatform**: string: Platform (windows or linux)
+* **containerImageRepository**: string: Repository name (image name)
+* **containerImageTag**: string: Image tag
+* **containerRegistryBaseUrl**: string: Base URL of the container registry
+* **containerRegistryPassword**: string: Password for to access the container registry
+* **containerRegistryUsername**: string: Username for to access the container registry
+* **hostingEnvironment**: string: Name of App Service Environment where app or App Service plan should be created.
+* **isSpot**: bool: <code>true</code> if App Service plan is for Spot instances; otherwise, <code>false</code>.
+* **isXenon**: bool: <code>true</code> if App Service plan is running as a windows container
+* **needLinuxWorkers**: bool: <code>true</code> if App Service plan is for Linux workers; otherwise, <code>false</code>.
+* **serverFarmId**: string: ARM resource ID of an App Service plan that would host the app.
+* **skuName**: string: Name of the target SKU for the App Service plan.
+
+## ValidateRequest
+### Properties
+* **location**: string (Required): Expected location of the resource.
+* **name**: string (Required): Resource name to verify.
+* **properties**: [ValidateProperties](#validateproperties) (Required): Properties of the resource to validate.
+* **type**: 'Microsoft.Web/hostingEnvironments' | 'ServerFarm' | 'Site' | string (Required): Resource type used for verification.
+
+## ValidateResponse
+### Properties
+* **error**: [ValidateResponseError](#validateresponseerror): Error details for the case when validation fails.
+* **status**: string: Result of validation.
+
+## ValidateResponseError
+### Properties
+* **code**: string: Validation error code.
+* **message**: string: Validation error message.
 
 ## VirtualApplication
 ### Properties
@@ -4286,8 +5463,7 @@ application used for sign-in.
 
 ## VnetInfo
 ### Properties
-* **certBlob**: string: A certificate file (.cer) blob containing the public key of the private key used to authenticate a 
-Point-To-Site VPN connection.
+* **certBlob**: string: A certificate file (.cer) blob containing the public key of the private key used to authenticate a \nPoint-To-Site VPN connection.
 * **certThumbprint**: string (ReadOnly): The client certificate thumbprint.
 * **dnsServers**: string: DNS servers to be used by this Virtual Network. This should be a comma-separated list of IP addresses.
 * **isSwift**: bool: Flag that is used to denote if this is VNET injection
@@ -4295,13 +5471,29 @@ Point-To-Site VPN connection.
 * **routes**: [VnetRoute](#vnetroute)[] (ReadOnly): The routes that this Virtual Network connection uses.
 * **vnetResourceId**: string: The Virtual Network's resource ID.
 
-## VnetRoute
+## VnetParameters
 ### Properties
 * **id**: string (ReadOnly): Resource Id.
 * **kind**: string: Kind of resource.
 * **name**: string (ReadOnly): Resource Name.
-* **properties**: [VnetRouteProperties](#vnetrouteproperties): VnetRoute resource specific properties
+* **properties**: [VnetParametersProperties](#vnetparametersproperties): VnetParameters resource specific properties
 * **type**: string (ReadOnly): Resource type.
+
+## VnetParametersProperties
+### Properties
+* **subnetResourceId**: string: The ARM Resource ID of the subnet to validate
+* **vnetName**: string: The name of the VNET to be validated
+* **vnetResourceGroup**: string: The Resource Group of the VNET to be validated
+* **vnetSubnetName**: string: The subnet name to be validated
+
+## VnetRoute
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [VnetRouteProperties](#vnetrouteproperties): VnetRoute resource specific properties
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## VnetRouteProperties
 ### Properties
@@ -4314,6 +5506,34 @@ STATIC - Static route set on the app only
 These values will be used for syncing an app's routes with those from a Virtual Network.
 * **startAddress**: string: The starting address for this route. This may also include a CIDR notation, in which case the end address must not be specified.
 
+## VnetValidationFailureDetails
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [VnetValidationFailureDetailsProperties](#vnetvalidationfailuredetailsproperties): VnetValidationFailureDetails resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## VnetValidationFailureDetailsProperties
+### Properties
+* **failed**: bool: A flag describing whether or not validation failed.
+* **failedTests**: [VnetValidationTestFailure](#vnetvalidationtestfailure)[]: A list of tests that failed in the validation.
+* **message**: string: Text describing the validation outcome.
+* **warnings**: [VnetValidationTestFailure](#vnetvalidationtestfailure)[]: A list of warnings generated during validation.
+
+## VnetValidationTestFailure
+### Properties
+* **id**: string (ReadOnly): Resource Id.
+* **kind**: string: Kind of resource.
+* **name**: string (ReadOnly): Resource Name.
+* **properties**: [VnetValidationTestFailureProperties](#vnetvalidationtestfailureproperties): VnetValidationTestFailure resource specific properties
+* **type**: string (ReadOnly): Resource type.
+
+## VnetValidationTestFailureProperties
+### Properties
+* **details**: string: The details of what caused the failure, e.g. the blocking rule name, etc.
+* **testName**: string: The name of the test that failed.
+
 ## VolumeMount
 ### Properties
 * **containerMountPath**: string (Required): Target path on the container where volume is mounted on
@@ -4321,35 +5541,30 @@ These values will be used for syncing an app's routes with those from a Virtual 
 * **readOnly**: bool: Boolean to specify if the mount is read only on the container
 * **volumeSubPath**: string (Required): Sub path in the volume where volume is mounted from.
 
+## WebAppCollection
+### Properties
+* **nextLink**: string: The link to the next page of items
+* **value**: [Site](#site)[] (Required): The Site items on this page
+
 ## WebJobProperties
 ### Properties
 * **error**: string: Error information.
 * **extra_info_url**: string: Extra Info URL.
 * **run_command**: string: Run command.
-* **settings**: [WebJobPropertiesSettings](#webjobpropertiessettings): Job settings.
+* **settings**: [TypeSpec.Record6](#typespecrecord6): Job settings.
 * **url**: string: Job URL.
 * **using_sdk**: bool: Using SDK?
 * **web_job_type**: 'Continuous' | 'Triggered': Job type.
 
-## WebJobPropertiesSettings
-### Properties
-### Additional Properties
-* **Additional Properties Type**: any
-
 ## WebSiteInstanceStatusProperties
 ### Properties
 * **consoleUrl**: string: Link to the console to web app instance
-* **containers**: [WebSiteInstanceStatusPropertiesContainers](#websiteinstancestatuspropertiescontainers): Dictionary of <ContainerInfo>
+* **containers**: [TypeSpec.Record7](#typespecrecord7): Dictionary of <ContainerInfo>
 * **detectorUrl**: string: Link to the Diagnose and Solve Portal
 * **healthCheckUrl**: string: Link to the console to web app instance
 * **physicalZone**: string: The physical zone that the instance is in
 * **state**: 'READY' | 'STOPPED' | 'UNKNOWN'
 * **statusUrl**: string: Link to the GetStatusApi in Kudu
-
-## WebSiteInstanceStatusPropertiesContainers
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [ContainerInfo](#containerinfo)
 
 ## WorkerPool
 ### Properties
@@ -4359,25 +5574,37 @@ These values will be used for syncing an app's routes with those from a Virtual 
 * **workerSize**: string: VM size of the worker pool instances.
 * **workerSizeId**: int: Worker size ID for referencing this worker pool.
 
-## WorkflowEnvelope
+## Workflow
 ### Properties
 * **id**: string (ReadOnly): The resource id.
-* **kind**: string: The resource kind.
+* **identity**: [ManagedServiceIdentity](#managedserviceidentity): Managed service identity.
 * **location**: string: The resource location.
 * **name**: string (ReadOnly): Gets the resource name.
-* **properties**: [WorkflowEnvelopeProperties](#workflowenvelopeproperties): Additional workflow properties.
+* **properties**: [WorkflowProperties](#workflowproperties): The workflow properties.
+* **tags**: [Record](#record): The resource tags.
 * **type**: string (ReadOnly): Gets the resource type.
+
+## WorkflowArtifacts
+### Properties
+* **appSettings**: any: Application settings of the workflow.
+* **files**: [TypeSpec.Record6](#typespecrecord6): Files of the app.
+* **filesToDelete**: string[]: Files of the app to delete.
+
+## WorkflowEnvelope
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **kind**: string: The resource kind.
+* **location**: string: The resource location.
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [WorkflowEnvelopeProperties](#workflowenvelopeproperties): Additional workflow properties.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
 
 ## WorkflowEnvelopeProperties
 ### Properties
-* **files**: [WorkflowFiles](#workflowfiles): Gets or sets the files.
+* **files**: [TypeSpec.Record6](#typespecrecord6): Gets or sets the files.
 * **flowState**: 'Completed' | 'Deleted' | 'Disabled' | 'Enabled' | 'NotSpecified' | 'Suspended' | string: Gets or sets the state of the workflow.
 * **health**: [WorkflowHealth](#workflowhealth): Gets or sets workflow health.
-
-## WorkflowFiles
-### Properties
-### Additional Properties
-* **Additional Properties Type**: any
 
 ## WorkflowHealth
 ### Properties
@@ -4399,25 +5626,22 @@ These values will be used for syncing an app's routes with those from a Virtual 
 * **type**: 'Array' | 'Bool' | 'Float' | 'Int' | 'NotSpecified' | 'Object' | 'SecureObject' | 'SecureString' | 'String' | string: The type.
 * **value**: any: The value.
 
-## WorkflowResourceTags
+## WorkflowProperties
 ### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## WorkflowResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## WorkflowResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
-
-## WorkflowResourceTags
-### Properties
-### Additional Properties
-* **Additional Properties Type**: string
+* **accessControl**: [FlowAccessControlConfiguration](#flowaccesscontrolconfiguration): The access control configuration.
+* **accessEndpoint**: string (ReadOnly): Gets the access endpoint.
+* **changedTime**: string (ReadOnly): Gets the changed time.
+* **createdTime**: string (ReadOnly): Gets the created time.
+* **definition**: any: The definition.
+* **endpointsConfiguration**: [FlowEndpointsConfiguration](#flowendpointsconfiguration): The endpoints configuration.
+* **integrationAccount**: [ResourceReference](#resourcereference): The integration account.
+* **integrationServiceEnvironment**: [ResourceReference](#resourcereference): The integration service environment.
+* **kind**: 'Stateful' | 'Stateless' | string: The workflow kind.
+* **parameters**: [TypeSpec.Record10](#typespecrecord10): The parameters.
+* **provisioningState**: 'Accepted' | 'Canceled' | 'Completed' | 'Created' | 'Creating' | 'Deleted' | 'Deleting' | 'Failed' | 'InProgress' | 'Moving' | 'NotSpecified' | 'Pending' | 'Ready' | 'Registered' | 'Registering' | 'Renewing' | 'Running' | 'Succeeded' | 'Unregistered' | 'Unregistering' | 'Updating' | 'Waiting' | string (ReadOnly): Gets the provisioning state.
+* **sku**: [WorkflowSku](#workflowsku) (ReadOnly): The sku.
+* **state**: 'Completed' | 'Deleted' | 'Disabled' | 'Enabled' | 'NotSpecified' | 'Suspended' | string: The state.
+* **version**: string (ReadOnly): Gets the version.
 
 ## WorkflowRunActionProperties
 ### Properties
@@ -4458,18 +5682,13 @@ These values will be used for syncing an app's routes with those from a Virtual 
 * **correlationId**: string (ReadOnly): Gets the correlation id.
 * **endTime**: string (ReadOnly): Gets the end time.
 * **error**: any (ReadOnly): Gets the error.
-* **outputs**: [WorkflowRunPropertiesOutputs](#workflowrunpropertiesoutputs) (ReadOnly): Gets the outputs.
+* **outputs**: [TypeSpec.Record8](#typespecrecord8) (ReadOnly): Gets the outputs.
 * **response**: [WorkflowRunTrigger](#workflowruntrigger) (ReadOnly): Gets the response of the flow run.
 * **startTime**: string (ReadOnly): Gets the start time.
 * **status**: 'Aborted' | 'Cancelled' | 'Failed' | 'Faulted' | 'Ignored' | 'NotSpecified' | 'Paused' | 'Running' | 'Skipped' | 'Succeeded' | 'Suspended' | 'TimedOut' | 'Waiting' | string (ReadOnly): Gets the status.
 * **trigger**: [WorkflowRunTrigger](#workflowruntrigger) (ReadOnly): Gets the fired trigger.
 * **waitEndTime**: string (ReadOnly): Gets the wait end time.
 * **workflow**: [ResourceReference](#resourcereference) (ReadOnly): Gets the reference to workflow version.
-
-## WorkflowRunPropertiesOutputs
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [WorkflowOutputParameter](#workflowoutputparameter)
 
 ## WorkflowRunTrigger
 ### Properties
@@ -4555,14 +5774,9 @@ These values will be used for syncing an app's routes with those from a Virtual 
 * **definition**: any: The definition.
 * **endpointsConfiguration**: [FlowEndpointsConfiguration](#flowendpointsconfiguration): The endpoints configuration.
 * **integrationAccount**: [ResourceReference](#resourcereference): The integration account.
-* **parameters**: [WorkflowVersionPropertiesParameters](#workflowversionpropertiesparameters): The parameters.
+* **parameters**: [TypeSpec.Record10](#typespecrecord10): The parameters.
 * **provisioningState**: 'Accepted' | 'Canceled' | 'Completed' | 'Created' | 'Creating' | 'Deleted' | 'Deleting' | 'Failed' | 'InProgress' | 'Moving' | 'NotSpecified' | 'Pending' | 'Ready' | 'Registered' | 'Registering' | 'Renewing' | 'Running' | 'Succeeded' | 'Unregistered' | 'Unregistering' | 'Updating' | 'Waiting' | string (ReadOnly): The provisioning state.
 * **sku**: [WorkflowSku](#workflowsku) (ReadOnly): The sku.
 * **state**: 'Completed' | 'Deleted' | 'Disabled' | 'Enabled' | 'NotSpecified' | 'Suspended' | string: The state.
 * **version**: string (ReadOnly): Gets the version.
-
-## WorkflowVersionPropertiesParameters
-### Properties
-### Additional Properties
-* **Additional Properties Type**: [WorkflowParameter](#workflowparameter)
 

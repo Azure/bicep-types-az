@@ -133,6 +133,7 @@ const config: GeneratorConfig = {
     support: true,
     terraform: true,
     verifiedid: true,
+    web: true,
     webpubsub: true,
     widget: true,
     windows365: true,
