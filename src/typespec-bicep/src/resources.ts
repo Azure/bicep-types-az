@@ -40,11 +40,12 @@ interface ResolvedAliasRoute {
  * skip resource types already claimed by earlier stages:
  *   1. Matched ARM resources (have resolved ARM routes)
  *   2. Inferred ARM resources (derived from HTTP routes or collection chains)
- *   3. Resolved alias routes (distinct sub-resources sharing another resource's operations)
- *   4. Custom (`@customAzureResource`) and ARM envelope HTTP resources
- *   5. PUT-only fallback routes whose bodies aren't ARM resource models
- *   6. Provider-level operations (e.g. `checkNameAvailability`)
- *   7. Residual POST actions not claimed by earlier stages
+ *   3. Constant-name routes (types whose instances all have fixed names, one definition per name)
+ *   4. Resolved alias routes (distinct sub-resources sharing another resource's operations)
+ *   5. Custom (`@customAzureResource`) and ARM envelope HTTP resources
+ *   6. PUT-only fallback routes whose bodies aren't ARM resource models
+ *   7. Provider-level operations (e.g. `checkNameAvailability`)
+ *   8. Residual POST actions not claimed by earlier stages
  */
 export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>, serviceNamespace: Namespace, version?: string): ProviderDefinition[] {
   const program = context.program;
@@ -72,20 +73,25 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
     processArmResource(program, registry, armResource, resolvedResources, httpIndex, resolvedAliasRoutes);
   }
 
-  // Stage 3: Resolved alias routes queued while processing ARM resources.
+  // Stage 3: Resource types addressed only by fixed instance names.
+  if (serviceProviderNamespace) {
+    registerConstantNameRoutes(registry, httpIndex);
+  }
+
+  // Stage 4: Resolved alias routes queued while processing ARM resources.
   for (const alias of resolvedAliasRoutes) {
     processResolvedAliasRoute(registry, alias, httpIndex);
   }
 
-  // Stage 4: Legacy @customAzureResource models and GET-only ARM resource envelopes.
+  // Stage 5: Legacy @customAzureResource models and GET-only ARM resource envelopes.
   registerCustomAndEnvelopeResources(program, registry, armResourceModels, httpIndex, serviceProviderNamespace);
 
-  // Stage 5: PUT-only fallback routes whose bodies aren't ARM resource models.
+  // Stage 6: PUT-only fallback routes whose bodies aren't ARM resource models.
   if (serviceProviderNamespace) {
     registerHttpPutFallbackRoutes(registry, httpIndex);
   }
 
-  // Stage 6: Top-level provider operations (data-plane services have no ARM provider namespace).
+  // Stage 7: Top-level provider operations (data-plane services have no ARM provider namespace).
   if (serviceProviderNamespace) {
     for (const operation of httpOperations) {
       if (isProviderOperationCandidate(program, operation)) {
@@ -94,7 +100,7 @@ export function getProviderDefinitions(context: EmitContext<BicepEmitterOptions>
     }
   }
 
-  // Stage 7: Remaining ARM POST actions not already associated with a resource or provider operation.
+  // Stage 8: Remaining ARM POST actions not already associated with a resource or provider operation.
   if (serviceProviderNamespace) {
     registerResidualPostActions(registry, httpOperations);
   }
@@ -218,11 +224,14 @@ function processArmResource(
   const scopes = getResourceScopesFromArm(program, armResource, lifecycle, resolvedMatches, httpIndex.byKey);
   const routeMatches = httpIndex.customResourceRoutes.get(model) ?? [];
   if (scopes.readableScopes === ScopeType.None && scopes.writableScopes === ScopeType.None && routeMatches.length === 0) {
-    $lib.reportDiagnostic(program, {
-      code: "no-resource-scopes",
-      target: model,
-      format: { resource: armResource.name },
-    });
+    // Singletons without resolved lifecycle operations are registered from their constant-name routes instead.
+    if (!httpIndex.constantNameRoutes.some((route) => route.getModel === model)) {
+      $lib.reportDiagnostic(program, {
+        code: "no-resource-scopes",
+        target: model,
+        format: { resource: armResource.name },
+      });
+    }
     // The resource itself has no deployable scopes here, but its actions are still callable functions.
     for (const resolved of resolvedMatches) {
       const typeSegments = getResolvedTypeSegments(resolved.resourceType.types, armResource.collectionName, resolved.resourceInstancePath);
@@ -280,6 +289,13 @@ function processArmResource(
           const target = getTypeSegmentsFromPath(operation.httpOperation.path);
           return !target || target.length <= segments.length;
         }));
+      // A singleton's fixed name doesn't apply to routes that take a caller-supplied name, such as a child type
+      // returning the same model.
+      const nameParameter = singletonKey ? httpIndex.byKey.get(fullyQualifiedType)?.nameParameter : undefined;
+      const constantNameRoute = singletonKey
+        ? httpIndex.constantNameRoutes.find((route) => resourceTypeKey(route.namespace, route.typeSegments) === fullyQualifiedType
+          && route.constantName.toLowerCase() === singletonKey.toLowerCase())
+        : undefined;
       const definition: ResourceDefinition = {
         descriptor: {
           namespace,
@@ -287,14 +303,15 @@ function processArmResource(
           apiVersion,
           readableScopes: resourcePath.readableScopes,
           writableScopes: resourcePath.writableScopes,
-          constantName: singletonKey,
+          constantName: nameParameter ? undefined : singletonKey,
         },
         putModel: getOperationRequestModel(createOperation?.httpOperation)
-          ?? httpIndex.byKey.get(fullyQualifiedType)?.putModel
+          // Other fixed names of the same type have their own bodies.
+          ?? (constantNameRoute ?? httpIndex.byKey.get(fullyQualifiedType))?.putModel
           // A bodyless PUT (e.g. one that triggers a backup) doesn't accept any resource properties.
           ?? (resourcePath.writableScopes !== ScopeType.None && !(createOperation && !getOperationRequestType(createOperation.httpOperation)) ? model : undefined),
         getModel: model,
-        nameProperty: resourcePath.nameProperty ?? getProperty(model, "name"),
+        nameProperty: resourcePath.nameProperty ?? nameParameter ?? getProperty(model, "name"),
         hasPathLifecycle: resourcePath.resolved ? hasLifecycleOperations(resourcePath.resolved) : undefined,
       };
       (provider.resourcesByType[fullyQualifiedType] ??= []).push(definition);
@@ -435,6 +452,34 @@ function registerCustomAndEnvelopeResources(
         nameProperty: getProperty(model, "name"),
       }];
     }
+  }
+}
+
+/**
+ * Add a definition for every fixed instance name (e.g. "sites/{name}/config/appsettings"), so types that mix
+ * singletons and PUT actions on their parent keep one body per name. Types that also accept a caller-supplied name are
+ * already described by their parameterized definition.
+ */
+function registerConstantNameRoutes(registry: ProviderRegistry, httpIndex: HttpResourceIndex): void {
+  for (const route of httpIndex.constantNameRoutes) {
+    const { namespace, typeSegments, constantName, readableScopes, writableScopes, putModel, getModel } = route;
+    const apiVersion = registry.versionFor(route.operation.operation.namespace);
+    const fullyQualifiedType = resourceTypeKey(namespace, typeSegments);
+    if (!apiVersion || httpIndex.httpPutRoutes.some((put) => resourceTypeKey(put.namespace, put.typeSegments) === fullyQualifiedType)) {
+      continue;
+    }
+
+    const provider = registry.getOrCreate(namespace, apiVersion);
+    const definitions = (provider.resourcesByType[fullyQualifiedType] ??= []);
+    if (definitions.some(({ descriptor }) => !descriptor.constantName || descriptor.constantName.toLowerCase() === constantName.toLowerCase())) {
+      continue;
+    }
+
+    definitions.push({
+      descriptor: { namespace, typeSegments, apiVersion, readableScopes, writableScopes, constantName },
+      putModel,
+      getModel,
+    });
   }
 }
 
