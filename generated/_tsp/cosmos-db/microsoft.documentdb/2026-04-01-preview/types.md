@@ -378,7 +378,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^.*$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [NetworkSecurityPerimeterConfigurationProperties](#networksecurityperimeterconfigurationproperties): Network security configuration properties.
+* **properties**: [NetworkSecurityPerimeterConfigurationProperties](#networksecurityperimeterconfigurationproperties) (ReadOnly): Network security configuration properties.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/databaseAccounts/networkSecurityPerimeterConfigurations' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -411,7 +411,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [PrivateLinkResourceProperties](#privatelinkresourceproperties): Resource properties.
+* **properties**: [PrivateLinkResourceProperties](#privatelinkresourceproperties) (ReadOnly): Resource properties.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/databaseAccounts/privateLinkResources' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -674,7 +674,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [LocationProperties](#locationproperties): Cosmos DB location metadata
+* **properties**: [LocationProperties](#locationproperties) (ReadOnly): Cosmos DB location metadata
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/locations' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -684,9 +684,9 @@
 ### Properties
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
-* **location**: string: The location of the resource group to which the resource belongs.
+* **location**: string (ReadOnly): The location of the resource group to which the resource belongs.
 * **name**: string (Required, DeployTimeConstant): The resource name
-* **properties**: [RestorableDatabaseAccountProperties](#restorabledatabaseaccountproperties): The properties of a restorable database account.
+* **properties**: [RestorableDatabaseAccountProperties](#restorabledatabaseaccountproperties) (ReadOnly): The properties of a restorable database account.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/locations/restorableDatabaseAccounts' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -697,7 +697,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[a-z0-9]+(-[a-z0-9]+)*"} (Required, DeployTimeConstant): The resource name
-* **properties**: [SoftDeletedDatabaseAccountProperties](#softdeleteddatabaseaccountproperties): The resource-specific properties for this resource.
+* **properties**: [SoftDeletedDatabaseAccountProperties](#softdeleteddatabaseaccountproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -708,7 +708,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[^/\\#?]+$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [SoftDeletedSqlDatabaseProperties](#softdeletedsqldatabaseproperties): The resource-specific properties for this resource.
+* **properties**: [SoftDeletedSqlDatabaseProperties](#softdeletedsqldatabaseproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -719,7 +719,7 @@
 * **apiVersion**: '2026-04-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[^/\\#?]+$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [SoftDeletedSqlContainerProperties](#softdeletedsqlcontainerproperties): The resource-specific properties for this resource.
+* **properties**: [SoftDeletedSqlContainerProperties](#softdeletedsqlcontainerproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DocumentDB/locations/softDeletedDatabaseAccounts/softDeletedSqlDatabases/softDeletedSqlContainers' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -1144,12 +1144,10 @@ usage for this key.
 ### ContinuousModeBackupPolicy
 #### Properties
 * **continuousModeProperties**: [ContinuousModeProperties](#continuousmodeproperties): Configuration values for continuous mode backup
-* **migrationState**: [BackupPolicyMigrationState](#backuppolicymigrationstate): The object representing the state of the migration between the backup policies.
 * **type**: 'Continuous' (Required): Describes the mode of backups.
 
 ### PeriodicModeBackupPolicy
 #### Properties
-* **migrationState**: [BackupPolicyMigrationState](#backuppolicymigrationstate): The object representing the state of the migration between the backup policies.
 * **periodicModeProperties**: [PeriodicModeProperties](#periodicmodeproperties): Configuration values for periodic mode backup
 * **type**: 'Periodic' (Required): Describes the mode of backups.
 
@@ -1478,7 +1476,7 @@ usage for this key.
 ## CopyJobGetResults
 ### Properties
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
-* **name**: string {pattern: "^[a-zA-Z0-9]+(-[a-zA-Z0-9]+)*$"} (Required, ReadOnly): Name of the Copy Job
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [CopyJobProperties](#copyjobproperties) (Required): The properties of a Copy Job
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
@@ -1767,7 +1765,7 @@ usage for this key.
 ## DataTransferJobGetResults
 ### Properties
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
-* **name**: string {pattern: "^[a-zA-Z0-9]+(-[a-zA-Z0-9]+)*$"} (Required, ReadOnly): Name of the Data Transfer Job
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [DataTransferJobProperties](#datatransferjobproperties): The properties of a DataTransfer Job
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
@@ -2254,7 +2252,7 @@ usage for this key.
 ## PrivateEndpointConnection
 ### Properties
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
-* **name**: string (Required, ReadOnly): The name of the private endpoint connection.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [PrivateEndpointConnectionProperties](#privateendpointconnectionproperties): Resource properties.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
@@ -2410,42 +2408,26 @@ usage for this key.
 
 ### DataTransferServiceResourceCreateUpdatePropertiesOrDataTransferServiceResourceProperties
 #### Properties
-* **creationTime**: string (ReadOnly): Time of the last state change (ISO-8601 format).
-* **instanceCount**: int {minValue: 0}: Instance count for the service.
-* **instanceSize**: 'Cosmos.D16s' | 'Cosmos.D4s' | 'Cosmos.D8s' | string: Instance type for the service.
 * **locations**: [DataTransferRegionalServiceResource](#datatransferregionalserviceresource)[] (ReadOnly): An array that contains all of the locations for the service.
 * **serviceType**: 'DataTransfer' (Required): ServiceType for the service.
-* **status**: 'Creating' | 'Deleting' | 'Error' | 'Running' | 'Stopped' | 'Updating' | string (ReadOnly): Describes the status of a service.
 
 ### GraphAPIComputeServiceResourceCreateUpdatePropertiesOrGraphAPIComputeServiceResourceProperties
 #### Properties
-* **creationTime**: string (ReadOnly): Time of the last state change (ISO-8601 format).
 * **graphApiComputeEndpoint**: string (ReadOnly): GraphAPICompute endpoint for the service.
-* **instanceCount**: int {minValue: 0}: Instance count for the service.
-* **instanceSize**: 'Cosmos.D16s' | 'Cosmos.D4s' | 'Cosmos.D8s' | string: Instance type for the service.
 * **locations**: [GraphAPIComputeRegionalServiceResource](#graphapicomputeregionalserviceresource)[] (ReadOnly): An array that contains all of the locations for the service.
 * **serviceType**: 'GraphAPICompute' (Required): ServiceType for the service.
-* **status**: 'Creating' | 'Deleting' | 'Error' | 'Running' | 'Stopped' | 'Updating' | string (ReadOnly): Describes the status of a service.
 
 ### MaterializedViewsBuilderServiceResourceCreateUpdatePropertiesOrMaterializedViewsBuilderServiceResourceProperties
 #### Properties
-* **creationTime**: string (ReadOnly): Time of the last state change (ISO-8601 format).
-* **instanceCount**: int {minValue: 0}: Instance count for the service.
-* **instanceSize**: 'Cosmos.D16s' | 'Cosmos.D4s' | 'Cosmos.D8s' | string: Instance type for the service.
 * **locations**: [MaterializedViewsBuilderRegionalServiceResource](#materializedviewsbuilderregionalserviceresource)[] (ReadOnly): An array that contains all of the locations for the service.
 * **serviceType**: 'MaterializedViewsBuilder' (Required): ServiceType for the service.
-* **status**: 'Creating' | 'Deleting' | 'Error' | 'Running' | 'Stopped' | 'Updating' | string (ReadOnly): Describes the status of a service.
 
 ### SqlDedicatedGatewayServiceResourceCreateUpdatePropertiesOrSqlDedicatedGatewayServiceResourceProperties
 #### Properties
-* **creationTime**: string (ReadOnly): Time of the last state change (ISO-8601 format).
 * **dedicatedGatewayType**: 'DistributedQuery' | 'IntegratedCache' | string: DedicatedGatewayType for the service.
-* **instanceCount**: int {minValue: 0}: Instance count for the service.
-* **instanceSize**: 'Cosmos.D16s' | 'Cosmos.D4s' | 'Cosmos.D8s' | string: Instance type for the service.
 * **locations**: [SqlDedicatedGatewayRegionalServiceResource](#sqldedicatedgatewayregionalserviceresource)[] (ReadOnly): An array that contains all of the locations for the service.
 * **serviceType**: 'SqlDedicatedGateway' (Required): ServiceType for the service.
 * **sqlDedicatedGatewayEndpoint**: string (ReadOnly): SqlDedicatedGateway endpoint for the service.
-* **status**: 'Creating' | 'Deleting' | 'Error' | 'Running' | 'Stopped' | 'Updating' | string (ReadOnly): Describes the status of a service.
 
 
 ## SoftDeleteConfiguration
@@ -2688,7 +2670,7 @@ usage for this key.
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
 * **identity**: [ManagedServiceIdentity](#managedserviceidentity): Identity for the resource.
 * **location**: string: The location of the resource group to which the resource belongs.
-* **name**: string (Required, ReadOnly)
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [ThroughputSettingsGetProperties](#throughputsettingsgetproperties): The properties of an Azure Cosmos DB resource throughput
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **tags**: [Record](#record): Tags are a list of key-value pairs that describe the resource. These tags can be used in viewing and grouping this resource (across resource groups). A maximum of 15 tags can be provided for a resource. Each tag must have a key no greater than 128 characters and value no greater than 256 characters. For example, the default experience for a template type is set with "defaultExperience": "Cassandra". Current "defaultExperience" values also include "Table", "Graph", "DocumentDB", and "MongoDB".

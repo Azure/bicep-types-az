@@ -166,3 +166,4 @@ For Legacy EA - /billingAccounts/{billingAccountName}/enrollmentAccounts/{enroll
 * **blockSubscriptionsLeavingTenant**: bool: Blocks the leaving of subscriptions from user's tenant.
 * **exemptedPrincipals**: (string {minLength: 36, maxLength: 36, pattern: "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"})[]: List of user objectIds that are exempted from the set subscription tenant policies for the user's tenant.
 * **policyId**: string (ReadOnly): Policy Id.
+

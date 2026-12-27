@@ -7,7 +7,7 @@
 * **apiVersion**: '2024-04-01' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {pattern: "^[0-9a-zA-Z_\-. ]+$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [FileWorkspaceDetailsProperties](#fileworkspacedetailsproperties): Properties of the resource
+* **properties**: [FileWorkspaceDetailsProperties](#fileworkspacedetailsproperties) (ReadOnly): Properties of the resource
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Support/fileWorkspaces' (ReadOnly, DeployTimeConstant): The resource type
 
@@ -240,3 +240,4 @@
 ### Properties
 * **chunkIndex**: int: Index of the uploaded chunk (Index starts at 0)
 * **content**: string: File Content in base64 encoded format
+

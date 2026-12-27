@@ -1465,10 +1465,10 @@
       },
       "name": {
         "type": {
-          "$ref": "#/0"
+          "$ref": "#/2"
         },
-        "flags": 3,
-        "description": "Name of the tier."
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {

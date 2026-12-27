@@ -1272,8 +1272,8 @@
         "type": {
           "$ref": "#/0"
         },
-        "flags": 3,
-        "description": "The name of the private endpoint connection associated with the Azure resource."
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {
@@ -1317,10 +1317,10 @@
       },
       "name": {
         "type": {
-          "$ref": "#/35"
+          "$ref": "#/0"
         },
-        "flags": 3,
-        "description": "The name of the shared private link resource."
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {

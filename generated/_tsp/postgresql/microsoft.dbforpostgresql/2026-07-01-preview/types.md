@@ -44,7 +44,7 @@
 * **apiVersion**: '2026-07-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: string {minLength: 1, maxLength: 128, pattern: "^[-\w\._]+$"} (Required, DeployTimeConstant): The resource name
-* **properties**: [BackupAutomaticAndOnDemandProperties](#backupautomaticandondemandproperties): Properties of a backup.
+* **properties**: [BackupAutomaticAndOnDemandProperties](#backupautomaticandondemandproperties) (ReadOnly): Properties of a backup.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.DBforPostgreSQL/flexibleServers/backups' (ReadOnly, DeployTimeConstant): The resource type
 

@@ -3713,7 +3713,7 @@
         "type": {
           "$ref": "#/327"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Properties of a backup."
       }
     }

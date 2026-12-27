@@ -1384,10 +1384,10 @@
       },
       "name": {
         "type": {
-          "$ref": "#/83"
+          "$ref": "#/2"
         },
-        "flags": 3,
-        "description": "The name of the Occurrence"
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {

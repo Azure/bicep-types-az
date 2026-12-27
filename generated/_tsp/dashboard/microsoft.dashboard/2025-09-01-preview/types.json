@@ -740,8 +740,8 @@
         "type": {
           "$ref": "#/0"
         },
-        "flags": 3,
-        "description": "The private endpoint connection name of Azure Managed Grafana."
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {
