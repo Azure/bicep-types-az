@@ -1,0 +1,4394 @@
+[
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/privateEndpointConnections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/privateEndpointConnections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/9"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/14"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/5"
+      },
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/10"
+      },
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnectionProperties",
+    "properties": {
+      "groupIds": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 2,
+        "description": "The group ids for the private endpoint resource."
+      },
+      "privateEndpoint": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The private endpoint resource."
+      },
+      "privateLinkServiceConnectionState": {
+        "type": {
+          "$ref": "#/18"
+        },
+        "flags": 1,
+        "description": "A collection of information about the state of the connection between service consumer and provider."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/27"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the private endpoint connection resource."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpoint",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The resource identifier of the private endpoint"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkServiceConnectionState",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 0,
+        "description": "Indicates whether the connection has been Approved/Rejected/Removed by the owner of the service."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The reason for approval/rejection of the connection."
+      },
+      "actionsRequired": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "A message indicating if changes on the service provider require any updates on the consumer."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Approved"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rejected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      },
+      {
+        "$ref": "#/25"
+      },
+      {
+        "$ref": "#/26"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/privateEndpointConnections@2025-12-01-preview",
+    "body": {
+      "$ref": "#/3"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-z0-9][-a-z0-9]*(?<!-)$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/locations/capabilitySets"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/locations/capabilitySets",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/33"
+        },
+        "flags": 2,
+        "description": "The properties of a location capability set."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CapabilityPropertiesV2",
+    "properties": {
+      "supportedGeoBackupRegions": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 2,
+        "description": "supported geo backup regions"
+      },
+      "supportedFlexibleServerEditions": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 2,
+        "description": "A list of supported flexible server editions."
+      },
+      "supportedServerVersions": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 2,
+        "description": "A list of supported server versions."
+      },
+      "supportedFeatures": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "A list of supported features."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerEditionCapabilityV2",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Server edition name"
+      },
+      "defaultSku": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Default Sku name"
+      },
+      "defaultStorageSize": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Default storage size"
+      },
+      "supportedStorageEditions": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 2,
+        "description": "A list of supported storage editions"
+      },
+      "supportedSkus": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 2,
+        "description": "A list of supported Skus"
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "StorageEditionCapability",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "storage edition name"
+      },
+      "minStorageSize": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "The minimal supported storage size."
+      },
+      "maxStorageSize": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "The maximum supported storage size."
+      },
+      "minBackupRetentionDays": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Minimal backup retention days"
+      },
+      "maxBackupRetentionDays": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Maximum backup retention days"
+      },
+      "minBackupIntervalHours": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Minimal backup interval hours"
+      },
+      "maxBackupIntervalHours": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Maximum backup interval hours"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SkuCapabilityV2",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "vCore name"
+      },
+      "vCores": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "supported vCores"
+      },
+      "supportedIops": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "supported IOPS"
+      },
+      "supportedMemoryPerVCoreMB": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "supported memory per vCore in MB"
+      },
+      "supportedZones": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 2,
+        "description": "Supported zones"
+      },
+      "supportedHAMode": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 2,
+        "description": "Supported high availability mode"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/39"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/35"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerVersionCapabilityV2",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "server version"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/44"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FeatureProperty",
+    "properties": {
+      "featureName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "feature name"
+      },
+      "featureValue": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "feature value"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/46"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/locations/capabilitySets@2025-12-01-preview",
+    "body": {
+      "$ref": "#/32"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ActiveDirectory"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/49"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/administrators"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/administrators",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "The properties of an administrator."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AdministratorProperties",
+    "properties": {
+      "administratorType": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 0,
+        "description": "Type of the sever administrator."
+      },
+      "login": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Login name of the server administrator."
+      },
+      "sid": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "SID (object ID) of the server administrator."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Tenant ID of the administrator."
+      },
+      "identityResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The resource id of the identity used for AAD Authentication."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ActiveDirectory"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/55"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/administrators@2025-12-01-preview",
+    "body": {
+      "$ref": "#/53"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 63,
+    "pattern": "^[a-z0-9][-a-z0-9]*(?<!-)$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "Properties of the server."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "The cmk identity for the server."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "The SKU (pricing tier) of the server."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerProperties",
+    "properties": {
+      "administratorLogin": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The administrator's login name of a server. Can only be specified when the server is being created (and is required for creation)."
+      },
+      "administratorLoginPassword": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 4,
+        "description": "The password of the administrator login (required for server creation)."
+      },
+      "version": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 0,
+        "description": "Major version of MySQL. 8.0.21 stands for MySQL 8.0, 5.7.44 stands for MySQL 5.7"
+      },
+      "fullVersion": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Major version and actual engine version"
+      },
+      "availabilityZone": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "availability Zone information of the server."
+      },
+      "createMode": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 4,
+        "description": "The mode to create a new MySQL server."
+      },
+      "sourceServerResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The source MySQL server id."
+      },
+      "restorePointInTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 4,
+        "description": "Restore point creation time (ISO8601 format), specifying the time to restore from."
+      },
+      "replicationRole": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "The replication role."
+      },
+      "replicaCapacity": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 2,
+        "description": "The maximum number of replicas that a primary server can have."
+      },
+      "dataEncryption": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "The Data Encryption for CMK."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "The state of a server."
+      },
+      "fullyQualifiedDomainName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The fully qualified domain name of a server."
+      },
+      "databasePort": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "The server database port. Can only be specified when the server is being created."
+      },
+      "storage": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 0,
+        "description": "Storage related properties of a server."
+      },
+      "backup": {
+        "type": {
+          "$ref": "#/105"
+        },
+        "flags": 0,
+        "description": "Backup related properties of a server."
+      },
+      "highAvailability": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 0,
+        "description": "High availability related properties of a server."
+      },
+      "network": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Network related properties of a server."
+      },
+      "privateEndpointConnections": {
+        "type": {
+          "$ref": "#/128"
+        },
+        "flags": 2,
+        "description": "PrivateEndpointConnections related properties of a server."
+      },
+      "maintenancePolicy": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Maintenance policy of a server."
+      },
+      "maintenanceWindow": {
+        "type": {
+          "$ref": "#/133"
+        },
+        "flags": 0,
+        "description": "Maintenance window of a server. Known issue: cannot be set during server creation or updated with other properties during server update; must be updated separately."
+      },
+      "importSourceProperties": {
+        "type": {
+          "$ref": "#/138"
+        },
+        "flags": 0,
+        "description": "Source properties for import from storage."
+      },
+      "lowerCaseTableNames": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "The mysql parameter lower_case_table_names. Can only be specified when the server is being created. Allowed values 1 or 2."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "5.7"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "8.0.21"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "8.4"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PointInTimeRestore"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Replica"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GeoRestore"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Rename"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Source"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Replica"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DataEncryption",
+    "properties": {
+      "primaryUserAssignedIdentityId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Primary user identity resource id"
+      },
+      "primaryKeyURI": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Primary key uri"
+      },
+      "geoBackupUserAssignedIdentityId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Geo backup user identity resource id as identity can't cross region, need identity in same region as geo backup"
+      },
+      "geoBackupKeyURI": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Geo backup key uri as key vault can't cross region, need cmk in same region as geo backup"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "The key type, AzureKeyVault for enable cmk, SystemManaged for disable cmk."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureKeyVault"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemManaged"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Ready"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Dropping"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Starting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Stopping"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Stopped"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/84"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      },
+      {
+        "$ref": "#/87"
+      },
+      {
+        "$ref": "#/88"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Storage",
+    "properties": {
+      "storageSizeGB": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Max storage size allowed for a server."
+      },
+      "iops": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Storage IOPS for a server."
+      },
+      "autoGrow": {
+        "type": {
+          "$ref": "#/95"
+        },
+        "flags": 0,
+        "description": "Enable Storage Auto Grow or not."
+      },
+      "logOnDisk": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 0,
+        "description": "Enable Log On Disk or not."
+      },
+      "storageSku": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The sku name of the server storage."
+      },
+      "autoIoScaling": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 0,
+        "description": "Enable IO Auto Scaling or not."
+      },
+      "storageRedundancy": {
+        "type": {
+          "$ref": "#/104"
+        },
+        "flags": 0,
+        "description": "The redundant type of the server storage. The parameter is used for server creation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/96"
+      },
+      {
+        "$ref": "#/97"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/99"
+      },
+      {
+        "$ref": "#/100"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LocalRedundancy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ZoneRedundancy"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/103"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Backup",
+    "properties": {
+      "backupRetentionDays": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Backup retention days for the server."
+      },
+      "backupIntervalHours": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Backup interval hours for the server."
+      },
+      "geoRedundantBackup": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "Whether or not geo redundant backup is enabled."
+      },
+      "earliestRestoreDate": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Earliest restore point creation time (ISO8601 format)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HighAvailability",
+    "properties": {
+      "mode": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 0,
+        "description": "High availability mode for a server."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 2,
+        "description": "The state of server high availability."
+      },
+      "standbyAvailabilityZone": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Availability zone of the standby server."
+      },
+      "replicationMode": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 0,
+        "description": "HA Replication mode for a server."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ZoneRedundant"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SameZone"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotEnabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CreatingStandby"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FailingOver"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RemovingStandby"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/114"
+      },
+      {
+        "$ref": "#/115"
+      },
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BinaryLog"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RedoLog"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Network",
+    "properties": {
+      "publicNetworkAccess": {
+        "type": {
+          "$ref": "#/126"
+        },
+        "flags": 0,
+        "description": "Whether or not public network access is allowed for this server. Value is 'Disabled' when server has VNet integration."
+      },
+      "delegatedSubnetResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Delegated subnet resource id used to setup vnet for a server."
+      },
+      "privateDnsZoneResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Private DNS zone resource id."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateEndpointConnection",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/127"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MaintenancePolicy",
+    "properties": {
+      "patchStrategy": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 0,
+        "description": "The patch strategy of this server"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Regular"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "VirtualCanary"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/130"
+      },
+      {
+        "$ref": "#/131"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MaintenanceWindow",
+    "properties": {
+      "customWindow": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "indicates whether custom window is enabled or disabled"
+      },
+      "startHour": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "start hour for maintenance window"
+      },
+      "startMinute": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "start minute for maintenance window"
+      },
+      "dayOfWeek": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "day of week for maintenance window"
+      },
+      "batchOfMaintenance": {
+        "type": {
+          "$ref": "#/137"
+        },
+        "flags": 0,
+        "description": "The batch of maintenance when enabled the custom managed maintenance window of a server."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Batch1"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Batch2"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/134"
+      },
+      {
+        "$ref": "#/135"
+      },
+      {
+        "$ref": "#/136"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ImportSourceProperties",
+    "properties": {
+      "storageType": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 0,
+        "description": "Storage type of import source."
+      },
+      "storageUrl": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Uri of the import source storage."
+      },
+      "sasToken": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 4,
+        "description": "Sas token for accessing source storage. Read and list permissions are required for sas token."
+      },
+      "dataDirPath": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Relative path of data directory in storage."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureBlob"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MySQLServerIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "ObjectId from the KeyVault"
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "TenantId from the KeyVault"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/143"
+        },
+        "flags": 0,
+        "description": "Type of managed service identity."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/144"
+        },
+        "flags": 0,
+        "description": "Metadata of user assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/142"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/145"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Principal Id of user assigned identity"
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Client Id of user assigned identity"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MySQLServerSku",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The name of the sku, e.g. Standard_D32s_v3."
+      },
+      "tier": {
+        "type": {
+          "$ref": "#/150"
+        },
+        "flags": 1,
+        "description": "The tier of the particular SKU, e.g. GeneralPurpose."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Burstable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GeneralPurpose"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MemoryOptimized"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/147"
+      },
+      {
+        "$ref": "#/148"
+      },
+      {
+        "$ref": "#/149"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers@2025-12-01-preview",
+    "body": {
+      "$ref": "#/61"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/152"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/advancedThreatProtectionSettings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/advancedThreatProtectionSettings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/153"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/154"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AdvancedThreatProtectionProperties",
+    "properties": {
+      "creationTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Specifies the UTC creation time of the policy."
+      },
+      "state": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "Specifies the state of the Advanced Threat Protection, whether it is enabled or disabled or a state has not been applied yet on the specific database or server."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/165"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the Threat Protection."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/158"
+      },
+      {
+        "$ref": "#/159"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/161"
+      },
+      {
+        "$ref": "#/162"
+      },
+      {
+        "$ref": "#/163"
+      },
+      {
+        "$ref": "#/164"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/advancedThreatProtectionSettings@2025-12-01-preview",
+    "body": {
+      "$ref": "#/156"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/configurations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/configurations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/168"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 0,
+        "description": "The properties of a configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationProperties",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Value of the configuration."
+      },
+      "currentValue": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Current value of the configuration."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Description of the configuration."
+      },
+      "documentationLink": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The link used to get the document from community or Azure site."
+      },
+      "defaultValue": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Default value of the configuration."
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Data type of the configuration."
+      },
+      "allowedValues": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Allowed values of the configuration."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/173"
+        },
+        "flags": 0,
+        "description": "Source of the configuration."
+      },
+      "isReadOnly": {
+        "type": {
+          "$ref": "#/176"
+        },
+        "flags": 2,
+        "description": "If is the configuration read only."
+      },
+      "isConfigPendingRestart": {
+        "type": {
+          "$ref": "#/179"
+        },
+        "flags": 2,
+        "description": "If is the configuration pending restart or not."
+      },
+      "isDynamicConfig": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 2,
+        "description": "If is the configuration dynamic."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "system-default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "user-override"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/171"
+      },
+      {
+        "$ref": "#/172"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "True"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "False"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/174"
+      },
+      {
+        "$ref": "#/175"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "True"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "False"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/177"
+      },
+      {
+        "$ref": "#/178"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "True"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "False"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/configurations@2025-12-01-preview",
+    "body": {
+      "$ref": "#/169"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/databases"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/databases",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/184"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/187"
+        },
+        "flags": 0,
+        "description": "The properties of a database."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DatabaseProperties",
+    "properties": {
+      "charset": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The charset of the database."
+      },
+      "collation": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The collation of the database."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/databases@2025-12-01-preview",
+    "body": {
+      "$ref": "#/186"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9][-_a-zA-Z0-9]{0,79}(?<!-)$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/firewallRules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/firewallRules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/189"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/190"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/191"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 1,
+        "description": "The properties of a firewall rule."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FirewallRuleProperties",
+    "properties": {
+      "startIpAddress": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 1,
+        "description": "The start IP address of the server firewall rule. Must be IPv4 format."
+      },
+      "endIpAddress": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 1,
+        "description": "The end IP address of the server firewall rule. Must be IPv4 format."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/firewallRules@2025-12-01-preview",
+    "body": {
+      "$ref": "#/192"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9-_]*$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/maintenances"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/maintenances",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/196"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/198"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/200"
+        },
+        "flags": 2,
+        "description": "The properties of a maintenance"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MaintenanceProperties",
+    "properties": {
+      "maintenanceType": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 2,
+        "description": "A string defines maintenance type."
+      },
+      "maintenanceState": {
+        "type": {
+          "$ref": "#/212"
+        },
+        "flags": 2,
+        "description": "A string describes the maintenance status"
+      },
+      "maintenanceStartTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The start time for a maintenance."
+      },
+      "maintenanceEndTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The end time for a maintenance."
+      },
+      "maintenanceExecutionStartTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The start time for a maintenance execution."
+      },
+      "maintenanceExecutionEndTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The end time for a maintenance execution."
+      },
+      "maintenanceAvailableScheduleMinTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The min time the maintenance can be rescheduled."
+      },
+      "maintenanceAvailableScheduleMaxTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The max time the maintenance can be rescheduled."
+      },
+      "maintenanceTitle": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The maintenance title."
+      },
+      "maintenanceDescription": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The maintenance description."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 2,
+        "description": "Provisioning state of the Maintenance."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "RoutineMaintenance"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MinorVersionUpgrade"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SecurityPatches"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "HotFixes"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/204"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ReScheduled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InPreparation"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Processing"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Completed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/206"
+      },
+      {
+        "$ref": "#/207"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      },
+      {
+        "$ref": "#/210"
+      },
+      {
+        "$ref": "#/211"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/213"
+      },
+      {
+        "$ref": "#/214"
+      },
+      {
+        "$ref": "#/215"
+      },
+      {
+        "$ref": "#/216"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/maintenances@2025-12-01-preview",
+    "body": {
+      "$ref": "#/199"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[-\\w\\._]+$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/backups"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/backups",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/220"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/223"
+        },
+        "flags": 2,
+        "description": "The properties of a server backup."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerBackupProperties",
+    "properties": {
+      "backupType": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup type."
+      },
+      "completedTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup completed time (ISO8601 format)."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup source"
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/backups@2025-12-01-preview",
+    "body": {
+      "$ref": "#/222"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/backupsV2"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/backupsV2",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/219"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/225"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/226"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/228"
+        },
+        "flags": 0,
+        "description": "The properties of a server backup."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerBackupPropertiesV2",
+    "properties": {
+      "backupNameV2": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup name"
+      },
+      "backupType": {
+        "type": {
+          "$ref": "#/230"
+        },
+        "flags": 0
+      },
+      "completedTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup completed time (ISO8601 format)."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Backup source"
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/236"
+        },
+        "flags": 2,
+        "description": "The provisioning state of backup resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FULL"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/229"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/231"
+      },
+      {
+        "$ref": "#/232"
+      },
+      {
+        "$ref": "#/233"
+      },
+      {
+        "$ref": "#/234"
+      },
+      {
+        "$ref": "#/235"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/backupsV2@2025-12-01-preview",
+    "body": {
+      "$ref": "#/227"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/privateLinkResources"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/privateLinkResources",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/239"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/241"
+        },
+        "flags": 2,
+        "description": "Resource properties."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrivateLinkResourceProperties",
+    "properties": {
+      "groupId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The private link resource group id."
+      },
+      "requiredMembers": {
+        "type": {
+          "$ref": "#/242"
+        },
+        "flags": 2,
+        "description": "The private link resource required member names."
+      },
+      "requiredZoneNames": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 0,
+        "description": "The private link resource private link DNS zone name."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/privateLinkResources@2025-12-01-preview",
+    "body": {
+      "$ref": "#/240"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Default"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/245"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.DBforMySQL/flexibleServers/fabricMirroringSettings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-12-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/fabricMirroringSettings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/246"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/247"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/248"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/250"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FabricMirroringSettingsProperties",
+    "properties": {
+      "state": {
+        "type": {
+          "$ref": "#/253"
+        },
+        "flags": 0,
+        "description": "State of Fabric Mirroring (Enabled or Disabled)."
+      },
+      "identityResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource ID of the user-assigned managed identity used for Fabric Mirroring. Required when state is Enabled."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/259"
+        },
+        "flags": 2,
+        "description": "Provisioning state of Fabric Mirroring."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/251"
+      },
+      {
+        "$ref": "#/252"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/254"
+      },
+      {
+        "$ref": "#/255"
+      },
+      {
+        "$ref": "#/256"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/257"
+      },
+      {
+        "$ref": "#/258"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.DBforMySQL/flexibleServers/fabricMirroringSettings@2025-12-01-preview",
+    "body": {
+      "$ref": "#/249"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "failover",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/261"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HighAvailabilityValidationEstimation",
+    "properties": {
+      "estimatedDowntime": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Estimated seconds of downtime for the deployment."
+      },
+      "scheduledStandbyAvailabilityZone": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Scheduled Availability zone of the standby server."
+      },
+      "expectedStandbyAvailabilityZone": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Expected Availability zone of the standby server."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validateEstimateHighAvailability",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/263"
+    },
+    "input": {
+      "$ref": "#/263"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerRestartParameter",
+    "properties": {
+      "restartWithFailover": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 0,
+        "description": "Whether or not failover to standby server when restarting a server with high availability enabled."
+      },
+      "maxFailoverSeconds": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "The maximum allowed failover time in seconds."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/266"
+      },
+      {
+        "$ref": "#/267"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "restart",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/261"
+    },
+    "input": {
+      "$ref": "#/265"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "start",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/261"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "stop",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/261"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerGtidSetParameter",
+    "properties": {
+      "gtidSet": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The Gtid set of server."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "resetGtid",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/261"
+    },
+    "input": {
+      "$ref": "#/272"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ServerDetachVNetParameter",
+    "properties": {
+      "publicNetworkAccess": {
+        "type": {
+          "$ref": "#/277"
+        },
+        "flags": 0,
+        "description": "Whether or not public network access is allowed for this server. Value is 'Disabled' when server has VNet integration."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/275"
+      },
+      {
+        "$ref": "#/276"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Server",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "Properties of the server."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/141"
+        },
+        "flags": 0,
+        "description": "The cmk identity for the server."
+      },
+      "sku": {
+        "type": {
+          "$ref": "#/146"
+        },
+        "flags": 0,
+        "description": "The SKU (pricing tier) of the server."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "detachVNet",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/278"
+    },
+    "input": {
+      "$ref": "#/274"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupAndExportRequest",
+    "properties": {
+      "backupSettings": {
+        "type": {
+          "$ref": "#/281"
+        },
+        "flags": 1,
+        "description": "Backup Settings"
+      },
+      "targetDetails": {
+        "type": {
+          "$ref": "#/286"
+        },
+        "flags": 1,
+        "description": "Backup Target Store Details"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupSettings",
+    "properties": {
+      "backupName": {
+        "type": {
+          "$ref": "#/282"
+        },
+        "flags": 1,
+        "description": "The name of the backup."
+      },
+      "backupFormat": {
+        "type": {
+          "$ref": "#/285"
+        },
+        "flags": 0,
+        "description": "Backup Format for the current backup. (CollatedFormat is INTERNAL – DO NOT USE)"
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "pattern": "(^[a-z0-9]$)|(^[a-z0-9][a-z0-9-]*[a-z0-9]$)"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CollatedFormat"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Raw"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/283"
+      },
+      {
+        "$ref": "#/284"
+      }
+    ]
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "BackupStoreDetails",
+    "discriminator": "objectType",
+    "baseProperties": {},
+    "elements": {
+      "FullBackupStoreDetails": {
+        "$ref": "#/287"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "FullBackupStoreDetails",
+    "properties": {
+      "sasUriList": {
+        "type": {
+          "$ref": "#/288"
+        },
+        "flags": 1,
+        "description": "SASUriList of storage containers where backup data is to be streamed/copied."
+      },
+      "objectType": {
+        "type": {
+          "$ref": "#/290"
+        },
+        "flags": 1,
+        "description": "Type of the specific object - used for deserializing"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FullBackupStoreDetails"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FullBackupStoreDetails"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupAndExportResponse",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 3,
+        "description": "The name of the backup and export response."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/292"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "error": {
+        "type": {
+          "$ref": "#/293"
+        },
+        "flags": 0,
+        "description": "The error object."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/303"
+        },
+        "flags": 0,
+        "description": "The operation status"
+      },
+      "startTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Start time"
+      },
+      "endTime": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "End time"
+      },
+      "percentComplete": {
+        "type": {
+          "$ref": "#/304"
+        },
+        "flags": 0,
+        "description": "Operation progress (0-100)."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "BackupAndExportResponseProperties",
+    "properties": {
+      "datasourceSizeInBytes": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Size of datasource in bytes"
+      },
+      "dataTransferredInBytes": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Data transferred in bytes"
+      },
+      "backupMetadata": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Metadata related to backup to be stored for restoring resource in key-value pairs."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ErrorDetail",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The error code."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The error message."
+      },
+      "target": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The error target."
+      },
+      "details": {
+        "type": {
+          "$ref": "#/294"
+        },
+        "flags": 2,
+        "description": "The error details."
+      },
+      "additionalInfo": {
+        "type": {
+          "$ref": "#/296"
+        },
+        "flags": 2,
+        "description": "The error additional info."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/293"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ErrorAdditionalInfo",
+    "properties": {
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The additional info type."
+      },
+      "info": {
+        "type": {
+          "$ref": "#/261"
+        },
+        "flags": 2,
+        "description": "The additional info."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/295"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Pending"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "InProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "CancelInProgress"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/297"
+      },
+      {
+        "$ref": "#/298"
+      },
+      {
+        "$ref": "#/299"
+      },
+      {
+        "$ref": "#/300"
+      },
+      {
+        "$ref": "#/301"
+      },
+      {
+        "$ref": "#/302"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "backupAndExport",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/291"
+    },
+    "input": {
+      "$ref": "#/280"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValidateBackupResponse",
+    "properties": {
+      "properties": {
+        "type": {
+          "$ref": "#/307"
+        },
+        "flags": 0,
+        "description": "The response properties of a pre backup operation."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ValidateBackupResponseProperties",
+    "properties": {
+      "numberOfContainers": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 0,
+        "description": "Estimated no of storage containers required for resource data to be backed up."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "validateBackup",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/306"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "cutoverMigration",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/278"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationListForBatchUpdate",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/313"
+        },
+        "flags": 0,
+        "description": "The list of server configurations."
+      },
+      "resetAllToDefault": {
+        "type": {
+          "$ref": "#/316"
+        },
+        "flags": 0,
+        "description": "Whether to reset all server parameters to default."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationForBatchUpdate",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Name of the configuration."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/312"
+        },
+        "flags": 0,
+        "description": "The properties can be updated for a configuration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationForBatchUpdateProperties",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Value of the configuration."
+      },
+      "source": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Source of the configuration."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/311"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "True"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "False"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/314"
+      },
+      {
+        "$ref": "#/315"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConfigurationListResult",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/319"
+        },
+        "flags": 0,
+        "description": "The Configuration items on this page"
+      },
+      "nextLink": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The link to the next page of items"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Configuration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/170"
+        },
+        "flags": 0,
+        "description": "The properties of a configuration."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/318"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "updateConfigurations",
+    "resourceType": "Microsoft.DBforMySQL/flexibleServers",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/317"
+    },
+    "input": {
+      "$ref": "#/310"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VirtualNetworkSubnetUsageParameter",
+    "properties": {
+      "virtualNetworkResourceId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Virtual network resource id."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "VirtualNetworkSubnetUsageResult",
+    "properties": {
+      "location": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The location name."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "The subscription id."
+      },
+      "delegatedSubnetsUsage": {
+        "type": {
+          "$ref": "#/324"
+        },
+        "flags": 2,
+        "description": "A list of delegated subnet usage"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DelegatedSubnetUsage",
+    "properties": {
+      "subnetName": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "name of the subnet"
+      },
+      "usage": {
+        "type": {
+          "$ref": "#/36"
+        },
+        "flags": 2,
+        "description": "Number of used delegated subnets"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/323"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkVirtualNetworkSubnetUsage",
+    "resourceType": "Microsoft.DBforMySQL/locations",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/322"
+    },
+    "input": {
+      "$ref": "#/321"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NameAvailabilityRequest",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 1,
+        "description": "Resource name to verify."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Resource type used for verification."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "NameAvailability",
+    "properties": {
+      "message": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Error Message."
+      },
+      "nameAvailable": {
+        "type": {
+          "$ref": "#/328"
+        },
+        "flags": 0,
+        "description": "Indicates whether the resource name is available."
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Reason for name being unavailable."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNameAvailability",
+    "resourceType": "Microsoft.DBforMySQL/locations",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/327"
+    },
+    "input": {
+      "$ref": "#/326"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "checkNameAvailability",
+    "resourceType": "Microsoft.DBforMySQL",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/327"
+    },
+    "input": {
+      "$ref": "#/326"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GetPrivateDnsZoneSuffixResponse",
+    "properties": {
+      "privateDnsZoneSuffix": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "Represents the private DNS zone suffix."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getPrivateDnsZoneSuffix",
+    "resourceType": "Microsoft.DBforMySQL",
+    "apiVersion": "2025-12-01-preview",
+    "output": {
+      "$ref": "#/331"
+    }
+  }
+]
