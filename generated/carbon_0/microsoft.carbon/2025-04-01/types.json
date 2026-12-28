@@ -48,20 +48,20 @@
       }
     },
     "elements": {
-      "OverallSummaryReport": {
+      "ItemDetailsReport": {
         "$ref": "#/12"
       },
       "MonthlySummaryReport": {
-        "$ref": "#/15"
+        "$ref": "#/31"
       },
-      "TopItemsSummaryReport": {
-        "$ref": "#/18"
+      "OverallSummaryReport": {
+        "$ref": "#/33"
       },
       "TopItemsMonthlySummaryReport": {
-        "$ref": "#/28"
+        "$ref": "#/35"
       },
-      "ItemDetailsReport": {
-        "$ref": "#/37"
+      "TopItemsSummaryReport": {
+        "$ref": "#/44"
       }
     }
   },
@@ -149,242 +149,32 @@
   },
   {
     "$type": "ObjectType",
-    "name": "OverallSummaryReportQueryFilter",
-    "properties": {
-      "reportType": {
-        "type": {
-          "$ref": "#/14"
-        },
-        "flags": 1,
-        "description": "Specifies that the report type is a overall summary report for carbon emissions data."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "OverallSummaryReport"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "OverallSummaryReport"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "MonthlySummaryReportQueryFilter",
-    "properties": {
-      "reportType": {
-        "type": {
-          "$ref": "#/17"
-        },
-        "flags": 1,
-        "description": "Specifies that the report type is a monthly summary report for carbon emissions data."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "MonthlySummaryReport"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "MonthlySummaryReport"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TopItemsSummaryReportQueryFilter",
-    "properties": {
-      "reportType": {
-        "type": {
-          "$ref": "#/27"
-        },
-        "flags": 1,
-        "description": "Specifies that the report type is a top items summary report for carbon emissions data, aggregated by category type."
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/25"
-        },
-        "flags": 1,
-        "description": "Specifies the category type for which to retrieve top-emitting items. See supported values defined in CategoryTypeEnum."
-      },
-      "topItems": {
-        "type": {
-          "$ref": "#/26"
-        },
-        "flags": 1,
-        "description": "The number of top items to return, based on emissions. This value must be between 1 and 10."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsSummaryReport"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/20"
-      },
-      {
-        "$ref": "#/21"
-      },
-      {
-        "$ref": "#/22"
-      },
-      {
-        "$ref": "#/23"
-      },
-      {
-        "$ref": "#/24"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "IntegerType",
-    "minValue": 1,
-    "maxValue": 10
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsSummaryReport"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "TopItemsMonthlySummaryReportQueryFilter",
-    "properties": {
-      "reportType": {
-        "type": {
-          "$ref": "#/36"
-        },
-        "flags": 1,
-        "description": "Specifies that the report type is a top items monthly summary report for carbon emissions data."
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/35"
-        },
-        "flags": 1,
-        "description": "Specifies the category type to retrieve top-emitting items, aggregated by month. See supported types in CategoryTypeEnum."
-      },
-      "topItems": {
-        "type": {
-          "$ref": "#/26"
-        },
-        "flags": 1,
-        "description": "The number of top items to return, based on emissions. Must be between 1 and 10."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsMonthlySummaryReport"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/30"
-      },
-      {
-        "$ref": "#/31"
-      },
-      {
-        "$ref": "#/32"
-      },
-      {
-        "$ref": "#/33"
-      },
-      {
-        "$ref": "#/34"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsMonthlySummaryReport"
-  },
-  {
-    "$type": "ObjectType",
     "name": "ItemDetailsQueryFilter",
     "properties": {
-      "reportType": {
-        "type": {
-          "$ref": "#/56"
-        },
-        "flags": 1,
-        "description": "Specifies that the report type is an item details report for granular carbon emissions data. This is a paginated report."
-      },
       "categoryType": {
         "type": {
-          "$ref": "#/44"
+          "$ref": "#/18"
         },
         "flags": 1,
         "description": "Specifies the category type for detailed emissions data, such as Resource, ResourceGroup, ResourceType, Location, or Subscription. See supported types in CategoryTypeEnum."
       },
       "orderBy": {
         "type": {
-          "$ref": "#/51"
+          "$ref": "#/25"
         },
         "flags": 1,
         "description": "The column name to order the results by. See supported values in OrderByColumnEnum."
       },
       "sortDirection": {
         "type": {
-          "$ref": "#/54"
+          "$ref": "#/28"
         },
         "flags": 1,
         "description": "Direction for sorting results. See supported values in SortDirectionEnum."
       },
       "pageSize": {
         "type": {
-          "$ref": "#/55"
+          "$ref": "#/29"
         },
         "flags": 1,
         "description": "Number of items to return in one request, max value is 5000."
@@ -395,12 +185,15 @@
         },
         "flags": 0,
         "description": "Pagination token for fetching the next page of data. This token is nullable and will be returned in the previous response if additional data pages are available."
+      },
+      "reportType": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 1,
+        "description": "The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ItemDetailsReport"
   },
   {
     "$type": "StringLiteralType",
@@ -426,19 +219,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/39"
+        "$ref": "#/13"
       },
       {
-        "$ref": "#/40"
+        "$ref": "#/14"
       },
       {
-        "$ref": "#/41"
+        "$ref": "#/15"
       },
       {
-        "$ref": "#/42"
+        "$ref": "#/16"
       },
       {
-        "$ref": "#/43"
+        "$ref": "#/17"
       },
       {
         "$ref": "#/2"
@@ -473,22 +266,22 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/45"
+        "$ref": "#/19"
       },
       {
-        "$ref": "#/46"
+        "$ref": "#/20"
       },
       {
-        "$ref": "#/47"
+        "$ref": "#/21"
       },
       {
-        "$ref": "#/48"
+        "$ref": "#/22"
       },
       {
-        "$ref": "#/49"
+        "$ref": "#/23"
       },
       {
-        "$ref": "#/50"
+        "$ref": "#/24"
       },
       {
         "$ref": "#/2"
@@ -507,10 +300,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/52"
+        "$ref": "#/26"
       },
       {
-        "$ref": "#/53"
+        "$ref": "#/27"
       },
       {
         "$ref": "#/2"
@@ -528,11 +321,198 @@
   },
   {
     "$type": "ObjectType",
+    "name": "MonthlySummaryReportQueryFilter",
+    "properties": {
+      "reportType": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 1,
+        "description": "The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MonthlySummaryReport"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "OverallSummaryReportQueryFilter",
+    "properties": {
+      "reportType": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 1,
+        "description": "The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OverallSummaryReport"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TopItemsMonthlySummaryReportQueryFilter",
+    "properties": {
+      "categoryType": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 1,
+        "description": "Specifies the category type to retrieve top-emitting items, aggregated by month. See supported types in CategoryTypeEnum."
+      },
+      "topItems": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The number of top items to return, based on emissions. Must be between 1 and 10."
+      },
+      "reportType": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 1,
+        "description": "The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscription"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/36"
+      },
+      {
+        "$ref": "#/37"
+      },
+      {
+        "$ref": "#/38"
+      },
+      {
+        "$ref": "#/39"
+      },
+      {
+        "$ref": "#/40"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 10
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TopItemsMonthlySummaryReport"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TopItemsSummaryReportQueryFilter",
+    "properties": {
+      "categoryType": {
+        "type": {
+          "$ref": "#/50"
+        },
+        "flags": 1,
+        "description": "Specifies the category type for which to retrieve top-emitting items. See supported values defined in CategoryTypeEnum."
+      },
+      "topItems": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 1,
+        "description": "The number of top items to return, based on emissions. This value must be between 1 and 10."
+      },
+      "reportType": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 1,
+        "description": "The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscription"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      },
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TopItemsSummaryReport"
+  },
+  {
+    "$type": "ObjectType",
     "name": "CarbonEmissionDataListResult",
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/147"
+          "$ref": "#/131"
         },
         "flags": 1,
         "description": "The CarbonEmissionData items on this page"
@@ -546,7 +526,7 @@
       },
       "subscriptionAccessDecisionList": {
         "type": {
-          "$ref": "#/152"
+          "$ref": "#/136"
         },
         "flags": 0,
         "description": "The access decision list for each input subscription"
@@ -560,66 +540,66 @@
     "baseProperties": {
       "latestMonthEmissions": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/54"
         },
         "flags": 1,
         "description": "Total carbon emissions for the specified query parameters, measured in kgCO2E. This value represents total emissions over the specified date range (e.g., March-June)."
       },
       "previousMonthEmissions": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/54"
         },
         "flags": 1,
         "description": "Total carbon emissions for the previous month’s date range, which is the same period as the specified date range but shifted left by one month (e.g., if the specified range is March - June, the previous month’s range will be Feb - May). The value is measured in kgCO2E."
       },
       "monthOverMonthEmissionsChangeRatio": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/54"
         },
         "flags": 0,
         "description": "The percentage change in carbon emissions between the current and previous DateRange. This is calculated as: (latestMonthEmissions - previousMonthEmissions) / previousMonthEmissions."
       },
       "monthlyEmissionsChangeValue": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/54"
         },
         "flags": 0,
         "description": "The change in carbon emissions between the current and previous period, calculated as: latestMonthEmissions - previousMonthEmissions."
       }
     },
     "elements": {
-      "OverallSummaryData": {
-        "$ref": "#/60"
+      "ItemDetailsData": {
+        "$ref": "#/55"
       },
       "MonthlySummaryData": {
         "$ref": "#/63"
       },
-      "TopItemsSummaryData": {
-        "$ref": "#/66"
+      "OverallSummaryData": {
+        "$ref": "#/65"
       },
-      "ResourceTopItemsSummaryData": {
+      "ResourceGroupItemDetailsData": {
+        "$ref": "#/67"
+      },
+      "ResourceGroupTopItemsMonthlySummaryData": {
         "$ref": "#/75"
       },
       "ResourceGroupTopItemsSummaryData": {
-        "$ref": "#/84"
-      },
-      "TopItemsMonthlySummaryData": {
-        "$ref": "#/93"
-      },
-      "ResourceTopItemsMonthlySummaryData": {
-        "$ref": "#/102"
-      },
-      "ResourceGroupTopItemsMonthlySummaryData": {
-        "$ref": "#/111"
-      },
-      "ItemDetailsData": {
-        "$ref": "#/120"
+        "$ref": "#/83"
       },
       "ResourceItemDetailsData": {
-        "$ref": "#/129"
+        "$ref": "#/91"
       },
-      "ResourceGroupItemDetailsData": {
-        "$ref": "#/138"
+      "ResourceTopItemsMonthlySummaryData": {
+        "$ref": "#/99"
+      },
+      "ResourceTopItemsSummaryData": {
+        "$ref": "#/107"
+      },
+      "TopItemsMonthlySummaryData": {
+        "$ref": "#/115"
+      },
+      "TopItemsSummaryData": {
+        "$ref": "#/123"
       }
     }
   },
@@ -628,36 +608,82 @@
   },
   {
     "$type": "ObjectType",
-    "name": "CarbonEmissionOverallSummaryData",
+    "name": "CarbonEmissionItemDetailData",
     "properties": {
+      "itemName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type."
+      },
+      "categoryType": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 1,
+        "description": "Item category, see supported type value defined in CategoryTypeEnum"
+      },
       "dataType": {
         "type": {
           "$ref": "#/62"
         },
         "flags": 1,
-        "description": "Overall summary data"
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
   },
   {
     "$type": "StringLiteralType",
-    "value": "OverallSummaryData"
+    "value": "Subscription"
   },
   {
     "$type": "StringLiteralType",
-    "value": "OverallSummaryData"
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/56"
+      },
+      {
+        "$ref": "#/57"
+      },
+      {
+        "$ref": "#/58"
+      },
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ItemDetailsData"
   },
   {
     "$type": "ObjectType",
     "name": "CarbonEmissionMonthlySummaryData",
     "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/65"
-        },
-        "flags": 1,
-        "description": "Monthly summary data"
-      },
       "date": {
         "type": {
           "$ref": "#/2"
@@ -667,16 +693,19 @@
       },
       "carbonIntensity": {
         "type": {
-          "$ref": "#/59"
+          "$ref": "#/54"
         },
         "flags": 1,
         "description": "Carbon intensity for the specified month, typically in units of kgCO2E per unit of normalized usage"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "MonthlySummaryData"
   },
   {
     "$type": "StringLiteralType",
@@ -684,34 +713,61 @@
   },
   {
     "$type": "ObjectType",
-    "name": "CarbonEmissionTopItemsSummaryData",
+    "name": "CarbonEmissionOverallSummaryData",
     "properties": {
       "dataType": {
         "type": {
-          "$ref": "#/74"
+          "$ref": "#/66"
         },
         "flags": 1,
-        "description": "Top items summary data"
-      },
+        "description": "The data type of the query result, indicating the format of the returned response."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OverallSummaryData"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceGroupCarbonEmissionItemDetailData",
+    "properties": {
       "itemName": {
         "type": {
           "$ref": "#/2"
         },
         "flags": 1,
-        "description": "The identifier of the item being reported on, which could refer to the resource name, resource type name, location, resource group name, or subscription ID, depending on the specified category type."
+        "description": "It's resource group name"
       },
       "categoryType": {
         "type": {
           "$ref": "#/73"
         },
         "flags": 1,
-        "description": "The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.)."
+        "description": "ResourceGroup Item category"
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Subscription Id"
+      },
+      "resourceGroupUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsSummaryData"
   },
   {
     "$type": "StringLiteralType",
@@ -758,401 +814,12 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "TopItemsSummaryData"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "ResourceCarbonEmissionTopItemsSummaryData",
-    "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/83"
-        },
-        "flags": 1,
-        "description": "Data for the top items carbon emissions summary report specific to resource category"
-      },
-      "itemName": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The resource name of the resource for the Resource Category."
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/82"
-        },
-        "flags": 1,
-        "description": "The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.)."
-      },
-      "subscriptionId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Subscription Id"
-      },
-      "resourceGroup": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Resource group name"
-      },
-      "resourceId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Resource Id, The URI of the resource for the Resource Category. This identifies the resource being reported."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceTopItemsSummaryData"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/77"
-      },
-      {
-        "$ref": "#/78"
-      },
-      {
-        "$ref": "#/79"
-      },
-      {
-        "$ref": "#/80"
-      },
-      {
-        "$ref": "#/81"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceTopItemsSummaryData"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "ResourceGroupCarbonEmissionTopItemsSummaryData",
-    "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/92"
-        },
-        "flags": 1,
-        "description": "Resource group top items summary data"
-      },
-      "itemName": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The resourceGroup name of the resource for ResourceGroup Category"
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/91"
-        },
-        "flags": 1,
-        "description": "ResourceGroup Item category"
-      },
-      "subscriptionId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Subscription Id"
-      },
-      "resourceGroupUrl": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'"
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroupTopItemsSummaryData"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/86"
-      },
-      {
-        "$ref": "#/87"
-      },
-      {
-        "$ref": "#/88"
-      },
-      {
-        "$ref": "#/89"
-      },
-      {
-        "$ref": "#/90"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroupTopItemsSummaryData"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "CarbonEmissionTopItemMonthlySummaryData",
-    "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/101"
-        },
-        "flags": 1,
-        "description": "Top items Monthly summary data"
-      },
-      "itemName": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type."
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/100"
-        },
-        "flags": 1,
-        "description": "Item category, see supported type value defined in CategoryTypeEnum"
-      },
-      "date": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The date, representing the month, for which the emissions data is reported, formatted as yyyy-MM-dd (e.g., 2024-03-01)"
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsMonthlySummaryData"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/95"
-      },
-      {
-        "$ref": "#/96"
-      },
-      {
-        "$ref": "#/97"
-      },
-      {
-        "$ref": "#/98"
-      },
-      {
-        "$ref": "#/99"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "TopItemsMonthlySummaryData"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "ResourceCarbonEmissionTopItemMonthlySummaryData",
-    "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/110"
-        },
-        "flags": 1,
-        "description": "Resource top items Monthly summary data"
-      },
-      "itemName": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The resource name of resource for Resource Category"
-      },
-      "categoryType": {
-        "type": {
-          "$ref": "#/109"
-        },
-        "flags": 1,
-        "description": "Resource Item category"
-      },
-      "date": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Monthly date string, format is yyyy-MM-dd"
-      },
-      "subscriptionId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Subscription Id"
-      },
-      "resourceGroup": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "Resource Group"
-      },
-      "resourceId": {
-        "type": {
-          "$ref": "#/2"
-        },
-        "flags": 1,
-        "description": "The fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceTopItemsMonthlySummaryData"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Subscription"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroup"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Location"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Resource"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceType"
-  },
-  {
-    "$type": "UnionType",
-    "elements": [
-      {
-        "$ref": "#/104"
-      },
-      {
-        "$ref": "#/105"
-      },
-      {
-        "$ref": "#/106"
-      },
-      {
-        "$ref": "#/107"
-      },
-      {
-        "$ref": "#/108"
-      },
-      {
-        "$ref": "#/2"
-      }
-    ]
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceTopItemsMonthlySummaryData"
+    "value": "ResourceGroupItemDetailsData"
   },
   {
     "$type": "ObjectType",
     "name": "ResourceGroupCarbonEmissionTopItemMonthlySummaryData",
     "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/119"
-        },
-        "flags": 1,
-        "description": "Resource group top items Monthly summary data"
-      },
       "itemName": {
         "type": {
           "$ref": "#/2"
@@ -1162,7 +829,7 @@
       },
       "categoryType": {
         "type": {
-          "$ref": "#/118"
+          "$ref": "#/81"
         },
         "flags": 1,
         "description": "ResourceGroup Item category"
@@ -1187,12 +854,15 @@
         },
         "flags": 1,
         "description": "Resource Group url, the format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroupTopItemsMonthlySummaryData"
   },
   {
     "$type": "StringLiteralType",
@@ -1218,19 +888,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/113"
+        "$ref": "#/76"
       },
       {
-        "$ref": "#/114"
+        "$ref": "#/77"
       },
       {
-        "$ref": "#/115"
+        "$ref": "#/78"
       },
       {
-        "$ref": "#/116"
+        "$ref": "#/79"
       },
       {
-        "$ref": "#/117"
+        "$ref": "#/80"
       },
       {
         "$ref": "#/2"
@@ -1243,34 +913,44 @@
   },
   {
     "$type": "ObjectType",
-    "name": "CarbonEmissionItemDetailData",
+    "name": "ResourceGroupCarbonEmissionTopItemsSummaryData",
     "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/128"
-        },
-        "flags": 1,
-        "description": "Item details data"
-      },
       "itemName": {
         "type": {
           "$ref": "#/2"
         },
         "flags": 1,
-        "description": "Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type."
+        "description": "The resourceGroup name of the resource for ResourceGroup Category"
       },
       "categoryType": {
         "type": {
-          "$ref": "#/127"
+          "$ref": "#/89"
         },
         "flags": 1,
-        "description": "Item category, see supported type value defined in CategoryTypeEnum"
+        "description": "ResourceGroup Item category"
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Subscription Id"
+      },
+      "resourceGroupUrl": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ItemDetailsData"
   },
   {
     "$type": "StringLiteralType",
@@ -1296,19 +976,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/122"
+        "$ref": "#/84"
       },
       {
-        "$ref": "#/123"
+        "$ref": "#/85"
       },
       {
-        "$ref": "#/124"
+        "$ref": "#/86"
       },
       {
-        "$ref": "#/125"
+        "$ref": "#/87"
       },
       {
-        "$ref": "#/126"
+        "$ref": "#/88"
       },
       {
         "$ref": "#/2"
@@ -1317,19 +997,12 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "ItemDetailsData"
+    "value": "ResourceGroupTopItemsSummaryData"
   },
   {
     "$type": "ObjectType",
     "name": "ResourceCarbonEmissionItemDetailData",
     "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/137"
-        },
-        "flags": 1,
-        "description": "ResourceGroup's item details data"
-      },
       "itemName": {
         "type": {
           "$ref": "#/2"
@@ -1339,7 +1012,7 @@
       },
       "categoryType": {
         "type": {
-          "$ref": "#/136"
+          "$ref": "#/97"
         },
         "flags": 1,
         "description": "Resource Item category, see supported value defined in CategoryTypeEnum"
@@ -1378,12 +1051,15 @@
         },
         "flags": 0,
         "description": "The type of resource, for example: microsoft.storage/storageaccounts"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceItemDetailsData"
   },
   {
     "$type": "StringLiteralType",
@@ -1409,19 +1085,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/131"
+        "$ref": "#/92"
       },
       {
-        "$ref": "#/132"
+        "$ref": "#/93"
       },
       {
-        "$ref": "#/133"
+        "$ref": "#/94"
       },
       {
-        "$ref": "#/134"
+        "$ref": "#/95"
       },
       {
-        "$ref": "#/135"
+        "$ref": "#/96"
       },
       {
         "$ref": "#/2"
@@ -1434,28 +1110,28 @@
   },
   {
     "$type": "ObjectType",
-    "name": "ResourceGroupCarbonEmissionItemDetailData",
+    "name": "ResourceCarbonEmissionTopItemMonthlySummaryData",
     "properties": {
-      "dataType": {
-        "type": {
-          "$ref": "#/146"
-        },
-        "flags": 1,
-        "description": "ResourceGroup item details data"
-      },
       "itemName": {
         "type": {
           "$ref": "#/2"
         },
         "flags": 1,
-        "description": "It's resource group name"
+        "description": "The resource name of resource for Resource Category"
       },
       "categoryType": {
         "type": {
-          "$ref": "#/145"
+          "$ref": "#/105"
         },
         "flags": 1,
-        "description": "ResourceGroup Item category"
+        "description": "Resource Item category"
+      },
+      "date": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Monthly date string, format is yyyy-MM-dd"
       },
       "subscriptionId": {
         "type": {
@@ -1464,18 +1140,28 @@
         "flags": 1,
         "description": "Subscription Id"
       },
-      "resourceGroupUrl": {
+      "resourceGroup": {
         "type": {
           "$ref": "#/2"
         },
         "flags": 1,
-        "description": "Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'"
+        "description": "Resource Group"
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
       }
     }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "ResourceGroupItemDetailsData"
   },
   {
     "$type": "StringLiteralType",
@@ -1501,19 +1187,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/140"
+        "$ref": "#/100"
       },
       {
-        "$ref": "#/141"
+        "$ref": "#/101"
       },
       {
-        "$ref": "#/142"
+        "$ref": "#/102"
       },
       {
-        "$ref": "#/143"
+        "$ref": "#/103"
       },
       {
-        "$ref": "#/144"
+        "$ref": "#/104"
       },
       {
         "$ref": "#/2"
@@ -1522,12 +1208,262 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "ResourceGroupItemDetailsData"
+    "value": "ResourceTopItemsMonthlySummaryData"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceCarbonEmissionTopItemsSummaryData",
+    "properties": {
+      "itemName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The resource name of the resource for the Resource Category."
+      },
+      "categoryType": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 1,
+        "description": "The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.)."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Subscription Id"
+      },
+      "resourceGroup": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource group name"
+      },
+      "resourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Resource Id, The URI of the resource for the Resource Category. This identifies the resource being reported."
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscription"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/108"
+      },
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceTopItemsSummaryData"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CarbonEmissionTopItemMonthlySummaryData",
+    "properties": {
+      "itemName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type."
+      },
+      "categoryType": {
+        "type": {
+          "$ref": "#/121"
+        },
+        "flags": 1,
+        "description": "Item category, see supported type value defined in CategoryTypeEnum"
+      },
+      "date": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The date, representing the month, for which the emissions data is reported, formatted as yyyy-MM-dd (e.g., 2024-03-01)"
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscription"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      },
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TopItemsMonthlySummaryData"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CarbonEmissionTopItemsSummaryData",
+    "properties": {
+      "itemName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The identifier of the item being reported on, which could refer to the resource name, resource type name, location, resource group name, or subscription ID, depending on the specified category type."
+      },
+      "categoryType": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 1,
+        "description": "The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.)."
+      },
+      "dataType": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 1,
+        "description": "The data type of the query result, indicating the format of the returned response."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Subscription"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGroup"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Location"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Resource"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/124"
+      },
+      {
+        "$ref": "#/125"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "TopItemsSummaryData"
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/58"
+      "$ref": "#/53"
     }
   },
   {
@@ -1543,7 +1479,7 @@
       },
       "decision": {
         "type": {
-          "$ref": "#/151"
+          "$ref": "#/135"
         },
         "flags": 1,
         "description": "Access decision to subscription"
@@ -1569,10 +1505,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/149"
+        "$ref": "#/133"
       },
       {
-        "$ref": "#/150"
+        "$ref": "#/134"
       },
       {
         "$ref": "#/2"
@@ -1582,7 +1518,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/148"
+      "$ref": "#/132"
     }
   },
   {
@@ -1591,7 +1527,7 @@
     "resourceType": "Microsoft.Carbon",
     "apiVersion": "2025-04-01",
     "output": {
-      "$ref": "#/57"
+      "$ref": "#/52"
     },
     "input": {
       "$ref": "#/0"
@@ -1623,7 +1559,7 @@
     "resourceType": "Microsoft.Carbon",
     "apiVersion": "2025-04-01",
     "output": {
-      "$ref": "#/154"
+      "$ref": "#/138"
     }
   }
 ]

@@ -40,7 +40,6 @@ const config: GeneratorConfig = {
     billingbenefits: true,
     billingtrust: true,
     botservice: true,
-    carbon: true,
     certificateregistration: true,
     chaos: true,
     cloudhealth: true,

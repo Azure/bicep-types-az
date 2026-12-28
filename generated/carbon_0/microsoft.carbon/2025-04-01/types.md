@@ -1,14 +1,14 @@
-# Microsoft.Carbon @ 2026-05-01-preview
+# Microsoft.Carbon @ 2025-04-01
 
-## Function carbonEmissionReports (Microsoft.Carbon@2026-05-01-preview)
+## Function carbonEmissionReports (Microsoft.Carbon@2025-04-01)
 * **Resource**: Microsoft.Carbon
-* **ApiVersion**: 2026-05-01-preview
+* **ApiVersion**: 2025-04-01
 * **Input**: [QueryFilter](#queryfilter)
 * **Output**: [CarbonEmissionDataListResult](#carbonemissiondatalistresult)
 
-## Function queryCarbonEmissionDataAvailableDateRange (Microsoft.Carbon@2026-05-01-preview)
+## Function queryCarbonEmissionDataAvailableDateRange (Microsoft.Carbon@2025-04-01)
 * **Resource**: Microsoft.Carbon
-* **ApiVersion**: 2026-05-01-preview
+* **ApiVersion**: 2025-04-01
 * **Output**: [CarbonEmissionDataAvailableDateRange](#carbonemissiondataavailabledaterange)
 
 ## CarbonEmissionData
@@ -23,23 +23,23 @@
 ### CarbonEmissionItemDetailData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Item category, see supported type value defined in CategoryTypeEnum
-* **dataType**: 'ItemDetailsData' (Required): Item details data
+* **dataType**: 'ItemDetailsData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type.
 
 ### CarbonEmissionMonthlySummaryData
 #### Properties
 * **carbonIntensity**: int (Required): Carbon intensity for the specified month, typically in units of kgCO2E per unit of normalized usage
-* **dataType**: 'MonthlySummaryData' (Required): Monthly summary data
+* **dataType**: 'MonthlySummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **date**: string (Required): The date, representing the month, for which the emissions data is reported, formatted as yyyy-MM-dd (e.g., 2024-03-01)
 
 ### CarbonEmissionOverallSummaryData
 #### Properties
-* **dataType**: 'OverallSummaryData' (Required): Overall summary data
+* **dataType**: 'OverallSummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 
 ### ResourceGroupCarbonEmissionItemDetailData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): ResourceGroup Item category
-* **dataType**: 'ResourceGroupItemDetailsData' (Required): ResourceGroup item details data
+* **dataType**: 'ResourceGroupItemDetailsData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): It's resource group name
 * **resourceGroupUrl**: string (Required): Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'
 * **subscriptionId**: string (Required): Subscription Id
@@ -47,7 +47,7 @@
 ### ResourceGroupCarbonEmissionTopItemMonthlySummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): ResourceGroup Item category
-* **dataType**: 'ResourceGroupTopItemsMonthlySummaryData' (Required): Resource group top items Monthly summary data
+* **dataType**: 'ResourceGroupTopItemsMonthlySummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **date**: string (Required): Monthly date string, format is yyyy-MM-dd
 * **itemName**: string (Required): It's resource group name for ResourceGroup category
 * **resourceGroupUrl**: string (Required): Resource Group url, the format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'
@@ -56,7 +56,7 @@
 ### ResourceGroupCarbonEmissionTopItemsSummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): ResourceGroup Item category
-* **dataType**: 'ResourceGroupTopItemsSummaryData' (Required): Resource group top items summary data
+* **dataType**: 'ResourceGroupTopItemsSummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): The resourceGroup name of the resource for ResourceGroup Category
 * **resourceGroupUrl**: string (Required): Resource Group url, value format is '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}'
 * **subscriptionId**: string (Required): Subscription Id
@@ -64,7 +64,7 @@
 ### ResourceCarbonEmissionItemDetailData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Resource Item category, see supported value defined in CategoryTypeEnum
-* **dataType**: 'ResourceItemDetailsData' (Required): ResourceGroup's item details data
+* **dataType**: 'ResourceItemDetailsData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): It's resource name.
 * **location**: string: Resource Location (e.g., 'east us').
 * **resourceGroup**: string (Required): Resource Group
@@ -75,7 +75,7 @@
 ### ResourceCarbonEmissionTopItemMonthlySummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Resource Item category
-* **dataType**: 'ResourceTopItemsMonthlySummaryData' (Required): Resource top items Monthly summary data
+* **dataType**: 'ResourceTopItemsMonthlySummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **date**: string (Required): Monthly date string, format is yyyy-MM-dd
 * **itemName**: string (Required): The resource name of resource for Resource Category
 * **resourceGroup**: string (Required): Resource Group
@@ -85,7 +85,7 @@
 ### ResourceCarbonEmissionTopItemsSummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.).
-* **dataType**: 'ResourceTopItemsSummaryData' (Required): Data for the top items carbon emissions summary report specific to resource category
+* **dataType**: 'ResourceTopItemsSummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): The resource name of the resource for the Resource Category.
 * **resourceGroup**: string (Required): Resource group name
 * **resourceId**: string (Required): Resource Id, The URI of the resource for the Resource Category. This identifies the resource being reported.
@@ -94,14 +94,14 @@
 ### CarbonEmissionTopItemMonthlySummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Item category, see supported type value defined in CategoryTypeEnum
-* **dataType**: 'TopItemsMonthlySummaryData' (Required): Top items Monthly summary data
+* **dataType**: 'TopItemsMonthlySummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **date**: string (Required): The date, representing the month, for which the emissions data is reported, formatted as yyyy-MM-dd (e.g., 2024-03-01)
 * **itemName**: string (Required): Item name, it can be resource name, resource type name, location, resource group name or subscriptionId. It depends on category type.
 
 ### CarbonEmissionTopItemsSummaryData
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): The category type of the item. This defines which dimension the emissions are aggregated by, and the supported values are defined in CategoryTypeEnum (e.g., Subscription, ResourceGroup, Resource, etc.).
-* **dataType**: 'TopItemsSummaryData' (Required): Top items summary data
+* **dataType**: 'TopItemsSummaryData' (Required): The data type of the query result, indicating the format of the returned response.
 * **itemName**: string (Required): The identifier of the item being reported on, which could refer to the resource name, resource type name, location, resource group name, or subscription ID, depending on the specified category type.
 
 
@@ -137,28 +137,28 @@
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Specifies the category type for detailed emissions data, such as Resource, ResourceGroup, ResourceType, Location, or Subscription. See supported types in CategoryTypeEnum.
 * **orderBy**: 'ItemName' | 'LatestMonthEmissions' | 'MonthOverMonthEmissionsChangeRatio' | 'MonthlyEmissionsChangeValue' | 'PreviousMonthEmissions' | 'ResourceGroup' | string (Required): The column name to order the results by. See supported values in OrderByColumnEnum.
 * **pageSize**: int {minValue: 1, maxValue: 5000} (Required): Number of items to return in one request, max value is 5000.
-* **reportType**: 'ItemDetailsReport' (Required): Specifies that the report type is an item details report for granular carbon emissions data. This is a paginated report.
+* **reportType**: 'ItemDetailsReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 * **skipToken**: string: Pagination token for fetching the next page of data. This token is nullable and will be returned in the previous response if additional data pages are available.
 * **sortDirection**: 'Asc' | 'Desc' | string (Required): Direction for sorting results. See supported values in SortDirectionEnum.
 
 ### MonthlySummaryReportQueryFilter
 #### Properties
-* **reportType**: 'MonthlySummaryReport' (Required): Specifies that the report type is a monthly summary report for carbon emissions data.
+* **reportType**: 'MonthlySummaryReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 
 ### OverallSummaryReportQueryFilter
 #### Properties
-* **reportType**: 'OverallSummaryReport' (Required): Specifies that the report type is a overall summary report for carbon emissions data.
+* **reportType**: 'OverallSummaryReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 
 ### TopItemsMonthlySummaryReportQueryFilter
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Specifies the category type to retrieve top-emitting items, aggregated by month. See supported types in CategoryTypeEnum.
-* **reportType**: 'TopItemsMonthlySummaryReport' (Required): Specifies that the report type is a top items monthly summary report for carbon emissions data.
+* **reportType**: 'TopItemsMonthlySummaryReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 * **topItems**: int {minValue: 1, maxValue: 10} (Required): The number of top items to return, based on emissions. Must be between 1 and 10.
 
 ### TopItemsSummaryReportQueryFilter
 #### Properties
 * **categoryType**: 'Location' | 'Resource' | 'ResourceGroup' | 'ResourceType' | 'Subscription' | string (Required): Specifies the category type for which to retrieve top-emitting items. See supported values defined in CategoryTypeEnum.
-* **reportType**: 'TopItemsSummaryReport' (Required): Specifies that the report type is a top items summary report for carbon emissions data, aggregated by category type.
+* **reportType**: 'TopItemsSummaryReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 * **topItems**: int {minValue: 1, maxValue: 10} (Required): The number of top items to return, based on emissions. This value must be between 1 and 10.
 
 

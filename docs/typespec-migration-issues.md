@@ -150,7 +150,7 @@ These cannot be migrated until the upstream TypeSpec specs define ARM resources 
 | `purviewpolicy` | #2941 | TypeSpec compiles with `no-arm-resources` | Upstream spec (stay on AutoRest) |
 | `solutions` | #2934 | TypeSpec completes without emitting ARM resource types | Upstream spec (stay on AutoRest) |
 
-### 4. Open emitter gaps & spec coverage/contract regressions (26 base paths)
+### 4. Open emitter gaps & spec coverage/contract regressions (27 base paths)
 
 These need further investigation (either new emitter fixes or upstream TypeSpec spec fixes / conscious contract decisions).
 
@@ -159,6 +159,7 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `applicationinsights` | #2936 | Workbook revisions recovered; only some projects target `2015-05-01` | Partial coverage | Migrated; retain six resources at `2015-05-01` |
 | `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23`; after #2942, only `runbooks/draft` is still missing | Resource discovery / spec coverage | Open |
 | `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Migrated in #2936 (fixed by #2942) |
+| `carbon` | #2940 | `2026-05-01-preview` has unscoped and `/{scope}` POST routes for `carbonEmissionReports` with different request bodies (`QueryFilter` vs. `BillingAccountQueryFilter`). Both map to one Bicep function key; TypeSpec picks the unscoped body, making `subscriptionList` (and ItemDetails sorting fields) required for billing-account callers | Function key collision across scopes | Open; excluded from #2940 |
 | `computebulkactions` | #2931 | Cannot determine name type for `launchBulkInstancesOperations`; no ARM resource indexed | Name-type resolution | Open |
 | `containerinstance` | #2931 | Container groups, profile revisions, and container actions disappear (35 removed entries) | Resource/action discovery | Open |
 | `databox` | #2931 | Missing `availableSkus`, newly required job properties, narrower `validateAddress` enum | Spec diff / action discovery | Open |

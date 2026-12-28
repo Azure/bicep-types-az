@@ -176610,24 +176610,6 @@
         }
       ]
     },
-    "microsoft.carbon": {
-      "2025-04-01": [
-        {
-          "$ref": "_tsp/carbon/microsoft.carbon/2025-04-01/types.json#/153"
-        },
-        {
-          "$ref": "_tsp/carbon/microsoft.carbon/2025-04-01/types.json#/155"
-        }
-      ],
-      "2026-05-01-preview": [
-        {
-          "$ref": "_tsp/carbon/microsoft.carbon/2026-05-01-preview/types.json#/153"
-        },
-        {
-          "$ref": "_tsp/carbon/microsoft.carbon/2026-05-01-preview/types.json#/155"
-        }
-      ]
-    },
     "microsoft.chaos/workspaces": {
       "2026-05-01-preview": [
         {
@@ -188005,6 +187987,24 @@
       "2018-11-01-preview": [
         {
           "$ref": "blueprint/microsoft.blueprint/2018-11-01-preview/types.json#/121"
+        }
+      ]
+    },
+    "microsoft.carbon": {
+      "2025-04-01": [
+        {
+          "$ref": "carbon_0/microsoft.carbon/2025-04-01/types.json#/137"
+        },
+        {
+          "$ref": "carbon_0/microsoft.carbon/2025-04-01/types.json#/139"
+        }
+      ],
+      "2026-05-01-preview": [
+        {
+          "$ref": "carbon_0/microsoft.carbon/2026-05-01-preview/types.json#/129"
+        },
+        {
+          "$ref": "carbon_0/microsoft.carbon/2026-05-01-preview/types.json#/131"
         }
       ]
     },
