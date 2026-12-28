@@ -45,6 +45,7 @@ const config: GeneratorConfig = {
     databasefleetmanager: true,
     databoxedge: true,
     databricks: true,
+    datadog: true,
     edgeorder: true,
     edgezones: true,
     education: true,
@@ -104,6 +105,7 @@ const config: GeneratorConfig = {
     postgresqlhsc: true,
     powerbidedicated: true,
     powerplatform: true,
+    privatedns: true,
     professionalservice: true,
     programenrollment: true,
     programmableconnectivity: true,
@@ -136,6 +138,7 @@ const config: GeneratorConfig = {
     webpubsub: true,
     widget: true,
     windows365: true,
+    workloads: true,
   }
 }
 

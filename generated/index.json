@@ -7914,6 +7914,138 @@
     "Microsoft.Databricks/workspaces/privateLinkResources@2025-10-01-preview": {
       "$ref": "_legacy/databricks/microsoft.databricks/2025-10-01-preview/types.json#/186"
     },
+    "Microsoft.Datadog/agreements@2020-02-01-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/7"
+    },
+    "Microsoft.Datadog/monitors@2020-02-01-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/46"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2020-02-01-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/69"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2020-02-01-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/89"
+    },
+    "Microsoft.Datadog/agreements@2021-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2021-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2021-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2021-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/100"
+    },
+    "Microsoft.Datadog/agreements@2022-06-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2022-06-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2022-06-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2022-06-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/100"
+    },
+    "Microsoft.Datadog/agreements@2022-08-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2022-08-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2022-08-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2022-08-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/100"
+    },
+    "Microsoft.Datadog/agreements@2023-01-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2023-01-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2023-01-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-01-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/100"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-01-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/118"
+    },
+    "Microsoft.Datadog/agreements@2023-07-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2023-07-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2023-07-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-07-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/100"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-07-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/118"
+    },
+    "Microsoft.Datadog/agreements@2023-10-20": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2023-10-20": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/57"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2023-10-20": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/80"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-10-20": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/100"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-10-20": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/118"
+    },
+    "Microsoft.Datadog/agreements@2024-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2024-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/58"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2024-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/83"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2024-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/103"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2024-03-01": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/121"
+    },
+    "Microsoft.Datadog/agreements@2025-01-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/18"
+    },
+    "Microsoft.Datadog/monitors@2025-01-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/58"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2025-01-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/83"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-01-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/103"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-01-07": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/121"
+    },
+    "Microsoft.Datadog/agreements@2025-06-11": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-06-11/types.json#/18"
+    },
+    "Microsoft.Datadog/agreements@2025-11-03-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/18"
+    },
+    "Microsoft.Datadog/agreements@2025-12-26-preview": {
+      "$ref": "_legacy/datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/18"
+    },
     "Microsoft.Network/dnszones/A@2015-05-04-preview": {
       "$ref": "_legacy/dns/microsoft.network/2015-05-04-preview/types.json#/23"
     },
@@ -13910,6 +14042,144 @@
     },
     "Microsoft.PowerBIDedicated/capacities@2017-10-01": {
       "$ref": "_legacy/powerbidedicated/microsoft.powerbidedicated/2017-10-01/types.json#/39"
+    },
+    "Microsoft.Network/privateDnsZones@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/14"
+    },
+    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/32"
+    },
+    "Microsoft.Network/privateDnsZones/A@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/53"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/57"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/61"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/65"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/69"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/73"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/77"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2018-09-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2018-09-01/types.json#/81"
+    },
+    "Microsoft.Network/privateDnsZones@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/14"
+    },
+    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/32"
+    },
+    "Microsoft.Network/privateDnsZones/A@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/53"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/57"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/61"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/65"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/69"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/73"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/77"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2020-01-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-01-01/types.json#/81"
+    },
+    "Microsoft.Network/privateDnsZones@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/14"
+    },
+    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/32"
+    },
+    "Microsoft.Network/privateDnsZones/A@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/53"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/57"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/61"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/65"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/69"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/73"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/77"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2020-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/81"
+    },
+    "Microsoft.Network/privateDnsZones/A@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/47"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/51"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/55"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/59"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/63"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/67"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/71"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2024-06-01": {
+      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/75"
+    },
+    "Microsoft.Network/privateDnsZones/A@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/55"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/59"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/63"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/67"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/71"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/75"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/79"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2026-06-01-preview": {
+      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/83"
     },
     "Microsoft.ProfessionalService/resources@2023-07-01-preview": {
       "$ref": "_legacy/professionalservice/microsoft.professionalservice/2023-07-01-preview/types.json#/19"
@@ -20205,6 +20475,99 @@
     "Microsoft.SignalRService/webPubSub/sharedPrivateLinkResources@2024-10-01-preview": {
       "$ref": "_legacy/webpubsub/microsoft.signalrservice/2024-10-01-preview/types.json#/233"
     },
+    "Microsoft.Workloads/connectors@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_0/microsoft.workloads/2023-10-01-preview/types.json#/35"
+    },
+    "Microsoft.Workloads/connectors/acssBackups@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_0/microsoft.workloads/2023-10-01-preview/types.json#/242"
+    },
+    "Microsoft.Workloads/monitors@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/44"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/106"
+    },
+    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/126"
+    },
+    "Microsoft.Workloads/sapVirtualInstances@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/167"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/234"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/266"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2023-10-01-preview": {
+      "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/299"
+    },
+    "Microsoft.Workloads/phpWorkloads@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/115"
+    },
+    "Microsoft.Workloads/phpWorkloads/wordpressInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/134"
+    },
+    "Microsoft.Workloads/sapVirtualInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/256"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/320"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/349"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/374"
+    },
+    "Microsoft.Workloads/monitors@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/396"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2021-12-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/449"
+    },
+    "Microsoft.Workloads/sapVirtualInstances@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/161"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/226"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/257"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/289"
+    },
+    "Microsoft.Workloads/monitors@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/311"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/364"
+    },
+    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2022-11-01-preview": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/383"
+    },
+    "Microsoft.Workloads/sapVirtualInstances@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/161"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/226"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/257"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/289"
+    },
+    "Microsoft.Workloads/monitors@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/311"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/364"
+    },
+    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-04-01": {
+      "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/383"
+    },
     "Microsoft.Advisor/advisorScore@2025-05-01-preview": {
       "$ref": "_tsp/advisor/microsoft.advisor/2025-05-01-preview/types.json#/25"
     },
@@ -22316,6 +22679,42 @@
     },
     "Microsoft.Databricks/accessConnectors@2026-01-01": {
       "$ref": "_tsp/databricks/microsoft.databricks/2026-01-01/types.json#/187"
+    },
+    "Microsoft.Datadog/monitors@2025-06-11": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/52"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2025-06-11": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/77"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-06-11": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/97"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-06-11": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/115"
+    },
+    "Microsoft.Datadog/monitors@2025-11-03-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/54"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2025-11-03-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/79"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-11-03-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/99"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-11-03-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/117"
+    },
+    "Microsoft.Datadog/monitors@2025-12-26-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/56"
+    },
+    "Microsoft.Datadog/monitors/tagRules@2025-12-26-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/81"
+    },
+    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-12-26-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/101"
+    },
+    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-12-26-preview": {
+      "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/119"
     },
     "Microsoft.Network/dnsZones/A@2023-07-01-preview": {
       "$ref": "_tsp/dns/microsoft.network/2023-07-01-preview/types.json#/45"
@@ -25160,6 +25559,18 @@
     },
     "Microsoft.PowerPlatform/enterprisePolicies/privateLinkResources@2020-10-30-preview": {
       "$ref": "_tsp/powerplatform/microsoft.powerplatform/2020-10-30-preview/types.json#/76"
+    },
+    "Microsoft.Network/privateDnsZones@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/25"
+    },
+    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/45"
+    },
+    "Microsoft.Network/privateDnsZones@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/25"
+    },
+    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/45"
     },
     "Microsoft.ProfessionalService/resources@2026-05-01": {
       "$ref": "_tsp/professionalservice/microsoft.professionalservice/2026-05-01/types.json#/39"
@@ -28187,6 +28598,51 @@
     },
     "Microsoft.Windows365/serviceConnectors@2026-11-01-preview": {
       "$ref": "_tsp/windows365/microsoft.windows365/2026-11-01-preview/types.json#/36"
+    },
+    "Microsoft.Workloads/sapDiscoverySites@2023-10-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-10-01-preview/types.json#/31"
+    },
+    "Microsoft.Workloads/sapDiscoverySites/sapInstances@2023-10-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-10-01-preview/types.json#/54"
+    },
+    "Microsoft.Workloads/sapDiscoverySites/sapInstances/serverInstances@2023-10-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-10-01-preview/types.json#/100"
+    },
+    "Microsoft.Workloads/monitors@2023-12-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-12-01-preview/types.json#/52"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2023-12-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-12-01-preview/types.json#/117"
+    },
+    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-12-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2023-12-01-preview/types.json#/137"
+    },
+    "Microsoft.Workloads/monitors@2024-02-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-02-01-preview/types.json#/52"
+    },
+    "Microsoft.Workloads/monitors/providerInstances@2024-02-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-02-01-preview/types.json#/124"
+    },
+    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2024-02-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-02-01-preview/types.json#/144"
+    },
+    "Microsoft.Workloads/monitors/alerts@2024-02-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-02-01-preview/types.json#/183"
+    },
+    "Microsoft.Workloads/monitors/alertTemplates@2024-02-01-preview": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-02-01-preview/types.json#/226"
+    },
+    "Microsoft.Workloads/sapVirtualInstances@2024-09-01": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/184"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2024-09-01": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/250"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2024-09-01": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/281"
+    },
+    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2024-09-01": {
+      "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/313"
     },
     "Microsoft.Addons/supportProviders/supportPlanTypes@2017-05-15": {
       "$ref": "addons/microsoft.addons/2017-05-15/types.json#/17"
@@ -51530,174 +51986,6 @@
     },
     "Microsoft.DataCatalog/catalogs@2016-03-30": {
       "$ref": "datacatalog/microsoft.datacatalog/2016-03-30/types.json#/14"
-    },
-    "Microsoft.Datadog/agreements@2020-02-01-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/7"
-    },
-    "Microsoft.Datadog/monitors@2020-02-01-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/46"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2020-02-01-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/69"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2020-02-01-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/89"
-    },
-    "Microsoft.Datadog/agreements@2021-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2021-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2021-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2021-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/100"
-    },
-    "Microsoft.Datadog/agreements@2022-06-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2022-06-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2022-06-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2022-06-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/100"
-    },
-    "Microsoft.Datadog/agreements@2022-08-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2022-08-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2022-08-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2022-08-01": {
-      "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/100"
-    },
-    "Microsoft.Datadog/agreements@2023-01-01": {
-      "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2023-01-01": {
-      "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2023-01-01": {
-      "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-01-01": {
-      "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/100"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-01-01": {
-      "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/118"
-    },
-    "Microsoft.Datadog/agreements@2023-07-07": {
-      "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2023-07-07": {
-      "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2023-07-07": {
-      "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-07-07": {
-      "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/100"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-07-07": {
-      "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/118"
-    },
-    "Microsoft.Datadog/agreements@2023-10-20": {
-      "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2023-10-20": {
-      "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/57"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2023-10-20": {
-      "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/80"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2023-10-20": {
-      "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/100"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2023-10-20": {
-      "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/118"
-    },
-    "Microsoft.Datadog/agreements@2024-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2024-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/58"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2024-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/83"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2024-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/103"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2024-03-01": {
-      "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/121"
-    },
-    "Microsoft.Datadog/agreements@2025-01-07": {
-      "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2025-01-07": {
-      "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/58"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2025-01-07": {
-      "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/83"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-01-07": {
-      "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/103"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-01-07": {
-      "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/121"
-    },
-    "Microsoft.Datadog/agreements@2025-06-11": {
-      "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2025-06-11": {
-      "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/58"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-06-11": {
-      "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/97"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-06-11": {
-      "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/117"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2025-06-11": {
-      "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/121"
-    },
-    "Microsoft.Datadog/agreements@2025-11-03-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2025-11-03-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/60"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-11-03-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/99"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-11-03-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/119"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2025-11-03-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/123"
-    },
-    "Microsoft.Datadog/agreements@2025-12-26-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/18"
-    },
-    "Microsoft.Datadog/monitors@2025-12-26-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/62"
-    },
-    "Microsoft.Datadog/monitors/monitoredSubscriptions@2025-12-26-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/101"
-    },
-    "Microsoft.Datadog/monitors/singleSignOnConfigurations@2025-12-26-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/121"
-    },
-    "Microsoft.Datadog/monitors/tagRules@2025-12-26-preview": {
-      "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/125"
     },
     "Microsoft.DataFactory/factories@2017-09-01-preview": {
       "$ref": "datafactory/microsoft.datafactory/2017-09-01-preview/types.json#/11"
@@ -88803,156 +89091,6 @@
     "Microsoft.PowerBI/privateLinkServicesForPowerBI/privateEndpointConnections@2020-06-01": {
       "$ref": "powerbiprivatelinks/microsoft.powerbi/2020-06-01/types.json#/38"
     },
-    "Microsoft.Network/privateDnsZones@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/14"
-    },
-    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/32"
-    },
-    "Microsoft.Network/privateDnsZones/A@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/53"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/57"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/61"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/65"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/69"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/73"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/77"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2018-09-01": {
-      "$ref": "privatedns/microsoft.network/2018-09-01/types.json#/81"
-    },
-    "Microsoft.Network/privateDnsZones@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/14"
-    },
-    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/32"
-    },
-    "Microsoft.Network/privateDnsZones/A@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/53"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/57"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/61"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/65"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/69"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/73"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/77"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2020-01-01": {
-      "$ref": "privatedns/microsoft.network/2020-01-01/types.json#/81"
-    },
-    "Microsoft.Network/privateDnsZones@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/14"
-    },
-    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/32"
-    },
-    "Microsoft.Network/privateDnsZones/A@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/53"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/57"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/61"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/65"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/69"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/73"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/77"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2020-06-01": {
-      "$ref": "privatedns/microsoft.network/2020-06-01/types.json#/81"
-    },
-    "Microsoft.Network/privateDnsZones@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/25"
-    },
-    "Microsoft.Network/privateDnsZones/A@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/47"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/51"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/55"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/59"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/63"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/67"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/71"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/75"
-    },
-    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2024-06-01": {
-      "$ref": "privatedns/microsoft.network/2024-06-01/types.json#/95"
-    },
-    "Microsoft.Network/privateDnsZones@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/25"
-    },
-    "Microsoft.Network/privateDnsZones/A@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/55"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/59"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/63"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/67"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/71"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/75"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/79"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/83"
-    },
-    "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2026-06-01-preview": {
-      "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/102"
-    },
     "Microsoft.RecommendationsService/accounts@2022-02-01": {
       "$ref": "recommendationsservice_0/microsoft.recommendationsservice/2022-02-01/types.json#/32"
     },
@@ -113003,144 +113141,6 @@
     },
     "Microsoft.WorkloadMonitor/monitors/history@2020-01-13-preview": {
       "$ref": "workloadmonitor/microsoft.workloadmonitor/2020-01-13-preview/types.json#/39"
-    },
-    "Microsoft.Workloads/connectors@2023-10-01-preview": {
-      "$ref": "workloads_0/microsoft.workloads/2023-10-01-preview/types.json#/35"
-    },
-    "Microsoft.Workloads/connectors/acssBackups@2023-10-01-preview": {
-      "$ref": "workloads_0/microsoft.workloads/2023-10-01-preview/types.json#/242"
-    },
-    "Microsoft.Workloads/monitors@2023-10-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/44"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2023-10-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/106"
-    },
-    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-10-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-10-01-preview/types.json#/126"
-    },
-    "Microsoft.Workloads/monitors@2023-12-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-12-01-preview/types.json#/50"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2023-12-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-12-01-preview/types.json#/109"
-    },
-    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-12-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2023-12-01-preview/types.json#/129"
-    },
-    "Microsoft.Workloads/monitors@2024-02-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2024-02-01-preview/types.json#/50"
-    },
-    "Microsoft.Workloads/monitors/alerts@2024-02-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2024-02-01-preview/types.json#/90"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2024-02-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2024-02-01-preview/types.json#/155"
-    },
-    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2024-02-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2024-02-01-preview/types.json#/174"
-    },
-    "Microsoft.Workloads/monitors/alertTemplates@2024-02-01-preview": {
-      "$ref": "workloads_1/microsoft.workloads/2024-02-01-preview/types.json#/217"
-    },
-    "Microsoft.Workloads/sapDiscoverySites@2023-10-01-preview": {
-      "$ref": "workloads_2/microsoft.workloads/2023-10-01-preview/types.json#/31"
-    },
-    "Microsoft.Workloads/sapDiscoverySites/sapInstances@2023-10-01-preview": {
-      "$ref": "workloads_2/microsoft.workloads/2023-10-01-preview/types.json#/55"
-    },
-    "Microsoft.Workloads/sapDiscoverySites/sapInstances/serverInstances@2023-10-01-preview": {
-      "$ref": "workloads_2/microsoft.workloads/2023-10-01-preview/types.json#/99"
-    },
-    "Microsoft.Workloads/sapVirtualInstances@2023-10-01-preview": {
-      "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/167"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2023-10-01-preview": {
-      "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/234"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2023-10-01-preview": {
-      "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/266"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2023-10-01-preview": {
-      "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/299"
-    },
-    "Microsoft.Workloads/sapVirtualInstances@2024-09-01": {
-      "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/167"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2024-09-01": {
-      "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/203"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2024-09-01": {
-      "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/267"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2024-09-01": {
-      "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/299"
-    },
-    "Microsoft.Workloads/phpWorkloads@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/115"
-    },
-    "Microsoft.Workloads/phpWorkloads/wordpressInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/134"
-    },
-    "Microsoft.Workloads/sapVirtualInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/256"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/320"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/349"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/374"
-    },
-    "Microsoft.Workloads/monitors@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/396"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2021-12-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/449"
-    },
-    "Microsoft.Workloads/sapVirtualInstances@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/161"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/226"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/257"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/289"
-    },
-    "Microsoft.Workloads/monitors@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/311"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/364"
-    },
-    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2022-11-01-preview": {
-      "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/383"
-    },
-    "Microsoft.Workloads/sapVirtualInstances@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/161"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/centralInstances@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/226"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/databaseInstances@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/257"
-    },
-    "Microsoft.Workloads/sapVirtualInstances/applicationInstances@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/289"
-    },
-    "Microsoft.Workloads/monitors@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/311"
-    },
-    "Microsoft.Workloads/monitors/providerInstances@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/364"
-    },
-    "Microsoft.Workloads/monitors/sapLandscapeMonitor@2023-04-01": {
-      "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/383"
     }
   },
   "resourceFunctions": {
@@ -126055,6 +126055,332 @@
         }
       ]
     },
+    "microsoft.datadog/monitors": {
+      "2020-02-01-preview": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/93"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/94"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/96"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/105"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/109"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/113"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/115"
+        }
+      ],
+      "2021-03-01": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/104"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/105"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/107"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/116"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/120"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/124"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2021-03-01/types.json#/126"
+        }
+      ],
+      "2022-06-01": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/104"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/105"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/107"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/116"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/120"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/124"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-06-01/types.json#/126"
+        }
+      ],
+      "2022-08-01": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/104"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/105"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/107"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/116"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/120"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/124"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2022-08-01/types.json#/126"
+        }
+      ],
+      "2023-01-01": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/122"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/123"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/125"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/134"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/138"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/142"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-01-01/types.json#/144"
+        }
+      ],
+      "2023-07-07": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/122"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/123"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/125"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/134"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/138"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/142"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-07-07/types.json#/144"
+        }
+      ],
+      "2023-10-20": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/122"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/123"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/125"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/134"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/138"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/142"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/144"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2023-10-20/types.json#/148"
+        }
+      ],
+      "2024-03-01": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/125"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/126"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/128"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/137"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/141"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/145"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/147"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2024-03-01/types.json#/151"
+        }
+      ],
+      "2025-01-07": [
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/125"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/126"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/128"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/137"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/141"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/145"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/147"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/151"
+        },
+        {
+          "$ref": "_legacy/datadog_0/microsoft.datadog/2025-01-07/types.json#/155"
+        }
+      ],
+      "2025-06-11": [
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/119"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/120"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/122"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/131"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/135"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/139"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/141"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/145"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-06-11/types.json#/148"
+        }
+      ],
+      "2025-11-03-preview": [
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/125"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/127"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/131"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/132"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/134"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/143"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/147"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/151"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/153"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/157"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-11-03-preview/types.json#/160"
+        }
+      ],
+      "2025-12-26-preview": [
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/127"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/129"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/133"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/134"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/136"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/138"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/140"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/149"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/153"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/157"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/159"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/163"
+        },
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/165"
+        }
+      ]
+    },
     "microsoft.network": {
       "2018-05-01": [
         {
@@ -126121,7 +126447,7 @@
       ],
       "2026-06-01-preview": [
         {
-          "$ref": "privatedns/microsoft.network/2026-06-01-preview/types.json#/111"
+          "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/54"
         }
       ],
       "2015-11-01": [
@@ -151326,6 +151652,222 @@
         }
       ]
     },
+    "microsoft.workloads/locations/sapvirtualinstancemetadata": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/324"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/345"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/365"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/377"
+        }
+      ],
+      "2021-12-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/474"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/495"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/513"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/525"
+        }
+      ],
+      "2022-11-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/408"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/429"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/449"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/461"
+        }
+      ],
+      "2023-04-01": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/408"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/429"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/449"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/461"
+        }
+      ],
+      "2024-09-01": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/358"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/379"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/399"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/411"
+        }
+      ]
+    },
+    "microsoft.workloads/sapvirtualinstances": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/387"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/389"
+        }
+      ],
+      "2021-12-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/534"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/536"
+        }
+      ],
+      "2022-11-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/470"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/472"
+        }
+      ],
+      "2023-04-01": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/470"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/472"
+        }
+      ],
+      "2024-09-01": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/323"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/325"
+        }
+      ]
+    },
+    "microsoft.workloads/sapvirtualinstances/centralinstances": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/390"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/391"
+        }
+      ],
+      "2022-11-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/473"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/474"
+        }
+      ],
+      "2023-04-01": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/473"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/474"
+        }
+      ],
+      "2024-09-01": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/326"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/327"
+        }
+      ]
+    },
+    "microsoft.workloads/sapvirtualinstances/databaseinstances": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/392"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/393"
+        }
+      ],
+      "2022-11-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/475"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/476"
+        }
+      ],
+      "2023-04-01": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/475"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/476"
+        }
+      ],
+      "2024-09-01": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/328"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/329"
+        }
+      ]
+    },
+    "microsoft.workloads/sapvirtualinstances/applicationinstances": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/394"
+        },
+        {
+          "$ref": "_legacy/workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/395"
+        }
+      ],
+      "2022-11-01-preview": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/477"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/478"
+        }
+      ],
+      "2023-04-01": [
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/477"
+        },
+        {
+          "$ref": "_legacy/workloads_4/microsoft.workloads/2023-04-01/types.json#/478"
+        }
+      ],
+      "2024-09-01": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/330"
+        },
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2024-09-01/types.json#/331"
+        }
+      ]
+    },
     "microsoft.agricultureplatform/agriservices": {
       "2024-06-01-preview": [
         {
@@ -151956,6 +152498,13 @@
       "2025-02-01-preview": [
         {
           "$ref": "_tsp/databasefleetmanager/microsoft.databasefleetmanager/2025-02-01-preview/types.json#/111"
+        }
+      ]
+    },
+    "microsoft.datadog": {
+      "2025-12-26-preview": [
+        {
+          "$ref": "_tsp/datadog/microsoft.datadog/2025-12-26-preview/types.json#/168"
         }
       ]
     },
@@ -153338,6 +153887,13 @@
       "2026-09-01-preview": [
         {
           "$ref": "_tsp/terraform/microsoft.azureterraform/2026-09-01-preview/types.json#/42"
+        }
+      ]
+    },
+    "microsoft.workloads/sapdiscoverysites": {
+      "2023-10-01-preview": [
+        {
+          "$ref": "_tsp/workloads/microsoft.workloads/2023-10-01-preview/types.json#/109"
         }
       ]
     },
@@ -183717,339 +184273,6 @@
         },
         {
           "$ref": "databox/microsoft.databox/2025-07-01/types.json#/818"
-        }
-      ]
-    },
-    "microsoft.datadog/monitors": {
-      "2020-02-01-preview": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/93"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/94"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/96"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/105"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/109"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/113"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2020-02-01-preview/types.json#/115"
-        }
-      ],
-      "2021-03-01": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/104"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/105"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/107"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/116"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/120"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/124"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2021-03-01/types.json#/126"
-        }
-      ],
-      "2022-06-01": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/104"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/105"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/107"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/116"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/120"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/124"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-06-01/types.json#/126"
-        }
-      ],
-      "2022-08-01": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/104"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/105"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/107"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/116"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/120"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/124"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2022-08-01/types.json#/126"
-        }
-      ],
-      "2023-01-01": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/122"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/123"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/134"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/138"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/142"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-01-01/types.json#/144"
-        }
-      ],
-      "2023-07-07": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/122"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/123"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/134"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/138"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/142"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-07-07/types.json#/144"
-        }
-      ],
-      "2023-10-20": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/122"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/123"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/134"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/138"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/142"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/144"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2023-10-20/types.json#/148"
-        }
-      ],
-      "2024-03-01": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/126"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/128"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/137"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/141"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/145"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/147"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2024-03-01/types.json#/151"
-        }
-      ],
-      "2025-01-07": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/126"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/128"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/137"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/141"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/145"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/147"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/151"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-01-07/types.json#/155"
-        }
-      ],
-      "2025-06-11": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/123"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/126"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/135"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/139"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/143"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/145"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/147"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/151"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-06-11/types.json#/155"
-        }
-      ],
-      "2025-11-03-preview": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/125"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/127"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/130"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/139"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/143"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/147"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/155"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/157"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/159"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/163"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-11-03-preview/types.json#/167"
-        }
-      ],
-      "2025-12-26-preview": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/130"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/132"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/135"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/144"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/148"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/152"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/160"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/162"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/164"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/168"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/170"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/173"
-        },
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/175"
-        }
-      ]
-    },
-    "microsoft.datadog": {
-      "2025-12-26-preview": [
-        {
-          "$ref": "datadog_0/microsoft.datadog/2025-12-26-preview/types.json#/128"
         }
       ]
     },
@@ -243391,229 +243614,6 @@
       "2019-06-01": [
         {
           "$ref": "windowsiot/microsoft.windowsiot/2019-06-01/types.json#/14"
-        }
-      ]
-    },
-    "microsoft.workloads/sapdiscoverysites": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_2/microsoft.workloads/2023-10-01-preview/types.json#/108"
-        }
-      ]
-    },
-    "microsoft.workloads/locations/sapvirtualinstancemetadata": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/324"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/345"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/365"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/377"
-        }
-      ],
-      "2024-09-01": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/311"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/331"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/352"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/377"
-        }
-      ],
-      "2021-12-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/474"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/495"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/513"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/525"
-        }
-      ],
-      "2022-11-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/408"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/429"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/449"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/461"
-        }
-      ],
-      "2023-04-01": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/408"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/429"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/449"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/461"
-        }
-      ]
-    },
-    "microsoft.workloads/sapvirtualinstances": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/387"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/389"
-        }
-      ],
-      "2024-09-01": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/387"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/389"
-        }
-      ],
-      "2021-12-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/534"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2021-12-01-preview/types.json#/536"
-        }
-      ],
-      "2022-11-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/470"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/472"
-        }
-      ],
-      "2023-04-01": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/470"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/472"
-        }
-      ]
-    },
-    "microsoft.workloads/sapvirtualinstances/centralinstances": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/390"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/391"
-        }
-      ],
-      "2024-09-01": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/392"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/393"
-        }
-      ],
-      "2022-11-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/473"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/474"
-        }
-      ],
-      "2023-04-01": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/473"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/474"
-        }
-      ]
-    },
-    "microsoft.workloads/sapvirtualinstances/databaseinstances": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/392"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/393"
-        }
-      ],
-      "2024-09-01": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/394"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/395"
-        }
-      ],
-      "2022-11-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/475"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/476"
-        }
-      ],
-      "2023-04-01": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/475"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/476"
-        }
-      ]
-    },
-    "microsoft.workloads/sapvirtualinstances/applicationinstances": {
-      "2023-10-01-preview": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/394"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2023-10-01-preview/types.json#/395"
-        }
-      ],
-      "2024-09-01": [
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/390"
-        },
-        {
-          "$ref": "workloads_3/microsoft.workloads/2024-09-01/types.json#/391"
-        }
-      ],
-      "2022-11-01-preview": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/477"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2022-11-01-preview/types.json#/478"
-        }
-      ],
-      "2023-04-01": [
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/477"
-        },
-        {
-          "$ref": "workloads_4/microsoft.workloads/2023-04-01/types.json#/478"
         }
       ]
     }

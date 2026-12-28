@@ -12,6 +12,32 @@ Tracking document for generator, semantic diff, TypeSpec emitter (`typespec-bice
 
 ---
 
+## Retest after #2943 and #2948
+
+Retested 14 base paths against `302b9de78` with specs `a843ac875b`. These results supersede the historical batch entries below. Counts are indexed resources/functions, not files. Older AutoRest-only versions remain in `_legacy`.
+
+| Base path | TypeSpec versions | TypeSpec resources/functions | Legacy fallbacks within those versions |
+|---|---|---|---|
+| `datadog` | 2025-06-11, 2025-11-03-preview, 2025-12-26-preview | 12/34 | 3 agreements |
+| `privatedns` | 2024-06-01, 2026-06-01-preview | 4/1 | 16 record sets; the emitter still skips `RecordSet`, so both versions retain all eight writable types |
+| `workloads` | 2023-10-01-preview, 2023-12-01-preview, 2024-02-01-preview, 2024-09-01 | 15/13 | 9 resources and 12 functions at 2023-10-01-preview (connectors, monitors and SAP) |
+
+The only semantic changes are nullable user-assigned identity map values on two monitor versions and one SAP virtual instance version, as declared by the ARM managed identity model.
+
+| Still on AutoRest | Reason |
+|---|---|
+| `apimanagement` | Group membership PUTs with void requests expose writable user properties from the response. |
+| `app` | `logicApps` properties narrow from `any` to object at 2025-10-02-preview. |
+| `automation` | Four write-only flags disappear, including node configuration source hash. |
+| `confluent` | Read-only flags disappear, including offer status. |
+| `containerservice` | Fleet members lose `etag` and require `clusterResourceId` at 2022-09-02-preview. |
+| `cost-management` | Price sheet download output loses `properties` and `status`. |
+| `network` | DDoS rule and ExpressRoute link IDs become read-only. |
+| `policyinsights` | `checkPolicyRestrictions` requires `resourceDetails`. |
+| `sql` | Job version names change from integer to string. |
+| `trafficmanager` | Heat map names widen from the literal `default` to arbitrary strings in both versions. |
+| `web` | Site extensions lose resource-group read scope at 2025-03-01. |
+
 ## Fixes Status
 
 ### Generator & Semantic Diff (`src/generator`)
