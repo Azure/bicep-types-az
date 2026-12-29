@@ -56,6 +56,60 @@ model JobProperties {
   mutual?: MutualA;
   configurations?: RecursiveConfiguration[];
   multi?: MultiBase;
+  readOnlyKey?: ReadOnlyKey;
+}
+
+// 10. Read-only scalar declared via the OpenAPI "readOnly" extension.
+@TypeSpec.OpenAPI.extension("readOnly", true)
+scalar ReadOnlyKey extends string;
+
+// 11. One model exposed at two paths whose name parameters have different constraints.
+model SharedImage is ProxyResource<SharedImageProperties> {
+  ...ResourceNameParameter<SharedImage, KeyName = "imageName", SegmentName = "images">;
+}
+
+model SharedImageProperties {
+  description?: string;
+}
+
+@armResourceOperations
+interface GalleryImageOps
+  extends Azure.ResourceManager.Legacy.LegacyOperations<
+      {
+        ...ApiVersionParameter,
+        ...SubscriptionIdParameter,
+        ...ResourceGroupParameter,
+        ...Azure.ResourceManager.Legacy.Provider,
+        @path @segment("galleries") @key galleryName: string,
+      },
+      {
+        @path @segment("images") @key @maxLength(80) imageName: string,
+      }
+    > {}
+
+@armResourceOperations
+interface ProjectImageOps
+  extends Azure.ResourceManager.Legacy.LegacyOperations<
+      {
+        ...ApiVersionParameter,
+        ...SubscriptionIdParameter,
+        ...ResourceGroupParameter,
+        ...Azure.ResourceManager.Legacy.Provider,
+        @path @segment("projects") @key projectName: string,
+      },
+      {
+        @path @segment("images") @key @maxLength(153) imageName: string,
+      }
+    > {}
+
+@armResourceOperations
+interface GalleryImages {
+  get is GalleryImageOps.Read<SharedImage>;
+}
+
+@armResourceOperations
+interface ProjectImages {
+  getByProject is ProjectImageOps.Read<SharedImage>;
 }
 
 // 8. Nullable property with distinct PUT and GET models.
