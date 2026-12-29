@@ -44,7 +44,6 @@ const config: GeneratorConfig = {
     chaos: true,
     cloudhealth: true,
     codesigning: true,
-    cognitiveservices: true,
     communication: true,
     communitytraining: true,
     compute: true,
