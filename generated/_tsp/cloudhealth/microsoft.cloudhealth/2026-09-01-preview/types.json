@@ -1,0 +1,4287 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z][a-zA-Z0-9-]{1,42}[a-zA-Z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "Resource tags."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The geo-location where the resource lives"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/17"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      },
+      "identity": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 0,
+        "description": "The managed service identities assigned to this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HealthModelProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/21"
+      },
+      {
+        "$ref": "#/22"
+      },
+      {
+        "$ref": "#/23"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedServiceIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The service principal ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The tenant ID of the system assigned identity. This property will only be provided for a system assigned identity."
+      },
+      "type": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 1,
+        "description": "The type of managed identity assigned to this resource."
+      },
+      "userAssignedIdentities": {
+        "type": {
+          "$ref": "#/32"
+        },
+        "flags": 0,
+        "description": "The identities assigned to this resource by the user."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 36,
+    "maxLength": 36,
+    "pattern": "^[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserAssigned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "SystemAssigned,UserAssigned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/27"
+      },
+      {
+        "$ref": "#/28"
+      },
+      {
+        "$ref": "#/29"
+      },
+      {
+        "$ref": "#/30"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/35"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "UserAssignedIdentity",
+    "properties": {
+      "principalId": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The principal ID of the assigned identity."
+      },
+      "clientId": {
+        "type": {
+          "$ref": "#/26"
+        },
+        "flags": 2,
+        "description": "The client ID of the assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "NullType"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/33"
+      },
+      {
+        "$ref": "#/34"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels@2026-09-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9-]{1,258}[a-zA-Z0-9]$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels/signaldefinitions"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels/signaldefinitions",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "SignalDefinitionProperties",
+    "discriminator": "signalKind",
+    "baseProperties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "refreshInterval": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "Interval in which the signal is being evaluated. Defaults to PT1M (1 minute)."
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Optional set of tags (key-value pairs)"
+      },
+      "dataUnit": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Unit of the signal result (e.g. Bytes, MilliSeconds, Percent, Count))"
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 1,
+        "description": "Evaluation rules for the signal definition"
+      }
+    },
+    "elements": {
+      "AzureResourceMetric": {
+        "$ref": "#/76"
+      },
+      "LogAnalyticsQuery": {
+        "$ref": "#/88"
+      },
+      "PrometheusMetricsQuery": {
+        "$ref": "#/92"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/42"
+      },
+      {
+        "$ref": "#/43"
+      },
+      {
+        "$ref": "#/44"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/45"
+      },
+      {
+        "$ref": "#/46"
+      },
+      {
+        "$ref": "#/47"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 260
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT5M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT10M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT15M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT30M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1H"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT2H"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/52"
+      },
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record2",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/59"
+    }
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 4096
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 100
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EvaluationRule",
+    "properties": {
+      "degradedRule": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "Degraded rule with static threshold."
+      },
+      "unhealthyRule": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 1,
+        "description": "Unhealthy rule with static threshold."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ThresholdRuleV2",
+    "properties": {
+      "operator": {
+        "type": {
+          "$ref": "#/70"
+        },
+        "flags": 1,
+        "description": "Operator how to compare the signal value with the threshold"
+      },
+      "threshold": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 0,
+        "description": "Threshold value"
+      },
+      "sensitivity": {
+        "type": {
+          "$ref": "#/75"
+        },
+        "flags": 0,
+        "description": "Sensitivity level for dynamic threshold detection. Only applicable when operator is Dynamic."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GreaterThan"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LessThan"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LessThanOrEqual"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "GreaterThanOrEqual"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Equal"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "NotEqual"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Dynamic"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/63"
+      },
+      {
+        "$ref": "#/64"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Low"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Medium"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "High"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/74"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceMetricSignalDefinitionProperties",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 1,
+        "description": "Kind of the signal definition"
+      },
+      "metricNamespace": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 1,
+        "description": "Metric namespace"
+      },
+      "metricName": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 1,
+        "description": "Name of the metric"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 1,
+        "description": "Time range of signal. ISO duration format like PT10M."
+      },
+      "aggregationType": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 1,
+        "description": "Type of aggregation to apply to the metric"
+      },
+      "dimensionFilter": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Optional: Dimension filter to apply to the dimension."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureResourceMetric"
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 256
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Average"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Count"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Minimum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Maximum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Total"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/79"
+      },
+      {
+        "$ref": "#/80"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      },
+      {
+        "$ref": "#/83"
+      },
+      {
+        "$ref": "#/84"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 2048
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureResourceMetric"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogAnalyticsQuerySignalDefinitionProperties",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 1,
+        "description": "Kind of the signal definition"
+      },
+      "queryText": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Query text in KQL syntax"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of signal. ISO duration format like PT10M. If not specified, the KQL query must define a time range."
+      },
+      "valueColumnName": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Name of the column in the result set to evaluate against the thresholds. Defaults to the first column in the result set if not specified. The column must be numeric."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LogAnalyticsQuery"
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 5000
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LogAnalyticsQuery"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrometheusMetricsSignalDefinitionProperties",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 1,
+        "description": "Kind of the signal definition"
+      },
+      "queryText": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Query text in PromQL syntax"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of signal. ISO duration format like PT10M."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrometheusMetricsQuery"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrometheusMetricsQuery"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels/signaldefinitions@2026-09-01-preview",
+    "body": {
+      "$ref": "#/40"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels/authenticationsettings"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels/authenticationsettings",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "AuthenticationSettingProperties",
+    "discriminator": "authenticationKind",
+    "baseProperties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/106"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      }
+    },
+    "elements": {
+      "ManagedIdentity": {
+        "$ref": "#/107"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/100"
+      },
+      {
+        "$ref": "#/101"
+      },
+      {
+        "$ref": "#/102"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/103"
+      },
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ManagedIdentityAuthenticationSettingProperties",
+    "properties": {
+      "authenticationKind": {
+        "type": {
+          "$ref": "#/110"
+        },
+        "flags": 1,
+        "description": "Kind of the authentication setting"
+      },
+      "managedIdentityName": {
+        "type": {
+          "$ref": "#/109"
+        },
+        "flags": 1,
+        "description": "Name of the managed identity to use. Either 'SystemAssigned' or the resourceId of a user-assigned identity."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 500
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels/authenticationsettings@2026-09-01-preview",
+    "body": {
+      "$ref": "#/98"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels/entities"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels/entities",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/112"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/122"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "canvasPosition": {
+        "type": {
+          "$ref": "#/123"
+        },
+        "flags": 0,
+        "description": "Positioning of the entity on the model canvas"
+      },
+      "icon": {
+        "type": {
+          "$ref": "#/124"
+        },
+        "flags": 0,
+        "description": "Visual icon definition. If not set, a default icon is used."
+      },
+      "healthObjective": {
+        "type": {
+          "$ref": "#/125"
+        },
+        "flags": 0,
+        "description": "Health objective as a percentage of time the entity should be healthy."
+      },
+      "impact": {
+        "type": {
+          "$ref": "#/129"
+        },
+        "flags": 0,
+        "description": "Impact of the entity in health state propagation"
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Optional set of tags (key-value pairs)"
+      },
+      "signalGroups": {
+        "type": {
+          "$ref": "#/130"
+        },
+        "flags": 0,
+        "description": "Signal groups which are assigned to this entity"
+      },
+      "signalAggregationGroups": {
+        "type": {
+          "$ref": "#/238"
+        },
+        "flags": 0,
+        "description": "Logical aggregation groups over the signals on this entity. Overlap is allowed: the same signal may appear in more than one group's members. Each group is evaluated independently according to its strategy, and a shared signal can contribute to multiple group states and related per-group telemetry. Group states contribute alongside any ungrouped signals and the dependency-aggregated child health to the entity's overall worst-of composite."
+      },
+      "discoveredBy": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 2,
+        "description": "Discovered by which discovery rule. If set, the entity cannot be deleted manually."
+      },
+      "healthState": {
+        "type": {
+          "$ref": "#/243"
+        },
+        "flags": 2,
+        "description": "Health state of this entity"
+      },
+      "alerts": {
+        "type": {
+          "$ref": "#/244"
+        },
+        "flags": 0,
+        "description": "Alert configuration for this entity"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/116"
+      },
+      {
+        "$ref": "#/117"
+      },
+      {
+        "$ref": "#/118"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/119"
+      },
+      {
+        "$ref": "#/120"
+      },
+      {
+        "$ref": "#/121"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityCoordinates",
+    "properties": {
+      "x": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 1,
+        "description": "X Coordinate"
+      },
+      "y": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 1,
+        "description": "Y Coordinate"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "IconDefinition",
+    "properties": {
+      "iconName": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 1,
+        "description": "Name of the built-in icon, or 'Custom' to use customData"
+      },
+      "customData": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "Custom data. Base64-encoded SVG data. If set, this overrides the built-in icon."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Standard"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Limited"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Suppressed"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/126"
+      },
+      {
+        "$ref": "#/127"
+      },
+      {
+        "$ref": "#/128"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalGroups",
+    "properties": {
+      "azureResource": {
+        "type": {
+          "$ref": "#/131"
+        },
+        "flags": 0,
+        "description": "Azure Resource Signal Group"
+      },
+      "azureLogAnalytics": {
+        "type": {
+          "$ref": "#/183"
+        },
+        "flags": 0,
+        "description": "Log Analytics Signal Group"
+      },
+      "azureMonitorWorkspace": {
+        "type": {
+          "$ref": "#/195"
+        },
+        "flags": 0,
+        "description": "Azure Monitor Workspace Signal Group"
+      },
+      "dependencies": {
+        "type": {
+          "$ref": "#/207"
+        },
+        "flags": 0,
+        "description": "Settings for dependency signals to control how the health state of child entities influences the health state of the parent entity."
+      },
+      "external": {
+        "type": {
+          "$ref": "#/218"
+        },
+        "flags": 2,
+        "description": "List of signals which have been externally submitted for this entity."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureResourceSignals",
+    "properties": {
+      "authenticationSetting": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Reference to the name of the authentication setting which is used for querying the data source."
+      },
+      "azureResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Azure resource ID"
+      },
+      "azureResourceKind": {
+        "type": {
+          "$ref": "#/132"
+        },
+        "flags": 0,
+        "description": "Azure resource kind (e.g., 'functionapp'). Populated by the UI for icon rendering. Can be null if not populated."
+      },
+      "signals": {
+        "type": {
+          "$ref": "#/156"
+        },
+        "flags": 0,
+        "description": "Signals assigned to this group."
+      },
+      "resourceHealth": {
+        "type": {
+          "$ref": "#/157"
+        },
+        "flags": 0,
+        "description": "Optional configuration for automatically adding a signal based on the resource's availability state in Azure Resource Health."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 0,
+    "maxLength": 256
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureResourceSignal",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/134"
+        },
+        "flags": 1,
+        "description": "Kind of the signal instance"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Unique name of the signal within the entity."
+      },
+      "signalDefinitionName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Optional reference to a signal definition that provides default values."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 2,
+        "description": "Current status of the signal."
+      },
+      "metricNamespace": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Metric namespace"
+      },
+      "metricName": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Name of the metric"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of signal. ISO duration format like PT10M."
+      },
+      "aggregationType": {
+        "type": {
+          "$ref": "#/147"
+        },
+        "flags": 0,
+        "description": "Type of aggregation to apply to the metric"
+      },
+      "dimensionFilter": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Optional: Dimension filter to apply to the dimension."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "refreshInterval": {
+        "type": {
+          "$ref": "#/155"
+        },
+        "flags": 0,
+        "description": "Interval in which the signal is being evaluated. Defaults to PT1M (1 minute)."
+      },
+      "dataUnit": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Unit of the signal result (e.g. Bytes, MilliSeconds, Percent, Count))"
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Evaluation rules for the signal definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "AzureResourceMetric"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalStatus",
+    "properties": {
+      "healthState": {
+        "type": {
+          "$ref": "#/140"
+        },
+        "flags": 2,
+        "description": "Health state of this signal"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 2,
+        "description": "Reported value of the signal"
+      },
+      "reportedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Timestamp when the value was reported"
+      },
+      "error": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Error message if the signal status cannot be retrieved"
+      },
+      "additionalContext": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Additional context as provided by the submitter"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/136"
+      },
+      {
+        "$ref": "#/137"
+      },
+      {
+        "$ref": "#/138"
+      },
+      {
+        "$ref": "#/139"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Average"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Count"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Minimum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Maximum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Total"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/141"
+      },
+      {
+        "$ref": "#/142"
+      },
+      {
+        "$ref": "#/143"
+      },
+      {
+        "$ref": "#/144"
+      },
+      {
+        "$ref": "#/145"
+      },
+      {
+        "$ref": "#/146"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT5M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT10M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT15M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT30M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1H"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT2H"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/148"
+      },
+      {
+        "$ref": "#/149"
+      },
+      {
+        "$ref": "#/150"
+      },
+      {
+        "$ref": "#/151"
+      },
+      {
+        "$ref": "#/152"
+      },
+      {
+        "$ref": "#/153"
+      },
+      {
+        "$ref": "#/154"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/133"
+    },
+    "maxLength": 50
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureResourceHealthSignal",
+    "properties": {
+      "enabled": {
+        "type": {
+          "$ref": "#/160"
+        },
+        "flags": 0,
+        "description": "Whether to automatically add a signal for the Azure resource's availability state from Azure Resource Health. Defaults to Enabled."
+      },
+      "signalName": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 2,
+        "description": "The unique name of the Azure resource health signal. System assigned."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/162"
+        },
+        "flags": 2,
+        "description": "Current status of the Azure resource health signal."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/158"
+      },
+      {
+        "$ref": "#/159"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "maxLength": 256
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureResourceHealthSignalStatus",
+    "properties": {
+      "healthState": {
+        "type": {
+          "$ref": "#/167"
+        },
+        "flags": 2,
+        "description": "Health state of this signal"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 2,
+        "description": "Reported value of the signal"
+      },
+      "reportedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Timestamp when the value was reported"
+      },
+      "error": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Error message if the signal status cannot be retrieved"
+      },
+      "additionalContext": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Additional context as provided by the submitter"
+      },
+      "availabilityState": {
+        "type": {
+          "$ref": "#/172"
+        },
+        "flags": 2,
+        "description": "Availability state of the Azure resource as reported by Azure Resource Health."
+      },
+      "category": {
+        "type": {
+          "$ref": "#/175"
+        },
+        "flags": 2,
+        "description": "Whether the status changing event was planned or unplanned."
+      },
+      "detailedStatus": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 2,
+        "description": "Detailed status of the Azure resource as reported by Azure Resource Health."
+      },
+      "summary": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Human-readable summary of the current availability state from Azure Resource Health."
+      },
+      "reasonType": {
+        "type": {
+          "$ref": "#/179"
+        },
+        "flags": 2,
+        "description": "Reason type for the current availability state (e.g. 'Unplanned', 'Planned', 'UserInitiated')."
+      },
+      "reasonChronicity": {
+        "type": {
+          "$ref": "#/182"
+        },
+        "flags": 2,
+        "description": "Whether the current availability state is 'Persistent' or 'Transient'."
+      },
+      "availabilityReportedTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Timestamp when Azure Resource Health observed the current availability state."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/163"
+      },
+      {
+        "$ref": "#/164"
+      },
+      {
+        "$ref": "#/165"
+      },
+      {
+        "$ref": "#/166"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Available"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unavailable"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/168"
+      },
+      {
+        "$ref": "#/169"
+      },
+      {
+        "$ref": "#/170"
+      },
+      {
+        "$ref": "#/171"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Planned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unplanned"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/173"
+      },
+      {
+        "$ref": "#/174"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unplanned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Planned"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "UserInitiated"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/176"
+      },
+      {
+        "$ref": "#/177"
+      },
+      {
+        "$ref": "#/178"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Persistent"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Transient"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/180"
+      },
+      {
+        "$ref": "#/181"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogAnalyticsSignals",
+    "properties": {
+      "authenticationSetting": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Reference to the name of the authentication setting which is used for querying the data source."
+      },
+      "logAnalyticsWorkspaceResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Log Analytics workspace resource ID."
+      },
+      "signals": {
+        "type": {
+          "$ref": "#/194"
+        },
+        "flags": 0,
+        "description": "Signals assigned to this group."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogAnalyticsSignal",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/185"
+        },
+        "flags": 1,
+        "description": "Kind of the signal instance"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Unique name of the signal within the entity."
+      },
+      "signalDefinitionName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Optional reference to a signal definition that provides default values."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 2,
+        "description": "Current status of the signal."
+      },
+      "queryText": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "Query text in KQL syntax"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of signal. ISO duration format like PT10M. If not specified, the KQL query must define a time range."
+      },
+      "valueColumnName": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Name of the column in the result set to evaluate against the thresholds. Defaults to the first column in the result set if not specified. The column must be numeric."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "refreshInterval": {
+        "type": {
+          "$ref": "#/193"
+        },
+        "flags": 0,
+        "description": "Interval in which the signal is being evaluated. Defaults to PT1M (1 minute)."
+      },
+      "dataUnit": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Unit of the signal result (e.g. Bytes, MilliSeconds, Percent, Count))"
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Evaluation rules for the signal definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "LogAnalyticsQuery"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT5M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT10M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT15M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT30M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1H"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT2H"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/186"
+      },
+      {
+        "$ref": "#/187"
+      },
+      {
+        "$ref": "#/188"
+      },
+      {
+        "$ref": "#/189"
+      },
+      {
+        "$ref": "#/190"
+      },
+      {
+        "$ref": "#/191"
+      },
+      {
+        "$ref": "#/192"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/184"
+    },
+    "maxLength": 50
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AzureMonitorWorkspaceSignals",
+    "properties": {
+      "authenticationSetting": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Reference to the name of the authentication setting which is used for querying the data source."
+      },
+      "azureMonitorWorkspaceResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Azure Monitor workspace resource ID."
+      },
+      "signals": {
+        "type": {
+          "$ref": "#/206"
+        },
+        "flags": 0,
+        "description": "Signals assigned to this signal group."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PrometheusMetricsSignal",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/197"
+        },
+        "flags": 1,
+        "description": "Kind of the signal instance"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Unique name of the signal within the entity."
+      },
+      "signalDefinitionName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Optional reference to a signal definition that provides default values."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 2,
+        "description": "Current status of the signal."
+      },
+      "queryText": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 0,
+        "description": "Query text in PromQL syntax"
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of signal. ISO duration format like PT10M."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "refreshInterval": {
+        "type": {
+          "$ref": "#/205"
+        },
+        "flags": 0,
+        "description": "Interval in which the signal is being evaluated. Defaults to PT1M (1 minute)."
+      },
+      "dataUnit": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Unit of the signal result (e.g. Bytes, MilliSeconds, Percent, Count))"
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Evaluation rules for the signal definition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PrometheusMetricsQuery"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT5M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT10M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT15M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT30M"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT1H"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "PT2H"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/198"
+      },
+      {
+        "$ref": "#/199"
+      },
+      {
+        "$ref": "#/200"
+      },
+      {
+        "$ref": "#/201"
+      },
+      {
+        "$ref": "#/202"
+      },
+      {
+        "$ref": "#/203"
+      },
+      {
+        "$ref": "#/204"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/196"
+    },
+    "maxLength": 50
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DependenciesSignalGroupV2",
+    "properties": {
+      "aggregationType": {
+        "type": {
+          "$ref": "#/212"
+        },
+        "flags": 1,
+        "description": "Aggregation type for child dependencies."
+      },
+      "degradedThreshold": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "Degraded threshold for aggregation. For MinHealthy: parent is degraded when healthy count/percentage falls to or below this value. For MaxNotHealthy: parent is degraded when not-healthy count/percentage reaches or exceeds this value. Optional — if not set, there is no degraded state (transitions directly from Healthy to Unhealthy)."
+      },
+      "unhealthyThreshold": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "Unhealthy threshold for aggregation. For MinHealthy: parent is unhealthy when healthy count/percentage falls to or below this value. For MaxNotHealthy: parent is unhealthy when not-healthy count/percentage reaches or exceeds this value. Required when aggregationType is MinHealthy or MaxNotHealthy."
+      },
+      "unit": {
+        "type": {
+          "$ref": "#/216"
+        },
+        "flags": 0,
+        "description": "Unit type for the aggregation thresholds. Required when aggregationType is MinHealthy or MaxNotHealthy."
+      },
+      "ignoreUnknown": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 0,
+        "description": "If true, children with Unknown health state are excluded from aggregation calculations. Defaults to true."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorstOf"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BestOf"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MinHealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MaxNotHealthy"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/208"
+      },
+      {
+        "$ref": "#/209"
+      },
+      {
+        "$ref": "#/210"
+      },
+      {
+        "$ref": "#/211"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Absolute"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Percentage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/214"
+      },
+      {
+        "$ref": "#/215"
+      }
+    ]
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalSignalGroup",
+    "properties": {
+      "signals": {
+        "type": {
+          "$ref": "#/221"
+        },
+        "flags": 2,
+        "description": "Signals assigned to this signal group."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ExternalSignal",
+    "properties": {
+      "signalKind": {
+        "type": {
+          "$ref": "#/220"
+        },
+        "flags": 1,
+        "description": "Kind of the signal instance"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Unique name of the signal within the entity."
+      },
+      "signalDefinitionName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 0,
+        "description": "Optional reference to a signal definition that provides default values."
+      },
+      "status": {
+        "type": {
+          "$ref": "#/135"
+        },
+        "flags": 2,
+        "description": "Current status of the signal."
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Evaluation rules for the external signal as submitted."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "External"
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/219"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalAggregationGroup",
+    "properties": {
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the aggregation group. Unique within the entity."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "aggregationType": {
+        "type": {
+          "$ref": "#/227"
+        },
+        "flags": 0,
+        "description": "Aggregation strategy applied across the members of this group."
+      },
+      "members": {
+        "type": {
+          "$ref": "#/228"
+        },
+        "flags": 1,
+        "description": "Names of signals on this entity which are members of the group. Members are matched by name; references to signals that do not currently exist on the entity are accepted (typically for pre-declared external signals) and surfaced via 'unresolvedMembers'. A signal may be listed in multiple groups; no duplicates within this list."
+      },
+      "degradedThreshold": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "Degraded threshold for threshold-bearing strategies (MinHealthy, MaxNotHealthy). For MinHealthy: group is degraded when the healthy member count/percentage falls to or below this value. For MaxNotHealthy: group is degraded when the not-healthy member count/percentage reaches or exceeds this value. Optional — if not set, the group transitions directly between Healthy and Unhealthy. MUST NOT be set when aggregationType is WorstOf or BestOf."
+      },
+      "unhealthyThreshold": {
+        "type": {
+          "$ref": "#/213"
+        },
+        "flags": 0,
+        "description": "Unhealthy threshold for threshold-bearing strategies. Required when aggregationType is MinHealthy or MaxNotHealthy; MUST NOT be set otherwise."
+      },
+      "unit": {
+        "type": {
+          "$ref": "#/231"
+        },
+        "flags": 0,
+        "description": "Unit type for the thresholds. Required when aggregationType is MinHealthy or MaxNotHealthy; MUST NOT be set otherwise."
+      },
+      "ignoreUnknown": {
+        "type": {
+          "$ref": "#/217"
+        },
+        "flags": 0,
+        "description": "If true (default), members reporting Unknown are excluded from the aggregation. For MinHealthy and MaxNotHealthy this flag affects the denominator/count and is meaningful. For WorstOf and BestOf the flag has no observable effect: under WorstOf, Unknown=0 is the lowest severity and can never beat any non-Unknown member in a Max() so filtering it changes nothing observable; under BestOf, Unknown is unconditionally excluded by the strategy itself irrespective of the flag. The flag is retained on the contract for vocabulary symmetry across all four strategies."
+      },
+      "aggregatedHealthState": {
+        "type": {
+          "$ref": "#/236"
+        },
+        "flags": 2,
+        "description": "Computed aggregated health state of the group as of the last entity evaluation. Unknown if no resolvable members or all members filtered out."
+      },
+      "unresolvedMembers": {
+        "type": {
+          "$ref": "#/237"
+        },
+        "flags": 2,
+        "description": "Members listed in 'members' that do not currently resolve to a signal on this entity at the time of the last entity evaluation. Treated as Unknown during aggregation. Empty/omitted when every member resolves."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "WorstOf"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "BestOf"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MinHealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "MaxNotHealthy"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/223"
+      },
+      {
+        "$ref": "#/224"
+      },
+      {
+        "$ref": "#/225"
+      },
+      {
+        "$ref": "#/226"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/37"
+    },
+    "minLength": 1,
+    "maxLength": 50
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Absolute"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Percentage"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/229"
+      },
+      {
+        "$ref": "#/230"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/232"
+      },
+      {
+        "$ref": "#/233"
+      },
+      {
+        "$ref": "#/234"
+      },
+      {
+        "$ref": "#/235"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/222"
+    },
+    "minLength": 1,
+    "maxLength": 20
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/239"
+      },
+      {
+        "$ref": "#/240"
+      },
+      {
+        "$ref": "#/241"
+      },
+      {
+        "$ref": "#/242"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityAlerts",
+    "properties": {
+      "unhealthy": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 0,
+        "description": "Alert to be triggered on state change to unhealthy"
+      },
+      "degraded": {
+        "type": {
+          "$ref": "#/245"
+        },
+        "flags": 0,
+        "description": "Alert to be triggered on state change to degraded"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AlertConfiguration",
+    "properties": {
+      "severity": {
+        "type": {
+          "$ref": "#/251"
+        },
+        "flags": 1,
+        "description": "The severity of triggered alert."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/252"
+        },
+        "flags": 0,
+        "description": "The alert rule description."
+      },
+      "actionGroupIds": {
+        "type": {
+          "$ref": "#/253"
+        },
+        "flags": 0,
+        "description": "Optional list of action group resource IDs to be notified when the alert is triggered."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sev0"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sev1"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sev2"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sev3"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Sev4"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/246"
+      },
+      {
+        "$ref": "#/247"
+      },
+      {
+        "$ref": "#/248"
+      },
+      {
+        "$ref": "#/249"
+      },
+      {
+        "$ref": "#/250"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1,
+    "maxLength": 1000
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    },
+    "minLength": 1,
+    "maxLength": 5
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels/entities@2026-09-01-preview",
+    "body": {
+      "$ref": "#/114"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels/relationships"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels/relationships",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/255"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/256"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/258"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RelationshipProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/265"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "parentEntityName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Resource name of the parent entity"
+      },
+      "childEntityName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Resource name of the child entity"
+      },
+      "tags": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "Optional set of tags (key-value pairs)"
+      },
+      "discoveredBy": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 2,
+        "description": "Discovered by which discovery rule. If set, the relationship cannot be deleted manually."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/259"
+      },
+      {
+        "$ref": "#/260"
+      },
+      {
+        "$ref": "#/261"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/262"
+      },
+      {
+        "$ref": "#/263"
+      },
+      {
+        "$ref": "#/264"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels/relationships@2026-09-01-preview",
+    "body": {
+      "$ref": "#/257"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.CloudHealth/healthmodels/discoveryrules"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-09-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.CloudHealth/healthmodels/discoveryrules",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/267"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/268"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/270"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiscoveryRuleProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/277"
+        },
+        "flags": 2,
+        "description": "The status of the last operation."
+      },
+      "displayName": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "Display name"
+      },
+      "authenticationSetting": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Reference to the name of the authentication setting which is used for querying Azure Resource Graph. The same authentication setting will also be assigned to any discovered entities."
+      },
+      "discoverRelationships": {
+        "type": {
+          "$ref": "#/280"
+        },
+        "flags": 1,
+        "description": "Whether to create relationships between the discovered entities based on a set of built-in rules. These relationships cannot be manually deleted."
+      },
+      "addRecommendedSignals": {
+        "type": {
+          "$ref": "#/283"
+        },
+        "flags": 1,
+        "description": "Whether to add all recommended signals to the discovered entities."
+      },
+      "specification": {
+        "type": {
+          "$ref": "#/284"
+        },
+        "flags": 1,
+        "description": "Specification of the discovery rule defining how entities are discovered."
+      },
+      "addResourceHealthSignal": {
+        "type": {
+          "$ref": "#/293"
+        },
+        "flags": 0,
+        "description": "Whether to automatically add a signal for the Azure resource's availability state from Azure Resource Health to the discovered entities. Defaults to `Enabled`: discovery rules updated via this API version without setting this field will begin emitting a Resource Health availability signal. Pass `Disabled` to preserve pre-`2026-05-01-preview` behavior."
+      },
+      "error": {
+        "type": {
+          "$ref": "#/294"
+        },
+        "flags": 2,
+        "description": "Error details if the last discovery operation failed."
+      },
+      "entityName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Name of the entity which represents the discovery rule. Note: It might take a few minutes after creating the discovery rule until the entity is created."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/271"
+      },
+      {
+        "$ref": "#/272"
+      },
+      {
+        "$ref": "#/273"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/274"
+      },
+      {
+        "$ref": "#/275"
+      },
+      {
+        "$ref": "#/276"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/278"
+      },
+      {
+        "$ref": "#/279"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/281"
+      },
+      {
+        "$ref": "#/282"
+      }
+    ]
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "DiscoveryRuleSpecification",
+    "discriminator": "kind",
+    "baseProperties": {},
+    "elements": {
+      "ResourceGraphQuery": {
+        "$ref": "#/285"
+      },
+      "ApplicationInsightsTopology": {
+        "$ref": "#/288"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ResourceGraphQuerySpecification",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/287"
+        },
+        "flags": 1,
+        "description": "Kind of the discovery rule specification"
+      },
+      "resourceGraphQuery": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 1,
+        "description": "Azure Resource Graph query text in KQL syntax. The query must return at least a column named 'id' which contains the resource ID of the discovered resources."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGraphQuery"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ResourceGraphQuery"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApplicationInsightsTopologySpecification",
+    "properties": {
+      "kind": {
+        "type": {
+          "$ref": "#/290"
+        },
+        "flags": 1,
+        "description": "Kind of the discovery rule specification"
+      },
+      "applicationInsightsResourceId": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Application Insights resource ID"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ApplicationInsightsTopology"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ApplicationInsightsTopology"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/291"
+      },
+      {
+        "$ref": "#/292"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DiscoveryError",
+    "properties": {
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 3,
+        "description": "Error message"
+      },
+      "context": {
+        "type": {
+          "$ref": "#/295"
+        },
+        "flags": 2,
+        "description": "Additional context information, like resource IDs or query details"
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.CloudHealth/healthmodels/discoveryrules@2026-09-01-preview",
+    "body": {
+      "$ref": "#/269"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityHistoryRequest",
+    "properties": {
+      "startAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Start time for the history query. Defaults to 24 hours ago if not specified."
+      },
+      "endAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "End time for the history query. Defaults to now if not specified."
+      },
+      "top": {
+        "type": {
+          "$ref": "#/298"
+        },
+        "flags": 0,
+        "description": "Maximum number of health state transitions to return per page. Defaults to 1000."
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation. Must not be combined with startAt or endAt."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 1000
+  },
+  {
+    "$type": "ObjectType",
+    "name": "EntityHistoryResponse",
+    "properties": {
+      "entityName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the entity"
+      },
+      "history": {
+        "type": {
+          "$ref": "#/311"
+        },
+        "flags": 1,
+        "description": "List of health state transitions"
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HealthStateTransition",
+    "properties": {
+      "previousState": {
+        "type": {
+          "$ref": "#/305"
+        },
+        "flags": 1,
+        "description": "Previous health state before the transition"
+      },
+      "newState": {
+        "type": {
+          "$ref": "#/310"
+        },
+        "flags": 1,
+        "description": "New health state after the transition"
+      },
+      "occurredAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Timestamp when the transition occurred"
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Reason of the transition"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/301"
+      },
+      {
+        "$ref": "#/302"
+      },
+      {
+        "$ref": "#/303"
+      },
+      {
+        "$ref": "#/304"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/306"
+      },
+      {
+        "$ref": "#/307"
+      },
+      {
+        "$ref": "#/308"
+      },
+      {
+        "$ref": "#/309"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/300"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getHistory",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/299"
+    },
+    "input": {
+      "$ref": "#/297"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalHistoryRequest",
+    "properties": {
+      "signalName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the signal to get history for"
+      },
+      "startAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Start time for the history query. Defaults to 24 hours ago if not specified."
+      },
+      "endAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "End time for the history query. Defaults to now if not specified."
+      },
+      "top": {
+        "type": {
+          "$ref": "#/298"
+        },
+        "flags": 0,
+        "description": "Maximum number of data points to return per page. Defaults to 1000."
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation. Must not be combined with startAt or endAt."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalHistoryResponse",
+    "properties": {
+      "entityName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the entity"
+      },
+      "signalName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the signal"
+      },
+      "history": {
+        "type": {
+          "$ref": "#/321"
+        },
+        "flags": 1,
+        "description": "Signal history data points"
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalHistoryDataPoint",
+    "properties": {
+      "occurredAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "Timestamp of the data point"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 0,
+        "description": "Signal value at this point in time"
+      },
+      "healthState": {
+        "type": {
+          "$ref": "#/320"
+        },
+        "flags": 1,
+        "description": "Health state at this point in time"
+      },
+      "additionalContext": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Additional context as provided by the submitter"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/316"
+      },
+      {
+        "$ref": "#/317"
+      },
+      {
+        "$ref": "#/318"
+      },
+      {
+        "$ref": "#/319"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/315"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getSignalHistory",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/314"
+    },
+    "input": {
+      "$ref": "#/313"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HealthReportRequest",
+    "properties": {
+      "signalName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the entity signal to report health for"
+      },
+      "healthState": {
+        "type": {
+          "$ref": "#/328"
+        },
+        "flags": 1,
+        "description": "Health state to report for the signal"
+      },
+      "value": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 0,
+        "description": "Reported value of the signal"
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/329"
+        },
+        "flags": 0,
+        "description": "Evaluation rules that were used to determine the reported health state"
+      },
+      "expiresInMinutes": {
+        "type": {
+          "$ref": "#/330"
+        },
+        "flags": 0,
+        "description": "Number of minutes until the health report expires. Defaults to 60 (1 hour) if not specified."
+      },
+      "additionalContext": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Optional additional context or description for the health report"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Healthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Degraded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unhealthy"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Unknown"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/324"
+      },
+      {
+        "$ref": "#/325"
+      },
+      {
+        "$ref": "#/326"
+      },
+      {
+        "$ref": "#/327"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "HealthReportEvaluationRule",
+    "properties": {
+      "degradedRule": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 0,
+        "description": "Degraded rule with static threshold."
+      },
+      "unhealthyRule": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 1,
+        "description": "Unhealthy rule with static threshold."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 10080
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "ingestHealthReport",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/331"
+    },
+    "input": {
+      "$ref": "#/323"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AddDataAnnotationRequest",
+    "properties": {
+      "annotationDetails": {
+        "type": {
+          "$ref": "#/334"
+        },
+        "flags": 1,
+        "description": "Annotation details as a dynamic key-value pair bag. Service-enforced limits: a maximum of 10 entries per annotation and a maximum value length of 256 characters. Requests exceeding these limits will be rejected with a 400 response."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Optional description of the annotation"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TypeSpec.Record3",
+    "properties": {},
+    "additionalProperties": {
+      "$ref": "#/161"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DataAnnotation",
+    "properties": {
+      "annotationId": {
+        "type": {
+          "$ref": "#/161"
+        },
+        "flags": 2,
+        "description": "Auto-assigned identifier for the annotation"
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Timestamp when the annotation was created"
+      },
+      "annotationDetails": {
+        "type": {
+          "$ref": "#/334"
+        },
+        "flags": 1,
+        "description": "Annotation details as a dynamic key-value pair bag. Service-enforced limits: a maximum of 10 entries per annotation and a maximum value length of 256 characters. Requests exceeding these limits will be rejected with a 400 response."
+      },
+      "description": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "Optional description of the annotation"
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "addDataAnnotation",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/335"
+    },
+    "input": {
+      "$ref": "#/333"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GetDataAnnotationsRequest",
+    "properties": {
+      "startAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Start of UTC time range. Defaults to 24 hours ago if not specified."
+      },
+      "endAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "End of UTC time range. Defaults to now if not specified."
+      },
+      "top": {
+        "type": {
+          "$ref": "#/338"
+        },
+        "flags": 0,
+        "description": "Maximum number of annotations to return per page. Defaults to 100."
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation. Must not be combined with startAt or endAt."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 1,
+    "maxValue": 100
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GetDataAnnotationsResponse",
+    "properties": {
+      "entityName": {
+        "type": {
+          "$ref": "#/37"
+        },
+        "flags": 1,
+        "description": "Name of the entity"
+      },
+      "annotations": {
+        "type": {
+          "$ref": "#/340"
+        },
+        "flags": 1,
+        "description": "List of data annotations"
+      },
+      "nextMarker": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "An opaque string value that identifies the portion of the result set to be returned with the next operation."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/335"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getDataAnnotations",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/339"
+    },
+    "input": {
+      "$ref": "#/337"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "GetSignalRecommendationsResponse",
+    "properties": {
+      "recommendedSignals": {
+        "type": {
+          "$ref": "#/351"
+        },
+        "flags": 1,
+        "description": "Signals that are broadly recommended to be enabled by default for health models monitoring an Entity of this resource type. Each entry is a complete signal configuration (metric, aggregation, thresholds) ready to be added to a health model. Independent of `recommendedConfigurations` — not paired by index."
+      },
+      "recommendedConfigurations": {
+        "type": {
+          "$ref": "#/352"
+        },
+        "flags": 1,
+        "description": "Additional signal configurations for metrics that are not broadly applicable to every health model for an Entity of this resource type, but if a caller chooses to monitor one of these metrics, the provided thresholds are suggested as a starting point. Independent of `recommendedSignals` — not paired by index."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SignalConfiguration",
+    "properties": {
+      "signalId": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 1,
+        "description": "Unique identifier of the recommended signal configuration."
+      },
+      "metricNamespace": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Metric namespace (e.g. 'microsoft.compute/virtualmachines')."
+      },
+      "metricName": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 0,
+        "description": "Name of the metric (e.g. 'Percentage CPU')."
+      },
+      "aggregationType": {
+        "type": {
+          "$ref": "#/350"
+        },
+        "flags": 0,
+        "description": "Type of aggregation to apply to the metric."
+      },
+      "unit": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Unit of the metric (e.g. Percent, Bytes, Count)."
+      },
+      "timeGrain": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 0,
+        "description": "Time range of the metric. ISO 8601 duration format (e.g. 'PT5M')."
+      },
+      "dimensionFilter": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 0,
+        "description": "Optional dimension filter to apply to the metric."
+      },
+      "evaluationRules": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "Evaluation rules with recommended thresholds."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "None"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Average"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Count"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Minimum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Maximum"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Total"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/344"
+      },
+      {
+        "$ref": "#/345"
+      },
+      {
+        "$ref": "#/346"
+      },
+      {
+        "$ref": "#/347"
+      },
+      {
+        "$ref": "#/348"
+      },
+      {
+        "$ref": "#/349"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/343"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/343"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "getSignalRecommendations",
+    "resourceType": "Microsoft.CloudHealth/healthmodels/entities",
+    "apiVersion": "2026-09-01-preview",
+    "output": {
+      "$ref": "#/342"
+    }
+  }
+]
