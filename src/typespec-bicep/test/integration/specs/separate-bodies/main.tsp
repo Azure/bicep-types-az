@@ -160,3 +160,45 @@ interface RegisteredAccounts {
     ErrorResponse = Azure.ResourceManager.CommonTypes.ErrorResponse
   >;
 }
+
+model Connection is ProxyResource<ConnectionProperties> {
+  ...ResourceNameParameter<Connection, KeyName = "connectionName", SegmentName = "connections">;
+}
+
+@discriminator("authType")
+model ConnectionProperties {
+  authType: string;
+  target?: string;
+}
+
+model ApiKeyConnectionProperties extends ConnectionProperties {
+  authType: "ApiKey";
+  credentials?: ConnectionApiKey;
+}
+
+model ConnectionApiKey {
+  @secret
+  key?: string;
+}
+
+model ConnectionRead extends Azure.ResourceManager.Foundations.ProxyResource {
+  properties?: ConnectionPropertiesRead;
+}
+
+@discriminator("authType")
+model ConnectionPropertiesRead {
+  authType: string;
+  target?: string;
+}
+
+model ApiKeyConnectionPropertiesRead extends ConnectionPropertiesRead {
+  authType: "ApiKey";
+}
+
+@armResourceOperations
+interface Connections {
+  get is ArmResourceRead<Connection, Response = ArmResponse<ConnectionRead>>;
+
+
+  createOrUpdate is ArmResourceCreateOrReplaceSync<Connection>;
+}
