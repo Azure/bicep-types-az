@@ -52,6 +52,23 @@ function hasSecretExtension(program: Program, prop: ModelProperty): boolean {
   return getExtensions(program, prop).get("x-ms-secret") === true;
 }
 
+/**
+ * Whether a property, or a scalar in its type's base chain, carries the OpenAPI
+ * `@extension("readOnly", true)` that Swagger emits as `"readOnly": true`.
+ */
+export function hasReadOnlyExtension(program: Program, prop: ModelProperty): boolean {
+  const isReadOnly = (target: Type) => (getExtensions(program, target) as ReadonlyMap<string, unknown>).get("readOnly") === true;
+  if (isReadOnly(prop)) {
+    return true;
+  }
+  for (let scalar = prop.type.kind === "Scalar" ? prop.type : undefined; scalar; scalar = scalar.baseScalar) {
+    if (isReadOnly(scalar)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 /** Resolve string and numeric constraints declared on a scalar type. */
 export function resolveScalarConstraints(program: Program, scalar: Scalar): StringConstraints & NumericConstraints {
   const isUuid = getFormat(program, scalar) === "uuid" || scalar.name === "uuid";
