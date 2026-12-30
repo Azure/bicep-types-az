@@ -293,7 +293,7 @@ function processArmResource(
           ?? httpIndex.byKey.get(fullyQualifiedType)?.putModel
           // A bodyless PUT (e.g. one that triggers a backup) doesn't accept any resource properties.
           ?? (resourcePath.writableScopes !== ScopeType.None && !(createOperation && !getOperationRequestType(createOperation.httpOperation)) ? model : undefined),
-        getModel: model,
+        getModel: getReadResponseModel(program, model, resourcePath.resolved?.operations.lifecycle.read?.[0] ?? lifecycle.read),
         nameProperty: resourcePath.nameProperty ?? getProperty(model, "name"),
         hasPathLifecycle: resourcePath.resolved ? hasLifecycleOperations(resourcePath.resolved) : undefined,
       };
@@ -307,6 +307,25 @@ function processArmResource(
       }
     }
   }
+}
+
+/**
+ * The model a resource's GET returns. Some specs return a separate read projection (e.g. one omitting
+ * stored credentials), so properties missing from it are write-only, as AutoRest infers from Swagger.
+ */
+function getReadResponseModel(program: Program, model: Model, readOperation: { httpOperation: HttpOperation } | undefined): Model {
+  if (!readOperation) {
+    return model;
+  }
+  for (const responseModel of getResponseBodyModels(readOperation.httpOperation)) {
+    if (responseModel === model) {
+      return model;
+    }
+    if (isArmResourceEnvelope(responseModel) || getArmResource(program, responseModel)) {
+      return responseModel;
+    }
+  }
+  return model;
 }
 
 /**

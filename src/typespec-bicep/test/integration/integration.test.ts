@@ -385,6 +385,28 @@ describe("separate request and response models", () => {
     expect(shared.value.flags).toBe(ObjectTypePropertyFlags.None);
     expect(shared.status.flags).toBe(ObjectTypePropertyFlags.ReadOnly);
   });
+
+  it("marks properties omitted from a separate GET response model as write-only", async () => {
+    const types = readTypesJson(await readFile(path.join(outputBaseDir, "bicep/separate-bodies/test.separatebodies/2024-01-01/types.json"), "utf8"));
+    const resource = types.find((type) => type.type === TypeBaseKind.ResourceType && type.name === "Test.SeparateBodies/connections@2024-01-01");
+    if (!resource || resource.type !== TypeBaseKind.ResourceType) {
+      throw new Error("Expected a connection resource");
+    }
+    const body = types[resource.body.index];
+    if (body.type !== TypeBaseKind.ObjectType) {
+      throw new Error("Expected a connection body");
+    }
+    const properties = types[body.properties.properties.type.index];
+    if (properties.type !== TypeBaseKind.DiscriminatedObjectType) {
+      throw new Error("Expected discriminated connection properties");
+    }
+    expect(properties.baseProperties.target.flags).toBe(ObjectTypePropertyFlags.None);
+    const apiKey = types[properties.elements.ApiKey.index];
+    if (apiKey.type !== TypeBaseKind.ObjectType) {
+      throw new Error("Expected an ApiKey connection variant");
+    }
+    expect(apiKey.properties.credentials.flags).toBe(ObjectTypePropertyFlags.WriteOnly);
+  });
 });
 
 describe("scope validation tests", () => {
