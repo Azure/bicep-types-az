@@ -1,6 +1,6 @@
 ---
 name: migrate-service-to-typespec
-description: Migrate a service/RP folder in bicep-types-az from AutoRest-based (Swagger) type generation to TypeSpec-based type generation. Use when asked to "migrate <service> to TypeSpec", "switch <service> to the TypeSpec emitter", or "enable useTypeSpec for <folder>". Covers enabling the config flag, building dependent projects, running generation, cleaning up superseded AutoRest output, reviewing the diff for semantic regressions, iterating on the typespec-bicep emitter, and submitting the PR.
+description: Migrate a service/RP folder in bicep-types-az from AutoRest-based (Swagger) type generation to TypeSpec-based type generation. Use when asked to "migrate <service> to TypeSpec" or "switch <service> to the TypeSpec emitter". Covers removing opt-outs, preserving legacy types, building dependent projects, running generation, reviewing the diff for semantic regressions, iterating on the typespec-bicep emitter, and submitting the PR.
 ---
 
 # Migrate a service to TypeSpec generation
@@ -11,13 +11,10 @@ sources per top-level spec folder (e.g. `dns`, `cosmos-db`):
 - **AutoRest** (`src/autorest.bicep`) — reads Swagger/OpenAPI via `readme.md` files. This is the legacy path.
 - **TypeSpec** (`src/typespec-bicep`) — reads `.tsp` files directly via `tspconfig.yaml`. This is the target path.
 
-Which one runs for a given top-level folder is controlled by `src/generator/src/config.ts`
-(`isTypeSpecEnabled`). When a folder is enabled for TypeSpec, output is written to
+TypeSpec is preferred for each top-level folder with an eligible project. Output is written to
 `generated/_tsp/<folder>/...` instead of `generated/<folder>/...`. The indexer sorts `_legacy`
 before `_tsp`, so the generator filters overlapping legacy entries before indexing (Step 5).
-Old AutoRest folders are **not** deleted
-automatically unless you run a *full* generation (no `--path-prefix`), so cleanup is a manual step
-during migration.
+Generation refuses to switch sources while the previous generator's output is still in place.
 
 ## Before you start
 
@@ -25,26 +22,12 @@ Check [docs/typespec-migration-issues.md](../../../docs/typespec-migration-issue
 emitter bugs, previously fixed issues, or documented blockers for the target service before
 starting a migration.
 
-## Step 1 — Update the config
+## Step 1 — Check the project and remove any opt-out
 
-Add the folder name (the top-level directory name under
-`azure-rest-api-specs/specification/`, lowercase) to `useTypeSpec` in
-[src/generator/src/config.ts](../../../src/generator/src/config.ts):
-
-```ts
-const config: GeneratorConfig = {
-  useTypeSpec: {
-    dns: true,
-    'cosmos-db': true,
-    '<new-folder>': true,
-  }
-}
-```
-
-This flips `getPathData`/`findSourcePaths` to look for `tspconfig.yaml` + `main.tsp` under that
-folder instead of `readme.md`, so the target service **must** already have a TypeSpec project
-checked into `azure-rest-api-specs` (i.e. the RP team has already migrated their spec authoring to
-TypeSpec — this repo change only affects how *we* generate types, not the source spec format).
+Confirm that `azure-rest-api-specs/specification/<folder>` contains a non-data-plane
+`tspconfig.yaml` with a sibling `main.tsp`. Check the reason for any `typeSpecOptOuts` entry in
+[config.ts](../../../src/generator/src/config.ts) and remove the entry for the migration.
+If the blocker remains after testing, restore the opt-out and the original AutoRest output.
 
 ## Step 2 — Build dependent projects
 
@@ -64,7 +47,22 @@ cd ../typespec-bicep && npm ci && npm run build
 Rebuild after **any** change to `autorest.bicep` or `typespec-bicep` source — generation silently
 uses stale compiled output otherwise.
 
-## Step 3 — Run generation for the folder
+## Step 3 — Move AutoRest-generated schemas to `_legacy`
+
+From the repository root, move the folder's existing AutoRest output into `generated/_legacy/`,
+preserving its folder name and provider/API-version structure:
+
+```sh
+mkdir -p generated/_legacy
+mv generated/<folder> generated/_legacy/<folder>
+```
+
+If the service has multiple AutoRest output folders (for example, `<folder>_0`, `<folder>_1`), move
+each one into `generated/_legacy/` as well. If a destination already exists, reconcile its contents
+instead of nesting or overwriting the existing folder. Keep API versions not yet covered by
+TypeSpec in `_legacy` so they continue to ship; remove superseded versions in Step 5.
+
+## Step 4 — Run generation for the folder
 
 From `src/generator`:
 
@@ -82,25 +80,10 @@ npm run generate -- --specs-dir ../../../azure-rest-api-specs --path-prefix <fol
 - If generation throws `Unable to find .../dist. Did you forget to run 'npm run build'?`, go back to
   Step 2.
 
-## Step 4 — Move AutoRest-generated schemas to `_legacy`
-
-From the repository root, move the folder's existing AutoRest output into `generated/_legacy/`,
-preserving its folder name and provider/API-version structure:
-
-```sh
-mkdir -p generated/_legacy
-mv generated/<folder> generated/_legacy/<folder>
-```
-
-If the service has multiple AutoRest output folders (for example, `<folder>_0`, `<folder>_1`), move
-each one into `generated/_legacy/` as well. If a destination already exists, reconcile its contents
-instead of nesting or overwriting the existing folder. Keep API versions not yet covered by
-TypeSpec in `_legacy` so they continue to ship; remove superseded versions in Step 5.
-
 ## Step 5 — Reconcile overlapping AutoRest-generated API versions
 
 Once a folder is TypeSpec-enabled, AutoRest is no longer run for it, but any previously-generated
-output has been moved to `generated/_legacy/<folder>/...` in Step 4. Explicitly reconcile the
+output has been moved to `generated/_legacy/<folder>/...` in Step 3. Explicitly reconcile the
 legacy and TypeSpec folders:
 
 1. Compare `generated/_legacy/<folder>/` (old AutoRest output) against `generated/_tsp/<folder>/` (new
@@ -179,7 +162,7 @@ npm run build          # after any src change
 npx vitest run          # run the integration/unit tests
 ```
 
-Then re-run Step 3 against the real spec to confirm the fix, and re-check Step 6.
+Then re-run Step 4 against the real spec to confirm the fix, and re-check Step 6.
 
 You can also debug interactively: use the "Generate (Path Prefix)" VS Code launch config
 (`.vscode/launch.json`), which builds emitters first and passes `--wait-for-debugger`, letting you
