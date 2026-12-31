@@ -1,6 +1,6 @@
 ---
 name: migrate-service-to-typespec
-description: Migrate a service/RP folder in bicep-types-az from AutoRest-based (Swagger) type generation to TypeSpec-based type generation. Use when asked to "migrate <service> to TypeSpec", "switch <service> to the TypeSpec emitter", or "enable useTypeSpec for <folder>". Covers enabling the config flag, building dependent projects, running generation, cleaning up superseded AutoRest output, reviewing the diff for semantic regressions, iterating on the typespec-bicep emitter, and submitting the PR.
+description: Migrate a service/RP folder in bicep-types-az from AutoRest-based (Swagger) type generation to TypeSpec-based type generation. Use when asked to "migrate <service> to TypeSpec" or "switch <service> to the TypeSpec emitter". Covers removing the TypeSpec opt-out, building dependent projects, running generation, cleaning up superseded AutoRest output, reviewing the diff for semantic regressions, iterating on the typespec-bicep emitter, and submitting the PR.
 ---
 
 # Migrate a service to TypeSpec generation
@@ -27,19 +27,8 @@ starting a migration.
 
 ## Step 1 — Update the config
 
-Add the folder name (the top-level directory name under
-`azure-rest-api-specs/specification/`, lowercase) to `useTypeSpec` in
-[src/generator/src/config.ts](../../../src/generator/src/config.ts):
-
-```ts
-const config: GeneratorConfig = {
-  useTypeSpec: {
-    dns: true,
-    'cosmos-db': true,
-    '<new-folder>': true,
-  }
-}
-```
+TypeSpec is the default. Review the documented reason for the opt-out and remove the lowercase
+top-level folder name from `typeSpecOptOuts` in [config.ts](../../../src/generator/src/config.ts).
 
 This flips `getPathData`/`findSourcePaths` to look for `tspconfig.yaml` + `main.tsp` under that
 folder instead of `readme.md`, so the target service **must** already have a TypeSpec project
