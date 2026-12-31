@@ -2,9 +2,8 @@
 // Licensed under the MIT License.
 import path from 'path';
 import { existsSync, readFileSync } from 'fs';
-import { readdir } from 'fs/promises';
 import * as yaml from 'js-yaml';
-import { typeSpecOptOuts } from './config';
+import { isTypeSpecEnabled } from './config';
 import { findRecursive, lowerCaseCompare } from './utils';
 
 // Contains TypeSpec-generated types, which take precedence over AutoRest-generated types.
@@ -36,13 +35,12 @@ export async function getPathData(specsPath: string, pathPrefix: string | undefi
     ?.split(',')
     .map(prefix => prefix.trim())
     .filter(prefix => prefix.length > 0);
-  const sourcePaths = (await findSourcePaths(specsPath, pathPrefixes))
+  const sourcePaths = (await findSourcePaths(specsPath))
+    .filter(x => !pathPrefixes || pathPrefixes.length === 0 || pathPrefixes.some(prefix => lowerCaseCompare(prefix, x.basePath) === 0))
     .sort((a, b) => lowerCaseCompare(getSourcePath(a), getSourcePath(b)));
   if (sourcePaths.length === 0) {
     throw `Unable to find specs in folder ${inputBaseDir}`;
   }
-
-  await checkSourceTransitions(sourcePaths, outputBaseDir);
 
   return sourcePaths.map((source, index, allSources): PathData => {
     const sourcesInBasePath = allSources.filter(x => x.basePath === source.basePath);
@@ -70,61 +68,27 @@ export async function getPathData(specsPath: string, pathPrefix: string | undefi
   });
 }
 
-async function findSourcePaths(specsPath: string, pathPrefixes: string[] | undefined): Promise<SourcePath[]> {
-  const files = await findRecursive(specsPath, filePath => {
+async function findSourcePaths(specsPath: string): Promise<SourcePath[]> {
+  const getBasePath = (filePath: string) => path.relative(specsPath, filePath).split(path.sep)[0].toLowerCase();
+  const sourcePaths = await findRecursive(specsPath, filePath => {
     const fileName = path.basename(filePath).toLowerCase();
-    return fileName === 'tspconfig.yaml' || (fileName === 'readme.md' && filePath.split(path.sep).includes('resource-manager'));
+    const basePath = getBasePath(filePath);
+
+    if (isTypeSpecEnabled(basePath)) {
+      return fileName === 'tspconfig.yaml' &&
+        existsSync(path.join(path.dirname(filePath), 'main.tsp')) &&
+        !isDataPlaneTypeSpecProject(filePath);
+    }
+
+    return fileName === 'readme.md' && filePath.split(path.sep).includes('resource-manager');
   });
 
-  const sources: SourcePath[] = [];
-  const typeSpecPaths = new Set<string>();
-  const autoRestPaths = new Set<string>();
-  for (const filePath of files) {
-    const basePath = path.relative(specsPath, filePath).split(path.sep)[0].toLowerCase();
-    if (pathPrefixes?.length && !pathPrefixes.some(prefix => lowerCaseCompare(prefix, basePath) === 0)) {
-      continue;
-    }
-    if (path.basename(filePath).toLowerCase() === 'readme.md') {
-      sources.push({ kind: 'autorest', basePath, readmePath: filePath });
-      autoRestPaths.add(basePath);
-    } else if (existsSync(path.join(path.dirname(filePath), 'main.tsp')) && !isDataPlaneTypeSpecProject(filePath)) {
-      sources.push({ kind: 'typespec', basePath, typeSpecConfigPath: filePath });
-      typeSpecPaths.add(basePath);
-    }
-  }
-  for (const basePath of typeSpecPaths) {
-    if (typeSpecOptOuts.has(basePath) && !autoRestPaths.has(basePath)) {
-      throw new Error(`No ARM readme found for '${basePath}', which is opted out of TypeSpec.`);
-    }
-  }
-  return sources.filter(({ kind, basePath }) => {
-    const useTypeSpec = typeSpecPaths.has(basePath) && !typeSpecOptOuts.has(basePath);
-    return kind === (useTypeSpec ? 'typespec' : 'autorest');
+  return sourcePaths.map(filePath => {
+    const basePath = getBasePath(filePath);
+    return isTypeSpecEnabled(basePath)
+      ? { kind: 'typespec', basePath, typeSpecConfigPath: filePath }
+      : { kind: 'autorest', basePath, readmePath: filePath };
   });
-}
-
-// Full generation deletes unplanned AutoRest folders, even if a TypeSpec project fails.
-// Require an explicit migration before either generator can replace the other.
-async function checkSourceTransitions(sources: SourcePath[], outputBaseDir: string) {
-  if (!existsSync(outputBaseDir)) {
-    return;
-  }
-  const autoRestPaths = new Set<string>();
-  for (const entry of await readdir(outputBaseDir, { withFileTypes: true })) {
-    if (entry.isDirectory()) {
-      const name = entry.name.toLowerCase();
-      autoRestPaths.add(name);
-      autoRestPaths.add(name.replace(/_\d+$/, ''));
-    }
-  }
-  for (const { kind, basePath } of sources) {
-    if (kind === 'typespec' && autoRestPaths.has(basePath)) {
-      throw new Error(`Move existing AutoRest output for '${basePath}' to ${legacyOutputFolder} and review the migration, or add it to typeSpecOptOuts.`);
-    }
-    if (kind === 'autorest' && existsSync(path.join(outputBaseDir, typeSpecOutputFolder, basePath))) {
-      throw new Error(`Refusing to switch '${basePath}' back to AutoRest while TypeSpec output exists.`);
-    }
-  }
 }
 
 function isDataPlaneTypeSpecProject(configPath: string): boolean {

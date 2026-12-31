@@ -6,31 +6,19 @@ Bicep type definitions for ARM resources
 ## Browsing available types
 See [/generated/index.md](./generated/index.md) for a searchable list of all the available types. You can view individual type definitions by clicking on api versions.
 
-## Re-generating types
+## Re-generating types from swagger
 1. Under [GitHub Actions](https://github.com/azure/bicep-types-az/actions), run the "Update Types" workflow on the main branch. Usually you'll want to leave the git ref input as "master" for this workflow.
 1. After ~2hrs, this action will generate a PR in this repo from a branch named `autogenerate`.
 1. To workaround [this issue](https://github.com/peter-evans/create-pull-request/issues/48), close the PR and open it to trigger Merge Validation to run.
 1. Merge the PR. Type differences can be reviewed by looking at the Markdown files in [/generated](./generated).
 
 ## Running generation locally
-The generator prefers TypeSpec for each top-level service folder with a non-data-plane
-`tspconfig.yaml` and sibling `main.tsp`. Otherwise it uses AutoRest resource-manager readmes.
-Services that still need AutoRest despite having TypeSpec projects are grouped by reason in
-[config.ts](./src/generator/src/config.ts).
-
-If an existing AutoRest service gains a TypeSpec project, generation stops before replacing its
-published types. Either add a documented opt-out or [migrate the service](./.github/skills/migrate-service-to-typespec/SKILL.md)
-by moving its output to `generated/_legacy` before generation and reviewing the resulting types.
-
 ### Initial setup
 1. Clone this repo
 1. Ensure you have a copy of the [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs) repo checked out locally.
-1. Build both emitters:
+1. Build the autorest extension code:
     ```sh
     cd src/autorest.bicep
-    npm ci
-    npm run build
-    cd ../typespec-bicep
     npm ci
     npm run build
     ```

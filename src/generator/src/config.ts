@@ -1,9 +1,88 @@
 // Copyright (c) Microsoft Corporation.
 // Licensed under the MIT License.
 
-// Lowercase service folders with TypeSpec projects that still need AutoRest.
-// Swagger-only folders are discovered automatically.
-export const typeSpecOptOuts: ReadonlySet<string> = new Set([
+// Lowercase service folders that still need AutoRest.
+const typeSpecOptOuts = new Set([
+  // Swagger only.
+  'addons',
+  'adhybridhealthservice',
+  'agrifood',
+  'analysisservices',
+  'appplatform',
+  'automanage',
+  'azsadmin',
+  'azureactivedirectory',
+  'azuredata',
+  'azureintegrationspaces',
+  'azurestack',
+  'baremetalinfrastructure',
+  'blueprint',
+  'cloudshell',
+  'connectedvmware',
+  'cpim',
+  'customer-insights',
+  'customerlockbox',
+  'customproviders',
+  'datacatalog',
+  'datalake-analytics',
+  'datalake-store',
+  'datashare',
+  'devops',
+  'devspaces',
+  'dfp',
+  'digitaltwins',
+  'dnc',
+  'edgeorderpartner',
+  'engagementfabric',
+  'enterpriseknowledgegraph',
+  'fluidrelay',
+  'graphservicesprod',
+  'hybridcloud',
+  'hybridnetwork',
+  'intune',
+  'iotcentral',
+  'iotspaces',
+  'labservices',
+  'm365securityandcompliance',
+  'machinelearning',
+  'managednetwork',
+  'managedservices',
+  'managementpartner',
+  'mariadb',
+  'marketplacenotifications',
+  'marketplaceordering',
+  'migrateprojects',
+  'mysqldiscovery',
+  'oep',
+  'offazurespringboot',
+  'operationsmanagement',
+  'powerbiembedded',
+  'powerbiprivatelinks',
+  'recommendationsservice',
+  'resourcemover',
+  'scheduler',
+  'scom',
+  'securityandcompliance',
+  'service-map',
+  'servicefabricmesh',
+  'softwareplan',
+  'storageimportexport',
+  'storagepool',
+  'streamanalytics',
+  'synapse',
+  'syntex',
+  'testbase',
+  'timeseriesinsights',
+  'vi',
+  'vmwarecloudsimple',
+  'windowsesu',
+  'windowsiot',
+  'workloadmonitor',
+
+  // TypeSpec is only available for the data plane.
+  'orbital',
+  'riskiq',
+
   // No ARM resources emitted.
   'commerce',
   'purviewpolicy',
@@ -69,3 +148,7 @@ export const typeSpecOptOuts: ReadonlySet<string> = new Set([
   // Heat map names lose the 'default' constraint.
   'trafficmanager',
 ]);
+
+export function isTypeSpecEnabled(basePath: string): boolean {
+  return !typeSpecOptOuts.has(basePath.split('/')[0].toLowerCase());
+}
