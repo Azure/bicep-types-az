@@ -8602,6 +8602,7 @@
 * **Link**: [2026-01-01](network/microsoft.compute/2026-01-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfaces2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.compute/2026-03-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfaces2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.compute/2026-05-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfaces2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.compute/2026-07-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfaces2026-07-01)
 
 ### microsoft.compute/cloudservices/roleinstances/networkinterfaces/ipconfigurations/publicipaddresses
 * **Link**: [2020-07-01](network/microsoft.compute/2020-07-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfacesipconfigurationspublicipaddresses2020-07-01)
@@ -8635,6 +8636,7 @@
 * **Link**: [2026-01-01](network/microsoft.compute/2026-01-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfacesipconfigurationspublicipaddresses2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.compute/2026-03-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfacesipconfigurationspublicipaddresses2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.compute/2026-05-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfacesipconfigurationspublicipaddresses2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.compute/2026-07-01/types.md#resource-microsoftcomputecloudservicesroleinstancesnetworkinterfacesipconfigurationspublicipaddresses2026-07-01)
 
 ### microsoft.compute/cloudservices/updatedomains
 * **Link**: [2020-10-01-preview](_legacy/compute_1/microsoft.compute/2020-10-01-preview/types.md#resource-microsoftcomputecloudservicesupdatedomains2020-10-01-preview)
@@ -8938,6 +8940,7 @@
 * **Link**: [2026-05-05-preview](_tsp/compute/microsoft.compute/2026-05-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-05-05-preview)
 * **Link**: [2026-09-05-preview](_tsp/compute/microsoft.compute/2026-09-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-09-05-preview)
 * **Link**: [2026-10-05-preview](_tsp/compute/microsoft.compute/2026-10-05-preview/types.md#resource-microsoftcomputelocationsplacementscores2026-10-05-preview)
+* **Link**: [2026-12-05](_tsp/compute/microsoft.compute/2026-12-05/types.md#resource-microsoftcomputelocationsplacementscores2026-12-05)
 
 ### microsoft.compute/locations/publishers/artifacttypes/offers/skus/versions
 * **Link**: [2015-06-15](_legacy/compute_1/microsoft.compute/2015-06-15/types.md#resource-microsoftcomputelocationspublishersartifacttypesoffersskusversions2015-06-15)
@@ -9438,6 +9441,7 @@
 * **Link**: [2026-01-01](network/microsoft.compute/2026-01-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfaces2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.compute/2026-03-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfaces2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.compute/2026-05-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfaces2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.compute/2026-07-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfaces2026-07-01)
 
 ### microsoft.compute/virtualmachinescalesets/virtualmachines/networkinterfaces/ipconfigurations
 * **Link**: [2017-09-01](network/microsoft.compute/2017-09-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurations2017-09-01)
@@ -9495,6 +9499,7 @@
 * **Link**: [2026-01-01](network/microsoft.compute/2026-01-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.compute/2026-03-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.compute/2026-05-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.compute/2026-07-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurations2026-07-01)
 
 ### microsoft.compute/virtualmachinescalesets/virtualmachines/networkinterfaces/ipconfigurations/publicipaddresses
 * **Link**: [2017-03-01](network/microsoft.compute/2017-03-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurationspublicipaddresses2017-03-01)
@@ -9556,6 +9561,7 @@
 * **Link**: [2026-01-01](network/microsoft.compute/2026-01-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurationspublicipaddresses2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.compute/2026-03-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurationspublicipaddresses2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.compute/2026-05-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurationspublicipaddresses2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.compute/2026-07-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesnetworkinterfacesipconfigurationspublicipaddresses2026-07-01)
 
 ### microsoft.compute/virtualmachinescalesets/virtualmachines/runcommands
 * **Link**: [2020-06-01](_legacy/compute_1/microsoft.compute/2020-06-01/types.md#resource-microsoftcomputevirtualmachinescalesetsvirtualmachinesruncommands2020-06-01)
@@ -9756,6 +9762,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentagreements2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentagreements2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentagreements2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentagreements2026-12-10-preview)
 
 ### microsoft.confluent/organizations
 * **Link**: [2020-03-01](confluent_0/microsoft.confluent/2020-03-01/types.md#resource-microsoftconfluentorganizations2020-03-01)
@@ -9771,6 +9778,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizations2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizations2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizations2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizations2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironments2024-07-01)
@@ -9779,6 +9787,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironments2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2024-07-01)
@@ -9787,6 +9796,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusters2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters/connectors
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2024-07-01)
@@ -9795,6 +9805,7 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclustersconnectors2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/clusters/topics
 * **Link**: [2024-07-01](confluent_0/microsoft.confluent/2024-07-01/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2024-07-01)
@@ -9803,22 +9814,27 @@
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsclusterstopics2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/networkgateways
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgateways2026-12-10-preview)
 
 ### microsoft.confluent/organizations/environments/networkgateways/accesspoints
 * **Link**: [2026-05-01-preview](confluent_0/microsoft.confluent/2026-05-01-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-05-01-preview)
 * **Link**: [2026-06-02-preview](confluent_0/microsoft.confluent/2026-06-02-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-06-02-preview)
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsenvironmentsnetworkgatewaysaccesspoints2026-12-10-preview)
 
 ### microsoft.confluent/organizations/monitors
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsmonitors2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsmonitors2026-12-10-preview)
 
 ### microsoft.confluent/organizations/monitors/tagrules
 * **Link**: [2026-10-21-preview](confluent_0/microsoft.confluent/2026-10-21-preview/types.md#resource-microsoftconfluentorganizationsmonitorstagrules2026-10-21-preview)
+* **Link**: [2026-12-10-preview](confluent_0/microsoft.confluent/2026-12-10-preview/types.md#resource-microsoftconfluentorganizationsmonitorstagrules2026-12-10-preview)
 
 ## microsoft.connectedcache
 ### microsoft.connectedcache/cachenodes
@@ -10618,6 +10634,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicelocationsguardrailsversions2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicelocationsguardrailsversions2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicelocationsguardrailsversions2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicelocationsguardrailsversions2026-10-02-preview)
 
 ### microsoft.containerservice/locations/meshrevisionprofiles
 * **Link**: [2023-06-02-preview](containerservice_1/microsoft.containerservice/2023-06-02-preview/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2023-06-02-preview)
@@ -10683,6 +10700,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicelocationsmeshrevisionprofiles2026-10-02-preview)
 
 ### microsoft.containerservice/locations/safeguardsversions
 * **Link**: [2023-11-02-preview](containerservice_1/microsoft.containerservice/2023-11-02-preview/types.md#resource-microsoftcontainerservicelocationssafeguardsversions2023-11-02-preview)
@@ -10714,6 +10733,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicelocationssafeguardsversions2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicelocationssafeguardsversions2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicelocationssafeguardsversions2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicelocationssafeguardsversions2026-10-02-preview)
 
 ### microsoft.containerservice/maintenancewindows
 * **Link**: [2026-04-02-preview](containerservice_1/microsoft.containerservice/2026-04-02-preview/types.md#resource-microsoftcontainerservicemaintenancewindows2026-04-02-preview)
@@ -10722,6 +10742,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemaintenancewindows2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemaintenancewindows2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemaintenancewindows2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemaintenancewindows2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters
 * **Link**: [2017-08-31](containerservice_1/microsoft.containerservice/2017-08-31/types.md#resource-microsoftcontainerservicemanagedclusters2017-08-31)
@@ -10845,6 +10866,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclusters2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclusters2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclusters2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclusters2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclusters2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/accessprofiles
 * **Link**: [2017-08-31](containerservice_1/microsoft.containerservice/2017-08-31/types.md#resource-microsoftcontainerservicemanagedclustersaccessprofiles2017-08-31)
@@ -10852,6 +10875,7 @@
 ### microsoft.containerservice/managedclusters/agentfabricmemberships
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentfabricmemberships2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentfabricmemberships2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentfabricmemberships2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/agentpools
 * **Link**: [2019-02-01](containerservice_1/microsoft.containerservice/2019-02-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2019-02-01)
@@ -10972,6 +10996,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpools2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/agentpools/machines
 * **Link**: [2023-07-02-preview](containerservice_1/microsoft.containerservice/2023-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2023-07-02-preview)
@@ -11029,6 +11055,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsmachines2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/agentpools/upgradeprofiles
 * **Link**: [2025-10-01](containerservice_1/microsoft.containerservice/2025-10-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2025-10-01)
@@ -11051,6 +11079,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersagentpoolsupgradeprofiles2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/alertconfigurations
 * **Link**: [2026-05-02-preview](containerservice_1/microsoft.containerservice/2026-05-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersalertconfigurations2026-05-02-preview)
@@ -11058,6 +11088,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersalertconfigurations2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersalertconfigurations2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersalertconfigurations2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersalertconfigurations2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/identitybindings
 * **Link**: [2025-06-02-preview](containerservice_1/microsoft.containerservice/2025-06-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2025-06-02-preview)
@@ -11080,6 +11111,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersidentitybindings2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/jwtauthenticators
 * **Link**: [2025-07-02-preview](containerservice_1/microsoft.containerservice/2025-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersjwtauthenticators2025-07-02-preview)
@@ -11095,6 +11128,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersjwtauthenticators2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersjwtauthenticators2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersjwtauthenticators2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersjwtauthenticators2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/loadbalancers
 * **Link**: [2024-03-02-preview](containerservice_1/microsoft.containerservice/2024-03-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersloadbalancers2024-03-02-preview)
@@ -11123,6 +11157,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersloadbalancers2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersloadbalancers2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersloadbalancers2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersloadbalancers2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/maintenanceconfigurations
 * **Link**: [2020-12-01](containerservice_1/microsoft.containerservice/2020-12-01/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2020-12-01)
@@ -11229,6 +11264,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmaintenanceconfigurations2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/managednamespaces
 * **Link**: [2025-03-02-preview](containerservice_1/microsoft.containerservice/2025-03-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2025-03-02-preview)
@@ -11259,6 +11296,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmanagednamespaces2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/meshmemberships
 * **Link**: [2025-08-02-preview](containerservice_1/microsoft.containerservice/2025-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshmemberships2025-08-02-preview)
@@ -11273,6 +11312,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshmemberships2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshmemberships2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshmemberships2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshmemberships2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/meshupgradeprofiles
 * **Link**: [2023-06-02-preview](containerservice_1/microsoft.containerservice/2023-06-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2023-06-02-preview)
@@ -11338,6 +11378,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersmeshupgradeprofiles2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/namespaces
 * **Link**: [2025-02-02-preview](containerservice_1/microsoft.containerservice/2025-02-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnamespaces2025-02-02-preview)
@@ -11451,6 +11493,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersprivateendpointconnections2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersprivateendpointconnections2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersprivateendpointconnections2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersprivateendpointconnections2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersprivateendpointconnections2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/trustedaccessrolebindings
 * **Link**: [2022-04-02-preview](containerservice_1/microsoft.containerservice/2022-04-02-preview/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2022-04-02-preview)
@@ -11529,10 +11573,13 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclusterstrustedaccessrolebindings2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/upgradeinsights
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeinsights2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeinsights2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeinsights2026-10-02-preview)
 
 ### microsoft.containerservice/managedclusters/upgradeprofiles
 * **Link**: [2025-10-01](containerservice_1/microsoft.containerservice/2025-10-01/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2025-10-01)
@@ -11555,6 +11602,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersupgradeprofiles2026-10-02-preview)
 
 ### microsoft.containerservice/managedclustersnapshots
 * **Link**: [2022-02-02-preview](containerservice_1/microsoft.containerservice/2022-02-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnapshots2022-02-02-preview)
@@ -11607,6 +11656,7 @@
 * **Link**: [2026-07-02-preview](containerservice_1/microsoft.containerservice/2026-07-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnapshots2026-07-02-preview)
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnapshots2026-08-02-preview)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnapshots2026-09-02-preview)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicemanagedclustersnapshots2026-10-02-preview)
 
 ### microsoft.containerservice/nodecustomizations
 * **Link**: [2025-08-02-preview](containerservice_4/microsoft.containerservice/2025-08-02-preview/types.md#resource-microsoftcontainerservicenodecustomizations2025-08-02-preview)
@@ -11734,6 +11784,8 @@
 * **Link**: [2026-08-02-preview](containerservice_1/microsoft.containerservice/2026-08-02-preview/types.md#resource-microsoftcontainerservicesnapshots2026-08-02-preview)
 * **Link**: [2026-09-01](containerservice_1/microsoft.containerservice/2026-09-01/types.md#resource-microsoftcontainerservicesnapshots2026-09-01)
 * **Link**: [2026-09-02-preview](containerservice_1/microsoft.containerservice/2026-09-02-preview/types.md#resource-microsoftcontainerservicesnapshots2026-09-02-preview)
+* **Link**: [2026-10-01](containerservice_1/microsoft.containerservice/2026-10-01/types.md#resource-microsoftcontainerservicesnapshots2026-10-01)
+* **Link**: [2026-10-02-preview](containerservice_1/microsoft.containerservice/2026-10-02-preview/types.md#resource-microsoftcontainerservicesnapshots2026-10-02-preview)
 
 ## microsoft.containerstorage
 ### microsoft.containerstorage/pools
@@ -18909,6 +18961,13 @@
 ### microsoft.fluidrelay/fluidrelayservers/privatelinkresources
 * **Link**: [2025-06-20-preview](fluidrelay_0/microsoft.fluidrelay/2025-06-20-preview/types.md#resource-microsoftfluidrelayfluidrelayserversprivatelinkresources2025-06-20-preview)
 
+## microsoft.foundrylocal
+### microsoft.foundrylocal/modelsservices
+* **Link**: [2026-12-01-preview](foundrylocal/microsoft.foundrylocal/2026-12-01-preview/types.md#resource-microsoftfoundrylocalmodelsservices2026-12-01-preview)
+
+### microsoft.foundrylocal/modelsservices/modeldeployments
+* **Link**: [2026-12-01-preview](foundrylocal/microsoft.foundrylocal/2026-12-01-preview/types.md#resource-microsoftfoundrylocalmodelsservicesmodeldeployments2026-12-01-preview)
+
 ## microsoft.gallery.admin
 ### microsoft.gallery.admin/galleryitems
 * **Link**: [2015-04-01](azsadmin_8/microsoft.gallery.admin/2015-04-01/types.md#resource-microsoftgalleryadmingalleryitems2015-04-01)
@@ -20979,6 +21038,7 @@
 * **Link**: [2026-10-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-10-01-preview)
 * **Link**: [2026-11-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-11-01-preview)
 * **Link**: [2026-11-10-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-11-10-preview)
+* **Link**: [2026-12-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestservicelocationsplaywrightquotas2026-12-01-preview)
 
 ### microsoft.loadtestservice/locations/quotas
 * **Link**: [2022-12-01](_tsp/loadtestservice/microsoft.loadtestservice/2022-12-01/types.md#resource-microsoftloadtestservicelocationsquotas2022-12-01)
@@ -20994,6 +21054,7 @@
 * **Link**: [2026-10-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-10-01-preview)
 * **Link**: [2026-11-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-11-01-preview)
 * **Link**: [2026-11-10-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-11-10-preview)
+* **Link**: [2026-12-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspaces2026-12-01-preview)
 
 ### microsoft.loadtestservice/playwrightworkspaces/quotas
 * **Link**: [2025-07-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2025-07-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2025-07-01-preview)
@@ -21004,6 +21065,7 @@
 * **Link**: [2026-10-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-10-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-10-01-preview)
 * **Link**: [2026-11-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-11-01-preview)
 * **Link**: [2026-11-10-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-11-10-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-11-10-preview)
+* **Link**: [2026-12-01-preview](_tsp/loadtestservice/microsoft.loadtestservice/2026-12-01-preview/types.md#resource-microsoftloadtestserviceplaywrightworkspacesquotas2026-12-01-preview)
 
 ## microsoft.logic
 ### microsoft.logic/automationprojects
@@ -21241,6 +21303,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistries2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistries2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistries2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistries2026-11-01)
 
 ### microsoft.machinelearningservices/registries/codes
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriescodes2022-10-01-preview)
@@ -21274,6 +21337,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescodes2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriescodes2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescodes2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriescodes2026-11-01)
 
 ### microsoft.machinelearningservices/registries/codes/versions
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriescodesversions2022-10-01-preview)
@@ -21307,6 +21371,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescodesversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriescodesversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescodesversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriescodesversions2026-11-01)
 
 ### microsoft.machinelearningservices/registries/components
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponents2022-10-01-preview)
@@ -21340,6 +21405,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponents2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriescomponents2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponents2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriescomponents2026-11-01)
 
 ### microsoft.machinelearningservices/registries/components/versions
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponentsversions2022-10-01-preview)
@@ -21373,6 +21439,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponentsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriescomponentsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriescomponentsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriescomponentsversions2026-11-01)
 
 ### microsoft.machinelearningservices/registries/data
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesdata2023-02-01-preview)
@@ -21404,6 +21471,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesdata2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesdata2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesdata2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesdata2026-11-01)
 
 ### microsoft.machinelearningservices/registries/data/versions
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesdataversions2023-02-01-preview)
@@ -21435,6 +21503,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesdataversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesdataversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesdataversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesdataversions2026-11-01)
 
 ### microsoft.machinelearningservices/registries/environments
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironments2022-10-01-preview)
@@ -21468,6 +21537,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironments2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesenvironments2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironments2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesenvironments2026-11-01)
 
 ### microsoft.machinelearningservices/registries/environments/versions
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironmentsversions2022-10-01-preview)
@@ -21501,6 +21571,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironmentsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesenvironmentsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesenvironmentsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesenvironmentsversions2026-11-01)
 
 ### microsoft.machinelearningservices/registries/models
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodels2022-10-01-preview)
@@ -21534,6 +21605,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodels2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesmodels2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodels2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesmodels2026-11-01)
 
 ### microsoft.machinelearningservices/registries/models/versions
 * **Link**: [2022-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-10-01-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodelsversions2022-10-01-preview)
@@ -21567,6 +21639,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodelsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesregistriesmodelsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesregistriesmodelsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesregistriesmodelsversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces
 * **Link**: [2018-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2018-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspaces2018-03-01-preview)
@@ -21624,6 +21697,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspaces2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspaces2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspaces2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspaces2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/batchendpoints
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpoints2021-03-01-preview)
@@ -21662,6 +21736,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpoints2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpoints2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpoints2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpoints2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/batchendpoints/deployments
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpointsdeployments2021-03-01-preview)
@@ -21700,6 +21775,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpointsdeployments2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpointsdeployments2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpointsdeployments2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesbatchendpointsdeployments2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/capabilityhosts
 * **Link**: [2024-10-01-preview](machinelearningservices/microsoft.machinelearningservices/2024-10-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescapabilityhosts2024-10-01-preview)
@@ -21719,6 +21795,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescapabilityhosts2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescapabilityhosts2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescapabilityhosts2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescapabilityhosts2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/codes
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodes2021-03-01-preview)
@@ -21757,6 +21834,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodes2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescodes2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodes2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescodes2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/codes/versions
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodesversions2021-03-01-preview)
@@ -21795,6 +21873,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodesversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescodesversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescodesversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescodesversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/components
 * **Link**: [2022-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponents2022-02-01-preview)
@@ -21832,6 +21911,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponents2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescomponents2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponents2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescomponents2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/components/versions
 * **Link**: [2022-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponentsversions2022-02-01-preview)
@@ -21869,6 +21949,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponentsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescomponentsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomponentsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescomponentsversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/computes
 * **Link**: [2018-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2018-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomputes2018-03-01-preview)
@@ -21926,6 +22007,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomputes2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacescomputes2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacescomputes2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacescomputes2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/connections
 * **Link**: [2020-06-01](machinelearningservices/microsoft.machinelearningservices/2020-06-01/types.md#resource-microsoftmachinelearningservicesworkspacesconnections2020-06-01)
@@ -21971,6 +22053,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesconnections2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesconnections2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesconnections2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesconnections2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/connections/deployments
 * **Link**: [2024-04-01-preview](machinelearningservices/microsoft.machinelearningservices/2024-04-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesconnectionsdeployments2024-04-01-preview)
@@ -22065,6 +22148,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdata2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesdata2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdata2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesdata2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/data/versions
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdataversions2021-03-01-preview)
@@ -22103,6 +22187,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdataversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesdataversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdataversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesdataversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/datasets
 * **Link**: [2020-05-01-preview](machinelearningservices/microsoft.machinelearningservices/2020-05-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdatasets2020-05-01-preview)
@@ -22145,6 +22230,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdatastores2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesdatastores2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesdatastores2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesdatastores2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/endpoints
 * **Link**: [2024-01-01-preview](machinelearningservices/microsoft.machinelearningservices/2024-01-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesendpoints2024-01-01-preview)
@@ -22227,6 +22313,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesenvironments2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesenvironments2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesenvironments2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesenvironments2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/environments/versions
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesenvironmentsversions2021-03-01-preview)
@@ -22265,6 +22352,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesenvironmentsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesenvironmentsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesenvironmentsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesenvironmentsversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/featuresets
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesets2023-02-01-preview)
@@ -22295,6 +22383,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesets2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesets2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesets2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesets2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/featuresets/versions
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversions2023-02-01-preview)
@@ -22325,6 +22414,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/featuresets/versions/features
 * **Link**: [2023-04-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-04-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversionsfeatures2023-04-01-preview)
@@ -22354,6 +22444,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversionsfeatures2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversionsfeatures2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversionsfeatures2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturesetsversionsfeatures2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/featurestoreentities
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentities2023-02-01-preview)
@@ -22384,6 +22475,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentities2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentities2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentities2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentities2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/featurestoreentities/versions
 * **Link**: [2023-02-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-02-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentitiesversions2023-02-01-preview)
@@ -22414,6 +22506,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentitiesversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentitiesversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentitiesversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesfeaturestoreentitiesversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/inferencepools
 * **Link**: [2023-08-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-08-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesinferencepools2023-08-01-preview)
@@ -22497,6 +22590,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesjobs2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesjobs2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesjobs2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesjobs2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/labelingjobs
 * **Link**: [2020-09-01-preview](machinelearningservices/microsoft.machinelearningservices/2020-09-01-preview/types.md#resource-microsoftmachinelearningservicesworkspaceslabelingjobs2020-09-01-preview)
@@ -22564,6 +22658,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmarketplacesubscriptions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesmarketplacesubscriptions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmarketplacesubscriptions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesmarketplacesubscriptions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/models
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodels2021-03-01-preview)
@@ -22602,6 +22697,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodels2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesmodels2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodels2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesmodels2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/models/versions
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodelsversions2021-03-01-preview)
@@ -22640,6 +22736,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodelsversions2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesmodelsversions2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesmodelsversions2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesmodelsversions2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/onlineendpoints
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpoints2021-03-01-preview)
@@ -22678,6 +22775,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpoints2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpoints2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpoints2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpoints2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/onlineendpoints/deployments
 * **Link**: [2021-03-01-preview](machinelearningservices/microsoft.machinelearningservices/2021-03-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpointsdeployments2021-03-01-preview)
@@ -22716,6 +22814,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpointsdeployments2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpointsdeployments2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpointsdeployments2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesonlineendpointsdeployments2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/outboundrules
 * **Link**: [2023-04-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-04-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesoutboundrules2023-04-01-preview)
@@ -22745,6 +22844,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesoutboundrules2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesoutboundrules2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesoutboundrules2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesoutboundrules2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/privateendpointconnections
 * **Link**: [2020-01-01](machinelearningservices/microsoft.machinelearningservices/2020-01-01/types.md#resource-microsoftmachinelearningservicesworkspacesprivateendpointconnections2020-01-01)
@@ -22797,6 +22897,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesprivateendpointconnections2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesprivateendpointconnections2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesprivateendpointconnections2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesprivateendpointconnections2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/schedules
 * **Link**: [2022-06-01-preview](machinelearningservices/microsoft.machinelearningservices/2022-06-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesschedules2022-06-01-preview)
@@ -22832,6 +22933,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesschedules2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesschedules2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesschedules2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesschedules2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/serverlessendpoints
 * **Link**: [2023-08-01-preview](machinelearningservices/microsoft.machinelearningservices/2023-08-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesserverlessendpoints2023-08-01-preview)
@@ -22858,6 +22960,7 @@
 * **Link**: [2026-07-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-07-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesserverlessendpoints2026-07-15-preview)
 * **Link**: [2026-09-01](machinelearningservices/microsoft.machinelearningservices/2026-09-01/types.md#resource-microsoftmachinelearningservicesworkspacesserverlessendpoints2026-09-01)
 * **Link**: [2026-09-15-preview](machinelearningservices/microsoft.machinelearningservices/2026-09-15-preview/types.md#resource-microsoftmachinelearningservicesworkspacesserverlessendpoints2026-09-15-preview)
+* **Link**: [2026-11-01](machinelearningservices/microsoft.machinelearningservices/2026-11-01/types.md#resource-microsoftmachinelearningservicesworkspacesserverlessendpoints2026-11-01)
 
 ### microsoft.machinelearningservices/workspaces/services
 * **Link**: [2020-05-01-preview](machinelearningservices/microsoft.machinelearningservices/2020-05-01-preview/types.md#resource-microsoftmachinelearningservicesworkspacesservices2020-05-01-preview)
@@ -23902,6 +24005,10 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissionapprovals2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissionapprovals2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissionapprovals2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionapprovals2026-11-01-preview)
+
+### microsoft.mission/catalogservices
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissioncatalogservices2026-11-01-preview)
 
 ### microsoft.mission/communities
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissioncommunities2024-06-01-preview)
@@ -23911,6 +24018,7 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissioncommunities2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissioncommunities2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissioncommunities2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissioncommunities2026-11-01-preview)
 
 ### microsoft.mission/communities/communityendpoints
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissioncommunitiescommunityendpoints2024-06-01-preview)
@@ -23920,12 +24028,14 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissioncommunitiescommunityendpoints2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissioncommunitiescommunityendpoints2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissioncommunitiescommunityendpoints2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissioncommunitiescommunityendpoints2026-11-01-preview)
 
 ### microsoft.mission/communities/dedicatedhubs
 * **Link**: [2025-11-01-preview](_tsp/mission/microsoft.mission/2025-11-01-preview/types.md#resource-microsoftmissioncommunitiesdedicatedhubs2025-11-01-preview)
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissioncommunitiesdedicatedhubs2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissioncommunitiesdedicatedhubs2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissioncommunitiesdedicatedhubs2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissioncommunitiesdedicatedhubs2026-11-01-preview)
 
 ### microsoft.mission/communities/transithubs
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissioncommunitiestransithubs2024-06-01-preview)
@@ -23935,6 +24045,7 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissioncommunitiestransithubs2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissioncommunitiestransithubs2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissioncommunitiestransithubs2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissioncommunitiestransithubs2026-11-01-preview)
 
 ### microsoft.mission/enclaveconnections
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissionenclaveconnections2024-06-01-preview)
@@ -23944,6 +24055,10 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissionenclaveconnections2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissionenclaveconnections2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissionenclaveconnections2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionenclaveconnections2026-11-01-preview)
+
+### microsoft.mission/servicecatalogs
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionservicecatalogs2026-11-01-preview)
 
 ### microsoft.mission/virtualenclaves
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissionvirtualenclaves2024-06-01-preview)
@@ -23953,6 +24068,7 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissionvirtualenclaves2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissionvirtualenclaves2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissionvirtualenclaves2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionvirtualenclaves2026-11-01-preview)
 
 ### microsoft.mission/virtualenclaves/enclaveendpoints
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissionvirtualenclavesenclaveendpoints2024-06-01-preview)
@@ -23962,6 +24078,7 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissionvirtualenclavesenclaveendpoints2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissionvirtualenclavesenclaveendpoints2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissionvirtualenclavesenclaveendpoints2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionvirtualenclavesenclaveendpoints2026-11-01-preview)
 
 ### microsoft.mission/virtualenclaves/workloads
 * **Link**: [2024-06-01-preview](_tsp/mission/microsoft.mission/2024-06-01-preview/types.md#resource-microsoftmissionvirtualenclavesworkloads2024-06-01-preview)
@@ -23971,6 +24088,7 @@
 * **Link**: [2026-03-01-preview](_tsp/mission/microsoft.mission/2026-03-01-preview/types.md#resource-microsoftmissionvirtualenclavesworkloads2026-03-01-preview)
 * **Link**: [2026-04-01](_tsp/mission/microsoft.mission/2026-04-01/types.md#resource-microsoftmissionvirtualenclavesworkloads2026-04-01)
 * **Link**: [2026-10-01-preview](_tsp/mission/microsoft.mission/2026-10-01-preview/types.md#resource-microsoftmissionvirtualenclavesworkloads2026-10-01-preview)
+* **Link**: [2026-11-01-preview](_tsp/mission/microsoft.mission/2026-11-01-preview/types.md#resource-microsoftmissionvirtualenclavesworkloads2026-11-01-preview)
 
 ## microsoft.monitor
 ### microsoft.monitor/accounts
@@ -25181,6 +25299,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationgatewayavailablessloptions2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationgatewayavailablessloptions2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationgatewayavailablessloptions2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationgatewayavailablessloptions2026-07-01)
 
 ### microsoft.network/applicationgatewayavailablessloptions/predefinedpolicies
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkapplicationgatewayavailablessloptionspredefinedpolicies2017-06-01)
@@ -25301,6 +25420,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationgateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationgateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationgateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationgateways2026-07-01)
 
 ### microsoft.network/applicationgateways/privateendpointconnections
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworkapplicationgatewaysprivateendpointconnections2020-05-01)
@@ -25336,6 +25456,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationgatewaysprivateendpointconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationgatewaysprivateendpointconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationgatewaysprivateendpointconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationgatewaysprivateendpointconnections2026-07-01)
 
 ### microsoft.network/applicationgatewaywebapplicationfirewallpolicies
 * **Link**: [2018-12-01](network/microsoft.network/2018-12-01/types.md#resource-microsoftnetworkapplicationgatewaywebapplicationfirewallpolicies2018-12-01)
@@ -25382,6 +25503,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationgatewaywebapplicationfirewallpolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationgatewaywebapplicationfirewallpolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationgatewaywebapplicationfirewallpolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationgatewaywebapplicationfirewallpolicies2026-07-01)
 
 ### microsoft.network/applicationsecuritygroups
 * **Link**: [2017-09-01](network/microsoft.network/2017-09-01/types.md#resource-microsoftnetworkapplicationsecuritygroups2017-09-01)
@@ -25439,17 +25561,20 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationsecuritygroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationsecuritygroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationsecuritygroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationsecuritygroups2026-07-01)
 
 ### microsoft.network/applicationsecuritygroups/addressprefixsets
 * **Link**: [2025-09-01](network/microsoft.network/2025-09-01/types.md#resource-microsoftnetworkapplicationsecuritygroupsaddressprefixsets2025-09-01)
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkapplicationsecuritygroupsaddressprefixsets2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkapplicationsecuritygroupsaddressprefixsets2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkapplicationsecuritygroupsaddressprefixsets2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkapplicationsecuritygroupsaddressprefixsets2026-07-01)
 
 ### microsoft.network/authenticationpolicies
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkauthenticationpolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkauthenticationpolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkauthenticationpolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkauthenticationpolicies2026-07-01)
 
 ### microsoft.network/azurefirewalls
 * **Link**: [2018-04-01](network/microsoft.network/2018-04-01/types.md#resource-microsoftnetworkazurefirewalls2018-04-01)
@@ -25502,6 +25627,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkazurefirewalls2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkazurefirewalls2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkazurefirewalls2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkazurefirewalls2026-07-01)
 
 ### microsoft.network/azurewebcategories
 * **Link**: [2025-05-01](network/microsoft.network/2025-05-01/types.md#resource-microsoftnetworkazurewebcategories2025-05-01)
@@ -25510,6 +25636,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkazurewebcategories2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkazurewebcategories2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkazurewebcategories2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkazurewebcategories2026-07-01)
 
 ### microsoft.network/bastionhosts
 * **Link**: [2019-04-01](network/microsoft.network/2019-04-01/types.md#resource-microsoftnetworkbastionhosts2019-04-01)
@@ -25554,6 +25681,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkbastionhosts2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkbastionhosts2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkbastionhosts2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkbastionhosts2026-07-01)
 
 ### microsoft.network/cloudserviceslots
 * **Link**: [2022-05-01](network/microsoft.network/2022-05-01/types.md#resource-microsoftnetworkcloudserviceslots2022-05-01)
@@ -25579,6 +25707,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkcloudserviceslots2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkcloudserviceslots2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkcloudserviceslots2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkcloudserviceslots2026-07-01)
 
 ### microsoft.network/connections
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkconnections2015-05-01-preview)
@@ -25646,6 +25775,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkconnections2026-07-01)
 
 ### microsoft.network/customipprefixes
 * **Link**: [2020-06-01](network/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkcustomipprefixes2020-06-01)
@@ -25680,6 +25810,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkcustomipprefixes2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkcustomipprefixes2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkcustomipprefixes2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkcustomipprefixes2026-07-01)
 
 ### microsoft.network/ddoscustompolicies
 * **Link**: [2018-11-01](network/microsoft.network/2018-11-01/types.md#resource-microsoftnetworkddoscustompolicies2018-11-01)
@@ -25727,6 +25858,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkddoscustompolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkddoscustompolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkddoscustompolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkddoscustompolicies2026-07-01)
 
 ### microsoft.network/ddosprotectionplans
 * **Link**: [2018-02-01](network/microsoft.network/2018-02-01/types.md#resource-microsoftnetworkddosprotectionplans2018-02-01)
@@ -25780,6 +25912,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkddosprotectionplans2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkddosprotectionplans2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkddosprotectionplans2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkddosprotectionplans2026-07-01)
 
 ### microsoft.network/dnsforwardingrulesets
 * **Link**: [2020-04-01-preview](_legacy/dnsresolver/microsoft.network/2020-04-01-preview/types.md#resource-microsoftnetworkdnsforwardingrulesets2020-04-01-preview)
@@ -25985,6 +26118,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkdscpconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkdscpconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkdscpconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkdscpconfigurations2026-07-01)
 
 ### microsoft.network/expressroutecircuits
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkexpressroutecircuits2015-05-01-preview)
@@ -26052,6 +26186,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecircuits2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecircuits2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecircuits2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecircuits2026-07-01)
 
 ### microsoft.network/expressroutecircuits/authorizations
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkexpressroutecircuitsauthorizations2015-05-01-preview)
@@ -26119,6 +26254,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecircuitsauthorizations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecircuitsauthorizations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecircuitsauthorizations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecircuitsauthorizations2026-07-01)
 
 ### microsoft.network/expressroutecircuits/peerings
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkexpressroutecircuitspeerings2015-05-01-preview)
@@ -26186,6 +26322,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecircuitspeerings2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecircuitspeerings2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecircuitspeerings2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecircuitspeerings2026-07-01)
 
 ### microsoft.network/expressroutecircuits/peerings/connections
 * **Link**: [2018-02-01](network/microsoft.network/2018-02-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringsconnections2018-02-01)
@@ -26239,6 +26376,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringsconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringsconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringsconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringsconnections2026-07-01)
 
 ### microsoft.network/expressroutecircuits/peerings/peerconnections
 * **Link**: [2018-12-01](network/microsoft.network/2018-12-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringspeerconnections2018-12-01)
@@ -26285,6 +26423,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringspeerconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringspeerconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringspeerconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecircuitspeeringspeerconnections2026-07-01)
 
 ### microsoft.network/expressroutecrossconnections
 * **Link**: [2018-02-01](network/microsoft.network/2018-02-01/types.md#resource-microsoftnetworkexpressroutecrossconnections2018-02-01)
@@ -26338,6 +26477,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecrossconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecrossconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecrossconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecrossconnections2026-07-01)
 
 ### microsoft.network/expressroutecrossconnections/peerings
 * **Link**: [2018-02-01](network/microsoft.network/2018-02-01/types.md#resource-microsoftnetworkexpressroutecrossconnectionspeerings2018-02-01)
@@ -26391,6 +26531,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutecrossconnectionspeerings2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutecrossconnectionspeerings2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutecrossconnectionspeerings2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutecrossconnectionspeerings2026-07-01)
 
 ### microsoft.network/expressroutegateways
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkexpressroutegateways2018-08-01)
@@ -26440,6 +26581,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutegateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutegateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutegateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutegateways2026-07-01)
 
 ### microsoft.network/expressroutegateways/expressrouteconnections
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkexpressroutegatewaysexpressrouteconnections2018-08-01)
@@ -26489,16 +26631,19 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutegatewaysexpressrouteconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutegatewaysexpressrouteconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutegatewaysexpressrouteconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutegatewaysexpressrouteconnections2026-07-01)
 
 ### microsoft.network/expressroutelags
 * **Link**: [2025-09-01](network/microsoft.network/2025-09-01/types.md#resource-microsoftnetworkexpressroutelags2025-09-01)
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressroutelags2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutelags2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutelags2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutelags2026-07-01)
 
 ### microsoft.network/expressroutelags/authorizations
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressroutelagsauthorizations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressroutelagsauthorizations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressroutelagsauthorizations2026-07-01)
 
 ### microsoft.network/expressrouteports
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkexpressrouteports2018-08-01)
@@ -26548,6 +26693,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressrouteports2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressrouteports2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressrouteports2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressrouteports2026-07-01)
 
 ### microsoft.network/expressrouteports/authorizations
 * **Link**: [2021-08-01](network/microsoft.network/2021-08-01/types.md#resource-microsoftnetworkexpressrouteportsauthorizations2021-08-01)
@@ -26575,6 +26721,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressrouteportsauthorizations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressrouteportsauthorizations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressrouteportsauthorizations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressrouteportsauthorizations2026-07-01)
 
 ### microsoft.network/expressrouteports/links
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkexpressrouteportslinks2018-08-01)
@@ -26667,6 +26814,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressrouteportslocations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressrouteportslocations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressrouteportslocations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressrouteportslocations2026-07-01)
 
 ### microsoft.network/expressrouteproviderports
 * **Link**: [2022-01-01](network/microsoft.network/2022-01-01/types.md#resource-microsoftnetworkexpressrouteproviderports2022-01-01)
@@ -26693,6 +26841,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkexpressrouteproviderports2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkexpressrouteproviderports2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkexpressrouteproviderports2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkexpressrouteproviderports2026-07-01)
 
 ### microsoft.network/firewallpolicies
 * **Link**: [2019-06-01](network/microsoft.network/2019-06-01/types.md#resource-microsoftnetworkfirewallpolicies2019-06-01)
@@ -26736,6 +26885,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpolicies2026-07-01)
 
 ### microsoft.network/firewallpolicies/firewallpolicydrafts
 * **Link**: [2023-11-01](network/microsoft.network/2023-11-01/types.md#resource-microsoftnetworkfirewallpoliciesfirewallpolicydrafts2023-11-01)
@@ -26752,12 +26902,14 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpoliciesfirewallpolicydrafts2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpoliciesfirewallpolicydrafts2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpoliciesfirewallpolicydrafts2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpoliciesfirewallpolicydrafts2026-07-01)
 
 ### microsoft.network/firewallpolicies/kubeselectorgroups
 * **Link**: [2025-09-01](network/microsoft.network/2025-09-01/types.md#resource-microsoftnetworkfirewallpolicieskubeselectorgroups2025-09-01)
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpolicieskubeselectorgroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpolicieskubeselectorgroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpolicieskubeselectorgroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpolicieskubeselectorgroups2026-07-01)
 
 ### microsoft.network/firewallpolicies/rulecollectiongroups
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroups2020-05-01)
@@ -26793,6 +26945,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroups2026-07-01)
 
 ### microsoft.network/firewallpolicies/rulecollectiongroups/rulecollectiongroupdrafts
 * **Link**: [2023-11-01](network/microsoft.network/2023-11-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroupsrulecollectiongroupdrafts2023-11-01)
@@ -26809,6 +26962,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroupsrulecollectiongroupdrafts2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroupsrulecollectiongroupdrafts2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroupsrulecollectiongroupdrafts2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpoliciesrulecollectiongroupsrulecollectiongroupdrafts2026-07-01)
 
 ### microsoft.network/firewallpolicies/rulegroups
 * **Link**: [2019-06-01](network/microsoft.network/2019-06-01/types.md#resource-microsoftnetworkfirewallpoliciesrulegroups2019-06-01)
@@ -26847,12 +27001,14 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirewallpoliciessignatureoverrides2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirewallpoliciessignatureoverrides2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirewallpoliciessignatureoverrides2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirewallpoliciessignatureoverrides2026-07-01)
 
 ### microsoft.network/firstpartyservicetags
 * **Link**: [2025-09-01](network/microsoft.network/2025-09-01/types.md#resource-microsoftnetworkfirstpartyservicetags2025-09-01)
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkfirstpartyservicetags2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkfirstpartyservicetags2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkfirstpartyservicetags2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkfirstpartyservicetags2026-07-01)
 
 ### microsoft.network/frontdoors
 * **Link**: [2018-08-01](_legacy/frontdoor/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkfrontdoors2018-08-01)
@@ -26907,6 +27063,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkinterconnectgroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkinterconnectgroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkinterconnectgroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkinterconnectgroups2026-07-01)
 
 ### microsoft.network/interconnectgroups/subgroups
 * **Link**: [2025-07-01](network/microsoft.network/2025-07-01/types.md#resource-microsoftnetworkinterconnectgroupssubgroups2025-07-01)
@@ -26914,6 +27071,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkinterconnectgroupssubgroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkinterconnectgroupssubgroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkinterconnectgroupssubgroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkinterconnectgroupssubgroups2026-07-01)
 
 ### microsoft.network/interfaceendpoints
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkinterfaceendpoints2018-08-01)
@@ -26958,6 +27116,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkipallocations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkipallocations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkipallocations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkipallocations2026-07-01)
 
 ### microsoft.network/ipgroups
 * **Link**: [2019-09-01](network/microsoft.network/2019-09-01/types.md#resource-microsoftnetworkipgroups2019-09-01)
@@ -26998,6 +27157,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkipgroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkipgroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkipgroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkipgroups2026-07-01)
 
 ### microsoft.network/loadbalancers
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkloadbalancers2015-05-01-preview)
@@ -27065,6 +27225,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancers2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancers2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancers2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancers2026-07-01)
 
 ### microsoft.network/loadbalancers/backendaddresspools
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkloadbalancersbackendaddresspools2017-06-01)
@@ -27124,6 +27285,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersbackendaddresspools2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersbackendaddresspools2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersbackendaddresspools2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersbackendaddresspools2026-07-01)
 
 ### microsoft.network/loadbalancers/frontendipconfigurations
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkloadbalancersfrontendipconfigurations2017-06-01)
@@ -27183,6 +27345,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersfrontendipconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersfrontendipconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersfrontendipconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersfrontendipconfigurations2026-07-01)
 
 ### microsoft.network/loadbalancers/inboundnatrules
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkloadbalancersinboundnatrules2017-06-01)
@@ -27242,6 +27405,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersinboundnatrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersinboundnatrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersinboundnatrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersinboundnatrules2026-07-01)
 
 ### microsoft.network/loadbalancers/loadbalancingrules
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkloadbalancersloadbalancingrules2017-06-01)
@@ -27301,6 +27465,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersloadbalancingrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersloadbalancingrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersloadbalancingrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersloadbalancingrules2026-07-01)
 
 ### microsoft.network/loadbalancers/outboundrules
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkloadbalancersoutboundrules2018-08-01)
@@ -27350,6 +27515,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersoutboundrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersoutboundrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersoutboundrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersoutboundrules2026-07-01)
 
 ### microsoft.network/loadbalancers/probes
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworkloadbalancersprobes2017-06-01)
@@ -27409,6 +27575,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkloadbalancersprobes2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkloadbalancersprobes2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkloadbalancersprobes2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkloadbalancersprobes2026-07-01)
 
 ### microsoft.network/localnetworkgateways
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworklocalnetworkgateways2015-05-01-preview)
@@ -27476,6 +27643,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworklocalnetworkgateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworklocalnetworkgateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworklocalnetworkgateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworklocalnetworkgateways2026-07-01)
 
 ### microsoft.network/locations/applicationgatewaywafdynamicmanifests
 * **Link**: [2025-05-01](network/microsoft.network/2025-05-01/types.md#resource-microsoftnetworklocationsapplicationgatewaywafdynamicmanifests2025-05-01)
@@ -27484,6 +27652,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworklocationsapplicationgatewaywafdynamicmanifests2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworklocationsapplicationgatewaywafdynamicmanifests2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworklocationsapplicationgatewaywafdynamicmanifests2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworklocationsapplicationgatewaywafdynamicmanifests2026-07-01)
 
 ### microsoft.network/managementgroups/networkmanagerconnections
 * **Link**: [2021-05-01-preview](network/microsoft.network/2021-05-01-preview/types.md#resource-microsoftnetworkmanagementgroupsnetworkmanagerconnections2021-05-01-preview)
@@ -27532,6 +27701,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknatgateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknatgateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknatgateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknatgateways2026-07-01)
 
 ### microsoft.network/networkexperimentprofiles
 * **Link**: [2019-11-01](_legacy/frontdoor/microsoft.network/2019-11-01/types.md#resource-microsoftnetworknetworkexperimentprofiles2019-11-01)
@@ -27611,6 +27781,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkinterfaces2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkinterfaces2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkinterfaces2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkinterfaces2026-07-01)
 
 ### microsoft.network/networkinterfaces/ipconfigurations
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworknetworkinterfacesipconfigurations2017-06-01)
@@ -27670,6 +27841,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkinterfacesipconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkinterfacesipconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkinterfacesipconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkinterfacesipconfigurations2026-07-01)
 
 ### microsoft.network/networkinterfaces/tapconfigurations
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworknetworkinterfacestapconfigurations2018-08-01)
@@ -27719,6 +27891,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkinterfacestapconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkinterfacestapconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkinterfacestapconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkinterfacestapconfigurations2026-07-01)
 
 ### microsoft.network/networkmanagerconnections
 * **Link**: [2021-05-01-preview](network/microsoft.network/2021-05-01-preview/types.md#resource-microsoftnetworknetworkmanagerconnections2021-05-01-preview)
@@ -27748,6 +27921,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerconnections2026-07-01)
 
 ### microsoft.network/networkmanagers
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagers2021-02-01-preview)
@@ -27779,6 +27953,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagers2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagers2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagers2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagers2026-07-01)
 
 ### microsoft.network/networkmanagers/commits
 * **Link**: [2025-07-01](network/microsoft.network/2025-07-01/types.md#resource-microsoftnetworknetworkmanagerscommits2025-07-01)
@@ -27786,6 +27961,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerscommits2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerscommits2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerscommits2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerscommits2026-07-01)
 
 ### microsoft.network/networkmanagers/connectivityconfigurations
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagersconnectivityconfigurations2021-02-01-preview)
@@ -27816,6 +27992,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersconnectivityconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersconnectivityconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersconnectivityconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersconnectivityconfigurations2026-07-01)
 
 ### microsoft.network/networkmanagers/ipampools
 * **Link**: [2024-01-01-preview](network/microsoft.network/2024-01-01-preview/types.md#resource-microsoftnetworknetworkmanagersipampools2024-01-01-preview)
@@ -27830,6 +28007,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersipampools2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersipampools2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersipampools2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersipampools2026-07-01)
 
 ### microsoft.network/networkmanagers/ipampools/staticcidrs
 * **Link**: [2024-01-01-preview](network/microsoft.network/2024-01-01-preview/types.md#resource-microsoftnetworknetworkmanagersipampoolsstaticcidrs2024-01-01-preview)
@@ -27844,6 +28022,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersipampoolsstaticcidrs2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersipampoolsstaticcidrs2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersipampoolsstaticcidrs2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersipampoolsstaticcidrs2026-07-01)
 
 ### microsoft.network/networkmanagers/networkgroups
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagersnetworkgroups2021-02-01-preview)
@@ -27874,6 +28053,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroups2026-07-01)
 
 ### microsoft.network/networkmanagers/networkgroups/staticmembers
 * **Link**: [2021-05-01-preview](network/microsoft.network/2021-05-01-preview/types.md#resource-microsoftnetworknetworkmanagersnetworkgroupsstaticmembers2021-05-01-preview)
@@ -27903,6 +28083,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroupsstaticmembers2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroupsstaticmembers2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroupsstaticmembers2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersnetworkgroupsstaticmembers2026-07-01)
 
 ### microsoft.network/networkmanagers/routingconfigurations
 * **Link**: [2023-03-01-preview](network/microsoft.network/2023-03-01-preview/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurations2023-03-01-preview)
@@ -27919,6 +28100,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurations2026-07-01)
 
 ### microsoft.network/networkmanagers/routingconfigurations/rulecollections
 * **Link**: [2023-03-01-preview](network/microsoft.network/2023-03-01-preview/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollections2023-03-01-preview)
@@ -27935,6 +28117,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollections2026-07-01)
 
 ### microsoft.network/networkmanagers/routingconfigurations/rulecollections/rules
 * **Link**: [2023-03-01-preview](network/microsoft.network/2023-03-01-preview/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollectionsrules2023-03-01-preview)
@@ -27951,6 +28134,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollectionsrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollectionsrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollectionsrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersroutingconfigurationsrulecollectionsrules2026-07-01)
 
 ### microsoft.network/networkmanagers/scopeconnections
 * **Link**: [2021-05-01-preview](network/microsoft.network/2021-05-01-preview/types.md#resource-microsoftnetworknetworkmanagersscopeconnections2021-05-01-preview)
@@ -27980,6 +28164,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersscopeconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersscopeconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersscopeconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersscopeconnections2026-07-01)
 
 ### microsoft.network/networkmanagers/securityadminconfigurations
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurations2021-02-01-preview)
@@ -28011,6 +28196,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurations2026-07-01)
 
 ### microsoft.network/networkmanagers/securityadminconfigurations/rulecollections
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollections2021-02-01-preview)
@@ -28042,6 +28228,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollections2026-07-01)
 
 ### microsoft.network/networkmanagers/securityadminconfigurations/rulecollections/rules
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollectionsrules2021-02-01-preview)
@@ -28073,6 +28260,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollectionsrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollectionsrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollectionsrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityadminconfigurationsrulecollectionsrules2026-07-01)
 
 ### microsoft.network/networkmanagers/securityuserconfigurations
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurations2021-02-01-preview)
@@ -28091,6 +28279,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurations2026-07-01)
 
 ### microsoft.network/networkmanagers/securityuserconfigurations/rulecollections
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollections2021-02-01-preview)
@@ -28109,6 +28298,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollections2026-07-01)
 
 ### microsoft.network/networkmanagers/securityuserconfigurations/rulecollections/rules
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollectionsrules2021-02-01-preview)
@@ -28127,6 +28317,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollectionsrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollectionsrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollectionsrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagerssecurityuserconfigurationsrulecollectionsrules2026-07-01)
 
 ### microsoft.network/networkmanagers/verifierworkspaces
 * **Link**: [2024-01-01-preview](network/microsoft.network/2024-01-01-preview/types.md#resource-microsoftnetworknetworkmanagersverifierworkspaces2024-01-01-preview)
@@ -28141,6 +28332,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspaces2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspaces2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspaces2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspaces2026-07-01)
 
 ### microsoft.network/networkmanagers/verifierworkspaces/reachabilityanalysisintents
 * **Link**: [2024-01-01-preview](network/microsoft.network/2024-01-01-preview/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisintents2024-01-01-preview)
@@ -28155,6 +28347,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisintents2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisintents2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisintents2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisintents2026-07-01)
 
 ### microsoft.network/networkmanagers/verifierworkspaces/reachabilityanalysisruns
 * **Link**: [2024-01-01-preview](network/microsoft.network/2024-01-01-preview/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisruns2024-01-01-preview)
@@ -28169,6 +28362,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisruns2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisruns2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisruns2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkmanagersverifierworkspacesreachabilityanalysisruns2026-07-01)
 
 ### microsoft.network/networkprofiles
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworknetworkprofiles2018-08-01)
@@ -28218,6 +28412,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkprofiles2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkprofiles2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkprofiles2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkprofiles2026-07-01)
 
 ### microsoft.network/networksecuritygroups
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworknetworksecuritygroups2015-05-01-preview)
@@ -28285,6 +28480,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecuritygroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecuritygroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecuritygroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecuritygroups2026-07-01)
 
 ### microsoft.network/networksecuritygroups/defaultsecurityrules
 * **Link**: [2017-06-01](network/microsoft.network/2017-06-01/types.md#resource-microsoftnetworknetworksecuritygroupsdefaultsecurityrules2017-06-01)
@@ -28344,6 +28540,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecuritygroupsdefaultsecurityrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecuritygroupsdefaultsecurityrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecuritygroupsdefaultsecurityrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecuritygroupsdefaultsecurityrules2026-07-01)
 
 ### microsoft.network/networksecuritygroups/securityrules
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworknetworksecuritygroupssecurityrules2015-05-01-preview)
@@ -28411,6 +28608,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecuritygroupssecurityrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecuritygroupssecurityrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecuritygroupssecurityrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecuritygroupssecurityrules2026-07-01)
 
 ### microsoft.network/networksecurityperimeters
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimeters2021-02-01-preview)
@@ -28428,6 +28626,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimeters2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimeters2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimeters2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimeters2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/linkreferences
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimeterslinkreferences2021-02-01-preview)
@@ -28444,6 +28643,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinkreferences2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinkreferences2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinkreferences2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinkreferences2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/links
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimeterslinks2021-02-01-preview)
@@ -28460,6 +28660,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinks2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinks2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinks2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimeterslinks2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/loggingconfigurations
 * **Link**: [2024-06-01-preview](network/microsoft.network/2024-06-01-preview/types.md#resource-microsoftnetworknetworksecurityperimetersloggingconfigurations2024-06-01-preview)
@@ -28473,6 +28674,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimetersloggingconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimetersloggingconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimetersloggingconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimetersloggingconfigurations2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/profiles
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimetersprofiles2021-02-01-preview)
@@ -28489,6 +28691,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofiles2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofiles2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofiles2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofiles2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/profiles/accessrules
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimetersprofilesaccessrules2021-02-01-preview)
@@ -28505,6 +28708,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofilesaccessrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofilesaccessrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofilesaccessrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimetersprofilesaccessrules2026-07-01)
 
 ### microsoft.network/networksecurityperimeters/resourceassociations
 * **Link**: [2021-02-01-preview](network/microsoft.network/2021-02-01-preview/types.md#resource-microsoftnetworknetworksecurityperimetersresourceassociations2021-02-01-preview)
@@ -28521,6 +28725,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworksecurityperimetersresourceassociations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworksecurityperimetersresourceassociations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworksecurityperimetersresourceassociations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworksecurityperimetersresourceassociations2026-07-01)
 
 ### microsoft.network/networkvirtualappliances
 * **Link**: [2019-12-01](network/microsoft.network/2019-12-01/types.md#resource-microsoftnetworknetworkvirtualappliances2019-12-01)
@@ -28559,6 +28764,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkvirtualappliances2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkvirtualappliances2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkvirtualappliances2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkvirtualappliances2026-07-01)
 
 ### microsoft.network/networkvirtualappliances/inboundsecurityrules
 * **Link**: [2020-06-01](network/microsoft.network/2020-06-01/types.md#resource-microsoftnetworknetworkvirtualappliancesinboundsecurityrules2020-06-01)
@@ -28593,6 +28799,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkvirtualappliancesinboundsecurityrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkvirtualappliancesinboundsecurityrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkvirtualappliancesinboundsecurityrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkvirtualappliancesinboundsecurityrules2026-07-01)
 
 ### microsoft.network/networkvirtualappliances/networkvirtualapplianceconnections
 * **Link**: [2023-06-01](network/microsoft.network/2023-06-01/types.md#resource-microsoftnetworknetworkvirtualappliancesnetworkvirtualapplianceconnections2023-06-01)
@@ -28611,6 +28818,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkvirtualappliancesnetworkvirtualapplianceconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkvirtualappliancesnetworkvirtualapplianceconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkvirtualappliancesnetworkvirtualapplianceconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkvirtualappliancesnetworkvirtualapplianceconnections2026-07-01)
 
 ### microsoft.network/networkvirtualappliances/virtualappliancesites
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworknetworkvirtualappliancesvirtualappliancesites2020-05-01)
@@ -28646,6 +28854,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkvirtualappliancesvirtualappliancesites2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkvirtualappliancesvirtualappliancesites2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkvirtualappliancesvirtualappliancesites2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkvirtualappliancesvirtualappliancesites2026-07-01)
 
 ### microsoft.network/networkvirtualapplianceskus
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworknetworkvirtualapplianceskus2020-05-01)
@@ -28681,6 +28890,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkvirtualapplianceskus2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkvirtualapplianceskus2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkvirtualapplianceskus2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkvirtualapplianceskus2026-07-01)
 
 ### microsoft.network/networkwatchers
 * **Link**: [2016-09-01](network/microsoft.network/2016-09-01/types.md#resource-microsoftnetworknetworkwatchers2016-09-01)
@@ -28744,12 +28954,14 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkwatchers2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkwatchers2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkwatchers2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkwatchers2026-07-01)
 
 ### microsoft.network/networkwatchers/connectionanalyzers
 * **Link**: [2025-09-01](network/microsoft.network/2025-09-01/types.md#resource-microsoftnetworknetworkwatchersconnectionanalyzers2025-09-01)
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkwatchersconnectionanalyzers2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkwatchersconnectionanalyzers2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkwatchersconnectionanalyzers2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkwatchersconnectionanalyzers2026-07-01)
 
 ### microsoft.network/networkwatchers/connectionmonitors
 * **Link**: [2017-10-01](network/microsoft.network/2017-10-01/types.md#resource-microsoftnetworknetworkwatchersconnectionmonitors2017-10-01)
@@ -28806,6 +29018,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkwatchersconnectionmonitors2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkwatchersconnectionmonitors2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkwatchersconnectionmonitors2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkwatchersconnectionmonitors2026-07-01)
 
 ### microsoft.network/networkwatchers/flowlogs
 * **Link**: [2019-11-01](network/microsoft.network/2019-11-01/types.md#resource-microsoftnetworknetworkwatchersflowlogs2019-11-01)
@@ -28845,6 +29058,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkwatchersflowlogs2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkwatchersflowlogs2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkwatchersflowlogs2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkwatchersflowlogs2026-07-01)
 
 ### microsoft.network/networkwatchers/packetcaptures
 * **Link**: [2016-09-01](network/microsoft.network/2016-09-01/types.md#resource-microsoftnetworknetworkwatcherspacketcaptures2016-09-01)
@@ -28908,6 +29122,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworknetworkwatcherspacketcaptures2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworknetworkwatcherspacketcaptures2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworknetworkwatcherspacketcaptures2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworknetworkwatcherspacketcaptures2026-07-01)
 
 ### microsoft.network/p2svpngateways
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkp2svpngateways2018-08-01)
@@ -28957,6 +29172,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkp2svpngateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkp2svpngateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkp2svpngateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkp2svpngateways2026-07-01)
 
 ### microsoft.network/privatednszones
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszones2018-09-01)
@@ -29071,6 +29287,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkprivateendpoints2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkprivateendpoints2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkprivateendpoints2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkprivateendpoints2026-07-01)
 
 ### microsoft.network/privateendpoints/privatednszonegroups
 * **Link**: [2020-03-01](network/microsoft.network/2020-03-01/types.md#resource-microsoftnetworkprivateendpointsprivatednszonegroups2020-03-01)
@@ -29108,6 +29325,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkprivateendpointsprivatednszonegroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkprivateendpointsprivatednszonegroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkprivateendpointsprivatednszonegroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkprivateendpointsprivatednszonegroups2026-07-01)
 
 ### microsoft.network/privatelinkservices
 * **Link**: [2019-04-01](network/microsoft.network/2019-04-01/types.md#resource-microsoftnetworkprivatelinkservices2019-04-01)
@@ -29152,6 +29370,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkprivatelinkservices2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkprivatelinkservices2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkprivatelinkservices2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkprivatelinkservices2026-07-01)
 
 ### microsoft.network/privatelinkservices/privateendpointconnections
 * **Link**: [2019-04-01](network/microsoft.network/2019-04-01/types.md#resource-microsoftnetworkprivatelinkservicesprivateendpointconnections2019-04-01)
@@ -29196,6 +29415,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkprivatelinkservicesprivateendpointconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkprivatelinkservicesprivateendpointconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkprivatelinkservicesprivateendpointconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkprivatelinkservicesprivateendpointconnections2026-07-01)
 
 ### microsoft.network/publicipaddresses
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkpublicipaddresses2015-05-01-preview)
@@ -29263,6 +29483,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkpublicipaddresses2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkpublicipaddresses2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkpublicipaddresses2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkpublicipaddresses2026-07-01)
 
 ### microsoft.network/publicipprefixes
 * **Link**: [2018-07-01](network/microsoft.network/2018-07-01/types.md#resource-microsoftnetworkpublicipprefixes2018-07-01)
@@ -29313,6 +29534,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkpublicipprefixes2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkpublicipprefixes2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkpublicipprefixes2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkpublicipprefixes2026-07-01)
 
 ### microsoft.network/routefilters
 * **Link**: [2016-12-01](network/microsoft.network/2016-12-01/types.md#resource-microsoftnetworkroutefilters2016-12-01)
@@ -29375,6 +29597,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkroutefilters2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkroutefilters2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkroutefilters2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkroutefilters2026-07-01)
 
 ### microsoft.network/routefilters/routefilterrules
 * **Link**: [2016-12-01](network/microsoft.network/2016-12-01/types.md#resource-microsoftnetworkroutefiltersroutefilterrules2016-12-01)
@@ -29437,6 +29660,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkroutefiltersroutefilterrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkroutefiltersroutefilterrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkroutefiltersroutefilterrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkroutefiltersroutefilterrules2026-07-01)
 
 ### microsoft.network/routetables
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkroutetables2015-05-01-preview)
@@ -29504,6 +29728,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkroutetables2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkroutetables2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkroutetables2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkroutetables2026-07-01)
 
 ### microsoft.network/routetables/routes
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkroutetablesroutes2015-05-01-preview)
@@ -29571,6 +29796,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkroutetablesroutes2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkroutetablesroutes2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkroutetablesroutes2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkroutetablesroutes2026-07-01)
 
 ### microsoft.network/securitypartnerproviders
 * **Link**: [2020-03-01](network/microsoft.network/2020-03-01/types.md#resource-microsoftnetworksecuritypartnerproviders2020-03-01)
@@ -29608,6 +29834,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworksecuritypartnerproviders2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworksecuritypartnerproviders2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworksecuritypartnerproviders2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworksecuritypartnerproviders2026-07-01)
 
 ### microsoft.network/serviceendpointpolicies
 * **Link**: [2018-07-01](network/microsoft.network/2018-07-01/types.md#resource-microsoftnetworkserviceendpointpolicies2018-07-01)
@@ -29658,6 +29885,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkserviceendpointpolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkserviceendpointpolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkserviceendpointpolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkserviceendpointpolicies2026-07-01)
 
 ### microsoft.network/serviceendpointpolicies/serviceendpointpolicydefinitions
 * **Link**: [2018-07-01](network/microsoft.network/2018-07-01/types.md#resource-microsoftnetworkserviceendpointpoliciesserviceendpointpolicydefinitions2018-07-01)
@@ -29708,6 +29936,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkserviceendpointpoliciesserviceendpointpolicydefinitions2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkserviceendpointpoliciesserviceendpointpolicydefinitions2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkserviceendpointpoliciesserviceendpointpolicydefinitions2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkserviceendpointpoliciesserviceendpointpolicydefinitions2026-07-01)
 
 ### microsoft.network/servicegateways
 * **Link**: [2025-05-01](network/microsoft.network/2025-05-01/types.md#resource-microsoftnetworkservicegateways2025-05-01)
@@ -29716,6 +29945,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkservicegateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkservicegateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkservicegateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkservicegateways2026-07-01)
 
 ### microsoft.network/trafficmanagergeographichierarchies
 * **Link**: [2017-03-01](trafficmanager/microsoft.network/2017-03-01/types.md#resource-microsoftnetworktrafficmanagergeographichierarchies2017-03-01)
@@ -29839,6 +30069,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubs2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubs2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubs2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubs2026-07-01)
 
 ### microsoft.network/virtualhubs/bgpconnections
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworkvirtualhubsbgpconnections2020-05-01)
@@ -29874,6 +30105,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsbgpconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsbgpconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsbgpconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsbgpconnections2026-07-01)
 
 ### microsoft.network/virtualhubs/connectionpolicies
 * **Link**: [2025-07-01](network/microsoft.network/2025-07-01/types.md#resource-microsoftnetworkvirtualhubsconnectionpolicies2025-07-01)
@@ -29881,6 +30113,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsconnectionpolicies2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsconnectionpolicies2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsconnectionpolicies2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsconnectionpolicies2026-07-01)
 
 ### microsoft.network/virtualhubs/hubroutetables
 * **Link**: [2020-04-01](network/microsoft.network/2020-04-01/types.md#resource-microsoftnetworkvirtualhubshubroutetables2020-04-01)
@@ -29917,6 +30150,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubshubroutetables2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubshubroutetables2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubshubroutetables2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubshubroutetables2026-07-01)
 
 ### microsoft.network/virtualhubs/hubvirtualnetworkconnections
 * **Link**: [2018-04-01](network/microsoft.network/2018-04-01/types.md#resource-microsoftnetworkvirtualhubshubvirtualnetworkconnections2018-04-01)
@@ -29969,6 +30203,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubshubvirtualnetworkconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubshubvirtualnetworkconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubshubvirtualnetworkconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubshubvirtualnetworkconnections2026-07-01)
 
 ### microsoft.network/virtualhubs/ipconfigurations
 * **Link**: [2020-05-01](network/microsoft.network/2020-05-01/types.md#resource-microsoftnetworkvirtualhubsipconfigurations2020-05-01)
@@ -30004,6 +30239,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsipconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsipconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsipconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsipconfigurations2026-07-01)
 
 ### microsoft.network/virtualhubs/routemaps
 * **Link**: [2022-05-01](network/microsoft.network/2022-05-01/types.md#resource-microsoftnetworkvirtualhubsroutemaps2022-05-01)
@@ -30029,6 +30265,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsroutemaps2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsroutemaps2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsroutemaps2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsroutemaps2026-07-01)
 
 ### microsoft.network/virtualhubs/routetables
 * **Link**: [2019-09-01](network/microsoft.network/2019-09-01/types.md#resource-microsoftnetworkvirtualhubsroutetables2019-09-01)
@@ -30069,6 +30306,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsroutetables2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsroutetables2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsroutetables2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsroutetables2026-07-01)
 
 ### microsoft.network/virtualhubs/routingintent
 * **Link**: [2021-05-01](network/microsoft.network/2021-05-01/types.md#resource-microsoftnetworkvirtualhubsroutingintent2021-05-01)
@@ -30097,6 +30335,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualhubsroutingintent2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualhubsroutingintent2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualhubsroutingintent2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualhubsroutingintent2026-07-01)
 
 ### microsoft.network/virtualnetworkappliances
 * **Link**: [2025-05-01](network/microsoft.network/2025-05-01/types.md#resource-microsoftnetworkvirtualnetworkappliances2025-05-01)
@@ -30105,10 +30344,12 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworkappliances2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworkappliances2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworkappliances2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworkappliances2026-07-01)
 
 ### microsoft.network/virtualnetworkappliances/capabilities
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworkappliancescapabilities2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworkappliancescapabilities2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworkappliancescapabilities2026-07-01)
 
 ### microsoft.network/virtualnetworkgateways
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkvirtualnetworkgateways2015-05-01-preview)
@@ -30176,6 +30417,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworkgateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworkgateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworkgateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworkgateways2026-07-01)
 
 ### microsoft.network/virtualnetworkgateways/natrules
 * **Link**: [2021-02-01](network/microsoft.network/2021-02-01/types.md#resource-microsoftnetworkvirtualnetworkgatewaysnatrules2021-02-01)
@@ -30206,6 +30448,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworkgatewaysnatrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworkgatewaysnatrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworkgatewaysnatrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworkgatewaysnatrules2026-07-01)
 
 ### microsoft.network/virtualnetworks
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkvirtualnetworks2015-05-01-preview)
@@ -30273,6 +30516,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworks2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworks2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworks2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworks2026-07-01)
 
 ### microsoft.network/virtualnetworks/subnets
 * **Link**: [2015-05-01-preview](network/microsoft.network/2015-05-01-preview/types.md#resource-microsoftnetworkvirtualnetworkssubnets2015-05-01-preview)
@@ -30340,6 +30584,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworkssubnets2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworkssubnets2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworkssubnets2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworkssubnets2026-07-01)
 
 ### microsoft.network/virtualnetworks/virtualnetworkpeerings
 * **Link**: [2016-06-01](network/microsoft.network/2016-06-01/types.md#resource-microsoftnetworkvirtualnetworksvirtualnetworkpeerings2016-06-01)
@@ -30404,6 +30649,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworksvirtualnetworkpeerings2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworksvirtualnetworkpeerings2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworksvirtualnetworkpeerings2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworksvirtualnetworkpeerings2026-07-01)
 
 ### microsoft.network/virtualnetworktaps
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkvirtualnetworktaps2018-08-01)
@@ -30453,6 +30699,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualnetworktaps2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualnetworktaps2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualnetworktaps2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualnetworktaps2026-07-01)
 
 ### microsoft.network/virtualrouters
 * **Link**: [2019-07-01](network/microsoft.network/2019-07-01/types.md#resource-microsoftnetworkvirtualrouters2019-07-01)
@@ -30495,6 +30742,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualrouters2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualrouters2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualrouters2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualrouters2026-07-01)
 
 ### microsoft.network/virtualrouters/peerings
 * **Link**: [2019-07-01](network/microsoft.network/2019-07-01/types.md#resource-microsoftnetworkvirtualrouterspeerings2019-07-01)
@@ -30537,6 +30785,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualrouterspeerings2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualrouterspeerings2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualrouterspeerings2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualrouterspeerings2026-07-01)
 
 ### microsoft.network/virtualwans
 * **Link**: [2018-04-01](network/microsoft.network/2018-04-01/types.md#resource-microsoftnetworkvirtualwans2018-04-01)
@@ -30589,6 +30838,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvirtualwans2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvirtualwans2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvirtualwans2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvirtualwans2026-07-01)
 
 ### microsoft.network/virtualwans/p2svpnserverconfigurations
 * **Link**: [2018-08-01](network/microsoft.network/2018-08-01/types.md#resource-microsoftnetworkvirtualwansp2svpnserverconfigurations2018-08-01)
@@ -30651,6 +30901,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpngateways2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpngateways2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpngateways2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpngateways2026-07-01)
 
 ### microsoft.network/vpngateways/natrules
 * **Link**: [2020-08-01](network/microsoft.network/2020-08-01/types.md#resource-microsoftnetworkvpngatewaysnatrules2020-08-01)
@@ -30683,6 +30934,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpngatewaysnatrules2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpngatewaysnatrules2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpngatewaysnatrules2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpngatewaysnatrules2026-07-01)
 
 ### microsoft.network/vpngateways/vpnconnections
 * **Link**: [2018-04-01](network/microsoft.network/2018-04-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnections2018-04-01)
@@ -30735,6 +30987,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnections2026-07-01)
 
 ### microsoft.network/vpngateways/vpnconnections/vpnlinkconnections
 * **Link**: [2019-06-01](network/microsoft.network/2019-06-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnections2019-06-01)
@@ -30778,6 +31031,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnections2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnections2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnections2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnections2026-07-01)
 
 ### microsoft.network/vpngateways/vpnconnections/vpnlinkconnections/sharedkeys
 * **Link**: [2024-03-01](network/microsoft.network/2024-03-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnectionssharedkeys2024-03-01)
@@ -30792,6 +31046,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnectionssharedkeys2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnectionssharedkeys2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnectionssharedkeys2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpngatewaysvpnconnectionsvpnlinkconnectionssharedkeys2026-07-01)
 
 ### microsoft.network/vpnserverconfigurations
 * **Link**: [2019-08-01](network/microsoft.network/2019-08-01/types.md#resource-microsoftnetworkvpnserverconfigurations2019-08-01)
@@ -30833,6 +31088,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpnserverconfigurations2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpnserverconfigurations2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpnserverconfigurations2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpnserverconfigurations2026-07-01)
 
 ### microsoft.network/vpnserverconfigurations/configurationpolicygroups
 * **Link**: [2021-08-01](network/microsoft.network/2021-08-01/types.md#resource-microsoftnetworkvpnserverconfigurationsconfigurationpolicygroups2021-08-01)
@@ -30860,6 +31116,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpnserverconfigurationsconfigurationpolicygroups2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpnserverconfigurationsconfigurationpolicygroups2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpnserverconfigurationsconfigurationpolicygroups2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpnserverconfigurationsconfigurationpolicygroups2026-07-01)
 
 ### microsoft.network/vpnsites
 * **Link**: [2018-04-01](network/microsoft.network/2018-04-01/types.md#resource-microsoftnetworkvpnsites2018-04-01)
@@ -30912,6 +31169,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpnsites2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpnsites2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpnsites2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpnsites2026-07-01)
 
 ### microsoft.network/vpnsites/vpnsitelinks
 * **Link**: [2019-06-01](network/microsoft.network/2019-06-01/types.md#resource-microsoftnetworkvpnsitesvpnsitelinks2019-06-01)
@@ -30955,6 +31213,7 @@
 * **Link**: [2026-01-01](network/microsoft.network/2026-01-01/types.md#resource-microsoftnetworkvpnsitesvpnsitelinks2026-01-01)
 * **Link**: [2026-03-01](network/microsoft.network/2026-03-01/types.md#resource-microsoftnetworkvpnsitesvpnsitelinks2026-03-01)
 * **Link**: [2026-05-01](network/microsoft.network/2026-05-01/types.md#resource-microsoftnetworkvpnsitesvpnsitelinks2026-05-01)
+* **Link**: [2026-07-01](network/microsoft.network/2026-07-01/types.md#resource-microsoftnetworkvpnsitesvpnsitelinks2026-07-01)
 
 ## microsoft.network.admin
 ### microsoft.network.admin/locations/quotas
@@ -37342,6 +37601,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlinstancepools2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlinstancepools2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlinstancepools2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlinstancepools2026-11-01-preview)
 
 ### microsoft.sql/instancepools/operations
 * **Link**: [2024-05-01-preview](sql_1/microsoft.sql/2024-05-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2024-05-01-preview)
@@ -37350,6 +37610,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlinstancepoolsoperations2026-11-01-preview)
 
 ### microsoft.sql/locations/deletedservers
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationsdeletedservers2020-02-02-preview)
@@ -37374,6 +37635,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsdeletedservers2026-11-01-preview)
 
 ### microsoft.sql/locations/instancefailovergroups
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2017-10-01-preview)
@@ -37399,6 +37661,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsinstancefailovergroups2026-11-01-preview)
 
 ### microsoft.sql/locations/longtermretentionmanagedinstances/longtermretentiondatabases/longtermretentionmanagedinstancebackups
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2018-06-01-preview)
@@ -37424,6 +37687,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationslongtermretentionmanagedinstanceslongtermretentiondatabaseslongtermretentionmanagedinstancebackups2026-11-01-preview)
 
 ### microsoft.sql/locations/longtermretentionservers/longtermretentiondatabases/longtermretentionbackups
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2017-03-01-preview)
@@ -37449,6 +37713,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationslongtermretentionserverslongtermretentiondatabaseslongtermretentionbackups2026-11-01-preview)
 
 ### microsoft.sql/locations/manageddatabasemoveoperationresults
 * **Link**: [2022-05-01-preview](sql_1/microsoft.sql/2022-05-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2022-05-01-preview)
@@ -37464,6 +37729,16 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsmanageddatabasemoveoperationresults2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstances2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances/restorabledroppedmanageddatabases
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstancesrestorabledroppedmanageddatabases2026-11-01-preview)
+
+### microsoft.sql/locations/restorabledroppedmanagedinstances/restorabledroppedmanageddatabases/backupshorttermretentionpolicies
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsrestorabledroppedmanagedinstancesrestorabledroppedmanageddatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/locations/servertrustgroups
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationsservertrustgroups2020-02-02-preview)
@@ -37488,6 +37763,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsservertrustgroups2026-11-01-preview)
 
 ### microsoft.sql/locations/timezones
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqllocationstimezones2020-02-02-preview)
@@ -37512,6 +37788,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationstimezones2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationstimezones2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationstimezones2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationstimezones2026-11-01-preview)
 
 ### microsoft.sql/locations/usages
 * **Link**: [2015-05-01](sql_1/microsoft.sql/2015-05-01/types.md#resource-microsoftsqllocationsusages2015-05-01)
@@ -37538,6 +37815,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqllocationsusages2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqllocationsusages2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqllocationsusages2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqllocationsusages2026-11-01-preview)
 
 ### microsoft.sql/managedinstances
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlmanagedinstances2015-05-01-preview)
@@ -37564,6 +37842,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstances2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstances2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstances2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstances2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/administrators
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2017-03-01-preview)
@@ -37589,6 +37868,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesadministrators2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/advancedthreatprotectionsettings
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2022-02-01-preview)
@@ -37605,6 +37885,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/azureadonlyauthentications
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2020-02-02-preview)
@@ -37629,6 +37910,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesazureadonlyauthentications2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2017-03-01-preview)
@@ -37656,6 +37938,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/advancedthreatprotectionsettings
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2022-02-01-preview)
@@ -37672,6 +37955,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/backuplongtermretentionpolicies
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2018-06-01-preview)
@@ -37697,6 +37981,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackuplongtermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/backupshorttermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2017-03-01-preview)
@@ -37722,6 +38007,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/ledgerdigestuploads
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2022-08-01-preview)
@@ -37736,6 +38022,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesledgerdigestuploads2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/queries
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2020-02-02-preview)
@@ -37760,6 +38047,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesqueries2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/restoredetails
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2018-06-01-preview)
@@ -37786,6 +38074,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesrestoredetails2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2018-06-01-preview)
@@ -37811,6 +38100,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemas2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2018-06-01-preview)
@@ -37836,6 +38126,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastables2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables/columns
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2018-06-01-preview)
@@ -37861,6 +38152,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumns2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/schemas/tables/columns/sensitivitylabels
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2018-06-01-preview)
@@ -37886,6 +38178,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesschemastablescolumnssensitivitylabels2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2017-03-01-preview)
@@ -37911,6 +38204,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/transparentdataencryption
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2020-02-02-preview)
@@ -37935,6 +38229,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasestransparentdataencryption2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2017-10-01-preview)
@@ -37960,6 +38255,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments/rules/baselines
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2017-10-01-preview)
@@ -37985,6 +38281,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsrulesbaselines2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/databases/vulnerabilityassessments/scans
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2017-10-01-preview)
@@ -38010,6 +38307,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdatabasesvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/distributedavailabilitygroups
 * **Link**: [2021-05-01-preview](sql_1/microsoft.sql/2021-05-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2021-05-01-preview)
@@ -38030,6 +38328,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroups2026-11-01-preview)
+
+### microsoft.sql/managedinstances/distributedavailabilitygroups/databaseoperations
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdistributedavailabilitygroupsdatabaseoperations2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/dnsaliases
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2021-11-01)
@@ -38048,6 +38350,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdnsaliases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/dtc
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2022-02-01-preview)
@@ -38064,6 +38367,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesdtc2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/encryptionprotector
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2017-10-01-preview)
@@ -38089,6 +38393,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesencryptionprotector2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/endpointcertificates
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2021-11-01)
@@ -38107,6 +38412,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesendpointcertificates2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/keys
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2017-10-01-preview)
@@ -38132,6 +38438,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstanceskeys2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/operations
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2018-06-01-preview)
@@ -38158,6 +38465,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesoperations2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/privateendpointconnections
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2020-02-02-preview)
@@ -38182,6 +38490,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivateendpointconnections2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/privatelinkresources
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2020-02-02-preview)
@@ -38206,6 +38515,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesprivatelinkresources2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/recoverabledatabases
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2017-10-01-preview)
@@ -38231,6 +38541,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrecoverabledatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/restorabledroppeddatabases
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2017-03-01-preview)
@@ -38256,6 +38567,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabases2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/restorabledroppeddatabases/backupshorttermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2017-03-01-preview)
@@ -38281,6 +38593,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesrestorabledroppeddatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2017-03-01-preview)
@@ -38306,6 +38619,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/serverconfigurationoptions
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2022-08-01-preview)
@@ -38320,6 +38634,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverconfigurationoptions2026-11-01-preview)
+
+### microsoft.sql/managedinstances/serverprotectionsettings
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesserverprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/servertrustcertificates
 * **Link**: [2021-05-01-preview](sql_1/microsoft.sql/2021-05-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2021-05-01-preview)
@@ -38340,6 +38658,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesservertrustcertificates2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/sqlagent
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2020-02-02-preview)
@@ -38364,6 +38683,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancessqlagent2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/startstopschedules
 * **Link**: [2022-08-01-preview](sql_1/microsoft.sql/2022-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2022-08-01-preview)
@@ -38378,6 +38698,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesstartstopschedules2026-11-01-preview)
 
 ### microsoft.sql/managedinstances/vulnerabilityassessments
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2018-06-01-preview)
@@ -38403,6 +38724,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlmanagedinstancesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlservers2014-04-01)
@@ -38430,6 +38752,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlservers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlservers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlservers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlservers2026-11-01-preview)
 
 ### microsoft.sql/servers/administrators
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversadministrators2014-04-01)
@@ -38457,6 +38780,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadministrators2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadministrators2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadministrators2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadministrators2026-11-01-preview)
 
 ### microsoft.sql/servers/advancedthreatprotectionsettings
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2021-11-01)
@@ -38475,6 +38799,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/advisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversadvisors2014-04-01)
@@ -38501,6 +38826,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversadvisors2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversadvisors2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversadvisors2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversadvisors2026-11-01-preview)
 
 ### microsoft.sql/servers/auditingpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversauditingpolicies2014-04-01)
@@ -38529,6 +38855,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/automatictuning
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversautomatictuning2017-03-01-preview)
@@ -38554,6 +38881,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversautomatictuning2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversautomatictuning2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversautomatictuning2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversautomatictuning2026-11-01-preview)
 
 ### microsoft.sql/servers/azureadonlyauthentications
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2020-02-02-preview)
@@ -38578,6 +38906,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversazureadonlyauthentications2026-11-01-preview)
 
 ### microsoft.sql/servers/communicationlinks
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverscommunicationlinks2014-04-01)
@@ -38602,6 +38931,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversconnectionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabases2014-04-01)
@@ -38630,6 +38960,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advancedthreatprotectionsettings
 * **Link**: [2021-11-01](sql_1/microsoft.sql/2021-11-01/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2021-11-01)
@@ -38648,6 +38979,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvancedthreatprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesadvisors2014-04-01)
@@ -38674,6 +39006,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisors2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/advisors/recommendedactions
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2015-05-01-preview)
@@ -38699,6 +39032,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesadvisorsrecommendedactions2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/auditingpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesauditingpolicies2014-04-01)
@@ -38728,6 +39062,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/automatictuning
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2015-05-01-preview)
@@ -38753,6 +39088,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesautomatictuning2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/backuplongtermretentionpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2017-03-01-preview)
@@ -38778,6 +39114,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesbackuplongtermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/backupshorttermretentionpolicies
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2017-10-01-preview)
@@ -38803,6 +39140,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesbackupshorttermretentionpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/connectionpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesconnectionpolicies2014-04-01)
@@ -38824,6 +39162,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/datamaskingpolicies/rules
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2014-04-01)
@@ -38842,6 +39181,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatamaskingpoliciesrules2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/datawarehouseuseractivities
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2017-03-01-preview)
@@ -38867,6 +39207,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesdatawarehouseuseractivities2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/extendedauditingsettings
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2017-03-01-preview)
@@ -38892,6 +39233,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesextendedauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/extensions
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesextensions2014-04-01)
@@ -38916,6 +39258,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesextensions2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/geobackuppolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2014-04-01)
@@ -38934,6 +39277,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesgeobackuppolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/ledgerdigestuploads
 * **Link**: [2021-02-01-preview](sql_1/microsoft.sql/2021-02-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2021-02-01-preview)
@@ -38955,6 +39299,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesledgerdigestuploads2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/replicationlinks
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2014-04-01)
@@ -38980,6 +39325,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesreplicationlinks2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/restorepoints
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2017-03-01-preview)
@@ -39005,6 +39351,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesrestorepoints2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2018-06-01-preview)
@@ -39030,6 +39377,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemas2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2018-06-01-preview)
@@ -39055,6 +39403,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastables2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables/columns
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2018-06-01-preview)
@@ -39080,6 +39429,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumns2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/schemas/tables/columns/sensitivitylabels
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2017-03-01-preview)
@@ -39105,6 +39455,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesschemastablescolumnssensitivitylabels2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/securityalertpolicies
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2014-04-01)
@@ -39131,6 +39482,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessecurityalertpolicies2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/servicetieradvisors
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasesservicetieradvisors2014-04-01)
@@ -39150,6 +39502,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/baselines
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2022-02-01-preview)
@@ -39166,6 +39519,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselines2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/baselines/rules
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2022-02-01-preview)
@@ -39182,6 +39536,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsbaselinesrules2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/scans
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2022-02-01-preview)
@@ -39198,6 +39553,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/sqlvulnerabilityassessments/scans/scanresults
 * **Link**: [2022-02-01-preview](sql_1/microsoft.sql/2022-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2022-02-01-preview)
@@ -39214,6 +39570,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessqlvulnerabilityassessmentsscansscanresults2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/syncgroups
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2015-05-01-preview)
@@ -39240,6 +39597,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/syncgroups/syncmembers
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2015-05-01-preview)
@@ -39266,6 +39624,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasessyncgroupssyncmembers2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/transparentdataencryption
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2014-04-01)
@@ -39291,6 +39650,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasestransparentdataencryption2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2017-03-01-preview)
@@ -39316,6 +39676,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments/rules/baselines
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2017-03-01-preview)
@@ -39341,6 +39702,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsrulesbaselines2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/vulnerabilityassessments/scans
 * **Link**: [2017-10-01-preview](sql_1/microsoft.sql/2017-10-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2017-10-01-preview)
@@ -39366,6 +39728,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesvulnerabilityassessmentsscans2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/workloadgroups
 * **Link**: [2019-06-01-preview](sql_1/microsoft.sql/2019-06-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2019-06-01-preview)
@@ -39391,6 +39754,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/databases/workloadgroups/workloadclassifiers
 * **Link**: [2019-06-01-preview](sql_1/microsoft.sql/2019-06-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2019-06-01-preview)
@@ -39416,6 +39780,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdatabasesworkloadgroupsworkloadclassifiers2026-11-01-preview)
 
 ### microsoft.sql/servers/devopsauditingsettings
 * **Link**: [2020-02-02-preview](sql_1/microsoft.sql/2020-02-02-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2020-02-02-preview)
@@ -39440,6 +39805,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdevopsauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/disasterrecoveryconfiguration
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversdisasterrecoveryconfiguration2014-04-01)
@@ -39468,6 +39834,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversdnsaliases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversdnsaliases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversdnsaliases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversdnsaliases2026-11-01-preview)
 
 ### microsoft.sql/servers/elasticpools
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverselasticpools2014-04-01)
@@ -39494,6 +39861,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverselasticpools2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverselasticpools2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverselasticpools2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverselasticpools2026-11-01-preview)
 
 ### microsoft.sql/servers/elasticpools/databases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserverselasticpoolsdatabases2014-04-01)
@@ -39522,6 +39890,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversencryptionprotector2026-11-01-preview)
 
 ### microsoft.sql/servers/extendedauditingsettings
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2017-03-01-preview)
@@ -39547,6 +39916,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversextendedauditingsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/failovergroups
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversfailovergroups2015-05-01-preview)
@@ -39572,6 +39942,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversfailovergroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversfailovergroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversfailovergroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversfailovergroups2026-11-01-preview)
 
 ### microsoft.sql/servers/firewallrules
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversfirewallrules2014-04-01)
@@ -39598,6 +39969,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversfirewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversfirewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversfirewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversfirewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/ipv6firewallrules
 * **Link**: [2021-08-01-preview](sql_1/microsoft.sql/2021-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2021-08-01-preview)
@@ -39617,6 +39989,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversipv6firewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagents2017-03-01-preview)
@@ -39642,6 +40015,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagents2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagents2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagents2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagents2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/credentials
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2017-03-01-preview)
@@ -39667,6 +40041,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentscredentials2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2017-03-01-preview)
@@ -39692,6 +40067,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobs2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2017-03-01-preview)
@@ -39717,6 +40093,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutions2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2017-03-01-preview)
@@ -39742,6 +40119,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/executions/steps/targets
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2017-03-01-preview)
@@ -39767,6 +40145,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsexecutionsstepstargets2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2017-03-01-preview)
@@ -39792,6 +40171,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/versions
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2017-03-01-preview)
@@ -39817,6 +40197,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversions2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/jobs/versions/steps
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2017-03-01-preview)
@@ -39842,6 +40223,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsjobsversionssteps2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/privateendpoints
 * **Link**: [2023-05-01-preview](sql_1/microsoft.sql/2023-05-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2023-05-01-preview)
@@ -39853,6 +40235,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentsprivateendpoints2026-11-01-preview)
 
 ### microsoft.sql/servers/jobagents/targetgroups
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2017-03-01-preview)
@@ -39878,6 +40261,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversjobagentstargetgroups2026-11-01-preview)
 
 ### microsoft.sql/servers/keys
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserverskeys2015-05-01-preview)
@@ -39903,6 +40287,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverskeys2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverskeys2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverskeys2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverskeys2026-11-01-preview)
 
 ### microsoft.sql/servers/networksecurityperimeterconfigurations
 * **Link**: [2022-11-01-preview](sql_1/microsoft.sql/2022-11-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2022-11-01-preview)
@@ -39916,6 +40301,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversnetworksecurityperimeterconfigurations2026-11-01-preview)
 
 ### microsoft.sql/servers/outboundfirewallrules
 * **Link**: [2021-02-01-preview](sql_1/microsoft.sql/2021-02-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2021-02-01-preview)
@@ -39937,6 +40323,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversoutboundfirewallrules2026-11-01-preview)
 
 ### microsoft.sql/servers/privateendpointconnections
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2018-06-01-preview)
@@ -39962,6 +40349,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversprivateendpointconnections2026-11-01-preview)
 
 ### microsoft.sql/servers/privatelinkresources
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2018-06-01-preview)
@@ -39987,6 +40375,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversprivatelinkresources2026-11-01-preview)
+
+### microsoft.sql/servers/readerendpoints
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversreaderendpoints2026-11-01-preview)
 
 ### microsoft.sql/servers/recommendedelasticpools
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversrecommendedelasticpools2014-04-01)
@@ -40011,6 +40403,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversrecoverabledatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/restorabledroppeddatabases
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2014-04-01)
@@ -40036,6 +40429,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversrestorabledroppeddatabases2026-11-01-preview)
 
 ### microsoft.sql/servers/securityalertpolicies
 * **Link**: [2017-03-01-preview](sql_1/microsoft.sql/2017-03-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2017-03-01-preview)
@@ -40061,6 +40455,10 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssecurityalertpolicies2026-11-01-preview)
+
+### microsoft.sql/servers/serverprotectionsettings
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversserverprotectionsettings2026-11-01-preview)
 
 ### microsoft.sql/servers/serviceobjectives
 * **Link**: [2014-04-01](sql_0/microsoft.sql/2014-04-01/types.md#resource-microsoftsqlserversserviceobjectives2014-04-01)
@@ -40080,6 +40478,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssqlvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/servers/syncagents
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserverssyncagents2015-05-01-preview)
@@ -40105,6 +40504,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserverssyncagents2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserverssyncagents2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserverssyncagents2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserverssyncagents2026-11-01-preview)
 
 ### microsoft.sql/servers/virtualnetworkrules
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2015-05-01-preview)
@@ -40130,6 +40530,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversvirtualnetworkrules2026-11-01-preview)
 
 ### microsoft.sql/servers/vulnerabilityassessments
 * **Link**: [2018-06-01-preview](sql_1/microsoft.sql/2018-06-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2018-06-01-preview)
@@ -40155,6 +40556,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlserversvulnerabilityassessments2026-11-01-preview)
 
 ### microsoft.sql/virtualclusters
 * **Link**: [2015-05-01-preview](sql_1/microsoft.sql/2015-05-01-preview/types.md#resource-microsoftsqlvirtualclusters2015-05-01-preview)
@@ -40180,6 +40582,7 @@
 * **Link**: [2025-02-01-preview](sql_1/microsoft.sql/2025-02-01-preview/types.md#resource-microsoftsqlvirtualclusters2025-02-01-preview)
 * **Link**: [2025-08-01-preview](sql_1/microsoft.sql/2025-08-01-preview/types.md#resource-microsoftsqlvirtualclusters2025-08-01-preview)
 * **Link**: [2026-08-01-preview](sql_1/microsoft.sql/2026-08-01-preview/types.md#resource-microsoftsqlvirtualclusters2026-08-01-preview)
+* **Link**: [2026-11-01-preview](sql_1/microsoft.sql/2026-11-01-preview/types.md#resource-microsoftsqlvirtualclusters2026-11-01-preview)
 
 ## microsoft.sqlvirtualmachine
 ### microsoft.sqlvirtualmachine/sqlvirtualmachinegroups

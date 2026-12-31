@@ -67,7 +67,7 @@
 * **Writable Scope(s)**: ResourceGroup
 ### Properties
 * **apiVersion**: '2023-07-01-preview' (ReadOnly, DeployTimeConstant): The resource api version
-* **etag**: string: The etag of the DNSSEC configuration.
+* **etag**: string (ReadOnly): The etag of the DNSSEC configuration.
 * **id**: string (ReadOnly, DeployTimeConstant): The resource id
 * **name**: 'default' (Required, DeployTimeConstant): The resource name
 * **properties**: [DnssecProperties](#dnssecproperties) (ReadOnly): The DNSSEC properties.
@@ -182,7 +182,7 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Microsoft.Network/dnsZones/TXT' (ReadOnly, DeployTimeConstant): The resource type
 
-## Function getByTargetResources (Microsoft.Network@2023-07-01-preview)
+## Function getDnsResourceReference (Microsoft.Network@2023-07-01-preview)
 * **Resource**: Microsoft.Network
 * **ApiVersion**: 2023-07-01-preview
 * **Input**: [DnsResourceReferenceRequest](#dnsresourcereferencerequest)

@@ -1413,7 +1413,7 @@
         "type": {
           "$ref": "#/97"
         },
-        "flags": 0,
+        "flags": 2,
         "description": "Properties of the resource"
       }
     }

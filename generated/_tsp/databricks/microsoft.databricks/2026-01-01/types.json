@@ -1542,8 +1542,8 @@
         "type": {
           "$ref": "#/0"
         },
-        "flags": 3,
-        "description": "The name of the private endpoint connection"
+        "flags": 2,
+        "description": "The name of the resource"
       },
       "type": {
         "type": {

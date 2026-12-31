@@ -369,15 +369,6 @@ to the application.
 #### Properties
 * **accessMode**: 'All' (Required): The level of access granted to customer-defined MQTT topics.
 
-### AioApplicationMqttBrokerNotAllowedAccess
-#### Properties
-* **accessMode**: 'NotAllowed' (Required): The level of access granted to customer-defined MQTT topics.
-
-### AioApplicationMqttBrokerSpecificAccess
-#### Properties
-* **accessMode**: 'Specific' (Required): The level of access granted to customer-defined MQTT topics.
-* **allowedTopics**: (string {minLength: 1})[] {minLength: 1} (Required): The MQTT topic filters that the application can access.
-
 
 ## AioApplicationPersistentVolumeClaim
 ### Properties
@@ -408,15 +399,6 @@ to the application.
 ### AioApplicationStateStoreAllAccess
 #### Properties
 * **accessMode**: 'All' (Required): The level of access granted to customer-defined State Store keys.
-
-### AioApplicationStateStoreNotAllowedAccess
-#### Properties
-* **accessMode**: 'NotAllowed' (Required): The level of access granted to customer-defined State Store keys.
-
-### AioApplicationStateStoreSpecificAccess
-#### Properties
-* **accessMode**: 'Specific' (Required): The level of access granted to customer-defined State Store keys.
-* **allowedKeys**: (string {minLength: 1})[] {minLength: 1} (Required): The State Store key names or patterns that the application can access.
 
 
 ## AioApplicationTrustList

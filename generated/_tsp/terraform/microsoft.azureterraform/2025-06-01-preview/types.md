@@ -38,3 +38,5 @@
 * **namePattern**: string: The id prefix for the exported Terraform resources. Defaults to `res-`.
 * **resourceGroupName**: string (Required): The name of the resource group to be exported.
 * **type**: 'ExportResourceGroup' (Required): Has to be `ExportResourceGroup` to distinguish from other types.
+
+

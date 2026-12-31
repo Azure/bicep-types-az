@@ -11120,14 +11120,14 @@
       },
       "runtimeConfiguration": {
         "type": {
-          "$ref": "#/976"
+          "$ref": "#/962"
         },
         "flags": 1,
         "description": "The runtime configuration for the application."
       },
       "deviceConfiguration": {
         "type": {
-          "$ref": "#/991"
+          "$ref": "#/977"
         },
         "flags": 1,
         "description": "The device inbound endpoints served by the application and their allocation."
@@ -11360,7 +11360,7 @@
       },
       "stateStore": {
         "type": {
-          "$ref": "#/965"
+          "$ref": "#/958"
         },
         "flags": 0,
         "description": "Access to State Store keys beyond the keys that are implicitly available\nto the application."
@@ -11373,20 +11373,14 @@
     "discriminator": "accessMode",
     "baseProperties": {},
     "elements": {
-      "NotAllowed": {
-        "$ref": "#/955"
-      },
       "All": {
-        "$ref": "#/958"
-      },
-      "Specific": {
-        "$ref": "#/961"
+        "$ref": "#/955"
       }
     }
   },
   {
     "$type": "ObjectType",
-    "name": "AioApplicationMqttBrokerNotAllowedAccess",
+    "name": "AioApplicationMqttBrokerAllAccess",
     "properties": {
       "accessMode": {
         "type": {
@@ -11399,67 +11393,11 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "NotAllowed"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "NotAllowed"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "AioApplicationMqttBrokerAllAccess",
-    "properties": {
-      "accessMode": {
-        "type": {
-          "$ref": "#/960"
-        },
-        "flags": 1,
-        "description": "The level of access granted to customer-defined MQTT topics."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
     "value": "All"
   },
   {
     "$type": "StringLiteralType",
     "value": "All"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "AioApplicationMqttBrokerSpecificAccess",
-    "properties": {
-      "accessMode": {
-        "type": {
-          "$ref": "#/964"
-        },
-        "flags": 1,
-        "description": "The level of access granted to customer-defined MQTT topics."
-      },
-      "allowedTopics": {
-        "type": {
-          "$ref": "#/963"
-        },
-        "flags": 1,
-        "description": "The MQTT topic filters that the application can access."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Specific"
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/378"
-    },
-    "minLength": 1
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Specific"
   },
   {
     "$type": "DiscriminatedObjectType",
@@ -11467,37 +11405,10 @@
     "discriminator": "accessMode",
     "baseProperties": {},
     "elements": {
-      "NotAllowed": {
-        "$ref": "#/966"
-      },
       "All": {
-        "$ref": "#/969"
-      },
-      "Specific": {
-        "$ref": "#/972"
+        "$ref": "#/959"
       }
     }
-  },
-  {
-    "$type": "ObjectType",
-    "name": "AioApplicationStateStoreNotAllowedAccess",
-    "properties": {
-      "accessMode": {
-        "type": {
-          "$ref": "#/968"
-        },
-        "flags": 1,
-        "description": "The level of access granted to customer-defined State Store keys."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "NotAllowed"
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "NotAllowed"
   },
   {
     "$type": "ObjectType",
@@ -11505,7 +11416,7 @@
     "properties": {
       "accessMode": {
         "type": {
-          "$ref": "#/971"
+          "$ref": "#/961"
         },
         "flags": 1,
         "description": "The level of access granted to customer-defined State Store keys."
@@ -11519,41 +11430,6 @@
   {
     "$type": "StringLiteralType",
     "value": "All"
-  },
-  {
-    "$type": "ObjectType",
-    "name": "AioApplicationStateStoreSpecificAccess",
-    "properties": {
-      "accessMode": {
-        "type": {
-          "$ref": "#/975"
-        },
-        "flags": 1,
-        "description": "The level of access granted to customer-defined State Store keys."
-      },
-      "allowedKeys": {
-        "type": {
-          "$ref": "#/974"
-        },
-        "flags": 1,
-        "description": "The State Store key names or patterns that the application can access."
-      }
-    }
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Specific"
-  },
-  {
-    "$type": "ArrayType",
-    "itemType": {
-      "$ref": "#/378"
-    },
-    "minLength": 1
-  },
-  {
-    "$type": "StringLiteralType",
-    "value": "Specific"
   },
   {
     "$type": "DiscriminatedObjectType",
@@ -11562,7 +11438,7 @@
     "baseProperties": {},
     "elements": {
       "ImageConfiguration": {
-        "$ref": "#/977"
+        "$ref": "#/963"
       }
     }
   },
@@ -11572,14 +11448,14 @@
     "properties": {
       "runtimeConfigurationType": {
         "type": {
-          "$ref": "#/990"
+          "$ref": "#/976"
         },
         "flags": 1,
         "description": "The runtime configuration type."
       },
       "imageConfigurationSettings": {
         "type": {
-          "$ref": "#/979"
+          "$ref": "#/965"
         },
         "flags": 1,
         "description": "The image configuration settings for the application."
@@ -11596,21 +11472,21 @@
     "properties": {
       "imagePullPolicy": {
         "type": {
-          "$ref": "#/983"
+          "$ref": "#/969"
         },
         "flags": 0,
         "description": "The pull policy of the image."
       },
       "persistentVolumeClaimTemplates": {
         "type": {
-          "$ref": "#/984"
+          "$ref": "#/970"
         },
         "flags": 0,
         "description": "The persistent volume claim templates for the application.\nSee https://raw.githubusercontent.com/kubernetes/kubernetes/refs/heads/master/api/openapi-spec/v3/apis__apps__v1_openapi.json."
       },
       "persistentVolumeClaims": {
         "type": {
-          "$ref": "#/986"
+          "$ref": "#/972"
         },
         "flags": 0,
         "description": "The persistent volume claims mounted onto all application instances."
@@ -11631,21 +11507,21 @@
       },
       "resources": {
         "type": {
-          "$ref": "#/987"
+          "$ref": "#/973"
         },
         "flags": 0,
         "description": "The compute resources for the application container."
       },
       "secrets": {
         "type": {
-          "$ref": "#/988"
+          "$ref": "#/974"
         },
         "flags": 0,
         "description": "Secrets mounted onto all application instances."
       },
       "trustSettings": {
         "type": {
-          "$ref": "#/989"
+          "$ref": "#/975"
         },
         "flags": 0,
         "description": "Certificates trusted by all application instances."
@@ -11671,13 +11547,13 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/980"
+        "$ref": "#/966"
       },
       {
-        "$ref": "#/981"
+        "$ref": "#/967"
       },
       {
-        "$ref": "#/982"
+        "$ref": "#/968"
       }
     ]
   },
@@ -11710,7 +11586,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/985"
+      "$ref": "#/971"
     }
   },
   {
@@ -11755,14 +11631,14 @@
     "properties": {
       "allocation": {
         "type": {
-          "$ref": "#/992"
+          "$ref": "#/978"
         },
         "flags": 1,
         "description": "How device inbound endpoints are distributed across application instances."
       },
       "deviceInboundEndpointTypes": {
         "type": {
-          "$ref": "#/997"
+          "$ref": "#/983"
         },
         "flags": 1,
         "description": "The device inbound endpoint types served by the application."
@@ -11776,7 +11652,7 @@
     "baseProperties": {},
     "elements": {
       "Bucketized": {
-        "$ref": "#/993"
+        "$ref": "#/979"
       }
     }
   },
@@ -11786,7 +11662,7 @@
     "properties": {
       "policy": {
         "type": {
-          "$ref": "#/995"
+          "$ref": "#/981"
         },
         "flags": 1,
         "description": "The allocation policy type."
@@ -11838,7 +11714,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/996"
+      "$ref": "#/982"
     },
     "minLength": 1
   },
@@ -11879,14 +11755,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/999"
+          "$ref": "#/985"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1000"
+          "$ref": "#/986"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -11900,7 +11776,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1002"
+          "$ref": "#/988"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -11920,7 +11796,7 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/1011"
+          "$ref": "#/997"
         },
         "flags": 2,
         "description": "The status of the last operation."
@@ -11941,7 +11817,7 @@
       },
       "services": {
         "type": {
-          "$ref": "#/1012"
+          "$ref": "#/998"
         },
         "flags": 0,
         "description": "The network services that expose the application inside the cluster. The\noperator creates a Kubernetes service for each entry."
@@ -11955,14 +11831,14 @@
       },
       "runtimeConfiguration": {
         "type": {
-          "$ref": "#/976"
+          "$ref": "#/962"
         },
         "flags": 1,
         "description": "The runtime configuration for the application."
       },
       "deviceConfiguration": {
         "type": {
-          "$ref": "#/991"
+          "$ref": "#/977"
         },
         "flags": 1,
         "description": "The device inbound endpoints served by the application and their allocation."
@@ -11985,13 +11861,13 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/1003"
+        "$ref": "#/989"
       },
       {
-        "$ref": "#/1004"
+        "$ref": "#/990"
       },
       {
-        "$ref": "#/1005"
+        "$ref": "#/991"
       },
       {
         "$ref": "#/2"
@@ -12021,19 +11897,19 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1006"
+        "$ref": "#/992"
       },
       {
-        "$ref": "#/1007"
+        "$ref": "#/993"
       },
       {
-        "$ref": "#/1008"
+        "$ref": "#/994"
       },
       {
-        "$ref": "#/1009"
+        "$ref": "#/995"
       },
       {
-        "$ref": "#/1010"
+        "$ref": "#/996"
       }
     ]
   },
@@ -12047,7 +11923,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.IoTOperations/instances/aioApplicationDefinitions/aioConnectorConfigurations@2026-12-01-preview",
     "body": {
-      "$ref": "#/1001"
+      "$ref": "#/987"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12080,14 +11956,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/1014"
+          "$ref": "#/1000"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1015"
+          "$ref": "#/1001"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12101,7 +11977,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1017"
+          "$ref": "#/1003"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -12121,7 +11997,7 @@
     "properties": {
       "provisioningState": {
         "type": {
-          "$ref": "#/1026"
+          "$ref": "#/1012"
         },
         "flags": 2,
         "description": "The status of the last operation."
@@ -12142,7 +12018,7 @@
       },
       "services": {
         "type": {
-          "$ref": "#/1027"
+          "$ref": "#/1013"
         },
         "flags": 0,
         "description": "The network services that expose the application inside the cluster. The\noperator creates a Kubernetes service for each entry."
@@ -12156,7 +12032,7 @@
       },
       "runtimeConfiguration": {
         "type": {
-          "$ref": "#/976"
+          "$ref": "#/962"
         },
         "flags": 1,
         "description": "The runtime configuration for the application."
@@ -12179,13 +12055,13 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/1018"
+        "$ref": "#/1004"
       },
       {
-        "$ref": "#/1019"
+        "$ref": "#/1005"
       },
       {
-        "$ref": "#/1020"
+        "$ref": "#/1006"
       },
       {
         "$ref": "#/2"
@@ -12215,19 +12091,19 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/1021"
+        "$ref": "#/1007"
       },
       {
-        "$ref": "#/1022"
+        "$ref": "#/1008"
       },
       {
-        "$ref": "#/1023"
+        "$ref": "#/1009"
       },
       {
-        "$ref": "#/1024"
+        "$ref": "#/1010"
       },
       {
-        "$ref": "#/1025"
+        "$ref": "#/1011"
       }
     ]
   },
@@ -12241,7 +12117,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.IoTOperations/instances/akriApplicationProfiles/akriEdgeApplicationConfigurations@2026-12-01-preview",
     "body": {
-      "$ref": "#/1016"
+      "$ref": "#/1002"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12274,14 +12150,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/1029"
+          "$ref": "#/1015"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/1030"
+          "$ref": "#/1016"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12295,7 +12171,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1017"
+          "$ref": "#/1003"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -12313,7 +12189,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.IoTOperations/instances/aioApplicationDefinitions/aioApplicationConfigurations@2026-12-01-preview",
     "body": {
-      "$ref": "#/1031"
+      "$ref": "#/1017"
     },
     "readableScopes": 8,
     "writableScopes": 8

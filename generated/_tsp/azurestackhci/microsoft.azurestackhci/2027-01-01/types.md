@@ -2659,3 +2659,4 @@ workload inventory across the cluster.
 * **workloadName**: string (ReadOnly): This gives information about workload name (VM/AKS) specifically the VM Name or AKS Name.
 * **workloadStatus**: string (ReadOnly): This gives information about workload status, running or down.
 * **workloadType**: string (ReadOnly): This tells if workload is VM, AKS, etc.
+

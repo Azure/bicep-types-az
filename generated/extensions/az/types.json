@@ -541,6 +541,10 @@
   },
   {
     "$type": "StringLiteralType",
+    "value": "Microsoft.FoundryLocal"
+  },
+  {
+    "$type": "StringLiteralType",
     "value": "Microsoft.GcpConnector"
   },
   {
@@ -2038,13 +2042,16 @@
       },
       {
         "$ref": "#/290"
+      },
+      {
+        "$ref": "#/291"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/291"
+      "$ref": "#/292"
     }
   },
   {
@@ -2053,7 +2060,7 @@
     "properties": {
       "providers": {
         "type": {
-          "$ref": "#/292"
+          "$ref": "#/293"
         },
         "flags": 0,
         "description": "The Azure provider namespaces to register for the az extension."

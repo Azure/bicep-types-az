@@ -4686,24 +4686,6 @@
     "writableScopes": 8
   },
   {
-    "$type": "ResourceFunctionType",
-    "name": "Disable",
-    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
-    "apiVersion": "2025-07-01",
-    "output": {
-      "$ref": "#/71"
-    }
-  },
-  {
-    "$type": "ResourceFunctionType",
-    "name": "Enable",
-    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
-    "apiVersion": "2025-07-01",
-    "output": {
-      "$ref": "#/71"
-    }
-  },
-  {
     "$type": "ObjectType",
     "name": "SharedKeys",
     "properties": {
@@ -4729,7 +4711,7 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2025-07-01",
     "output": {
-      "$ref": "#/368"
+      "$ref": "#/366"
     }
   },
   {
@@ -4738,7 +4720,7 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2025-07-01",
     "output": {
-      "$ref": "#/368"
+      "$ref": "#/366"
     }
   },
   {
@@ -4754,7 +4736,7 @@
       },
       "filters": {
         "type": {
-          "$ref": "#/373"
+          "$ref": "#/371"
         },
         "flags": 1,
         "description": "The set of columns and filters (queries) to run over them to purge the resulting data."
@@ -4798,7 +4780,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/372"
+      "$ref": "#/370"
     }
   },
   {
@@ -4820,16 +4802,34 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2025-07-01",
     "output": {
-      "$ref": "#/374"
+      "$ref": "#/372"
     },
     "input": {
-      "$ref": "#/371"
+      "$ref": "#/369"
     }
   },
   {
     "$type": "ResourceFunctionType",
     "name": "failback",
     "resourceType": "Microsoft.OperationalInsights/workspaces",
+    "apiVersion": "2025-07-01",
+    "output": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "Disable",
+    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
+    "apiVersion": "2025-07-01",
+    "output": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "Enable",
+    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
     "apiVersion": "2025-07-01",
     "output": {
       "$ref": "#/71"

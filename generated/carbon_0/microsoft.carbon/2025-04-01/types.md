@@ -127,7 +127,7 @@
 ### Base Properties
 * **carbonScopeList**: ('Scope1' | 'Scope2' | 'Scope3' | string)[] (Required): List of carbon emission scopes. Required. Accepts one or more values from EmissionScopeEnum (e.g., Scope1, Scope2, Scope3) in list form. The output will include the total emissions for the specified scopes.
 * **dateRange**: [DateRange](#daterange) (Required): The start and end dates for carbon emissions data. Required. For ItemDetailsReport and TopItemsSummaryReport, only one month of data is supported at a time, so start and end dates should be equal within DateRange (e.g., start: 2024-06-01 and end: 2024-06-01).
-* **locationList**: string[]: List of locations(Azure Region Display Name) for carbon emissions data, with each location specified in lowercase (e.g., 'east us'). Optional. You can use the command 'az account list-locations -o table' to find Azure Region Display Names.
+* **locationList**: string[]: List of Azure regions for carbon emissions data, such as 'eastus'. Lowercase display names such as 'east us' are also accepted. Optional.
 * **resourceGroupUrlList**: string[]: List of resource group URLs for carbon emissions data. Optional. Each URL must follow the format '/subscriptions/{subscriptionId}/resourcegroups/{resourceGroup}', and should be in all lowercase.
 * **resourceTypeList**: string[]: List of resource types for carbon emissions data. Optional. Each resource type should be specified in lowercase, following the format 'microsoft.{service}/{resourceType}', e.g., 'microsoft.storage/storageaccounts'.
 * **subscriptionList**: string[] (Required): List of subscription IDs for which carbon emissions data is requested. Required. Each subscription ID should be in lowercase format. The max length of list is 100.

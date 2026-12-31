@@ -11924,7 +11924,7 @@
       },
       "zones": {
         "type": {
-          "$ref": "#/891"
+          "$ref": "#/899"
         },
         "flags": 0,
         "description": "The availability zones."
@@ -11969,6 +11969,13 @@
         },
         "flags": 0,
         "description": "Indicates the type of capacity reservation. Allowed values are 'Block' for block capacity reservations that enable a VM to consume capacity only from this capacity block when it is associated using a capacity reservation group, 'Targeted' for reservations that enable a VM to consume capacity from an explicitly associated capacity reservation group and fall back to the publicly available capacity if the reservation is full, and 'Open' for reservations that a VM consumes when it is eligible from an implicitly associated capacity reservation group with the matching VM size and zone without associating that capacity reservation group and fall back to the publicly available capacity if the reservation is full. The reservation type is immutable and cannot be changed after the capacity reservation group is created."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/898"
+        },
+        "flags": 2,
+        "description": "The provisioning state, which only appears in the response."
       }
     }
   },
@@ -12117,6 +12124,64 @@
     ]
   },
   {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/891"
+      },
+      {
+        "$ref": "#/892"
+      },
+      {
+        "$ref": "#/893"
+      },
+      {
+        "$ref": "#/0"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/894"
+      },
+      {
+        "$ref": "#/895"
+      },
+      {
+        "$ref": "#/896"
+      },
+      {
+        "$ref": "#/897"
+      }
+    ]
+  },
+  {
     "$type": "ArrayType",
     "itemType": {
       "$ref": "#/0"
@@ -12159,14 +12224,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/893"
+          "$ref": "#/901"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/894"
+          "$ref": "#/902"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12194,7 +12259,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/896"
+          "$ref": "#/904"
         },
         "flags": 0,
         "description": "Properties of the Capacity reservation."
@@ -12208,7 +12273,7 @@
       },
       "zones": {
         "type": {
-          "$ref": "#/901"
+          "$ref": "#/909"
         },
         "flags": 0,
         "description": "The availability zones."
@@ -12235,7 +12300,7 @@
       },
       "virtualMachinesAssociated": {
         "type": {
-          "$ref": "#/897"
+          "$ref": "#/905"
         },
         "flags": 2,
         "description": "A list of all virtual machine resource ids that are associated with the capacity reservation."
@@ -12256,7 +12321,7 @@
       },
       "instanceView": {
         "type": {
-          "$ref": "#/898"
+          "$ref": "#/906"
         },
         "flags": 2,
         "description": "The Capacity reservation instance view."
@@ -12270,7 +12335,7 @@
       },
       "scheduleProfile": {
         "type": {
-          "$ref": "#/900"
+          "$ref": "#/908"
         },
         "flags": 0,
         "description": "Defines the schedule for Block and Future capacity reservations. Specifies the schedule during which capacity reservation is active and VM or VMSS resource can be allocated using reservation. For Block capacity reservations, the scheduleProfile, start, and end fields are immutable after creation. Please refer to https://aka.ms/blockcapacityreservation for more details. Minimum API version for Block capacity reservations: 2025-04-01. Future capacity reservations must use this property with only a start time, which can be changed until the ‘modifiableUntil’ time. Please refer to https://aka.ms/futurecapacityreservation for more details. Minimum API version for Future capacity reservations: 2026-04-01."
@@ -12296,7 +12361,7 @@
       },
       "statuses": {
         "type": {
-          "$ref": "#/899"
+          "$ref": "#/907"
         },
         "flags": 0,
         "description": "The resource status information."
@@ -12339,7 +12404,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/capacityReservationGroups/capacityReservations@2025-11-01",
     "body": {
-      "$ref": "#/895"
+      "$ref": "#/903"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12372,14 +12437,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/903"
+          "$ref": "#/911"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/904"
+          "$ref": "#/912"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12407,7 +12472,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/906"
+          "$ref": "#/914"
         },
         "flags": 0,
         "description": "Describes the properties of a Virtual Machine run command."
@@ -12420,21 +12485,21 @@
     "properties": {
       "source": {
         "type": {
-          "$ref": "#/907"
+          "$ref": "#/915"
         },
         "flags": 0,
         "description": "The source of the run command script."
       },
       "parameters": {
         "type": {
-          "$ref": "#/913"
+          "$ref": "#/921"
         },
         "flags": 0,
         "description": "The parameters used by the script."
       },
       "protectedParameters": {
         "type": {
-          "$ref": "#/914"
+          "$ref": "#/922"
         },
         "flags": 0,
         "description": "The parameters used by the script."
@@ -12483,14 +12548,14 @@
       },
       "outputBlobManagedIdentity": {
         "type": {
-          "$ref": "#/908"
+          "$ref": "#/916"
         },
         "flags": 0,
         "description": "User-assigned managed identity that has access to outputBlobUri storage blob. Use an empty object in case of system-assigned identity. Make sure managed identity has been given access to blob's container with 'Storage Blob Data Contributor' role assignment. In case of user-assigned identity, make sure you add it under VM's identity. For more info on managed identity and Run Command, refer https://aka.ms/ManagedIdentity and https://aka.ms/RunCommandManaged"
       },
       "errorBlobManagedIdentity": {
         "type": {
-          "$ref": "#/908"
+          "$ref": "#/916"
         },
         "flags": 0,
         "description": "User-assigned managed identity that has access to errorBlobUri storage blob. Use an empty object in case of system-assigned identity. Make sure managed identity has been given access to blob's container with 'Storage Blob Data Contributor' role assignment. In case of user-assigned identity, make sure you add it under VM's identity. For more info on managed identity and Run Command, refer https://aka.ms/ManagedIdentity and https://aka.ms/RunCommandManaged"
@@ -12504,7 +12569,7 @@
       },
       "instanceView": {
         "type": {
-          "$ref": "#/915"
+          "$ref": "#/923"
         },
         "flags": 2,
         "description": "The virtual machine run command instance view."
@@ -12545,14 +12610,14 @@
       },
       "scriptUriManagedIdentity": {
         "type": {
-          "$ref": "#/908"
+          "$ref": "#/916"
         },
         "flags": 0,
         "description": "User-assigned managed identity that has access to scriptUri in case of Azure storage blob. Use an empty object in case of system-assigned identity. Make sure the Azure storage blob exists, and managed identity has been given access to blob's container with 'Storage Blob Data Reader' role assignment. In case of user-assigned identity, make sure you add it under VM's identity. For more info on managed identity and Run Command, refer https://aka.ms/ManagedIdentity and https://aka.ms/RunCommandManaged."
       },
       "scriptShell": {
         "type": {
-          "$ref": "#/911"
+          "$ref": "#/919"
         },
         "flags": 0,
         "description": "Optional. Specify which shell to use for running the script. These values must match those expected by the extension. Currently supported only for Windows VMs, script uses Powershell 7 when specified. Powershell 7 must be already installed on the machine to use Powershell7 parameter value."
@@ -12601,10 +12666,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/909"
+        "$ref": "#/917"
       },
       {
-        "$ref": "#/910"
+        "$ref": "#/918"
       }
     ]
   },
@@ -12631,13 +12696,13 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/912"
+      "$ref": "#/920"
     }
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/912"
+      "$ref": "#/920"
     }
   },
   {
@@ -12646,7 +12711,7 @@
     "properties": {
       "executionState": {
         "type": {
-          "$ref": "#/923"
+          "$ref": "#/931"
         },
         "flags": 0,
         "description": "Script execution status."
@@ -12695,7 +12760,7 @@
       },
       "statuses": {
         "type": {
-          "$ref": "#/924"
+          "$ref": "#/932"
         },
         "flags": 0,
         "description": "The resource status information."
@@ -12737,25 +12802,25 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/916"
+        "$ref": "#/924"
       },
       {
-        "$ref": "#/917"
+        "$ref": "#/925"
       },
       {
-        "$ref": "#/918"
+        "$ref": "#/926"
       },
       {
-        "$ref": "#/919"
+        "$ref": "#/927"
       },
       {
-        "$ref": "#/920"
+        "$ref": "#/928"
       },
       {
-        "$ref": "#/921"
+        "$ref": "#/929"
       },
       {
-        "$ref": "#/922"
+        "$ref": "#/930"
       }
     ]
   },
@@ -12769,7 +12834,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachines/runCommands@2025-11-01",
     "body": {
-      "$ref": "#/905"
+      "$ref": "#/913"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12802,14 +12867,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/926"
+          "$ref": "#/934"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/927"
+          "$ref": "#/935"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12837,7 +12902,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/906"
+          "$ref": "#/914"
         },
         "flags": 0,
         "description": "Describes the properties of a Virtual Machine run command."
@@ -12848,7 +12913,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachineScaleSets/virtualMachines/runCommands@2025-11-01",
     "body": {
-      "$ref": "#/928"
+      "$ref": "#/936"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -12881,14 +12946,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/930"
+          "$ref": "#/938"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/931"
+          "$ref": "#/939"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -12902,7 +12967,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/933"
+          "$ref": "#/941"
         },
         "flags": 2,
         "description": "Defines the virtual machine scale set lifecycle hook event properties."
@@ -12915,7 +12980,7 @@
     "properties": {
       "type": {
         "type": {
-          "$ref": "#/936"
+          "$ref": "#/944"
         },
         "flags": 0,
         "description": "Defines the type or scenario for sending a virtual machine scale set lifecycle hook event to the customer."
@@ -12943,28 +13008,28 @@
       },
       "defaultAction": {
         "type": {
-          "$ref": "#/939"
+          "$ref": "#/947"
         },
         "flags": 2,
         "description": "Specify the action that will be applied on the a target resource in the virtual machine scale set lifecycle hook event if the platform does not get a response from the customer for the target resource before waitUntil."
       },
       "targetResources": {
         "type": {
-          "$ref": "#/945"
+          "$ref": "#/953"
         },
         "flags": 0,
         "description": "List of target resources which are getting processed in the virtual machine scale set lifecycle hook event."
       },
       "additionalContext": {
         "type": {
-          "$ref": "#/946"
+          "$ref": "#/954"
         },
         "flags": 0,
         "description": "Additional key-value pairs set on the lifecycle hook event that gives customer some useful context/data.\nThe keys in this dictionary are specific to the lifecycle hook type. Different lifecycle hook events can have different sets of keys in the additional context depending on the lifecycle hook type.\nFor example, for a lifecycle hook event with UpgradeAutoOSScheduling type,\nthe additional context can contain the key \"priority\" that helps customer identify the priority of the Auto OS Upgrade operation triggered on the virtual machine scale set."
       },
       "state": {
         "type": {
-          "$ref": "#/949"
+          "$ref": "#/957"
         },
         "flags": 2,
         "description": "Specifies the state of the virtual machine scale set lifecycle hook event."
@@ -12986,10 +13051,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/934"
+        "$ref": "#/942"
       },
       {
-        "$ref": "#/935"
+        "$ref": "#/943"
       }
     ]
   },
@@ -13008,10 +13073,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/937"
+        "$ref": "#/945"
       },
       {
-        "$ref": "#/938"
+        "$ref": "#/946"
       }
     ]
   },
@@ -13028,7 +13093,7 @@
       },
       "actionState": {
         "type": {
-          "$ref": "#/944"
+          "$ref": "#/952"
         },
         "flags": 0,
         "description": "State of the lifecycle hook for the target resource. The customer can patch this property to move the lifecycle hook to a terminal state."
@@ -13054,20 +13119,20 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/941"
+        "$ref": "#/949"
       },
       {
-        "$ref": "#/942"
+        "$ref": "#/950"
       },
       {
-        "$ref": "#/943"
+        "$ref": "#/951"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/940"
+      "$ref": "#/948"
     }
   },
   {
@@ -13098,10 +13163,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/947"
+        "$ref": "#/955"
       },
       {
-        "$ref": "#/948"
+        "$ref": "#/956"
       }
     ]
   },
@@ -13109,7 +13174,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachineScaleSets/lifecycleHookEvents@2025-11-01",
     "body": {
-      "$ref": "#/932"
+      "$ref": "#/940"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -13142,14 +13207,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/951"
+          "$ref": "#/959"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/952"
+          "$ref": "#/960"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13177,7 +13242,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/954"
+          "$ref": "#/962"
         },
         "flags": 2,
         "description": "Describes the properties of a Virtual Machine Extension Image."
@@ -13229,7 +13294,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/locations/publishers/types@2025-11-01",
     "body": {
-      "$ref": "#/953"
+      "$ref": "#/961"
     },
     "readableScopes": 0,
     "writableScopes": 0
@@ -13259,21 +13324,21 @@
       },
       "name": {
         "type": {
-          "$ref": "#/956"
+          "$ref": "#/964"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/957"
+          "$ref": "#/965"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/958"
+          "$ref": "#/966"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13301,7 +13366,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/960"
+          "$ref": "#/968"
         },
         "flags": 2,
         "description": "The status of the latest virtual machine scale set rolling upgrade."
@@ -13321,14 +13386,14 @@
       },
       "runningStatus": {
         "type": {
-          "$ref": "#/961"
+          "$ref": "#/969"
         },
         "flags": 2,
         "description": "Information about the current running state of the overall upgrade."
       },
       "progress": {
         "type": {
-          "$ref": "#/971"
+          "$ref": "#/979"
         },
         "flags": 2,
         "description": "Information about the number of virtual machine instances in each upgrade state."
@@ -13348,7 +13413,7 @@
     "properties": {
       "code": {
         "type": {
-          "$ref": "#/967"
+          "$ref": "#/975"
         },
         "flags": 2,
         "description": "Code indicating the current status of the upgrade."
@@ -13362,7 +13427,7 @@
       },
       "lastAction": {
         "type": {
-          "$ref": "#/970"
+          "$ref": "#/978"
         },
         "flags": 2,
         "description": "The last action performed on the rolling upgrade."
@@ -13400,19 +13465,19 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/962"
+        "$ref": "#/970"
       },
       {
-        "$ref": "#/963"
+        "$ref": "#/971"
       },
       {
-        "$ref": "#/964"
+        "$ref": "#/972"
       },
       {
-        "$ref": "#/965"
+        "$ref": "#/973"
       },
       {
-        "$ref": "#/966"
+        "$ref": "#/974"
       }
     ]
   },
@@ -13428,10 +13493,10 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/968"
+        "$ref": "#/976"
       },
       {
-        "$ref": "#/969"
+        "$ref": "#/977"
       }
     ]
   },
@@ -13473,7 +13538,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachineScaleSets/rollingUpgrades@2025-11-01",
     "body": {
-      "$ref": "#/959"
+      "$ref": "#/967"
     },
     "readableScopes": 8,
     "writableScopes": 0
@@ -13506,14 +13571,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/973"
+          "$ref": "#/981"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/974"
+          "$ref": "#/982"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13541,7 +13606,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/954"
+          "$ref": "#/962"
         },
         "flags": 2,
         "description": "Describes the properties of a Virtual Machine Extension Image."
@@ -13552,7 +13617,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/locations/publishers/artifacttypes/types/versions@2025-11-01",
     "body": {
-      "$ref": "#/975"
+      "$ref": "#/983"
     },
     "readableScopes": 4,
     "writableScopes": 0
@@ -13585,14 +13650,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/977"
+          "$ref": "#/985"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/978"
+          "$ref": "#/986"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13610,7 +13675,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachineScaleSets/extensions@2025-11-01",
     "body": {
-      "$ref": "#/979"
+      "$ref": "#/987"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -13643,14 +13708,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/981"
+          "$ref": "#/989"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/982"
+          "$ref": "#/990"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -13675,7 +13740,7 @@
     "$type": "ResourceType",
     "name": "Microsoft.Compute/virtualMachineScaleSets/virtualMachines/extensions@2025-11-01",
     "body": {
-      "$ref": "#/983"
+      "$ref": "#/991"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -13686,7 +13751,7 @@
     "properties": {
       "instanceIds": {
         "type": {
-          "$ref": "#/986"
+          "$ref": "#/994"
         },
         "flags": 0,
         "description": "The virtual machine scale set instance ids. Omitting the virtual machine scale set instance ids will result in the operation being performed on all virtual machines in the virtual machine scale set."
@@ -13708,7 +13773,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13733,7 +13798,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/988"
+      "$ref": "#/996"
     }
   },
   {
@@ -13745,7 +13810,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13754,7 +13819,7 @@
     "properties": {
       "instanceIds": {
         "type": {
-          "$ref": "#/992"
+          "$ref": "#/1000"
         },
         "flags": 1,
         "description": "The virtual machine scale set instance ids."
@@ -13776,7 +13841,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/991"
+      "$ref": "#/999"
     }
   },
   {
@@ -13805,7 +13870,7 @@
     "resourceType": "Microsoft.Compute/virtualMachineScaleSets",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/994"
+      "$ref": "#/1002"
     }
   },
   {
@@ -13817,7 +13882,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/991"
+      "$ref": "#/999"
     }
   },
   {
@@ -13829,7 +13894,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13841,7 +13906,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13862,7 +13927,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13885,7 +13950,7 @@
       },
       "osProfile": {
         "type": {
-          "$ref": "#/1002"
+          "$ref": "#/1010"
         },
         "flags": 0,
         "description": "Specifies information required for reimaging the non-ephemeral OS disk."
@@ -13899,7 +13964,7 @@
       },
       "instanceIds": {
         "type": {
-          "$ref": "#/1003"
+          "$ref": "#/1011"
         },
         "flags": 0,
         "description": "The virtual machine scale set instance ids. Omitting the virtual machine scale set instance ids will result in the operation being performed on all virtual machines in the virtual machine scale set."
@@ -13941,7 +14006,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1001"
+      "$ref": "#/1009"
     }
   },
   {
@@ -13953,7 +14018,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13965,7 +14030,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -13974,14 +14039,14 @@
     "properties": {
       "serviceName": {
         "type": {
-          "$ref": "#/1010"
+          "$ref": "#/1018"
         },
         "flags": 1,
         "description": "The name of the service."
       },
       "action": {
         "type": {
-          "$ref": "#/1013"
+          "$ref": "#/1021"
         },
         "flags": 1,
         "description": "The action to be performed."
@@ -14003,10 +14068,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1008"
+        "$ref": "#/1016"
       },
       {
-        "$ref": "#/1009"
+        "$ref": "#/1017"
       }
     ]
   },
@@ -14025,10 +14090,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1011"
+        "$ref": "#/1019"
       },
       {
-        "$ref": "#/1012"
+        "$ref": "#/1020"
       }
     ]
   },
@@ -14041,7 +14106,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1007"
+      "$ref": "#/1015"
     }
   },
   {
@@ -14053,7 +14118,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/985"
+      "$ref": "#/993"
     }
   },
   {
@@ -14087,7 +14152,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/1019"
+          "$ref": "#/1027"
         },
         "flags": 0,
         "description": "The input properties for ScaleOut"
@@ -14116,7 +14181,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1018"
+      "$ref": "#/1026"
     }
   },
   {
@@ -14157,7 +14222,7 @@
       },
       "osProfile": {
         "type": {
-          "$ref": "#/1002"
+          "$ref": "#/1010"
         },
         "flags": 0,
         "description": "Specifies information required for reimaging the non-ephemeral OS disk."
@@ -14180,7 +14245,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1023"
+      "$ref": "#/1031"
     }
   },
   {
@@ -14207,14 +14272,14 @@
     "properties": {
       "dataDisksToAttach": {
         "type": {
-          "$ref": "#/1036"
+          "$ref": "#/1044"
         },
         "flags": 0,
         "description": "The list of managed data disks to be attached."
       },
       "dataDisksToDetach": {
         "type": {
-          "$ref": "#/1040"
+          "$ref": "#/1048"
         },
         "flags": 0,
         "description": "The list of managed data disks to be detached."
@@ -14241,14 +14306,14 @@
       },
       "caching": {
         "type": {
-          "$ref": "#/1032"
+          "$ref": "#/1040"
         },
         "flags": 0,
         "description": "Specifies the caching requirements. Possible values are: **None,** **ReadOnly,** **ReadWrite.** The defaulting behavior is: **None for Standard storage. ReadOnly for Premium storage.**"
       },
       "deleteOption": {
         "type": {
-          "$ref": "#/1035"
+          "$ref": "#/1043"
         },
         "flags": 0,
         "description": "Specifies whether data disk should be deleted or detached upon VM deletion. Possible values are: **Delete.** If this value is used, the data disk is deleted when VM is deleted. **Detach.** If this value is used, the data disk is retained after VM is deleted. The default value is set to **Detach**."
@@ -14285,13 +14350,13 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/1029"
+        "$ref": "#/1037"
       },
       {
-        "$ref": "#/1030"
+        "$ref": "#/1038"
       },
       {
-        "$ref": "#/1031"
+        "$ref": "#/1039"
       }
     ]
   },
@@ -14310,17 +14375,17 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1033"
+        "$ref": "#/1041"
       },
       {
-        "$ref": "#/1034"
+        "$ref": "#/1042"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1028"
+      "$ref": "#/1036"
     },
     "minLength": 1
   },
@@ -14337,7 +14402,7 @@
       },
       "detachOption": {
         "type": {
-          "$ref": "#/1039"
+          "$ref": "#/1047"
         },
         "flags": 0,
         "description": "Supported options available for Detach of a disk from a VM. Refer to DetachOption object reference for more details."
@@ -14355,14 +14420,14 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1038"
+        "$ref": "#/1046"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1037"
+      "$ref": "#/1045"
     },
     "minLength": 1
   },
@@ -14375,7 +14440,7 @@
       "$ref": "#/543"
     },
     "input": {
-      "$ref": "#/1027"
+      "$ref": "#/1035"
     }
   },
   {
@@ -14440,7 +14505,7 @@
     "resourceType": "Microsoft.Compute/virtualMachineScaleSets/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1046"
+      "$ref": "#/1054"
     }
   },
   {
@@ -14465,14 +14530,14 @@
       },
       "script": {
         "type": {
-          "$ref": "#/1050"
+          "$ref": "#/1058"
         },
         "flags": 0,
         "description": "Optional. The script to be executed.  When this value is given, the given script will override the default script of the command."
       },
       "parameters": {
         "type": {
-          "$ref": "#/1051"
+          "$ref": "#/1059"
         },
         "flags": 0,
         "description": "The run command parameters."
@@ -14488,7 +14553,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/912"
+      "$ref": "#/920"
     }
   },
   {
@@ -14497,7 +14562,7 @@
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/1053"
+          "$ref": "#/1061"
         },
         "flags": 0,
         "description": "Run command operation response."
@@ -14516,10 +14581,10 @@
     "resourceType": "Microsoft.Compute/virtualMachineScaleSets/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1052"
+      "$ref": "#/1060"
     },
     "input": {
-      "$ref": "#/1049"
+      "$ref": "#/1057"
     }
   },
   {
@@ -14528,7 +14593,7 @@
     "properties": {
       "status": {
         "type": {
-          "$ref": "#/1061"
+          "$ref": "#/1069"
         },
         "flags": 2,
         "description": "The overall success or failure status of the operation. It remains \"InProgress\" until the operation completes. At that point it will become \"Unknown\", \"Failed\", \"Succeeded\", or \"CompletedWithWarnings.\""
@@ -14570,7 +14635,7 @@
       },
       "availablePatches": {
         "type": {
-          "$ref": "#/1072"
+          "$ref": "#/1080"
         },
         "flags": 2,
         "description": "The list of patches that have been detected as available for installation."
@@ -14611,19 +14676,19 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1056"
+        "$ref": "#/1064"
       },
       {
-        "$ref": "#/1057"
+        "$ref": "#/1065"
       },
       {
-        "$ref": "#/1058"
+        "$ref": "#/1066"
       },
       {
-        "$ref": "#/1059"
+        "$ref": "#/1067"
       },
       {
-        "$ref": "#/1060"
+        "$ref": "#/1068"
       }
     ]
   },
@@ -14661,14 +14726,14 @@
       },
       "classifications": {
         "type": {
-          "$ref": "#/1063"
+          "$ref": "#/1071"
         },
         "flags": 2,
         "description": "The classification(s) of the patch as provided by the patch publisher."
       },
       "rebootBehavior": {
         "type": {
-          "$ref": "#/1068"
+          "$ref": "#/1076"
         },
         "flags": 2,
         "description": "Describes the reboot requirements of the patch."
@@ -14696,7 +14761,7 @@
       },
       "assessmentState": {
         "type": {
-          "$ref": "#/1071"
+          "$ref": "#/1079"
         },
         "flags": 2,
         "description": "Describes the availability of a given patch."
@@ -14732,16 +14797,16 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1064"
+        "$ref": "#/1072"
       },
       {
-        "$ref": "#/1065"
+        "$ref": "#/1073"
       },
       {
-        "$ref": "#/1066"
+        "$ref": "#/1074"
       },
       {
-        "$ref": "#/1067"
+        "$ref": "#/1075"
       }
     ]
   },
@@ -14760,17 +14825,17 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1069"
+        "$ref": "#/1077"
       },
       {
-        "$ref": "#/1070"
+        "$ref": "#/1078"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1062"
+      "$ref": "#/1070"
     }
   },
   {
@@ -14779,7 +14844,7 @@
     "resourceType": "Microsoft.Compute/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1055"
+      "$ref": "#/1063"
     }
   },
   {
@@ -14791,7 +14856,7 @@
       "$ref": "#/543"
     },
     "input": {
-      "$ref": "#/1027"
+      "$ref": "#/1035"
     }
   },
   {
@@ -14855,7 +14920,7 @@
       },
       "resources": {
         "type": {
-          "$ref": "#/1077"
+          "$ref": "#/1085"
         },
         "flags": 2,
         "description": "a list of resource items of the captured virtual machine"
@@ -14874,10 +14939,10 @@
     "resourceType": "Microsoft.Compute/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1076"
+      "$ref": "#/1084"
     },
     "input": {
-      "$ref": "#/1075"
+      "$ref": "#/1083"
     }
   },
   {
@@ -14920,21 +14985,21 @@
       },
       "rebootSetting": {
         "type": {
-          "$ref": "#/1086"
+          "$ref": "#/1094"
         },
         "flags": 1,
         "description": "Defines when it is acceptable to reboot a VM during a software update operation."
       },
       "windowsParameters": {
         "type": {
-          "$ref": "#/1087"
+          "$ref": "#/1095"
         },
         "flags": 0,
         "description": "Input for InstallPatches on a Windows VM, as directly received by the API"
       },
       "linuxParameters": {
         "type": {
-          "$ref": "#/1102"
+          "$ref": "#/1110"
         },
         "flags": 0,
         "description": "Input for InstallPatches on a Linux VM, as directly received by the API"
@@ -14960,13 +15025,13 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1083"
+        "$ref": "#/1091"
       },
       {
-        "$ref": "#/1084"
+        "$ref": "#/1092"
       },
       {
-        "$ref": "#/1085"
+        "$ref": "#/1093"
       }
     ]
   },
@@ -14976,21 +15041,21 @@
     "properties": {
       "classificationsToInclude": {
         "type": {
-          "$ref": "#/1097"
+          "$ref": "#/1105"
         },
         "flags": 0,
         "description": "The update classifications to select when installing patches for Windows."
       },
       "kbNumbersToInclude": {
         "type": {
-          "$ref": "#/1098"
+          "$ref": "#/1106"
         },
         "flags": 0,
         "description": "Kbs to include in the patch operation"
       },
       "kbNumbersToExclude": {
         "type": {
-          "$ref": "#/1099"
+          "$ref": "#/1107"
         },
         "flags": 0,
         "description": "Kbs to exclude in the patch operation"
@@ -15011,14 +15076,14 @@
       },
       "patchNameMasksToInclude": {
         "type": {
-          "$ref": "#/1100"
+          "$ref": "#/1108"
         },
         "flags": 0,
         "description": "This is used to include patches that match the given patch name masks. Alphanumeric strings and wildcard expressions consisting of * and ? are only supported as input values in the list. Null, empty and only whitespaces strings as inputs values are not supported."
       },
       "patchNameMasksToExclude": {
         "type": {
-          "$ref": "#/1101"
+          "$ref": "#/1109"
         },
         "flags": 0,
         "description": "This is used to exclude patches that match the given patch name masks. Alphanumeric strings and wildcard expressions consisting of * and ? are only supported as input values in the list. Null, empty and only whitespaces strings as inputs values are not supported."
@@ -15064,35 +15129,35 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1088"
+        "$ref": "#/1096"
       },
       {
-        "$ref": "#/1089"
+        "$ref": "#/1097"
       },
       {
-        "$ref": "#/1090"
+        "$ref": "#/1098"
       },
       {
-        "$ref": "#/1091"
+        "$ref": "#/1099"
       },
       {
-        "$ref": "#/1092"
+        "$ref": "#/1100"
       },
       {
-        "$ref": "#/1093"
+        "$ref": "#/1101"
       },
       {
-        "$ref": "#/1094"
+        "$ref": "#/1102"
       },
       {
-        "$ref": "#/1095"
+        "$ref": "#/1103"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1096"
+      "$ref": "#/1104"
     }
   },
   {
@@ -15125,21 +15190,21 @@
     "properties": {
       "classificationsToInclude": {
         "type": {
-          "$ref": "#/1107"
+          "$ref": "#/1115"
         },
         "flags": 0,
         "description": "The update classifications to select when installing patches for Linux."
       },
       "packageNameMasksToInclude": {
         "type": {
-          "$ref": "#/1108"
+          "$ref": "#/1116"
         },
         "flags": 0,
         "description": "packages to include in the patch operation. Format: packageName_packageVersion"
       },
       "packageNameMasksToExclude": {
         "type": {
-          "$ref": "#/1109"
+          "$ref": "#/1117"
         },
         "flags": 0,
         "description": "packages to exclude in the patch operation. Format: packageName_packageVersion"
@@ -15172,20 +15237,20 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1103"
+        "$ref": "#/1111"
       },
       {
-        "$ref": "#/1104"
+        "$ref": "#/1112"
       },
       {
-        "$ref": "#/1105"
+        "$ref": "#/1113"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1106"
+      "$ref": "#/1114"
     }
   },
   {
@@ -15206,7 +15271,7 @@
     "properties": {
       "status": {
         "type": {
-          "$ref": "#/1116"
+          "$ref": "#/1124"
         },
         "flags": 2,
         "description": "The overall success or failure status of the operation. It remains \"InProgress\" until the operation completes. At that point it will become \"Failed\", \"Succeeded\", \"Unknown\" or \"CompletedWithWarnings.\""
@@ -15220,7 +15285,7 @@
       },
       "rebootStatus": {
         "type": {
-          "$ref": "#/1123"
+          "$ref": "#/1131"
         },
         "flags": 2,
         "description": "The reboot state of the VM following completion of the operation."
@@ -15269,7 +15334,7 @@
       },
       "patches": {
         "type": {
-          "$ref": "#/1133"
+          "$ref": "#/1141"
         },
         "flags": 2,
         "description": "The patches that were installed during the operation."
@@ -15317,19 +15382,19 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1111"
+        "$ref": "#/1119"
       },
       {
-        "$ref": "#/1112"
+        "$ref": "#/1120"
       },
       {
-        "$ref": "#/1113"
+        "$ref": "#/1121"
       },
       {
-        "$ref": "#/1114"
+        "$ref": "#/1122"
       },
       {
-        "$ref": "#/1115"
+        "$ref": "#/1123"
       }
     ]
   },
@@ -15364,22 +15429,22 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1117"
+        "$ref": "#/1125"
       },
       {
-        "$ref": "#/1118"
+        "$ref": "#/1126"
       },
       {
-        "$ref": "#/1119"
+        "$ref": "#/1127"
       },
       {
-        "$ref": "#/1120"
+        "$ref": "#/1128"
       },
       {
-        "$ref": "#/1121"
+        "$ref": "#/1129"
       },
       {
-        "$ref": "#/1122"
+        "$ref": "#/1130"
       }
     ]
   },
@@ -15417,14 +15482,14 @@
       },
       "classifications": {
         "type": {
-          "$ref": "#/1125"
+          "$ref": "#/1133"
         },
         "flags": 2,
         "description": "The classification(s) of the patch as provided by the patch publisher."
       },
       "installationState": {
         "type": {
-          "$ref": "#/1132"
+          "$ref": "#/1140"
         },
         "flags": 2,
         "description": "The state of the patch after the installation operation completed."
@@ -15468,29 +15533,29 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1126"
+        "$ref": "#/1134"
       },
       {
-        "$ref": "#/1127"
+        "$ref": "#/1135"
       },
       {
-        "$ref": "#/1128"
+        "$ref": "#/1136"
       },
       {
-        "$ref": "#/1129"
+        "$ref": "#/1137"
       },
       {
-        "$ref": "#/1130"
+        "$ref": "#/1138"
       },
       {
-        "$ref": "#/1131"
+        "$ref": "#/1139"
       }
     ]
   },
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/1124"
+      "$ref": "#/1132"
     }
   },
   {
@@ -15499,10 +15564,10 @@
     "resourceType": "Microsoft.Compute/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1110"
+      "$ref": "#/1118"
     },
     "input": {
-      "$ref": "#/1082"
+      "$ref": "#/1090"
     }
   },
   {
@@ -15561,7 +15626,7 @@
       },
       "osProfile": {
         "type": {
-          "$ref": "#/1002"
+          "$ref": "#/1010"
         },
         "flags": 0,
         "description": "Specifies information required for reimaging the non-ephemeral OS disk."
@@ -15577,7 +15642,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1139"
+      "$ref": "#/1147"
     }
   },
   {
@@ -15595,7 +15660,7 @@
     "resourceType": "Microsoft.Compute/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1046"
+      "$ref": "#/1054"
     }
   },
   {
@@ -15622,10 +15687,10 @@
     "resourceType": "Microsoft.Compute/virtualMachines",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1052"
+      "$ref": "#/1060"
     },
     "input": {
-      "$ref": "#/1049"
+      "$ref": "#/1057"
     }
   },
   {
@@ -15664,7 +15729,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1146"
+      "$ref": "#/1154"
     }
   },
   {
@@ -15689,7 +15754,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1148"
+      "$ref": "#/1156"
     }
   },
   {
@@ -15710,7 +15775,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1148"
+      "$ref": "#/1156"
     }
   },
   {
@@ -15735,7 +15800,7 @@
       "$ref": "#/238"
     },
     "input": {
-      "$ref": "#/1152"
+      "$ref": "#/1160"
     }
   },
   {
@@ -15762,7 +15827,7 @@
     "properties": {
       "encryptionType": {
         "type": {
-          "$ref": "#/1159"
+          "$ref": "#/1167"
         },
         "flags": 0,
         "description": "The encryption type of the SSH keys to be generated. See SshEncryptionTypes for possible set of values. If not provided, will default to RSA"
@@ -15784,10 +15849,10 @@
         "$ref": "#/0"
       },
       {
-        "$ref": "#/1157"
+        "$ref": "#/1165"
       },
       {
-        "$ref": "#/1158"
+        "$ref": "#/1166"
       }
     ]
   },
@@ -15824,10 +15889,10 @@
     "resourceType": "Microsoft.Compute/sshPublicKeys",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1160"
+      "$ref": "#/1168"
     },
     "input": {
-      "$ref": "#/1156"
+      "$ref": "#/1164"
     }
   },
   {
@@ -15892,7 +15957,7 @@
       },
       "intervalLength": {
         "type": {
-          "$ref": "#/1167"
+          "$ref": "#/1175"
         },
         "flags": 1,
         "description": "Interval value in minutes used to create LogAnalytics call rate logs."
@@ -15919,16 +15984,16 @@
     "$type": "UnionType",
     "elements": [
       {
-        "$ref": "#/1163"
+        "$ref": "#/1171"
       },
       {
-        "$ref": "#/1164"
+        "$ref": "#/1172"
       },
       {
-        "$ref": "#/1165"
+        "$ref": "#/1173"
       },
       {
-        "$ref": "#/1166"
+        "$ref": "#/1174"
       }
     ]
   },
@@ -15938,7 +16003,7 @@
     "properties": {
       "properties": {
         "type": {
-          "$ref": "#/1169"
+          "$ref": "#/1177"
         },
         "flags": 2,
         "description": "LogAnalyticsOutput"
@@ -15964,10 +16029,10 @@
     "resourceType": "Microsoft.Compute/locations/logAnalytics",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1168"
+      "$ref": "#/1176"
     },
     "input": {
-      "$ref": "#/1162"
+      "$ref": "#/1170"
     }
   },
   {
@@ -16038,10 +16103,10 @@
     "resourceType": "Microsoft.Compute/locations/logAnalytics",
     "apiVersion": "2025-11-01",
     "output": {
-      "$ref": "#/1168"
+      "$ref": "#/1176"
     },
     "input": {
-      "$ref": "#/1171"
+      "$ref": "#/1179"
     }
   }
 ]

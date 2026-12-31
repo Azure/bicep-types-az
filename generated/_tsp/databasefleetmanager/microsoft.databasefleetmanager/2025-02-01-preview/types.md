@@ -149,7 +149,7 @@
 ## FleetTier
 ### Properties
 * **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
-* **name**: string {pattern: "^.+$"} (Required, ReadOnly): Name of the tier.
+* **name**: string (ReadOnly): The name of the resource
 * **properties**: [FleetTierProperties](#fleettierproperties): A Fleet tier properties.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"

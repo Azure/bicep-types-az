@@ -4831,24 +4831,6 @@
     "writableScopes": 8
   },
   {
-    "$type": "ResourceFunctionType",
-    "name": "Disable",
-    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
-    "apiVersion": "2026-03-01",
-    "output": {
-      "$ref": "#/71"
-    }
-  },
-  {
-    "$type": "ResourceFunctionType",
-    "name": "Enable",
-    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
-    "apiVersion": "2026-03-01",
-    "output": {
-      "$ref": "#/71"
-    }
-  },
-  {
     "$type": "ObjectType",
     "name": "SharedKeys",
     "properties": {
@@ -4874,7 +4856,7 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2026-03-01",
     "output": {
-      "$ref": "#/379"
+      "$ref": "#/377"
     }
   },
   {
@@ -4883,7 +4865,7 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2026-03-01",
     "output": {
-      "$ref": "#/379"
+      "$ref": "#/377"
     }
   },
   {
@@ -4899,7 +4881,7 @@
       },
       "filters": {
         "type": {
-          "$ref": "#/384"
+          "$ref": "#/382"
         },
         "flags": 1,
         "description": "The set of columns and filters (queries) to run over them to purge the resulting data."
@@ -4943,7 +4925,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/383"
+      "$ref": "#/381"
     }
   },
   {
@@ -4965,10 +4947,10 @@
     "resourceType": "Microsoft.OperationalInsights/workspaces",
     "apiVersion": "2026-03-01",
     "output": {
-      "$ref": "#/385"
+      "$ref": "#/383"
     },
     "input": {
-      "$ref": "#/382"
+      "$ref": "#/380"
     }
   },
   {
@@ -4984,7 +4966,7 @@
       },
       "timeRange": {
         "type": {
-          "$ref": "#/388"
+          "$ref": "#/386"
         },
         "flags": 1,
         "description": "The time range over which data lake data is purged."
@@ -5020,13 +5002,31 @@
       "$ref": "#/71"
     },
     "input": {
-      "$ref": "#/387"
+      "$ref": "#/385"
     }
   },
   {
     "$type": "ResourceFunctionType",
     "name": "failback",
     "resourceType": "Microsoft.OperationalInsights/workspaces",
+    "apiVersion": "2026-03-01",
+    "output": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "Disable",
+    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
+    "apiVersion": "2026-03-01",
+    "output": {
+      "$ref": "#/71"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "Enable",
+    "resourceType": "Microsoft.OperationalInsights/workspaces/intelligencePacks",
     "apiVersion": "2026-03-01",
     "output": {
       "$ref": "#/71"

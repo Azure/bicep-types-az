@@ -1539,3 +1539,5 @@ above subscription scope are not supported.
 * **targetVaultId**: string: The Azure resource identifier of the target vault.
 * **targetVirtualMachineId**: string: The Azure resource identifier of the target virtual machine.
 * **workloadType**: 'SqlDatabaseInAzureVm' (Required): The workload type represented by this configuration.
+
+

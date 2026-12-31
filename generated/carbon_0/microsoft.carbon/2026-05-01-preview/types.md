@@ -17,14 +17,14 @@
 ### Base Properties
 * **carbonScopeList**: ('Scope1' | 'Scope2' | 'Scope3' | string)[] (Required): List of carbon emission scopes. Required. Accepts one or more values from EmissionScopeEnum (e.g., Scope1, Scope2, Scope3) in list form. The output will include the total emissions for the specified scopes.
 * **dateRange**: [DateRange](#daterange) (Required): The start and end dates for carbon emissions data. Required. For ItemDetailsReport and TopItemsSummaryReport, only one month of data is supported at a time, so start and end dates should be equal within DateRange (e.g., start: 2024-06-01 and end: 2024-06-01).
-* **locationList**: string[]: List of locations(Azure Region Display Name) for carbon emissions data, with each location specified in lowercase (e.g., 'east us'). Optional. You can use the command 'az account list-locations -o table' to find Azure Region Display Names.
+* **locationList**: string[]: List of Azure regions for carbon emissions data, such as 'eastus'. Lowercase display names such as 'east us' are also accepted. Optional.
 * **resourceTypeList**: string[]: List of resource types for carbon emissions data. Optional. Each resource type should be specified in lowercase, following the format 'microsoft.{service}/{resourceType}', e.g., 'microsoft.storage/storageaccounts'.
 * **subscriptionList**: string[]: List of subscription IDs for which carbon emissions data is requested. Optional. Each subscription ID should be in lowercase format. If not provided, data for all subscriptions under the billing account will be returned.
 
 ### BillingAccountItemDetailsReportQueryFilter
 #### Properties
 * **categoryType**: 'Location' | 'ResourceType' | 'Subscription' | string (Required): Specifies the category type for item details.
-* **orderBy**: 'ItemName' | 'LatestMonthEmissions' | 'MonthOverMonthEmissionsChangeRatio' | 'MonthlyEmissionsChangeValue' | 'PreviousMonthEmissions' | string: The column name to order the results by. See supported values in BillingAccountOrderByColumnEnum.
+* **orderBy**: 'ItemName' | 'LatestMonthEmissions' | 'MonthOverMonthEmissionsChangeRatio' | 'MonthlyEmissionsChangeValue' | 'PreviousMonthEmissions' | string: The column name to order the results by. Select a supported billing account column.
 * **pageSize**: int {minValue: 1, maxValue: 5000} (Required): Number of items to return in one request, max value is 5000.
 * **reportType**: 'ItemDetailsReport' (Required): The ReportType requested for carbon emissions data. Required. Specifies how data is aggregated and displayed in the output, as explained in the ReportTypeEnum.
 * **skipToken**: string: Pagination token for fetching the next page of data. Optional.
