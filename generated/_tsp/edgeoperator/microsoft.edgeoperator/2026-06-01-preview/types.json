@@ -1,0 +1,1497 @@
+[
+  {
+    "$type": "StringType",
+    "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOperator/logCollections"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOperator/logCollections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/1"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/3"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/10"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/15"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/6"
+      },
+      {
+        "$ref": "#/7"
+      },
+      {
+        "$ref": "#/8"
+      },
+      {
+        "$ref": "#/9"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/11"
+      },
+      {
+        "$ref": "#/12"
+      },
+      {
+        "$ref": "#/13"
+      },
+      {
+        "$ref": "#/14"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogCollectionProperties",
+    "properties": {
+      "provisioningState": {
+        "type": {
+          "$ref": "#/22"
+        },
+        "flags": 2,
+        "description": "The provisioning state derived from the log collection service's job state."
+      },
+      "jobStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The job start time in UTC, when available."
+      },
+      "jobEndTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The job completion time in UTC, when available."
+      },
+      "collectionStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The collection start time in UTC, when available in job history."
+      },
+      "collectionEndTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The collection completion time in UTC, when available in job history."
+      },
+      "logRangeStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The requested start of the log time range in UTC, when available in job history."
+      },
+      "logRangeEndTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The requested end of the log time range in UTC, when available in job history."
+      },
+      "jobType": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "The job type, when available in job history."
+      },
+      "storageKind": {
+        "type": {
+          "$ref": "#/28"
+        },
+        "flags": 2,
+        "description": "Where the collected logs are delivered, when available in job history."
+      },
+      "saveToPath": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The absolute UNC path to the destination file share where the collected logs\nare saved, for example `\\\\fileserver\\share\\logs`.\nPresent only when storageKind is FileShare."
+      },
+      "reason": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "A free-text description of why the job ran, when available in job history."
+      },
+      "error": {
+        "type": {
+          "$ref": "#/29"
+        },
+        "flags": 2,
+        "description": "The error details associated with the job. Omitted when the service reports no error."
+      },
+      "uploadDetails": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 2,
+        "description": "The upload details associated with the job. Omitted when the service reports no upload details."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/17"
+      },
+      {
+        "$ref": "#/18"
+      },
+      {
+        "$ref": "#/19"
+      },
+      {
+        "$ref": "#/2"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Running"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/20"
+      },
+      {
+        "$ref": "#/21"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "OnDemand"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Scheduled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/23"
+      },
+      {
+        "$ref": "#/24"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Azure"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "FileShare"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/2"
+      },
+      {
+        "$ref": "#/26"
+      },
+      {
+        "$ref": "#/27"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogCollectionErrorDetails",
+    "properties": {
+      "code": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The service-defined error code. Omitted when no code is available."
+      },
+      "message": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The error message. Omitted when no message is available."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "LogCollectionUploadDetails",
+    "properties": {
+      "uploadStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The upload start time in UTC. Omitted when unavailable."
+      },
+      "uploadSizeInMb": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 2,
+        "description": "The size in megabytes of the collected logs, as reported by the log collection service."
+      },
+      "uploadNumberOfFiles": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 2,
+        "description": "The number of collected log files, as reported by the log collection service."
+      },
+      "uploadDirectory": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The directory containing the uploaded logs. Omitted when unavailable."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOperator/logCollections@2026-06-01-preview",
+    "body": {
+      "$ref": "#/4"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CollectLogsRequest",
+    "properties": {
+      "logRangeStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The start of the log collection time range, in UTC."
+      },
+      "logRangeEndTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The end of the log collection time range, in UTC. Must be later than logRangeStartTime."
+      },
+      "filterRoles": {
+        "type": {
+          "$ref": "#/34"
+        },
+        "flags": 0,
+        "description": "The roles to collect logs from. Omit to use the service's default role selection."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "AnyType"
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "collectLogs",
+    "resourceType": "Microsoft.EdgeOperator",
+    "apiVersion": "2026-06-01-preview",
+    "output": {
+      "$ref": "#/35"
+    },
+    "input": {
+      "$ref": "#/33"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CollectLogsIndirectRequest",
+    "properties": {
+      "logRangeStartTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The start of the log collection time range, in UTC."
+      },
+      "logRangeEndTime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 1,
+        "description": "The end of the log collection time range, in UTC. Must be later than logRangeStartTime."
+      },
+      "saveToPath": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 1,
+        "description": "The absolute UNC path to the destination file share where the collected logs\nare saved, for example `\\\\fileserver\\share\\logs`.\nThe destination must be accessible to the log-collection backend."
+      },
+      "userName": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "The user name used to access the destination path, when authentication is required."
+      },
+      "userPassword": {
+        "type": {
+          "$ref": "#/39"
+        },
+        "flags": 0,
+        "description": "The password used to access the destination path, when authentication is required."
+      },
+      "filterRoles": {
+        "type": {
+          "$ref": "#/40"
+        },
+        "flags": 0,
+        "description": "The roles to collect logs from. Omit to use the service's default role selection."
+      }
+    }
+  },
+  {
+    "$type": "StringType",
+    "minLength": 1
+  },
+  {
+    "$type": "StringType",
+    "sensitive": true
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/2"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "collectLogsIndirect",
+    "resourceType": "Microsoft.EdgeOperator",
+    "apiVersion": "2026-06-01-preview",
+    "output": {
+      "$ref": "#/35"
+    },
+    "input": {
+      "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOperator/observabilityConfiguration"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOperator/observabilityConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/43"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/45"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/52"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/48"
+      },
+      {
+        "$ref": "#/49"
+      },
+      {
+        "$ref": "#/50"
+      },
+      {
+        "$ref": "#/51"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/53"
+      },
+      {
+        "$ref": "#/54"
+      },
+      {
+        "$ref": "#/55"
+      },
+      {
+        "$ref": "#/56"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ObservabilityConfigurationProperties",
+    "properties": {
+      "resourceGroup": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The resource group that owns the observability configuration."
+      },
+      "tenantId": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The Microsoft Entra tenant ID associated with the observability configuration."
+      },
+      "location": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The Azure region where the observability configuration applies."
+      },
+      "subscriptionId": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The customer Azure subscription ID associated with observability onboarding. This is distinct from the operator subscription ID in the request URI path."
+      },
+      "servicePrincipalId": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The Microsoft Entra application ID used for observability authentication."
+      },
+      "cloud": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The cloud environment name. Defaults to `AzureCloud` when omitted by the service."
+      },
+      "originalLocation": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 2,
+        "description": "The original Azure region when the service remapped the requested location."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/62"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/59"
+      },
+      {
+        "$ref": "#/60"
+      },
+      {
+        "$ref": "#/61"
+      },
+      {
+        "$ref": "#/44"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOperator/observabilityConfiguration@2026-06-01-preview",
+    "body": {
+      "$ref": "#/46"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOperator/systemConfiguration"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOperator/systemConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/65"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/69"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/80"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/79"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/70"
+      },
+      {
+        "$ref": "#/71"
+      },
+      {
+        "$ref": "#/72"
+      },
+      {
+        "$ref": "#/73"
+      },
+      {
+        "$ref": "#/66"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/75"
+      },
+      {
+        "$ref": "#/76"
+      },
+      {
+        "$ref": "#/77"
+      },
+      {
+        "$ref": "#/78"
+      },
+      {
+        "$ref": "#/66"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemConfigurationProperties",
+    "properties": {
+      "dnsForwarderIpAddress": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The IP address of the DNS forwarder used by the system. Not yet set until configured."
+      },
+      "connectionIntent": {
+        "type": {
+          "$ref": "#/83"
+        },
+        "flags": 0,
+        "description": "The connection intent for the system. Not yet set until configured."
+      },
+      "stampId": {
+        "type": {
+          "$ref": "#/84"
+        },
+        "flags": 0,
+        "description": "The identifier of the stamp hosting the system. Must be a valid GUID. Not yet set until configured."
+      },
+      "deviceResourceId": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 0,
+        "description": "The resource ID of the device associated with this system configuration. Not yet set until configured."
+      },
+      "automaticUpdatePreparationStatus": {
+        "type": {
+          "$ref": "#/87"
+        },
+        "flags": 2,
+        "description": "Indicates whether the system is prepared for an automatic update."
+      },
+      "externalTimeServers": {
+        "type": {
+          "$ref": "#/88"
+        },
+        "flags": 2,
+        "description": "The external time servers configured for the system."
+      },
+      "telemetryOptOutStatus": {
+        "type": {
+          "$ref": "#/91"
+        },
+        "flags": 2,
+        "description": "Indicates whether the system has opted out of telemetry."
+      },
+      "externalDomainSuffix": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "The external domain suffix configured for the system."
+      },
+      "imageVersion": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "The image version currently deployed on the system."
+      },
+      "ingressNicPrefixLength": {
+        "type": {
+          "$ref": "#/92"
+        },
+        "flags": 2,
+        "description": "The prefix length of the ingress network interface controller (NIC)."
+      },
+      "ingressNicIpAddress": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "The IP address of the ingress network interface controller (NIC)."
+      },
+      "ingressNicDefaultGateway": {
+        "type": {
+          "$ref": "#/66"
+        },
+        "flags": 2,
+        "description": "The default gateway of the ingress network interface controller (NIC)."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/96"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the system configuration resource."
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Connected"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disconnected"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/81"
+      },
+      {
+        "$ref": "#/82"
+      }
+    ]
+  },
+  {
+    "$type": "StringType",
+    "pattern": "^[{]?[0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}[}]?$"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/85"
+      },
+      {
+        "$ref": "#/86"
+      }
+    ]
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/66"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Enabled"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Disabled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/89"
+      },
+      {
+        "$ref": "#/90"
+      }
+    ]
+  },
+  {
+    "$type": "IntegerType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/93"
+      },
+      {
+        "$ref": "#/94"
+      },
+      {
+        "$ref": "#/95"
+      },
+      {
+        "$ref": "#/66"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOperator/systemConfiguration@2026-06-01-preview",
+    "body": {
+      "$ref": "#/68"
+    },
+    "readableScopes": 4,
+    "writableScopes": 4
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.EdgeOperator/systemReadiness"
+  },
+  {
+    "$type": "StringType"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.EdgeOperator/systemReadiness",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/99"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/101"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/103"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/114"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemData",
+    "properties": {
+      "createdBy": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "The identity that created the resource."
+      },
+      "createdByType": {
+        "type": {
+          "$ref": "#/108"
+        },
+        "flags": 0,
+        "description": "The type of identity that created the resource."
+      },
+      "createdAt": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource creation (UTC)."
+      },
+      "lastModifiedBy": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "The identity that last modified the resource."
+      },
+      "lastModifiedByType": {
+        "type": {
+          "$ref": "#/113"
+        },
+        "flags": 0,
+        "description": "The type of identity that last modified the resource."
+      },
+      "lastModifiedAt": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 0,
+        "description": "The timestamp of resource last modification (UTC)"
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/104"
+      },
+      {
+        "$ref": "#/105"
+      },
+      {
+        "$ref": "#/106"
+      },
+      {
+        "$ref": "#/107"
+      },
+      {
+        "$ref": "#/100"
+      }
+    ]
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "User"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Application"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ManagedIdentity"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Key"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/109"
+      },
+      {
+        "$ref": "#/110"
+      },
+      {
+        "$ref": "#/111"
+      },
+      {
+        "$ref": "#/112"
+      },
+      {
+        "$ref": "#/100"
+      }
+    ]
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemReadinessProperties",
+    "properties": {
+      "systemReady": {
+        "type": {
+          "$ref": "#/115"
+        },
+        "flags": 3,
+        "description": "Indicates whether the system is ready. `true` when every readiness category has reported 100 percent."
+      },
+      "categories": {
+        "type": {
+          "$ref": "#/119"
+        },
+        "flags": 3,
+        "description": "The readiness state reported for each provider-defined category."
+      }
+    }
+  },
+  {
+    "$type": "BooleanType"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SystemReadinessCategory",
+    "properties": {
+      "categoryName": {
+        "type": {
+          "$ref": "#/100"
+        },
+        "flags": 1,
+        "description": "The provider-defined name of the readiness category (for example, `services`, `diagnostics`, `identity`, `networking`). Categories may be added, renamed, or removed without an API-version change and must be treated as an open string."
+      },
+      "readinessPercentage": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 1,
+        "description": "The readiness percentage reported by the category, from 0 (not ready) to 100 (fully ready)."
+      },
+      "errorMessageDetails": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 1,
+        "description": "The error messages reported for the category. The list is empty when no specific errors are available."
+      }
+    }
+  },
+  {
+    "$type": "IntegerType",
+    "minValue": 0,
+    "maxValue": 100
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/100"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/116"
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.EdgeOperator/systemReadiness@2026-06-01-preview",
+    "body": {
+      "$ref": "#/102"
+    },
+    "readableScopes": 4,
+    "writableScopes": 0
+  }
+]

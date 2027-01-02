@@ -207,11 +207,15 @@ export function buildResourcePaths(
         ? getResolvedScopes(resolvedMatches.filter((match) => typeKey(match) === typeKey(resolved)), httpResourcesByKey, true, armResource)
         : undefined;
       const hasOwnScopes = ownScopes && (ownScopes.readableScopes !== ScopeType.None || ownScopes.writableScopes !== ScopeType.None);
+      // A model exposed at several resource types may constrain each path's name differently
+      // (e.g. gallery images vs. project images), so prefer the path's own name parameter.
+      const instanceOp = multipleTypes ? getInstanceOperation(resolved) : undefined;
       return {
         typeSegments,
         readableScopes: hasOwnScopes ? ownScopes.readableScopes : readableScopes,
         writableScopes: hasOwnScopes ? ownScopes.writableScopes : writableScopes,
         resolved,
+        nameProperty: instanceOp ? getInstanceNameParameter(instanceOp.httpOperation) : undefined,
       };
     });
   }
@@ -235,6 +239,13 @@ export function buildResourcePaths(
       writableScopes,
     },
   ];
+}
+
+/** The read (or PUT) operation addressing a resolved resource's own instance path. */
+function getInstanceOperation(resolved: ResolvedResource) {
+  const { read, createOrUpdate } = resolved.operations.lifecycle;
+  const instancePath = resolved.resourceInstancePath.toLowerCase();
+  return [...(read ?? []), ...getWriteOperations(createOrUpdate)].find((operation) => operation.path.toLowerCase() === instancePath);
 }
 
 /**

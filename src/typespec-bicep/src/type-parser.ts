@@ -7,7 +7,7 @@ import { DiscriminatedObjectType, ObjectType, ObjectTypeProperty, ObjectTypeProp
 import { createObjectTypeProperty, getDiscriminatorProperty, getInheritedIndexer, getModelAncestry, getObjectProperties, isArrayModel, isRecordModel } from "./model-helpers.js";
 import { ModelRegistry } from "./model-registry.js";
 import {
-  addNumericType, getScalarBaseKind, getScalarEncodedWireType, parseEncodedWireType, parseScalarType,
+  addNumericType, getScalarBaseKind, getScalarEncodedWireType, hasReadOnlyExtension, parseEncodedWireType, parseScalarType,
   resolvePropertyNumericConstraints, resolvePropertyStringConstraints, resolveScalarConstraints,
 } from "./scalar-types.js";
 
@@ -323,6 +323,10 @@ export class TypeParser {
       if (writable && !hasRead) {
         flags |= ObjectTypePropertyFlags.WriteOnly;
       }
+    }
+
+    if (!(flags & ObjectTypePropertyFlags.WriteOnly) && hasReadOnlyExtension(this.program, prop)) {
+      flags |= ObjectTypePropertyFlags.ReadOnly;
     }
 
     return flags;

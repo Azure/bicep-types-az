@@ -11,6 +11,17 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.SeparateBodies/accounts' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.SeparateBodies/connections@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string {pattern: "^[a-zA-Z0-9-]{3,24}$"} (Required, DeployTimeConstant): The resource name
+* **properties**: [ConnectionPropertiesOrConnectionPropertiesRead](#connectionpropertiesorconnectionpropertiesread): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.SeparateBodies/connections' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.SeparateBodies/registeredAccounts@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
@@ -33,6 +44,22 @@
 * **polymorphic**: [RequestBaseOrResponseBase](#requestbaseorresponsebase)
 * **shared**: [Shared](#shared)
 * **status**: string (ReadOnly)
+
+## ConnectionApiKey
+### Properties
+* **key**: string {sensitive}
+
+## ConnectionPropertiesOrConnectionPropertiesRead
+* **Discriminator**: authType
+
+### Base Properties
+* **target**: string
+
+### ApiKeyConnectionPropertiesOrApiKeyConnectionPropertiesRead
+#### Properties
+* **authType**: 'ApiKey' (Required)
+* **credentials**: [ConnectionApiKey](#connectionapikey) (WriteOnly)
+
 
 ## RecordOrTypeSpec.Record
 ### Properties

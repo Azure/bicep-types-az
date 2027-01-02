@@ -65,8 +65,10 @@ The only semantic changes are nullable user-assigned identity map values on two 
 | ARM resources defined in imported library namespaces (e.g. `PrivateEndpoints<>` / shared ARM templates) were missed | Discover library-namespace resources via `getUsedLibraryNamespaces` and `getRestResourceOperation`, defaulting `armProviderNamespace` to the service namespace | Fixed in #2942 |
 | PATCH-only resources were marked writable; POST `createOrUpdate` operations were misclassified as writes | Require `verb === "put"` for write operations (`isWriteOperation`), making PATCH-only resources read-only and POST `createOrUpdate` an action | Fixed in #2942 |
 | Constant-name child resources, multi-parent / alternate collection paths, singleton lifecycle routes, and `@parentResource` chains were missed or leaked across sibling types | Updated `resolvedRepresentsModel` and per-type `buildResourcePaths`, processing resources with resolved matches before fallbacks | Fixed in #2942 |
+| A model exposed at several resource types took every type's name constraints from the model's own key (DevCenter `projects/images` got the gallery image `maxLength: 80` instead of 153) | Use each resolved path's instance name parameter in `buildResourcePaths` when a model resolves to multiple types | Fixed in #2953 |
 | PUT-only alias sub-resources, `@customAzureResource` models, ARM envelope GET-only routes, and non-ARM-resource PUT routes (e.g. Key Vault `accessPolicies`) were dropped | Added explicit discovery passes for each pattern | Fixed in #2942 |
 | Non-ARM-resource PUT routes for the same type at several scopes (e.g. `Microsoft.Advisor/configurations` at subscription and resource group) emitted only the first route's writable scope | Use the scopes aggregated across all routes for the type | Fixed in #2942 |
+| Resources whose GET returns a separate read projection (e.g. CognitiveServices `2026-11-01` connections returning `ConnectionPropertiesV2BasicResourceRead` without credentials) lost `WriteOnly` on secrets, because the resource model was used as the GET model | Use the read operation's ARM resource response model as the GET model, so properties omitted from it are `WriteOnly` | Fixed in #2952 |
 | Types whose instances all have fixed names, modeled as singletons and PUT actions on the parent (e.g. `Microsoft.Web/sites/config`), collapsed into one body | Register one definition per fixed name from the HTTP routes (`registerConstantNameRoutes`), so they become a discriminated type on `name` with the combined scopes | Fixed with the `web` migration |
 | Singletons that ARM resolution leaves without lifecycle operations were skipped, or took the request body of another fixed name | Use the singleton's own constant-name route | Fixed with the `web` migration |
 | A `@singleton` name was applied to routes that take a caller-supplied name (e.g. `hostingEnvironments/workerPools/{workerPoolName}`) | Use the route's name parameter when there is one | Fixed with the `web` migration |
@@ -87,6 +89,7 @@ The only semantic changes are nullable user-assigned identity map values on two 
 | `UnionVariant` and `ModelProperty` type references fell back to `any` | Unwrap `type.type` in `parseType` | Fixed in #2942 |
 | Inherited `Record` / indexer `additionalProperties` from `baseModel` were lost | Walk `baseModel` chain via `getInheritedIndexer` | Fixed in #2942 |
 | Legacy `x-ms-secret` OpenAPI extension was not treated as `{sensitive}` | Check `getExtensions(program, prop).get("x-ms-secret") === true` | Fixed in #2942 |
+| OpenAPI `@extension("readOnly", true)` on properties or scalars (Dynatrace `SecretIngestionKey`) was ignored, dropping `ReadOnly` | Check the extension on the property and its scalar base chain in `parsePropertyFlags` | Fixed in #2953 |
 | Discriminated subtypes duplicated base-model properties; discriminated resources included the discriminator in base properties | Exclude ancestor properties in `variantDefinitions` / `excludedAncestors` and skip discriminator in resource base properties | Fixed in #2942 |
 | Same-`(type, constantName)` multi-scope definitions or action-only duplicate definitions caused resources to be skipped | Collapse same-`(type, constantName)` definitions via `collapseDefinitionScopes` (keeping the more derived `properties` model) and prefer definitions with `hasPathLifecycle !== false` | Fixed in #2942 |
 | A `@visibility(Read) @path @key` property overriding an inherited same-named property (e.g. Front Door `frontendEndpoints[].name`) replaced the writable inherited property, although OpenAPI omits `@path` properties from payloads | Skip own `isPathParam` properties in `getAllProperties` when a base model already provides the same wire name | Fixed in #2937 |
@@ -150,7 +153,7 @@ These cannot be migrated until the upstream TypeSpec specs define ARM resources 
 | `purviewpolicy` | #2941 | TypeSpec compiles with `no-arm-resources` | Upstream spec (stay on AutoRest) |
 | `solutions` | #2934 | TypeSpec completes without emitting ARM resource types | Upstream spec (stay on AutoRest) |
 
-### 4. Open emitter gaps & spec coverage/contract regressions (26 base paths)
+### 4. Open emitter gaps & spec coverage/contract regressions (28 base paths)
 
 These need further investigation (either new emitter fixes or upstream TypeSpec spec fixes / conscious contract decisions).
 
@@ -159,6 +162,8 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `applicationinsights` | #2936 | Workbook revisions recovered; only some projects target `2015-05-01` | Partial coverage | Migrated; retain six resources at `2015-05-01` |
 | `automation` | #2936 | Missing `python2Packages`, `python3Packages`, `runbooks/draft`, `sourceControlSyncJobs` at `2024-10-23`; after #2942, only `runbooks/draft` is still missing | Resource discovery / spec coverage | Open |
 | `azure-kusto` | #2936 | Discriminated `clusters/databases` and `dataConnections` plus functions missing | Discriminated resource modeling | Migrated in #2936 (fixed by #2942) |
+| `carbon` | #2940 | `2026-05-01-preview` has unscoped and `/{scope}` POST routes for `carbonEmissionReports` with different request bodies (`QueryFilter` vs. `BillingAccountQueryFilter`). Both map to one Bicep function key; TypeSpec picks the unscoped body, making `subscriptionList` (and ItemDetails sorting fields) required for billing-account callers | Function key collision across scopes | Open; excluded from #2940 |
+| `cognitiveservices` | #2940 | From `2026-11-01`, connections return a separate read model (`ConnectionPropertiesV2Read`) without credentials. The emitter only uses the write model, so 48 credential secrets on `accounts/connections` and `accounts/projects/connections` lose `WriteOnly` | Write-only inference from read/write models | Open; excluded from #2940 pending emitter fix |
 | `computebulkactions` | #2931 | Cannot determine name type for `launchBulkInstancesOperations`; no ARM resource indexed | Name-type resolution | Open |
 | `containerinstance` | #2931 | Container groups, profile revisions, and container actions disappear (35 removed entries) | Resource/action discovery | Open |
 | `databox` | #2931 | Missing `availableSkus`, newly required job properties, narrower `validateAddress` enum | Spec diff / action discovery | Open |

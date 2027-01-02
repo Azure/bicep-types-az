@@ -536,5 +536,126 @@
     },
     "readableScopes": 8,
     "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.SeparateBodies/connections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.SeparateBodies/connections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/41"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/42"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/25"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/44"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "DiscriminatedObjectType",
+    "name": "ConnectionPropertiesOrConnectionPropertiesRead",
+    "discriminator": "authType",
+    "baseProperties": {
+      "target": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    },
+    "elements": {
+      "ApiKey": {
+        "$ref": "#/45"
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ApiKeyConnectionPropertiesOrApiKeyConnectionPropertiesRead",
+    "properties": {
+      "authType": {
+        "type": {
+          "$ref": "#/48"
+        },
+        "flags": 1
+      },
+      "credentials": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 4
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ApiKey"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ConnectionApiKey",
+    "properties": {
+      "key": {
+        "type": {
+          "$ref": "#/11"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "ApiKey"
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.SeparateBodies/connections@2024-01-01",
+    "body": {
+      "$ref": "#/43"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
   }
 ]
