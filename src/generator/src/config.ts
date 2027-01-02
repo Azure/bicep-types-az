@@ -99,8 +99,6 @@ const typeSpecOptOuts = new Set([
 
   // Separate migration pending after restoring WriteOnly on credentials (#2952).
   'cognitiveservices',
-  // Fixed-name routes and site extension scopes need the emitter changes in #2950.
-  'web',
 
   // Long-running actions lose their typed final result.
   'networkcloud',

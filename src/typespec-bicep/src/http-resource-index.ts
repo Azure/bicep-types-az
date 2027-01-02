@@ -7,7 +7,7 @@ import { getArmResource, getArmResourceOperationData, isCustomAzureResource, Res
 import { HttpOperation } from "@typespec/http";
 import { getInstanceNameParameter, getOperationRequestModel, getResponseBodyModels } from "./operation-helpers.js";
 import { getProviderNamespaceFromPath, getScopeFromPath, getTypeSegmentsFromPath, hasUnresolvedSegments, isConstantNameInstancePath,
-  isResourceInstancePath, resourceTypeKey } from "./resource-helpers.js";
+  isResourceInstancePath, parseArmPath, resourceTypeKey } from "./resource-helpers.js";
 
 export interface ResourceScopes {
   readableScopes: ScopeType;
@@ -15,6 +15,8 @@ export interface ResourceScopes {
 }
 
 export interface HttpResourceEntry extends ResourceScopes {
+  /** The path parameter naming the instance, when any route accepts a caller-supplied name. */
+  nameParameter?: ModelProperty;
   putModel?: Model;
   getModel?: Model;
 }
@@ -39,10 +41,19 @@ export interface HttpPutRoute {
   operation: HttpOperation;
 }
 
+/** A resource instance with a fixed name (e.g. ".../sites/{name}/config/appsettings"). */
+export interface ConstantNameRoute extends HttpResourceEntry {
+  namespace: string;
+  typeSegments: string[];
+  constantName: string;
+  operation: HttpOperation;
+}
+
 export interface HttpResourceIndex {
   customResourceRoutes: Map<Model, ResourceRoute[]>;
   byKey: Map<string, HttpResourceEntry>;
   httpPutRoutes: HttpPutRoute[];
+  constantNameRoutes: ConstantNameRoute[];
 }
 
 /**
@@ -74,6 +85,9 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
       writableScopes: ScopeType.None,
     };
     const scope = getScopeFromPath(operation.path);
+    if (operation.verb === "get" || operation.verb === "put") {
+      entry.nameParameter ??= getInstanceNameParameter(operation);
+    }
 
     if (operation.verb === "get") {
       entry.readableScopes |= scope;
@@ -119,5 +133,55 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
     }
   }
 
-  return { customResourceRoutes, byKey, httpPutRoutes };
+  return { customResourceRoutes, byKey, httpPutRoutes, constantNameRoutes: getConstantNameRoutes(program, operations) };
+}
+
+/**
+ * Collects the routes addressing a fixed instance name: every PUT, and GETs on the same name or returning an ARM resource.
+ */
+function getConstantNameRoutes(program: Program, operations: HttpOperation[]): ConstantNameRoute[] {
+  const routes = new Map<string, ConstantNameRoute>();
+
+  // A GET alone may be a utility endpoint, so find the names with a PUT first.
+  for (const verb of ["put", "get"]) {
+    for (const operation of operations) {
+      if (operation.verb !== verb || !isConstantNameInstancePath(operation.path)) {
+        continue;
+      }
+
+      const namespace = getProviderNamespaceFromPath(operation.path);
+      const typeSegments = getTypeSegmentsFromPath(operation.path);
+      const constantName = parseArmPath(operation.path).tail.at(-1);
+      if (!namespace || !typeSegments || !constantName) {
+        continue;
+      }
+
+      const key = `${resourceTypeKey(namespace, typeSegments)}/${constantName.toLowerCase()}`;
+      const scope = getScopeFromPath(operation.path);
+      const [responseModel] = getResponseBodyModels(operation);
+      const existing = routes.get(key);
+      if (existing) {
+        if (verb === "get") {
+          existing.readableScopes |= scope;
+          existing.getModel = responseModel ?? existing.getModel;
+        } else {
+          existing.writableScopes |= scope;
+        }
+      } else if (verb === "put" || (responseModel && getArmResource(program, responseModel))) {
+        const putModel = verb === "put" ? getOperationRequestModel(operation) : undefined;
+        routes.set(key, {
+          namespace,
+          typeSegments,
+          constantName,
+          operation,
+          readableScopes: verb === "get" ? scope : ScopeType.None,
+          writableScopes: verb === "put" ? scope : ScopeType.None,
+          putModel,
+          getModel: responseModel ?? putModel,
+        });
+      }
+    }
+  }
+
+  return [...routes.values()];
 }

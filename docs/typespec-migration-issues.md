@@ -18,7 +18,7 @@ Retested 14 base paths against `302b9de78` with specs `a843ac875b`. These result
 
 | Base path | TypeSpec versions | TypeSpec resources/functions | Legacy fallbacks within those versions |
 |---|---|---|---|
-| `datadog` | 2025-06-11, 2025-11-03-preview, 2025-12-26-preview | 12/34 | 3 agreements |
+| `datadog` | 2025-06-11, 2025-11-03-preview, 2025-12-26-preview | 15/34 | none; `agreements` is emitted since the `web` migration |
 | `privatedns` | 2024-06-01, 2026-06-01-preview | 4/1 | 16 record sets; the emitter still skips `RecordSet`, so both versions retain all eight writable types |
 | `workloads` | 2023-10-01-preview, 2023-12-01-preview, 2024-02-01-preview, 2024-09-01 | 15/13 | 9 resources and 12 functions at 2023-10-01-preview (connectors, monitors and SAP) |
 
@@ -36,7 +36,6 @@ The only semantic changes are nullable user-assigned identity map values on two 
 | `policyinsights` | `checkPolicyRestrictions` requires `resourceDetails`. |
 | `sql` | Job version names change from integer to string. |
 | `trafficmanager` | Heat map names widen from the literal `default` to arbitrary strings in both versions. |
-| `web` | Site extensions lose resource-group read scope at 2025-03-01. |
 
 ## Fixes Status
 
@@ -70,6 +69,10 @@ The only semantic changes are nullable user-assigned identity map values on two 
 | PUT-only alias sub-resources, `@customAzureResource` models, ARM envelope GET-only routes, and non-ARM-resource PUT routes (e.g. Key Vault `accessPolicies`) were dropped | Added explicit discovery passes for each pattern | Fixed in #2942 |
 | Non-ARM-resource PUT routes for the same type at several scopes (e.g. `Microsoft.Advisor/configurations` at subscription and resource group) emitted only the first route's writable scope | Use the scopes aggregated across all routes for the type | Fixed in #2942 |
 | Resources whose GET returns a separate read projection (e.g. CognitiveServices `2026-11-01` connections returning `ConnectionPropertiesV2BasicResourceRead` without credentials) lost `WriteOnly` on secrets, because the resource model was used as the GET model | Use the read operation's ARM resource response model as the GET model, so properties omitted from it are `WriteOnly` | Fixed in #2952 |
+| Types whose instances all have fixed names, modeled as singletons and PUT actions on the parent (e.g. `Microsoft.Web/sites/config`), collapsed into one body | Register one definition per fixed name from the HTTP routes (`registerConstantNameRoutes`), so they become a discriminated type on `name` with the combined scopes | Fixed with the `web` migration |
+| Singletons that ARM resolution leaves without lifecycle operations were skipped, or took the request body of another fixed name | Use the singleton's own constant-name route | Fixed with the `web` migration |
+| A `@singleton` name was applied to routes that take a caller-supplied name (e.g. `hostingEnvironments/workerPools/{workerPoolName}`) | Use the route's name parameter when there is one | Fixed with the `web` migration |
+| Parents with a fixed name were dropped from the resource type (`sites/workflows/runs` instead of `sites/hostruntime/webhooks/api/workflows/runs`) | Take the type from the lifecycle route in `buildResourcePaths` | Fixed with the `web` migration |
 | Data-plane services (without `@armProviderNamespace`) emitted `Azure.Core` actions as ARM functions | Skip action discovery when `serviceProviderNamespace` is absent | Fixed in #2942 |
 | Actions were emitted under TypeSpec operation names instead of route action names, or missed when namespace-level, nested, bare-routed, duplicated, or on non-deployable resources | Use route action names and provider namespaces; emit namespace-level, nested, non-deployable, and remaining unresolved POST actions while skipping collection actions, parameterized segments, and `microsoft.thiswillbereplaced` | Fixed in #2942 |
 
@@ -183,4 +186,4 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `storagemover` | #2932 | Credential discriminators narrowed from extensible strings to specific literals | Spec-level decision (TypeSpec vs. Swagger) | Retested after #2942: 11 union removals |
 | `trafficmanager` | #2932 | TypeSpec now emits ARM resources, but geography hierarchies, endpoint child types, and other entries are still missing | Spec coverage / resource discovery | Retested after #2942: 10 indexed entries removed |
 | `vmware` | #2932 | Location and service-component actions are preserved, but writable `scriptExecutions.properties.namedOutputs` values narrow from `any` to objects | Spec contract (TypeSpec vs. Swagger) | Retested after #2942: writable contract still narrows |
-| `web` | #2932 | Overlapping `2025-03-01` version drops site/slot, config, and workflow resources/actions and changes scope/writeability | Spec coverage / resource discovery | Retested after #2942: 25 indexed entries removed and 4 breaking scope/flag changes |
+| `web` | #2932 | Overlapping `2025-03-01` version drops site/slot, config, and workflow resources/actions and changes scope/writeability | Spec coverage / resource discovery | Migrated with the constant-name fixes above; the AutoRest `2025-03-01` output is fully covered |

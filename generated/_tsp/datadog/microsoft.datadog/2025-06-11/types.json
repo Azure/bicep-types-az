@@ -1344,12 +1344,143 @@
     "writableScopes": 8
   },
   {
+    "$type": "StringLiteralType",
+    "value": "default"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Datadog/agreements"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2025-06-11"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Datadog/agreements",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/116"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/117"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/118"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/120"
+        },
+        "flags": 0,
+        "description": "Represents the properties of the resource."
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Metadata pertaining to creation and last modification of the resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "DatadogAgreementProperties",
+    "properties": {
+      "publisher": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Publisher identifier string."
+      },
+      "product": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Product identifier string."
+      },
+      "plan": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Plan identifier string."
+      },
+      "licenseTextLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Link to HTML with Microsoft and Publisher terms."
+      },
+      "privacyPolicyLink": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Link to the privacy policy of the publisher."
+      },
+      "retrieveDatetime": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Date and time in UTC of when the terms were accepted. This is empty if Accepted is false."
+      },
+      "signature": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0,
+        "description": "Terms signature."
+      },
+      "accepted": {
+        "type": {
+          "$ref": "#/38"
+        },
+        "flags": 0,
+        "description": "If any version of the terms have been accepted, otherwise false."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Datadog/agreements@2025-06-11",
+    "body": {
+      "$ref": "#/119"
+    },
+    "readableScopes": 0,
+    "writableScopes": 4
+  },
+  {
     "$type": "ObjectType",
     "name": "DatadogApiKeyListResponse",
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/118"
+          "$ref": "#/124"
         },
         "flags": 1,
         "description": "The DatadogApiKey items on this page"
@@ -1400,7 +1531,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/117"
+      "$ref": "#/123"
     }
   },
   {
@@ -1409,7 +1540,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/116"
+      "$ref": "#/122"
     }
   },
   {
@@ -1418,7 +1549,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/117"
+      "$ref": "#/123"
     }
   },
   {
@@ -1430,10 +1561,10 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/121"
+      "$ref": "#/127"
     },
     "input": {
-      "$ref": "#/117"
+      "$ref": "#/123"
     }
   },
   {
@@ -1442,7 +1573,7 @@
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/130"
+          "$ref": "#/136"
         },
         "flags": 1,
         "description": "The DatadogHost items on this page"
@@ -1469,21 +1600,21 @@
       },
       "aliases": {
         "type": {
-          "$ref": "#/125"
+          "$ref": "#/131"
         },
         "flags": 0,
         "description": "The aliases for the host installed via the Datadog agent."
       },
       "apps": {
         "type": {
-          "$ref": "#/126"
+          "$ref": "#/132"
         },
         "flags": 0,
         "description": "The Datadog integrations reporting metrics for the host."
       },
       "meta": {
         "type": {
-          "$ref": "#/127"
+          "$ref": "#/133"
         },
         "flags": 0
       }
@@ -1514,13 +1645,13 @@
       },
       "installMethod": {
         "type": {
-          "$ref": "#/128"
+          "$ref": "#/134"
         },
         "flags": 0
       },
       "logsAgent": {
         "type": {
-          "$ref": "#/129"
+          "$ref": "#/135"
         },
         "flags": 0
       }
@@ -1569,7 +1700,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/124"
+      "$ref": "#/130"
     }
   },
   {
@@ -1578,7 +1709,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/123"
+      "$ref": "#/129"
     }
   },
   {
@@ -1587,7 +1718,7 @@
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/134"
+          "$ref": "#/140"
         },
         "flags": 1,
         "description": "The LinkedResource items on this page"
@@ -1624,7 +1755,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/133"
+      "$ref": "#/139"
     }
   },
   {
@@ -1633,7 +1764,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/132"
+      "$ref": "#/138"
     }
   },
   {
@@ -1642,7 +1773,7 @@
     "properties": {
       "value": {
         "type": {
-          "$ref": "#/138"
+          "$ref": "#/144"
         },
         "flags": 1,
         "description": "The MonitoredResource items on this page"
@@ -1700,7 +1831,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/137"
+      "$ref": "#/143"
     }
   },
   {
@@ -1709,7 +1840,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/136"
+      "$ref": "#/142"
     }
   },
   {
@@ -1730,7 +1861,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/140"
+      "$ref": "#/146"
     }
   },
   {
@@ -1739,14 +1870,14 @@
     "properties": {
       "marketplaceSaasInfo": {
         "type": {
-          "$ref": "#/143"
+          "$ref": "#/149"
         },
         "flags": 0,
         "description": "Marketplace Subscription details"
       },
       "partnerBillingEntity": {
         "type": {
-          "$ref": "#/144"
+          "$ref": "#/150"
         },
         "flags": 0,
         "description": "Partner Billing Entity details: Organization Info"
@@ -1827,7 +1958,7 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/142"
+      "$ref": "#/148"
     }
   },
   {
@@ -1929,10 +2060,10 @@
     "resourceType": "Microsoft.Datadog/monitors",
     "apiVersion": "2025-06-11",
     "output": {
-      "$ref": "#/147"
+      "$ref": "#/153"
     },
     "input": {
-      "$ref": "#/146"
+      "$ref": "#/152"
     }
   }
 ]

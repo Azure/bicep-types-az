@@ -11,7 +11,7 @@ import { defaultLogger, isBaselineRecordEnabled, runTypeSpecEmitter, compareDire
 const outputBaseDir = path.resolve(`${__dirname}/generated`);
 
 // Add any new spec paths under ./specs to this list
-const specs = ["basic", "firewalls", "edge-cases", "separate-bodies", "discovery", "legacy-actions", "resource-routes"];
+const specs = ["basic", "firewalls", "edge-cases", "separate-bodies", "discovery", "legacy-actions", "resource-routes", "constant-names"];
 
 describe("API versioning", () => {
   it("emits separate schemas for every version, applying versioned models and operations", async () => {
