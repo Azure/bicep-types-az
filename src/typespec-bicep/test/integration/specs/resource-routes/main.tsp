@@ -9,6 +9,7 @@
 //   Read-only nested instance routes (e.g. ".../versions/{version}")
 //   PUT routes whose body isn't an ARM resource model
 //   The same resource type exposed by two models at different scopes
+//   Instance routes with the resource type as an enum path parameter, declared through LegacyOperations
 
 import "@typespec/http";
 import "@typespec/rest";
@@ -418,4 +419,72 @@ interface MirroredGadgetActions {
 @armResourceOperations
 interface MirroredGadgets {
   get is MirroredGadgetOps.Read<GadgetProjection>;
+}
+
+// ============================================================
+// Resource type as an enum path parameter, through LegacyOperations
+// (ARM resolution attaches these operations to the parent)
+// ============================================================
+
+union RecordType {
+  string,
+  A: "A",
+  TXT: "TXT",
+}
+
+model RecordSetProperties {
+  ttl?: int32;
+
+  @visibility(Lifecycle.Read)
+  fqdn?: string;
+}
+
+@parentResource(Hub)
+model RecordSet is ProxyResource<RecordSetProperties> {
+  ...ResourceNameParameter<RecordSet, KeyName = "recordSetName", SegmentName = "{recordType}", NamePattern = "">;
+}
+
+alias RecordSetListOps = Azure.ResourceManager.Legacy.LegacyOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...ResourceGroupParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+
+    @path
+    @segment("hubs")
+    hubName: string;
+  },
+  {
+    @path
+    recordType: RecordType;
+  }
+>;
+
+alias RecordSetOps = Azure.ResourceManager.Legacy.LegacyOperations<
+  {
+    ...ApiVersionParameter;
+    ...SubscriptionIdParameter;
+    ...ResourceGroupParameter;
+    ...Azure.ResourceManager.Legacy.Provider;
+
+    @path
+    @segment("hubs")
+    hubName: string;
+  },
+  {
+    @path
+    recordType: RecordType;
+
+    @path
+    recordSetName: string;
+  }
+>;
+
+#suppress "@azure-tools/typespec-azure-resource-manager/arm-resource-interface-requires-decorator" "Parameterized resource type regression coverage"
+interface RecordSets {
+  @list
+  listByType is RecordSetListOps.Read<RecordSet, Response = ArmResponse<ResourceListResult<RecordSet>>>;
+  get is RecordSetOps.Read<RecordSet>;
+  createOrUpdate is RecordSetOps.CreateOrUpdateSync<RecordSet>;
 }

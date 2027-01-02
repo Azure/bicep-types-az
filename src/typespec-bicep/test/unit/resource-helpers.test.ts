@@ -4,6 +4,7 @@
 import { describe, expect, it } from "vitest";
 import { All, ScopeType } from "@azure/bicep-types";
 import type { Enum, Type } from "@typespec/compiler";
+import type { HttpOperation } from "@typespec/http";
 import type { ArmResourceDetails } from "@azure-tools/typespec-azure-resource-manager";
 import type { ArmResourceKind } from "@azure-tools/typespec-azure-resource-manager";
 import {
@@ -21,6 +22,7 @@ import {
   isResourceGroupPath,
   isResourceInstancePath,
   expandParameterizedSegments,
+  getExpandedTypeSegmentsFromPath,
   extractEnumValues,
 } from "../../src/resource-helpers.js";
 
@@ -139,6 +141,30 @@ describe("expandParameterizedSegments", () => {
 
     expect(expandParameterizedSegments(["dnsZones", "{recordType}"], resource)).toEqual([["dnsZones", "{recordType}"]]);
     expect(expandParameterizedSegments(["dnsZones"], resource)).toEqual([["dnsZones"]]);
+  });
+});
+
+describe("getExpandedTypeSegmentsFromPath", () => {
+  const createOperation = (path: string, type: Type) =>
+    ({ path, parameters: { parameters: [{ param: { name: "recordType", type } }] } }) as unknown as HttpOperation;
+  const recordType = createEnumType([{ name: "A", value: "A" }, { name: "TXT", value: "TXT" }]);
+  const zonePath = "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.Network/privateDnsZones/{zoneName}";
+
+  it("expands a parameterized resource type from the route's own parameters", () => {
+    expect(getExpandedTypeSegmentsFromPath(createOperation(`${zonePath}/{recordType}/{recordSetName}`, recordType))).toEqual([
+      ["privateDnsZones", "A"],
+      ["privateDnsZones", "TXT"],
+    ]);
+  });
+
+  it("returns the literal type segments unchanged", () => {
+    expect(getExpandedTypeSegmentsFromPath(createOperation(zonePath, recordType))).toEqual([["privateDnsZones"]]);
+  });
+
+  it("ignores list routes ending in the type parameter and types without known values", () => {
+    expect(getExpandedTypeSegmentsFromPath(createOperation(`${zonePath}/{recordType}`, recordType))).toEqual([]);
+    expect(getExpandedTypeSegmentsFromPath(createOperation(`${zonePath}/{recordType}/{recordSetName}`, { kind: "String" } as unknown as Type))).toEqual([]);
+    expect(getExpandedTypeSegmentsFromPath(createOperation("/subscriptions/{subscriptionId}", recordType))).toEqual([]);
   });
 });
 

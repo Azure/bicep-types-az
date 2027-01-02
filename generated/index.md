@@ -28969,57 +28969,57 @@
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/aaaa
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesaaaa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesaaaa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/cname
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonescname2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonescname2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonescname2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonescname2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonescname2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonescname2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonescname2026-06-01-preview)
 
 ### microsoft.network/privatednszones/mx
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesmx2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesmx2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesmx2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesmx2026-06-01-preview)
 
 ### microsoft.network/privatednszones/ptr
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesptr2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesptr2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesptr2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesptr2026-06-01-preview)
 
 ### microsoft.network/privatednszones/soa
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonessoa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonessoa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessoa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessoa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/srv
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonessrv2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonessrv2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessrv2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessrv2026-06-01-preview)
 
 ### microsoft.network/privatednszones/txt
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonestxt2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonestxt2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonestxt2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonestxt2026-06-01-preview)
 
 ### microsoft.network/privatednszones/virtualnetworklinks
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesvirtualnetworklinks2018-09-01)

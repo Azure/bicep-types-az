@@ -569,12 +569,958 @@
     "writableScopes": 8
   },
   {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/A"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/A",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/46"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/47"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "RecordSetProperties",
+    "properties": {
+      "metadata": {
+        "type": {
+          "$ref": "#/24"
+        },
+        "flags": 0,
+        "description": "The metadata attached to the record set."
+      },
+      "ttl": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The TTL (time-to-live) of the records in the record set."
+      },
+      "fqdn": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 2,
+        "description": "Fully qualified domain name of the record set."
+      },
+      "isAutoRegistered": {
+        "type": {
+          "$ref": "#/31"
+        },
+        "flags": 2,
+        "description": "Is the record set auto-registered in the Private DNS zone through a virtual network link?"
+      },
+      "aRecords": {
+        "type": {
+          "$ref": "#/51"
+        },
+        "flags": 0,
+        "description": "The list of A records in the record set."
+      },
+      "aaaaRecords": {
+        "type": {
+          "$ref": "#/53"
+        },
+        "flags": 0,
+        "description": "The list of AAAA records in the record set."
+      },
+      "cnameRecord": {
+        "type": {
+          "$ref": "#/54"
+        },
+        "flags": 0,
+        "description": "The CNAME record in the record set."
+      },
+      "mxRecords": {
+        "type": {
+          "$ref": "#/56"
+        },
+        "flags": 0,
+        "description": "The list of MX records in the record set."
+      },
+      "ptrRecords": {
+        "type": {
+          "$ref": "#/58"
+        },
+        "flags": 0,
+        "description": "The list of PTR records in the record set."
+      },
+      "soaRecord": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 0,
+        "description": "The SOA record in the record set."
+      },
+      "srvRecords": {
+        "type": {
+          "$ref": "#/61"
+        },
+        "flags": 0,
+        "description": "The list of SRV records in the record set."
+      },
+      "txtRecords": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 0,
+        "description": "The list of TXT records in the record set."
+      },
+      "trafficManagementProfile": {
+        "type": {
+          "$ref": "#/30"
+        },
+        "flags": 0,
+        "description": "A reference to an azure private traffic manager profile resource from where the record set value is taken. Cannot be combined with aRecords, aaaaRecords, or cnameRecord."
+      },
+      "provisioningState": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 2,
+        "description": "The provisioning state of the record set. This is a read-only property and any attempt to set this value will be ignored."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "ARecord",
+    "properties": {
+      "ipv4Address": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The IPv4 address of this A record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/50"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "AaaaRecord",
+    "properties": {
+      "ipv6Address": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The IPv6 address of this AAAA record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/52"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "CnameRecord",
+    "properties": {
+      "cname": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The canonical name for this CNAME record."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "MxRecord",
+    "properties": {
+      "preference": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The preference value for this MX record."
+      },
+      "exchange": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The domain name of the mail host for this MX record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/55"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PtrRecord",
+    "properties": {
+      "ptrdname": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The PTR target domain name for this PTR record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/57"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SoaRecord",
+    "properties": {
+      "host": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The domain name of the authoritative name server for this SOA record."
+      },
+      "email": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The email contact for this SOA record."
+      },
+      "serialNumber": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The serial number for this SOA record."
+      },
+      "refreshTime": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The refresh value for this SOA record."
+      },
+      "retryTime": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The retry time for this SOA record."
+      },
+      "expireTime": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The expire time for this SOA record."
+      },
+      "minimumTtl": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The minimum value for this SOA record. By convention this is used to determine the negative caching duration."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "SrvRecord",
+    "properties": {
+      "priority": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The priority value for this SRV record."
+      },
+      "weight": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The weight value for this SRV record."
+      },
+      "port": {
+        "type": {
+          "$ref": "#/16"
+        },
+        "flags": 0,
+        "description": "The port value for this SRV record."
+      },
+      "target": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The target domain name for this SRV record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/60"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "TxtRecord",
+    "properties": {
+      "value": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 0,
+        "description": "The text value of this TXT record."
+      }
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/0"
+    }
+  },
+  {
+    "$type": "ArrayType",
+    "itemType": {
+      "$ref": "#/62"
+    }
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Creating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Updating"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Deleting"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Succeeded"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Failed"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Canceled"
+  },
+  {
+    "$type": "UnionType",
+    "elements": [
+      {
+        "$ref": "#/0"
+      },
+      {
+        "$ref": "#/65"
+      },
+      {
+        "$ref": "#/66"
+      },
+      {
+        "$ref": "#/67"
+      },
+      {
+        "$ref": "#/68"
+      },
+      {
+        "$ref": "#/69"
+      },
+      {
+        "$ref": "#/70"
+      }
+    ]
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/A@2026-06-01-preview",
+    "body": {
+      "$ref": "#/48"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/AAAA"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/AAAA",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/73"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/AAAA@2026-06-01-preview",
+    "body": {
+      "$ref": "#/75"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/CNAME"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/CNAME",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/77"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/78"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/CNAME@2026-06-01-preview",
+    "body": {
+      "$ref": "#/79"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/MX"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/MX",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/81"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/82"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/MX@2026-06-01-preview",
+    "body": {
+      "$ref": "#/83"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/PTR"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/PTR",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/85"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/86"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/PTR@2026-06-01-preview",
+    "body": {
+      "$ref": "#/87"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/SOA"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/SOA",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/89"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/90"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/SOA@2026-06-01-preview",
+    "body": {
+      "$ref": "#/91"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/SRV"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/SRV",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/93"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/94"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/SRV@2026-06-01-preview",
+    "body": {
+      "$ref": "#/95"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Microsoft.Network/privateDnsZones/TXT"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2026-06-01-preview"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Microsoft.Network/privateDnsZones/TXT",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/97"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/98"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/4"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/49"
+        },
+        "flags": 0,
+        "description": "The properties of the record set."
+      },
+      "etag": {
+        "type": {
+          "$ref": "#/0"
+        },
+        "flags": 0,
+        "description": "The ETag of the record set."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Microsoft.Network/privateDnsZones/TXT@2026-06-01-preview",
+    "body": {
+      "$ref": "#/99"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
     "$type": "ObjectType",
     "name": "PrivateDnsResourceReferenceRequest",
     "properties": {
       "properties": {
         "type": {
-          "$ref": "#/47"
+          "$ref": "#/102"
         },
         "flags": 0,
         "description": "The properties of the Resource Reference Request."
@@ -587,7 +1533,7 @@
     "properties": {
       "targetResources": {
         "type": {
-          "$ref": "#/48"
+          "$ref": "#/103"
         },
         "flags": 0,
         "description": "A list of references to azure resources for which referencing private DNS records need to be queried."
@@ -606,7 +1552,7 @@
     "properties": {
       "properties": {
         "type": {
-          "$ref": "#/50"
+          "$ref": "#/105"
         },
         "flags": 0,
         "description": "The result of private dns resource reference request. Returns a list of private dns resource references for each of the azure resource in the request."
@@ -619,7 +1565,7 @@
     "properties": {
       "privateDnsResourceReferences": {
         "type": {
-          "$ref": "#/53"
+          "$ref": "#/108"
         },
         "flags": 0,
         "description": "The result of private dns resource reference request. A list of private dns resource references for each of the azure resource in the request"
@@ -632,7 +1578,7 @@
     "properties": {
       "privateDnsResources": {
         "type": {
-          "$ref": "#/52"
+          "$ref": "#/107"
         },
         "flags": 0,
         "description": "A list of private DNS record sets that reference the target resource."
@@ -655,7 +1601,7 @@
   {
     "$type": "ArrayType",
     "itemType": {
-      "$ref": "#/51"
+      "$ref": "#/106"
     }
   },
   {
@@ -664,10 +1610,10 @@
     "resourceType": "Microsoft.Network",
     "apiVersion": "2026-06-01-preview",
     "output": {
-      "$ref": "#/49"
+      "$ref": "#/104"
     },
     "input": {
-      "$ref": "#/46"
+      "$ref": "#/101"
     }
   }
 ]

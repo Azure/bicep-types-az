@@ -4,6 +4,7 @@
 import { All, ScopeType } from "@azure/bicep-types";
 import type { ResourceDescriptor } from "./definitions.js";
 import type { Type } from "@typespec/compiler";
+import type { HttpOperation } from "@typespec/http";
 import type { ArmResourceDetails, ArmResourceKind } from "@azure-tools/typespec-azure-resource-manager";
 
 /**
@@ -206,19 +207,6 @@ export function getDefaultScopeFromKind(kind: ArmResourceKind | "legacy" | "lega
  * resource's operations and expands it into separate segment arrays.
  */
 export function expandParameterizedSegments(typeSegments: string[], armResource: ArmResourceDetails): string[][] {
-  let expandedSegments: string[][] = [[]];
-
-  for (const segment of typeSegments) {
-    const isParameter = segment.startsWith("{") && segment.endsWith("}");
-    const values = isParameter ? (resolvePathParameterEnum(segment.slice(1, -1), armResource) ?? [segment]) : [segment];
-
-    expandedSegments = expandedSegments.flatMap((prefix) => values.map((value) => [...prefix, value]));
-  }
-
-  return expandedSegments;
-}
-
-function resolvePathParameterEnum(paramName: string, armResource: ArmResourceDetails): string[] | undefined {
   const ops = armResource.operations;
   const allOps = [
     ops.lifecycle.read,
@@ -229,8 +217,44 @@ function resolvePathParameterEnum(paramName: string, armResource: ArmResourceDet
     ...Object.values(ops.lists),
   ].filter((op): op is NonNullable<typeof op> => op !== undefined);
 
-  for (const op of allOps) {
-    for (const httpParam of op.httpOperation.parameters.parameters) {
+  return expandSegments(typeSegments, allOps.map((op) => op.httpOperation));
+}
+
+/**
+ * Get the resource types addressed by an instance route, expanding parameterized type segments with the
+ * route's own path parameters. Returns an empty list if a segment can't be resolved to concrete values.
+ */
+export function getExpandedTypeSegmentsFromPath(operation: HttpOperation): string[][] {
+  const typeSegments = getTypeSegmentsFromPath(operation.path);
+  if (!typeSegments) {
+    return [];
+  }
+  if (!hasUnresolvedSegments(typeSegments)) {
+    return [typeSegments];
+  }
+  // A trailing type parameter without a name (e.g. ".../{recordType}") lists instances instead of addressing one.
+  if (parseArmPath(operation.path).tail.length % 2 !== 0) {
+    return [];
+  }
+  return expandSegments(typeSegments, [operation]).filter((segments) => !hasUnresolvedSegments(segments));
+}
+
+function expandSegments(typeSegments: string[], operations: HttpOperation[]): string[][] {
+  let expandedSegments: string[][] = [[]];
+
+  for (const segment of typeSegments) {
+    const isParameter = segment.startsWith("{") && segment.endsWith("}");
+    const values = isParameter ? (resolvePathParameterEnum(segment.slice(1, -1), operations) ?? [segment]) : [segment];
+
+    expandedSegments = expandedSegments.flatMap((prefix) => values.map((value) => [...prefix, value]));
+  }
+
+  return expandedSegments;
+}
+
+function resolvePathParameterEnum(paramName: string, operations: HttpOperation[]): string[] | undefined {
+  for (const operation of operations) {
+    for (const httpParam of operation.parameters.parameters) {
       if (httpParam.param.name === paramName) {
         return extractEnumValues(httpParam.param.type);
       }

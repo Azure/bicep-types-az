@@ -26256,54 +26256,6 @@
     "Microsoft.Network/privateDnsZones/TXT@2020-06-01": {
       "$ref": "_legacy/privatedns/microsoft.network/2020-06-01/types.json#/81"
     },
-    "Microsoft.Network/privateDnsZones/A@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/47"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/51"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/55"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/59"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/63"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/67"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/71"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2024-06-01": {
-      "$ref": "_legacy/privatedns/microsoft.network/2024-06-01/types.json#/75"
-    },
-    "Microsoft.Network/privateDnsZones/A@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/55"
-    },
-    "Microsoft.Network/privateDnsZones/AAAA@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/59"
-    },
-    "Microsoft.Network/privateDnsZones/CNAME@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/63"
-    },
-    "Microsoft.Network/privateDnsZones/MX@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/67"
-    },
-    "Microsoft.Network/privateDnsZones/PTR@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/71"
-    },
-    "Microsoft.Network/privateDnsZones/SOA@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/75"
-    },
-    "Microsoft.Network/privateDnsZones/SRV@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/79"
-    },
-    "Microsoft.Network/privateDnsZones/TXT@2026-06-01-preview": {
-      "$ref": "_legacy/privatedns/microsoft.network/2026-06-01-preview/types.json#/83"
-    },
     "Microsoft.ProfessionalService/resources@2023-07-01-preview": {
       "$ref": "_legacy/professionalservice/microsoft.professionalservice/2023-07-01-preview/types.json#/19"
     },
@@ -45798,11 +45750,59 @@
     "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2024-06-01": {
       "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/45"
     },
+    "Microsoft.Network/privateDnsZones/A@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/65"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/69"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/73"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/77"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/81"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/85"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/89"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2024-06-01": {
+      "$ref": "_tsp/privatedns/microsoft.network/2024-06-01/types.json#/93"
+    },
     "Microsoft.Network/privateDnsZones@2026-06-01-preview": {
       "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/25"
     },
     "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2026-06-01-preview": {
       "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/45"
+    },
+    "Microsoft.Network/privateDnsZones/A@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/72"
+    },
+    "Microsoft.Network/privateDnsZones/AAAA@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/76"
+    },
+    "Microsoft.Network/privateDnsZones/CNAME@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/80"
+    },
+    "Microsoft.Network/privateDnsZones/MX@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/84"
+    },
+    "Microsoft.Network/privateDnsZones/PTR@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/88"
+    },
+    "Microsoft.Network/privateDnsZones/SOA@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/92"
+    },
+    "Microsoft.Network/privateDnsZones/SRV@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/96"
+    },
+    "Microsoft.Network/privateDnsZones/TXT@2026-06-01-preview": {
+      "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/100"
     },
     "Microsoft.ProfessionalService/resources@2026-05-01": {
       "$ref": "_tsp/professionalservice/microsoft.professionalservice/2026-05-01/types.json#/39"
@@ -141242,7 +141242,7 @@
       ],
       "2026-06-01-preview": [
         {
-          "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/54"
+          "$ref": "_tsp/privatedns/microsoft.network/2026-06-01-preview/types.json#/109"
         }
       ],
       "2015-11-01": [

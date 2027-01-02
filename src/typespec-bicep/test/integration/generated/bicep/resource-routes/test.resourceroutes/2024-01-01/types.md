@@ -13,6 +13,17 @@
 * **tags**: [Record](#record): Resource tags.
 * **type**: 'Test.ResourceRoutes/hubs' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.ResourceRoutes/hubs/A@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [RecordSetProperties](#recordsetproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/A' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.ResourceRoutes/hubs/certificates@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
@@ -66,6 +77,17 @@
 * **name**: 'add' | 'remove' | string (Required, DeployTimeConstant): The resource name
 * **properties**: [PolicyProperties](#policyproperties) (Required)
 * **type**: 'Test.ResourceRoutes/hubs/policies' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Test.ResourceRoutes/hubs/TXT@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [RecordSetProperties](#recordsetproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/TXT' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Test.ResourceRoutes/locations/versions@2024-01-01
 * **Readable Scope(s)**: Tenant, Subscription
@@ -187,6 +209,11 @@
 ### Properties
 ### Additional Properties
 * **Additional Properties Type**: string
+
+## RecordSetProperties
+### Properties
+* **fqdn**: string (ReadOnly)
+* **ttl**: int
 
 ## SystemData
 ### Properties
