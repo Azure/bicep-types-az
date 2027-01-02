@@ -10,6 +10,7 @@
 //   PUT routes whose body isn't an ARM resource model
 //   The same resource type exposed by two models at different scopes
 //   Instance routes with the resource type as an enum path parameter, declared through LegacyOperations
+//   Instance routes under a parent whose type is an enum path parameter
 
 import "@typespec/http";
 import "@typespec/rest";
@@ -487,4 +488,105 @@ interface RecordSets {
   listByType is RecordSetListOps.Read<RecordSet, Response = ArmResponse<ResourceListResult<RecordSet>>>;
   get is RecordSetOps.Read<RecordSet>;
   createOrUpdate is RecordSetOps.CreateOrUpdateSync<RecordSet>;
+}
+
+// ============================================================
+// Parent type as an enum path parameter (the parent is dropped and
+// the GET and PUT are reported as actions by ARM resolution)
+// ============================================================
+
+union ConnectionParentType {
+  string,
+  hubs: "hubs",
+  spokes: "spokes",
+}
+
+model ConnectionProperties {
+  status?: string;
+}
+
+model Connection is ProxyResource<ConnectionProperties> {
+  ...ResourceNameParameter<Connection, KeyName = "connectionName", SegmentName = "connections", NamePattern = "">;
+}
+
+@singleton("{perimeterId}.{associationName}")
+model PerimeterConfiguration is ProxyResource<ConnectionProperties> {
+  ...ResourceNameParameter<
+    PerimeterConfiguration,
+    KeyName = "configurationName",
+    SegmentName = "perimeterConfigurations",
+    NamePattern = ""
+  >;
+}
+
+@armResourceOperations
+interface ConnectionOps
+  extends Azure.ResourceManager.Legacy.RoutedOperations<
+      {
+        ...ApiVersionParameter,
+        ...SubscriptionIdParameter,
+        ...ResourceGroupParameter,
+
+        @path
+        parentType: ConnectionParentType,
+
+        @path
+        parentName: string,
+      },
+      {},
+      ResourceRoute = #{
+        route: "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/{parentType}/{parentName}",
+      }
+    > {}
+
+@armResourceOperations(#{ allowStaticRoutes: true })
+interface Connections {
+  @get
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/{parentType}/{parentName}/connections/{connectionName}")
+  get is ConnectionOps.ActionSync<
+    Connection,
+    Request = void,
+    Response = ArmResponse<Connection>,
+    Parameters = {
+      @path connectionName: string;
+    }
+  >;
+
+  @put
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/{parentType}/{parentName}/connections/{connectionName}")
+  update is ConnectionOps.ActionSync<
+    Connection,
+    Request = Connection,
+    Response = ArmResponse<Connection>,
+    Parameters = {
+      @path connectionName: string;
+    }
+  >;
+}
+
+@armResourceOperations(#{ allowStaticRoutes: true })
+interface PerimeterConfigurations {
+  @get
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/{parentType}/{parentName}/perimeterConfigurations/{perimeterId}.{associationName}")
+  get is ConnectionOps.ActionSync<
+    PerimeterConfiguration,
+    Request = void,
+    Response = ArmResponse<PerimeterConfiguration>,
+    Parameters = {
+      @path perimeterId: string;
+      @path associationName: string;
+    }
+  >;
+
+  @post
+  @route("/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Test.ResourceRoutes/{parentType}/{parentName}/perimeterConfigurations/{perimeterId}.{associationName}/reconcile")
+  reconcile is ConnectionOps.ActionSync<
+    PerimeterConfiguration,
+    Request = void,
+    Response = ArmResponse<PerimeterConfiguration>,
+    Parameters = {
+      @path perimeterId: string;
+      @path associationName: string;
+    }
+  >;
 }

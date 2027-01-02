@@ -235,7 +235,9 @@ function processArmResource(
     return;
   }
 
-  const singletonKey = isSingletonResource(program, model) ? getSingletonResourceKey(program, model) : undefined;
+  // A key built from path parameters (e.g. "{perimeterGuid}.{associationName}") isn't a fixed name.
+  const declaredSingletonKey = isSingletonResource(program, model) ? getSingletonResourceKey(program, model) : undefined;
+  const singletonKey = declaredSingletonKey?.includes("{") ? undefined : declaredSingletonKey;
   const resourcePaths = buildResourcePaths(program, resolvedMatches, routeMatches, armResource, lifecycle, scopes, httpIndex.byKey);
   const seenResourcePaths = new Set<string>();
 

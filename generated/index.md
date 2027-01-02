@@ -18118,6 +18118,10 @@
 * **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainseventsubscriptions2025-11-15-preview)
 * **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainseventsubscriptions2026-06-15-preview)
 
+### microsoft.eventgrid/domains/networksecurityperimeterconfigurations
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainsnetworksecurityperimeterconfigurations2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainsnetworksecurityperimeterconfigurations2026-06-15-preview)
+
 ### microsoft.eventgrid/domains/privateendpointconnections
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2020-04-01-preview)
 * **Link**: [2020-06-01](_legacy/eventgrid/microsoft.eventgrid/2020-06-01/types.md#resource-microsofteventgriddomainsprivateendpointconnections2020-06-01)
@@ -18133,6 +18137,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/domains/topics
 * **Link**: [2018-09-15-preview](_legacy/eventgrid/microsoft.eventgrid/2018-09-15-preview/types.md#resource-microsofteventgriddomainstopics2018-09-15-preview)
@@ -18276,6 +18282,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/namespaces/topics
 * **Link**: [2023-06-01-preview](_legacy/eventgrid/microsoft.eventgrid/2023-06-01-preview/types.md#resource-microsofteventgridnamespacestopics2023-06-01-preview)
@@ -18380,6 +18388,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/partnerregistrations
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgridpartnerregistrations2020-04-01-preview)
@@ -18503,6 +18513,10 @@
 * **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicseventsubscriptions2025-11-15-preview)
 * **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicseventsubscriptions2026-06-15-preview)
 
+### microsoft.eventgrid/topics/networksecurityperimeterconfigurations
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicsnetworksecurityperimeterconfigurations2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicsnetworksecurityperimeterconfigurations2026-06-15-preview)
+
 ### microsoft.eventgrid/topics/privateendpointconnections
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2020-04-01-preview)
 * **Link**: [2020-06-01](_legacy/eventgrid/microsoft.eventgrid/2020-06-01/types.md#resource-microsofteventgridtopicsprivateendpointconnections2020-06-01)
@@ -18518,6 +18532,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/topictypes
 * **Link**: [2017-06-15-preview](_legacy/eventgrid/microsoft.eventgrid/2017-06-15-preview/types.md#resource-microsofteventgridtopictypes2017-06-15-preview)

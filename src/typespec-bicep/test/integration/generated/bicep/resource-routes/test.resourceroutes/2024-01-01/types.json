@@ -776,7 +776,7 @@
   },
   {
     "$type": "StringLiteralType",
-    "value": "Test.ResourceRoutes/hubs/A"
+    "value": "Test.ResourceRoutes/hubs/connections"
   },
   {
     "$type": "StringLiteralType",
@@ -784,7 +784,7 @@
   },
   {
     "$type": "ObjectType",
-    "name": "Test.ResourceRoutes/hubs/A",
+    "name": "Test.ResourceRoutes/hubs/connections",
     "properties": {
       "id": {
         "type": {
@@ -832,11 +832,283 @@
   },
   {
     "$type": "ObjectType",
+    "name": "ConnectionProperties",
+    "properties": {
+      "status": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 0
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/hubs/connections@2024-01-01",
+    "body": {
+      "$ref": "#/56"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/spokes/connections"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/spokes/connections",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/59"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/60"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/spokes/connections@2024-01-01",
+    "body": {
+      "$ref": "#/61"
+    },
+    "readableScopes": 8,
+    "writableScopes": 8
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/hubs/perimeterConfigurations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/hubs/perimeterConfigurations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/63"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/64"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/hubs/perimeterConfigurations@2024-01-01",
+    "body": {
+      "$ref": "#/65"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/spokes/perimeterConfigurations"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/spokes/perimeterConfigurations",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/67"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/68"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 2,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceType",
+    "name": "Test.ResourceRoutes/spokes/perimeterConfigurations@2024-01-01",
+    "body": {
+      "$ref": "#/69"
+    },
+    "readableScopes": 8,
+    "writableScopes": 0
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "Test.ResourceRoutes/hubs/A"
+  },
+  {
+    "$type": "StringLiteralType",
+    "value": "2024-01-01"
+  },
+  {
+    "$type": "ObjectType",
+    "name": "Test.ResourceRoutes/hubs/A",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 10,
+        "description": "The resource id"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 9,
+        "description": "The resource name"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/71"
+        },
+        "flags": 10,
+        "description": "The resource type"
+      },
+      "apiVersion": {
+        "type": {
+          "$ref": "#/72"
+        },
+        "flags": 10,
+        "description": "The resource api version"
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/74"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ObjectType",
     "name": "RecordSetProperties",
     "properties": {
       "ttl": {
         "type": {
-          "$ref": "#/58"
+          "$ref": "#/75"
         },
         "flags": 0
       },
@@ -855,7 +1127,7 @@
     "$type": "ResourceType",
     "name": "Test.ResourceRoutes/hubs/A@2024-01-01",
     "body": {
-      "$ref": "#/56"
+      "$ref": "#/73"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -888,14 +1160,14 @@
       },
       "type": {
         "type": {
-          "$ref": "#/60"
+          "$ref": "#/77"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/61"
+          "$ref": "#/78"
         },
         "flags": 10,
         "description": "The resource api version"
@@ -909,7 +1181,7 @@
       },
       "properties": {
         "type": {
-          "$ref": "#/57"
+          "$ref": "#/74"
         },
         "flags": 0,
         "description": "The resource-specific properties for this resource."
@@ -920,7 +1192,7 @@
     "$type": "ResourceType",
     "name": "Test.ResourceRoutes/hubs/TXT@2024-01-01",
     "body": {
-      "$ref": "#/62"
+      "$ref": "#/79"
     },
     "readableScopes": 8,
     "writableScopes": 8
@@ -940,10 +1212,10 @@
         "$ref": "#/2"
       },
       {
-        "$ref": "#/64"
+        "$ref": "#/81"
       },
       {
-        "$ref": "#/65"
+        "$ref": "#/82"
       }
     ]
   },
@@ -968,28 +1240,28 @@
       },
       "name": {
         "type": {
-          "$ref": "#/66"
+          "$ref": "#/83"
         },
         "flags": 9,
         "description": "The resource name"
       },
       "type": {
         "type": {
-          "$ref": "#/67"
+          "$ref": "#/84"
         },
         "flags": 10,
         "description": "The resource type"
       },
       "apiVersion": {
         "type": {
-          "$ref": "#/68"
+          "$ref": "#/85"
         },
         "flags": 10,
         "description": "The resource api version"
       },
       "properties": {
         "type": {
-          "$ref": "#/70"
+          "$ref": "#/87"
         },
         "flags": 1
       }
@@ -1011,7 +1283,7 @@
     "$type": "ResourceType",
     "name": "Test.ResourceRoutes/hubs/policies@2024-01-01",
     "body": {
-      "$ref": "#/69"
+      "$ref": "#/86"
     },
     "readableScopes": 0,
     "writableScopes": 8
@@ -1062,6 +1334,65 @@
     },
     "input": {
       "$ref": "#/37"
+    }
+  },
+  {
+    "$type": "ObjectType",
+    "name": "PerimeterConfiguration",
+    "properties": {
+      "id": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}"
+      },
+      "name": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The name of the resource"
+      },
+      "type": {
+        "type": {
+          "$ref": "#/2"
+        },
+        "flags": 2,
+        "description": "The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\""
+      },
+      "systemData": {
+        "type": {
+          "$ref": "#/5"
+        },
+        "flags": 2,
+        "description": "Azure Resource Manager metadata containing createdBy and modifiedBy information."
+      },
+      "properties": {
+        "type": {
+          "$ref": "#/57"
+        },
+        "flags": 0,
+        "description": "The resource-specific properties for this resource."
+      }
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "reconcile",
+    "resourceType": "Test.ResourceRoutes/hubs/perimeterConfigurations",
+    "apiVersion": "2024-01-01",
+    "output": {
+      "$ref": "#/93"
+    }
+  },
+  {
+    "$type": "ResourceFunctionType",
+    "name": "reconcile",
+    "resourceType": "Test.ResourceRoutes/spokes/perimeterConfigurations",
+    "apiVersion": "2024-01-01",
+    "output": {
+      "$ref": "#/93"
     }
   },
   {
@@ -1146,10 +1477,10 @@
     "resourceType": "Test.ResourceRoutes",
     "apiVersion": "2024-01-01",
     "output": {
-      "$ref": "#/78"
+      "$ref": "#/98"
     },
     "input": {
-      "$ref": "#/78"
+      "$ref": "#/98"
     }
   }
 ]

@@ -40149,164 +40149,200 @@
     "Microsoft.EventGrid/partnerNamespaces/channels@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/50"
     },
+    "Microsoft.EventGrid/topics/privateEndpointConnections@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/70"
+    },
+    "Microsoft.EventGrid/domains/privateEndpointConnections@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/74"
+    },
+    "Microsoft.EventGrid/partnerNamespaces/privateEndpointConnections@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/78"
+    },
+    "Microsoft.EventGrid/namespaces/privateEndpointConnections@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/82"
+    },
     "Microsoft.EventGrid/partnerNamespaces@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/97"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/113"
     },
     "Microsoft.EventGrid/verifiedPartners@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/111"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/127"
     },
     "Microsoft.EventGrid/domains@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/159"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/175"
     },
     "Microsoft.EventGrid/eventSubscriptions@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/334"
-    },
-    "Microsoft.EventGrid/domains/eventSubscriptions@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/338"
-    },
-    "Microsoft.EventGrid/partnerTopics/eventSubscriptions@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/342"
-    },
-    "Microsoft.EventGrid/systemTopics/eventSubscriptions@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/346"
-    },
-    "Microsoft.EventGrid/topics/eventSubscriptions@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/350"
     },
-    "Microsoft.EventGrid/domains/topics/eventSubscriptions@2025-11-15-preview": {
+    "Microsoft.EventGrid/domains/eventSubscriptions@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/354"
     },
-    "Microsoft.EventGrid/namespaces@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/436"
+    "Microsoft.EventGrid/partnerTopics/eventSubscriptions@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/358"
     },
-    "Microsoft.EventGrid/partnerDestinations@2025-11-15-preview": {
+    "Microsoft.EventGrid/systemTopics/eventSubscriptions@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/362"
+    },
+    "Microsoft.EventGrid/topics/eventSubscriptions@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/366"
+    },
+    "Microsoft.EventGrid/domains/topics/eventSubscriptions@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/370"
+    },
+    "Microsoft.EventGrid/namespaces@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/452"
     },
+    "Microsoft.EventGrid/partnerDestinations@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/468"
+    },
     "Microsoft.EventGrid/partnerRegistrations@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/464"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/480"
     },
     "Microsoft.EventGrid/systemTopics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/491"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/507"
     },
     "Microsoft.EventGrid/partnerTopics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/508"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/524"
     },
     "Microsoft.EventGrid/topics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/541"
-    },
-    "Microsoft.EventGrid/partnerConfigurations@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/557"
     },
+    "Microsoft.EventGrid/partnerConfigurations@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/573"
+    },
     "Microsoft.EventGrid/domains/topics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/569"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/585"
     },
     "Microsoft.EventGrid/namespaces/caCertificates@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/582"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/598"
     },
     "Microsoft.EventGrid/namespaces/clientGroups@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/595"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/611"
     },
     "Microsoft.EventGrid/namespaces/clients@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/623"
-    },
-    "Microsoft.EventGrid/namespaces/permissionBindings@2025-11-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/639"
     },
+    "Microsoft.EventGrid/namespaces/permissionBindings@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/655"
+    },
     "Microsoft.EventGrid/namespaces/topicSpaces@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/653"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/669"
     },
     "Microsoft.EventGrid/namespaces/topics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/673"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/689"
     },
     "Microsoft.EventGrid/namespaces/topics/eventSubscriptions@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/773"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/789"
+    },
+    "Microsoft.EventGrid/topics/networkSecurityPerimeterConfigurations@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/837"
+    },
+    "Microsoft.EventGrid/domains/networkSecurityPerimeterConfigurations@2025-11-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/841"
     },
     "Microsoft.EventGrid/topicTypes@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/797"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/865"
     },
     "Microsoft.EventGrid/extensionTopics@2025-11-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/803"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/871"
     },
     "Microsoft.EventGrid/partnerNamespaces/channels@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/50"
     },
+    "Microsoft.EventGrid/topics/privateEndpointConnections@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/70"
+    },
+    "Microsoft.EventGrid/domains/privateEndpointConnections@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/74"
+    },
+    "Microsoft.EventGrid/partnerNamespaces/privateEndpointConnections@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/78"
+    },
+    "Microsoft.EventGrid/namespaces/privateEndpointConnections@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/82"
+    },
     "Microsoft.EventGrid/partnerNamespaces@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/98"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/114"
     },
     "Microsoft.EventGrid/verifiedPartners@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/112"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/128"
     },
     "Microsoft.EventGrid/domains@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/161"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/177"
     },
     "Microsoft.EventGrid/eventSubscriptions@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/337"
-    },
-    "Microsoft.EventGrid/domains/eventSubscriptions@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/341"
-    },
-    "Microsoft.EventGrid/partnerTopics/eventSubscriptions@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/345"
-    },
-    "Microsoft.EventGrid/systemTopics/eventSubscriptions@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/349"
-    },
-    "Microsoft.EventGrid/topics/eventSubscriptions@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/353"
     },
-    "Microsoft.EventGrid/domains/topics/eventSubscriptions@2026-06-15-preview": {
+    "Microsoft.EventGrid/domains/eventSubscriptions@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/357"
     },
-    "Microsoft.EventGrid/namespaces@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/443"
+    "Microsoft.EventGrid/partnerTopics/eventSubscriptions@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/361"
     },
-    "Microsoft.EventGrid/partnerDestinations@2026-06-15-preview": {
+    "Microsoft.EventGrid/systemTopics/eventSubscriptions@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/365"
+    },
+    "Microsoft.EventGrid/topics/eventSubscriptions@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/369"
+    },
+    "Microsoft.EventGrid/domains/topics/eventSubscriptions@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/373"
+    },
+    "Microsoft.EventGrid/namespaces@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/459"
     },
+    "Microsoft.EventGrid/partnerDestinations@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/475"
+    },
     "Microsoft.EventGrid/partnerRegistrations@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/471"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/487"
     },
     "Microsoft.EventGrid/systemTopics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/498"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/514"
     },
     "Microsoft.EventGrid/partnerTopics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/515"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/531"
     },
     "Microsoft.EventGrid/topics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/549"
-    },
-    "Microsoft.EventGrid/partnerConfigurations@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/565"
     },
+    "Microsoft.EventGrid/partnerConfigurations@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/581"
+    },
     "Microsoft.EventGrid/domains/topics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/577"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/593"
     },
     "Microsoft.EventGrid/namespaces/caCertificates@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/590"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/606"
     },
     "Microsoft.EventGrid/namespaces/clientGroups@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/603"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/619"
     },
     "Microsoft.EventGrid/namespaces/clients@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/631"
-    },
-    "Microsoft.EventGrid/namespaces/permissionBindings@2026-06-15-preview": {
       "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/647"
     },
+    "Microsoft.EventGrid/namespaces/permissionBindings@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/663"
+    },
     "Microsoft.EventGrid/namespaces/topicSpaces@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/661"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/677"
     },
     "Microsoft.EventGrid/namespaces/topics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/681"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/697"
     },
     "Microsoft.EventGrid/namespaces/topics/eventSubscriptions@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/781"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/797"
+    },
+    "Microsoft.EventGrid/topics/networkSecurityPerimeterConfigurations@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/845"
+    },
+    "Microsoft.EventGrid/domains/networkSecurityPerimeterConfigurations@2026-06-15-preview": {
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/849"
     },
     "Microsoft.EventGrid/topicTypes@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/805"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/873"
     },
     "Microsoft.EventGrid/extensionTopics@2026-06-15-preview": {
-      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/811"
+      "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/879"
     },
     "Microsoft.EventHub/namespaces/privateEndpointConnections@2025-05-01-preview": {
       "$ref": "_tsp/eventhub/microsoft.eventhub/2025-05-01-preview/types.json#/30"
@@ -143665,18 +143701,18 @@
       ],
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/840"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/908"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/842"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/910"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/848"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/916"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/850"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/918"
         }
       ]
     },
@@ -143773,18 +143809,18 @@
       ],
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/811"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/879"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/813"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/881"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/819"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/887"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/821"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/889"
         }
       ]
     },
@@ -143851,18 +143887,18 @@
       ],
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/807"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/875"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/809"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/877"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/815"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/883"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/817"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/885"
         }
       ]
     },
@@ -143904,24 +143940,24 @@
       ],
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/827"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/895"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/829"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/897"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/833"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/901"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/835"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/903"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/837"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/905"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/841"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/909"
         }
       ]
     },
@@ -143963,18 +143999,18 @@
       ],
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/846"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/914"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/847"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/915"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/854"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/922"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/855"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/923"
         }
       ]
     },
@@ -183377,198 +183413,210 @@
     "microsoft.eventgrid/partnernamespaces/channels": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/805"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/873"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/813"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/881"
         }
       ]
     },
     "microsoft.eventgrid/domains/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/816"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/884"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/817"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/885"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/824"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/892"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/825"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/893"
         }
       ]
     },
     "microsoft.eventgrid/partnertopics/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/818"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/886"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/819"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/887"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/826"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/894"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/827"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/895"
         }
       ]
     },
     "microsoft.eventgrid/systemtopics/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/820"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/888"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/821"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/889"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/828"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/896"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/829"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/897"
         }
       ]
     },
     "microsoft.eventgrid/topics/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/822"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/890"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/823"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/891"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/830"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/898"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/831"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/899"
         }
       ]
     },
     "microsoft.eventgrid/domains/topics/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/824"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/892"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/825"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/893"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/832"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/900"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/833"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/901"
         }
       ]
     },
     "microsoft.eventgrid/partnerdestinations": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/835"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/903"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/843"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/911"
         }
       ]
     },
     "microsoft.eventgrid/partnertopics": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/837"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/905"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/838"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/906"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/845"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/913"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/846"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/914"
         }
       ]
     },
     "microsoft.eventgrid/partnerconfigurations": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/844"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/912"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/845"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/913"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/852"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/920"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/853"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/921"
         }
       ]
     },
     "microsoft.eventgrid/namespaces/topics/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/848"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/916"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/850"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/918"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/856"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/924"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/858"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/926"
         }
       ]
     },
-    "microsoft.eventgrid/networksecurityperimeterconfigurations": {
+    "microsoft.eventgrid/topics/networksecurityperimeterconfigurations": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/896"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/920"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/904"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/928"
+        }
+      ]
+    },
+    "microsoft.eventgrid/domains/networksecurityperimeterconfigurations": {
+      "2025-11-15-preview": [
+        {
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/921"
+        }
+      ],
+      "2026-06-15-preview": [
+        {
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/929"
         }
       ]
     },
     "microsoft.eventgrid/eventsubscriptions": {
       "2025-11-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/897"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/922"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/898"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.json#/923"
         }
       ],
       "2026-06-15-preview": [
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/905"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/930"
         },
         {
-          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/906"
+          "$ref": "_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.json#/931"
         }
       ]
     },
