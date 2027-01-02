@@ -18118,6 +18118,10 @@
 * **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainseventsubscriptions2025-11-15-preview)
 * **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainseventsubscriptions2026-06-15-preview)
 
+### microsoft.eventgrid/domains/networksecurityperimeterconfigurations
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainsnetworksecurityperimeterconfigurations2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainsnetworksecurityperimeterconfigurations2026-06-15-preview)
+
 ### microsoft.eventgrid/domains/privateendpointconnections
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2020-04-01-preview)
 * **Link**: [2020-06-01](_legacy/eventgrid/microsoft.eventgrid/2020-06-01/types.md#resource-microsofteventgriddomainsprivateendpointconnections2020-06-01)
@@ -18133,6 +18137,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgriddomainsprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/domains/topics
 * **Link**: [2018-09-15-preview](_legacy/eventgrid/microsoft.eventgrid/2018-09-15-preview/types.md#resource-microsofteventgriddomainstopics2018-09-15-preview)
@@ -18276,6 +18282,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridnamespacesprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/namespaces/topics
 * **Link**: [2023-06-01-preview](_legacy/eventgrid/microsoft.eventgrid/2023-06-01-preview/types.md#resource-microsofteventgridnamespacestopics2023-06-01-preview)
@@ -18380,6 +18388,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridpartnernamespacesprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/partnerregistrations
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgridpartnerregistrations2020-04-01-preview)
@@ -18503,6 +18513,10 @@
 * **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicseventsubscriptions2025-11-15-preview)
 * **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicseventsubscriptions2026-06-15-preview)
 
+### microsoft.eventgrid/topics/networksecurityperimeterconfigurations
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicsnetworksecurityperimeterconfigurations2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicsnetworksecurityperimeterconfigurations2026-06-15-preview)
+
 ### microsoft.eventgrid/topics/privateendpointconnections
 * **Link**: [2020-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2020-04-01-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2020-04-01-preview)
 * **Link**: [2020-06-01](_legacy/eventgrid/microsoft.eventgrid/2020-06-01/types.md#resource-microsofteventgridtopicsprivateendpointconnections2020-06-01)
@@ -18518,6 +18532,8 @@
 * **Link**: [2025-02-15](_legacy/eventgrid/microsoft.eventgrid/2025-02-15/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-02-15)
 * **Link**: [2025-04-01-preview](_legacy/eventgrid/microsoft.eventgrid/2025-04-01-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-04-01-preview)
 * **Link**: [2025-07-15-preview](_legacy/eventgrid/microsoft.eventgrid/2025-07-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-07-15-preview)
+* **Link**: [2025-11-15-preview](_tsp/eventgrid/microsoft.eventgrid/2025-11-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2025-11-15-preview)
+* **Link**: [2026-06-15-preview](_tsp/eventgrid/microsoft.eventgrid/2026-06-15-preview/types.md#resource-microsofteventgridtopicsprivateendpointconnections2026-06-15-preview)
 
 ### microsoft.eventgrid/topictypes
 * **Link**: [2017-06-15-preview](_legacy/eventgrid/microsoft.eventgrid/2017-06-15-preview/types.md#resource-microsofteventgridtopictypes2017-06-15-preview)
@@ -28969,57 +28985,57 @@
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/aaaa
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesaaaa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesaaaa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesaaaa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/cname
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonescname2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonescname2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonescname2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonescname2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonescname2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonescname2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonescname2026-06-01-preview)
 
 ### microsoft.network/privatednszones/mx
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesmx2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesmx2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesmx2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesmx2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesmx2026-06-01-preview)
 
 ### microsoft.network/privatednszones/ptr
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesptr2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonesptr2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesptr2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonesptr2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonesptr2026-06-01-preview)
 
 ### microsoft.network/privatednszones/soa
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonessoa2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonessoa2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessoa2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessoa2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessoa2026-06-01-preview)
 
 ### microsoft.network/privatednszones/srv
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonessrv2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonessrv2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessrv2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonessrv2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonessrv2026-06-01-preview)
 
 ### microsoft.network/privatednszones/txt
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonestxt2018-09-01)
 * **Link**: [2020-01-01](_legacy/privatedns/microsoft.network/2020-01-01/types.md#resource-microsoftnetworkprivatednszonestxt2020-01-01)
 * **Link**: [2020-06-01](_legacy/privatedns/microsoft.network/2020-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2020-06-01)
-* **Link**: [2024-06-01](_legacy/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2024-06-01)
-* **Link**: [2026-06-01-preview](_legacy/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonestxt2026-06-01-preview)
+* **Link**: [2024-06-01](_tsp/privatedns/microsoft.network/2024-06-01/types.md#resource-microsoftnetworkprivatednszonestxt2024-06-01)
+* **Link**: [2026-06-01-preview](_tsp/privatedns/microsoft.network/2026-06-01-preview/types.md#resource-microsoftnetworkprivatednszonestxt2026-06-01-preview)
 
 ### microsoft.network/privatednszones/virtualnetworklinks
 * **Link**: [2018-09-01](_legacy/privatedns/microsoft.network/2018-09-01/types.md#resource-microsoftnetworkprivatednszonesvirtualnetworklinks2018-09-01)

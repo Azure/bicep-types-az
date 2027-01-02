@@ -19,7 +19,7 @@ Retested 14 base paths against `302b9de78` with specs `a843ac875b`. These result
 | Base path | TypeSpec versions | TypeSpec resources/functions | Legacy fallbacks within those versions |
 |---|---|---|---|
 | `datadog` | 2025-06-11, 2025-11-03-preview, 2025-12-26-preview | 12/34 | 3 agreements |
-| `privatedns` | 2024-06-01, 2026-06-01-preview | 4/1 | 16 record sets; the emitter still skips `RecordSet`, so both versions retain all eight writable types |
+| `privatedns` | 2024-06-01, 2026-06-01-preview | 20/1 | none |
 | `workloads` | 2023-10-01-preview, 2023-12-01-preview, 2024-02-01-preview, 2024-09-01 | 15/13 | 9 resources and 12 functions at 2023-10-01-preview (connectors, monitors and SAP) |
 
 The only semantic changes are nullable user-assigned identity map values on two monitor versions and one SAP virtual instance version, as declared by the ARM managed identity model.
@@ -70,6 +70,8 @@ The only semantic changes are nullable user-assigned identity map values on two 
 | PUT-only alias sub-resources, `@customAzureResource` models, ARM envelope GET-only routes, and non-ARM-resource PUT routes (e.g. Key Vault `accessPolicies`) were dropped | Added explicit discovery passes for each pattern | Fixed in #2942 |
 | Non-ARM-resource PUT routes for the same type at several scopes (e.g. `Microsoft.Advisor/configurations` at subscription and resource group) emitted only the first route's writable scope | Use the scopes aggregated across all routes for the type | Fixed in #2942 |
 | Resources whose GET returns a separate read projection (e.g. CognitiveServices `2026-11-01` connections returning `ConnectionPropertiesV2BasicResourceRead` without credentials) lost `WriteOnly` on secrets, because the resource model was used as the GET model | Use the read operation's ARM resource response model as the GET model, so properties omitted from it are `WriteOnly` | Fixed in #2952 |
+| Resources with an enum path parameter as type segment (e.g. `Microsoft.Network/privateDnsZones/{recordType}`) were skipped with `no-resource-scopes` when declared through `LegacyOperations`, because ARM resolution attaches their operations to the parent | Expand the type parameter when indexing the instance routes (`getExpandedTypeSegmentsFromPath`) | Fixed with the `privatedns` record sets |
+| Resources under a parameterized parent type (e.g. `Microsoft.EventGrid/{parentType}/{parentName}/privateEndpointConnections`) were skipped, and their actions were emitted without the parent type | Use the expanded instance routes when ARM resolution drops a parameterized parent type and finds no scopes, and ignore singleton keys built from path parameters | Fixed with the `privatedns` record sets |
 | Data-plane services (without `@armProviderNamespace`) emitted `Azure.Core` actions as ARM functions | Skip action discovery when `serviceProviderNamespace` is absent | Fixed in #2942 |
 | Actions were emitted under TypeSpec operation names instead of route action names, or missed when namespace-level, nested, bare-routed, duplicated, or on non-deployable resources | Use route action names and provider namespaces; emit namespace-level, nested, non-deployable, and remaining unresolved POST actions while skipping collection actions, parameterized segments, and `microsoft.thiswillbereplaced` | Fixed in #2942 |
 
@@ -173,7 +175,7 @@ These need further investigation (either new emitter fixes or upstream TypeSpec 
 | `operationalinsights` | #2933 | Missing `workspaces/dataSources` and workspace schema/intelligence-pack actions in both overlapping versions | Resource/action discovery | Resolved by #2942; migrated in #2933 |
 | `platformvalidation` | #2933 | `cloudValidations.properties.managedOnBehalfOfConfiguration.moboBrokerResources` becomes read-only on a writable resource | Visibility / schema diff | Open; still reproduces on #2942 |
 | `portal` | #2933 | Dashboard metadata and markdown-part inputs modeled as empty objects instead of open objects | Open-object (`unknown`/empty model) handling | Open; still reproduces on #2942 |
-| `privatedns` | #2933 | 8 record-set types lose resource-group writable scope in both overlapping versions (on #2942 the parameterized `{recordType}` types are no longer emitted at all: `RecordSet` is skipped with `no-resource-scopes`) | Parameterized segment / write detection | Open; still reproduces on #2942 |
+| `privatedns` | #2933 | 8 record-set types lose resource-group writable scope in both overlapping versions (on #2942 the parameterized `{recordType}` types are no longer emitted at all: `RecordSet` is skipped with `no-resource-scopes`) | Parameterized segment / write detection | Migrated; the record sets are emitted from their instance routes |
 | `securityinsights` | #2934 | Drops indexed entries, narrows extension scopes (partially addressed in #2942), makes optional properties required | Resource discovery & schema | Open |
 | `servicebus` | #2934 | Failover LRO action loses typed final result (PATCH-only DR authorization rules fixed in #2942) | LRO response unwrapping | Open (partial fix in #2942) |
 | `servicefabricmanagedclusters` | #2934 | `partitionDescription` and `serviceTypeName` become required in service variants | Schema diff (TypeSpec vs. Swagger) | Open |

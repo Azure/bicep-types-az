@@ -6,7 +6,7 @@ import { ScopeType } from "@azure/bicep-types";
 import { getArmResource, getArmResourceOperationData, isCustomAzureResource, ResolvedResource } from "@azure-tools/typespec-azure-resource-manager";
 import { HttpOperation } from "@typespec/http";
 import { getInstanceNameParameter, getOperationRequestModel, getResponseBodyModels } from "./operation-helpers.js";
-import { getProviderNamespaceFromPath, getScopeFromPath, getTypeSegmentsFromPath, hasUnresolvedSegments, isConstantNameInstancePath,
+import { getExpandedTypeSegmentsFromPath, getProviderNamespaceFromPath, getScopeFromPath, isConstantNameInstancePath,
   isResourceInstancePath, resourceTypeKey } from "./resource-helpers.js";
 
 export interface ResourceScopes {
@@ -62,54 +62,51 @@ export function buildHttpResourceIndex(program: Program, operations: HttpOperati
       continue;
     }
 
-    const typeSegments = getTypeSegmentsFromPath(operation.path);
-    if (!typeSegments || hasUnresolvedSegments(typeSegments)) {
-      continue;
-    }
+    for (const typeSegments of getExpandedTypeSegmentsFromPath(operation)) {
+      const providerNamespace = getProviderNamespaceFromPath(operation.path);
+      const key = resourceTypeKey(providerNamespace, typeSegments);
+      const entry = byKey.get(key) ?? {
+        readableScopes: ScopeType.None,
+        writableScopes: ScopeType.None,
+      };
+      const scope = getScopeFromPath(operation.path);
 
-    const providerNamespace = getProviderNamespaceFromPath(operation.path);
-    const key = resourceTypeKey(providerNamespace, typeSegments);
-    const entry = byKey.get(key) ?? {
-      readableScopes: ScopeType.None,
-      writableScopes: ScopeType.None,
-    };
-    const scope = getScopeFromPath(operation.path);
+      if (operation.verb === "get") {
+        entry.readableScopes |= scope;
 
-    if (operation.verb === "get") {
-      entry.readableScopes |= scope;
-
-      for (const responseModel of getResponseBodyModels(operation)) {
-        entry.getModel ??= responseModel;
-        const existing = customResourceRoutes.get(responseModel) ?? [];
-        if (!existing.some((route) => resourceTypeKey(route.providerNamespace, route.typeSegments) === key)) {
-          existing.push({
-            typeSegments,
-            readableScopes: scope,
-            writableScopes: ScopeType.None,
-            providerNamespace,
-            armOperation: !!getArmResourceOperationData(program, operation.operation),
-          });
-          customResourceRoutes.set(responseModel, existing);
+        for (const responseModel of getResponseBodyModels(operation)) {
+          entry.getModel ??= responseModel;
+          const existing = customResourceRoutes.get(responseModel) ?? [];
+          if (!existing.some((route) => resourceTypeKey(route.providerNamespace, route.typeSegments) === key)) {
+            existing.push({
+              typeSegments,
+              readableScopes: scope,
+              writableScopes: ScopeType.None,
+              providerNamespace,
+              armOperation: !!getArmResourceOperationData(program, operation.operation),
+            });
+            customResourceRoutes.set(responseModel, existing);
+          }
+        }
+      } else if (operation.verb === "put") {
+        entry.writableScopes |= scope;
+        const requestModel = getOperationRequestModel(operation);
+        if (requestModel) {
+          entry.putModel = requestModel;
+          if (providerNamespace && !isConstantNamePut && !getArmResource(program, requestModel) && !isCustomAzureResource(program, requestModel)) {
+            httpPutRoutes.push({
+              namespace: providerNamespace,
+              typeSegments,
+              writableScopes: scope,
+              requestModel,
+              nameProperty: getInstanceNameParameter(operation),
+              operation,
+            });
+          }
         }
       }
-    } else if (operation.verb === "put") {
-      entry.writableScopes |= scope;
-      const requestModel = getOperationRequestModel(operation);
-      if (requestModel) {
-        entry.putModel = requestModel;
-        if (providerNamespace && !isConstantNamePut && !getArmResource(program, requestModel) && !isCustomAzureResource(program, requestModel)) {
-          httpPutRoutes.push({
-            namespace: providerNamespace,
-            typeSegments,
-            writableScopes: scope,
-            requestModel,
-            nameProperty: getInstanceNameParameter(operation),
-            operation,
-          });
-        }
-      }
+      byKey.set(key, entry);
     }
-    byKey.set(key, entry);
   }
 
   // A route is recorded from its GET response, so also apply any PUT on the same path.

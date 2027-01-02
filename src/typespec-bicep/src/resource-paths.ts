@@ -142,7 +142,7 @@ export function getResourceScopesFromArm(
 
 /**
  * Build the list of resource paths with fallback priority:
- * 1. If resolved matches exist from ARM library, use those
+ * 1. If resolved matches with a known parent type exist from ARM library, use those
  * 2. Else if custom HTTP routes exist, use those
  * 3. Else derive from singleton route or parent/collection chain
  */
@@ -157,7 +157,13 @@ export function buildResourcePaths(
 ): ResourceRoute[] {
   const { readableScopes, writableScopes } = scopes;
 
-  if (resolvedMatches.length > 0) {
+  // Under a parameterized parent type (e.g. "{parentType}/{parentName}/privateEndpointConnections/{name}"), ARM resolution
+  // drops the parent and may report the GET and PUT as actions. The instance routes carry the real types and scopes.
+  const useRoutes = routeMatches.length > 0
+    && resolvedMatches.every((resolved) => hasUnresolvedSegments(getTypeSegmentsFromPath(resolved.resourceInstancePath) ?? []))
+    && (resolvedMatches.length === 0 || (readableScopes === ScopeType.None && writableScopes === ScopeType.None));
+
+  if (!useRoutes && resolvedMatches.length > 0) {
     const getSegments = (resolved: ResolvedResource) =>
       !isCollectionPath(resolved, armResource) && !isConstantNameChild(resolved, armResource)
         ? [...resolved.resourceType.types]
@@ -198,11 +204,12 @@ export function buildResourcePaths(
     });
   }
 
-  if (routeMatches.length > 0) {
+  if (useRoutes) {
     return routeMatches.map((route) => {
       const httpEntry = httpResourcesByKey.get(resourceTypeKey(route.providerNamespace ?? armResource.armProviderNamespace, route.typeSegments));
       return {
         ...route,
+        resolved: resolvedMatches[0],
         readableScopes: route.readableScopes | readableScopes,
         writableScopes: route.writableScopes | writableScopes | (httpEntry?.writableScopes ?? ScopeType.None),
       };

@@ -13,6 +13,17 @@
 * **tags**: [Record](#record): Resource tags.
 * **type**: 'Test.ResourceRoutes/hubs' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.ResourceRoutes/hubs/A@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [RecordSetProperties](#recordsetproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/A' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.ResourceRoutes/hubs/certificates@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
 * **Writable Scope(s)**: ResourceGroup
@@ -34,6 +45,17 @@
 * **properties**: [CertificateProperties](#certificateproperties) (ReadOnly): The resource-specific properties for this resource.
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.ResourceRoutes/hubs/certificates/versions' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Test.ResourceRoutes/hubs/connections@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ConnectionProperties](#connectionproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/connections' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Test.ResourceRoutes/hubs/gadgets@2024-01-01
 * **Readable Scope(s)**: ResourceGroup
@@ -57,6 +79,17 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.ResourceRoutes/hubs/mirrors/gadgets' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.ResourceRoutes/hubs/perimeterConfigurations@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: None
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ConnectionProperties](#connectionproperties) (ReadOnly): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/perimeterConfigurations' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Resource Test.ResourceRoutes/hubs/policies@2024-01-01
 * **Readable Scope(s)**: None
 * **Writable Scope(s)**: ResourceGroup
@@ -66,6 +99,17 @@
 * **name**: 'add' | 'remove' | string (Required, DeployTimeConstant): The resource name
 * **properties**: [PolicyProperties](#policyproperties) (Required)
 * **type**: 'Test.ResourceRoutes/hubs/policies' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Test.ResourceRoutes/hubs/TXT@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [RecordSetProperties](#recordsetproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/hubs/TXT' (ReadOnly, DeployTimeConstant): The resource type
 
 ## Resource Test.ResourceRoutes/locations/versions@2024-01-01
 * **Readable Scope(s)**: Tenant, Subscription
@@ -102,6 +146,28 @@
 * **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
 * **type**: 'Test.ResourceRoutes/policyOwners/policies' (ReadOnly, DeployTimeConstant): The resource type
 
+## Resource Test.ResourceRoutes/spokes/connections@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: ResourceGroup
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ConnectionProperties](#connectionproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/spokes/connections' (ReadOnly, DeployTimeConstant): The resource type
+
+## Resource Test.ResourceRoutes/spokes/perimeterConfigurations@2024-01-01
+* **Readable Scope(s)**: ResourceGroup
+* **Writable Scope(s)**: None
+### Properties
+* **apiVersion**: '2024-01-01' (ReadOnly, DeployTimeConstant): The resource api version
+* **id**: string (ReadOnly, DeployTimeConstant): The resource id
+* **name**: string (Required, DeployTimeConstant): The resource name
+* **properties**: [ConnectionProperties](#connectionproperties) (ReadOnly): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: 'Test.ResourceRoutes/spokes/perimeterConfigurations' (ReadOnly, DeployTimeConstant): The resource type
+
 ## Function exportData (Test.ResourceRoutes/hubs@2024-01-01)
 * **Resource**: Test.ResourceRoutes/hubs
 * **ApiVersion**: 2024-01-01
@@ -112,6 +178,16 @@
 * **Resource**: Test.ResourceRoutes/hubs/hubKeys
 * **ApiVersion**: 2024-01-01
 * **Output**: [ActionPayload](#actionpayload)
+
+## Function reconcile (Test.ResourceRoutes/hubs/perimeterConfigurations@2024-01-01)
+* **Resource**: Test.ResourceRoutes/hubs/perimeterConfigurations
+* **ApiVersion**: 2024-01-01
+* **Output**: [PerimeterConfiguration](#perimeterconfiguration)
+
+## Function reconcile (Test.ResourceRoutes/spokes/perimeterConfigurations@2024-01-01)
+* **Resource**: Test.ResourceRoutes/spokes/perimeterConfigurations
+* **ApiVersion**: 2024-01-01
+* **Output**: [PerimeterConfiguration](#perimeterconfiguration)
 
 ## Function restore (Test.ResourceRoutes/hubs/mirrors/gadgets@2024-01-01)
 * **Resource**: Test.ResourceRoutes/hubs/mirrors/gadgets
@@ -151,6 +227,10 @@
 ### Properties
 * **thumbprint**: string
 
+## ConnectionProperties
+### Properties
+* **status**: string
+
 ## ExtensionVersionPropertiesV2
 ### Properties
 * **architecture**: string (ReadOnly)
@@ -179,6 +259,14 @@
 ### Properties
 * **description**: string
 
+## PerimeterConfiguration
+### Properties
+* **id**: string (ReadOnly): Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}
+* **name**: string (ReadOnly): The name of the resource
+* **properties**: [ConnectionProperties](#connectionproperties): The resource-specific properties for this resource.
+* **systemData**: [SystemData](#systemdata) (ReadOnly): Azure Resource Manager metadata containing createdBy and modifiedBy information.
+* **type**: string (ReadOnly): The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts"
+
 ## PolicyProperties
 ### Properties
 * **objectId**: string (Required)
@@ -187,6 +275,11 @@
 ### Properties
 ### Additional Properties
 * **Additional Properties Type**: string
+
+## RecordSetProperties
+### Properties
+* **fqdn**: string (ReadOnly)
+* **ttl**: int
 
 ## SystemData
 ### Properties
